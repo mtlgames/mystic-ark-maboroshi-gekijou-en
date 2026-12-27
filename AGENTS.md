@@ -6,6 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py`  -> `build/mystic-ark_en.bin` + `.cue` (planned: phase 3; checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (every test in `tests/`; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/mystic-ark_en.cue --out work/qa/smoke --frames 2600 --smoke`  (before the first build: `"rom/Mystic Ark - Maboroshi Gekijou (Japan).cue"`)
+- Debug:    `python -X utf8 tools/debug/regen.py` (every scene from a cold boot); warps, viewer: `docs/re/debug.md`
 - Release:  `python -X utf8 tools/release.py --version X.Y`  (planned: phase 9; patch + verify; never publish without the user)
 - Unpack:   `tools/mkpsxiso/mkpsxiso-2.30-win64/dumpsxiso.exe -x work/disc/tree -s work/disc/layout.xml "rom/Mystic Ark - Maboroshi Gekijou (Japan).cue"`
 - Hook setup in a fresh clone: `git config core.hooksPath tools/hooks`

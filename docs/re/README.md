@@ -15,3 +15,4 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [disc.md](disc.md) | Disc files, `DATA.BIN` archive, free space, debug-menu leads | archive verified, free space and leads are guesses |
 | [text.md](text.md) | Message blocks, text codes, window, font | verified except where marked |
 | [graphics.md](graphics.md) | Every Japanese text drawn as an image | static sweep; no marker tour yet |
+| [debug.md](debug.md) | Room warp, flags, save/load, string viewer | verified except where marked |

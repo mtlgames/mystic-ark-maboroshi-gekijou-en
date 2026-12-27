@@ -1,2 +1,4 @@
 - references/graphics.md §Survey: PS1 fonts can pack two 2bpp glyph layers per 4bpp texel; rendered as 1bpp planes they look like noisy but half-readable glyphs.
 - references/pipeline.md §Recon: relative search over gojuon order with any base found the encoding in one RAM dump after Shift-JIS searches found nothing.
+- references/platform-ps1.md: PCSX-Redux breakpoint callbacks can't change `pc` (ignored); redirect `ra` at a function entry to call game functions. Game pointers may sit in the scratchpad (`PCSX.getScratchPtr()`), not main RAM.
+- references/platform-ps1.md: zero runs in a PS-X EXE can be live buffers at run time; writing there froze the game silently (no exception flag, run ends in a timeout).
