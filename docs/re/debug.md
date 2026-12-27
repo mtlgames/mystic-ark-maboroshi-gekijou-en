@@ -28,16 +28,24 @@ Code: `tools/debug/` (`warp.lua`, `viewer.lua`, `save.lua`, `scenes.py`, `regen.
 - Strings: add `--debugger --script tools/debug/viewer.lua --var VIEW_ENTRY=3 --var VIEW_FIRST=0 --var
   VIEW_COUNT=20` to an `r01_00` run; any block (3 = system text, else a room entry); `VIEW_DATA` = another
   `DATA.BIN`; shots `view_<entry>_<id>.png`, log lines `VIEW <entry> <id>`. Verified with entry 91.
-  The shot is taken as the page wait starts and can miss the last letter or two: not a text bug.
-  `VIEW_DATA` needs an absolute path.
-- Game-written save: see `tools/debug/save.lua`; fixtures in `work/saves/` (gitignored).
+  Every page is shot (`view_<entry>_<id>_<page>.png`). `VIEW_NAME` sets the player's name, `VIEW_LIST` a file of
+  messages. `VIEW_DATA` needs an absolute path.
+- The whole QA tour: `python -X utf8 tools/tour.py [CASE..] [--list]` (every message, room, screen, menu; sheets in
+  `work/qa/tour/`); `--jp` = the original beside it; `--resheet` = only draw the sheets again. Then `qa_gate.py init`,
+  `todo`, `vqa.py codex` (skill scripts), brief `docs/visual-qa-brief.md`. Don't build while it runs.
+- Act cards: `k_rMM_NN` runs the room's card command (0xBA). `r01_03` and `r03_03` hold a card picture but no command: the
+  game never shows them.
+- `tools/debug/zoom.lua`: a room at twice the size, panned (Cathay's signs). It scales the GTE projection.
+- Game-written save: `tools/debug/save.lua` (`SAVE_AT` = frame); fixtures in `work/saves/` (gitignored). Full and
+  minimal inventories: `python -X utf8 tools/debug/stress.py`, then the tour cases `menu_max`, `menu_min`.
 
 ## Not covered
 
 - Rooms `r00_19` and `r00_29` (a coin puzzle): a warp ends in a game exception from every base tried.
   Room `r04_30`: black screen after the warp, also when clicked through.
-- CONFIG (the title shows only GAME START / CONTINUE; not found), field-menu submenus (the menu is empty without
-  cards), minigames no room starts by itself, the other ending narration variants (`DATA.BIN` 298.3, 622.3).
+- CONFIG (the title shows only GAME START / CONTINUE; not found), minigames no room starts by itself, the other ending
+  narration variants (`DATA.BIN` 298.3, 622.3). `c_r02_00` deals the player's hand (with cards at flag 0x400) but the
+  opponent has no deck, so a match can't be played from the warp.
 - Rooms are entered with fresh story flags: later-story branches need flags set.
 - Entry 91 messages show blank gaps mid-sentence: codes with no glyph (`text.md`, "Codes and font").
 - Task ids do not reliably match the names at 0xB1700 (only used as opaque proof numbers).

@@ -70,6 +70,18 @@ class Script(unittest.TestCase):
         self.assertEqual([(i, p) for i, e in entries.items() if e['en'] for p in batches.problems(e, e['en'], terms)], [])
         self.assertEqual(layout.capacity(), [])
 
+    def test_lines_printed_raw(self):
+        """The game copies these system messages to one row (0x2CD94): a line break would be drawn as a letter."""
+        _, blocks = layout.plan()
+        dialogue = [113, 114, 115, 116, 117, 118, 121, 136, 137, 138, 152, 153, 164, 165]
+        for i in dialogue + [i for i in range(11) if blocks[3][i]] + list(range(384, 544)):
+            with self.subTest(id=i):
+                self.assertFalse({13, 14} & set(blocks[3][i]))
+        for i in dialogue:
+            self.assertLessEqual(len(blocks[3][i]), 21 if i in (136, 137, 138, 152, 153, 164, 165) else 17)
+        for i in (164, 165):  # the coin puzzle writes the number of moves over the second cell (0x62788)
+            self.assertEqual(blocks[3][i][1], text.ENC['　'])
+
     def test_untranslated_slots_keep_their_codes(self):
         _, blocks = layout.plan()
         shown = {e['id']: e['shown'] for e in batches.index().values()}

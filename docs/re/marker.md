@@ -20,9 +20,9 @@ and written card still match. Use `check --fresh` to force new runs.
   two alphabet subsets, then extend the encoding if necessary. The marker corpus fits, English is untested.
 - The original pool has 390 packets per frame. The renderer stops before crossing that bound. Check total
   sprites on busy screens in phase 8. No injected code in BSS or heap. armips runs with `-erroronwarning`.
-- Pad odd runs to an even number with one space. For a name surrounded by spaces, place the preceding space
-  in the pad if the run ends odd. Player input uses full cells, so reserve 16 half-cells for [name] (8 keys,
-  0x7EBD4). e003:0096–0098 supply the editable defaults. The English build
+- Pad odd runs to an even number with one space. Before a name or a pause an odd run ends in a half-width letter instead
+  (code 0x380 + letter, `latin.HALF`), so no gap shows. `[name]` itself draws half-width too: `pairs.asm` hooks the
+  interpreter at 0x37210 and adds 0x380 to codes below 0x80. Layout reserves the widest name (8 keys, 0x7EBD4). e003:0096–0098 supply the editable defaults. The English build
   writes them one code per letter (`layout.encode`, box `hero`): a pair code would be one key in the name field.
   `exe:a2e64` holds only 6 full cells. No direct xref found, so the measurement copies its marker EXE01 to
   0xC5A08 and exercises [name] in the interpreter. [wide] sets bit 11, the split flag, and occurs only in

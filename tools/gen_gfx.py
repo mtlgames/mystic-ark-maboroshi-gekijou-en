@@ -87,7 +87,8 @@ LABELS = {
                      (None, 128, 44, TITLE, 26, 'The Phantom Theatre')]),
     '102.3': (BLUE, [((0, 0, 256, 24), 128, 18, TITLE, 21, 'Fairyland')]),
     '230.3': (BLUE, [((0, 0, 128, 24), 64, 18, TITLE, 21, 'Cathay')]),
-    '630.1': (WHITE, [((0, 100, 128, 140), 50, 126, TEXT, 14, '15 years later.')]),
+    # the game centres columns 3-61 of this page on the screen: one line would be too wide
+    '630.1': (WHITE, [((0, 100, 128, 140), 32, 117, TEXT, 14, '15 years'), (None, 32, 133, TEXT, 14, 'later.')]),
 }
 
 

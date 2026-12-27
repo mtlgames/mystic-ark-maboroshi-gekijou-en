@@ -58,6 +58,7 @@ local function load(entry, n)
     p, k = p + 2, k + 1
   end
   if k == 0 then return false end
+  if k > 1 and ptr(BUF + 2 * k - 2, "uint16_t*")[0] == 0x0E then k = k - 1 end  -- it ends with its own: no blank page
   local name = VIEW_NAME or "Alice"  -- the player's name: 8 codes and a zero
   for i = 0, 8 do ptr(0xC5A08 + 2 * i, "uint16_t*")[0] = name:byte(i + 1) or 0 end
   ptr(BUF + 2 * k, "uint16_t*")[0] = 0x0E
@@ -103,14 +104,19 @@ L.on_exec(0x36F84, function()
   reg.a2 = BUF
 end)
 
--- shoot each page once it stands still, then keep the boxes moving
+-- Shoot each page once it stands still, then turn it. No other press while a message runs: a button still held when a
+-- page ends turns it before its shot. The fallback opens the first box, and moves on anything else that stands still.
+local last, since = -1, 0
 L.on_frame(function(n)
+  local off = ptr(OFFSET, "uint8_t*")[0]
+  if off ~= last then last, since = off, n end
   if pending then
     if n >= pending[1] then
       L.shot(pending[2])
-      pending = nil
+      pending, since = nil, n
+      L.press("circle", 2)
     end
-  elseif n > (WARP_AT or 6000) + 1000 and n % 12 == 0 and L.route_done() then
-    L.press("circle", 4)
+  elseif n > (WARP_AT or 6000) + 1000 and n - since > 40 and n % 12 == 0 and L.route_done() then
+    L.press("circle", 2)
   end
 end)
