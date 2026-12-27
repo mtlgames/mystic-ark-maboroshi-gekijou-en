@@ -43,11 +43,17 @@ def cells(line):
             out.append(part)
             continue
         runs = [r for r in re.split(r'([^\x00-\x7e])', part) if r]
-        for r in runs:
-            # An odd run before a pause is padded with a blank: use the space that follows the pause for it.
-            if r is runs[-1] and len(r) % 2 and parts[k + 1:k + 2] and 'pause' in parts[k + 1] and parts[k + 2][:1] == ' ':
+        for j, r in enumerate(runs):
+            odd = j == len(runs) - 1 and len(r) % 2 and k + 1 < len(parts)
+            # An odd run before a pause takes the space that follows it. With none, or before a name, it ends in a
+            # half-width letter (latin.HALF) instead of a pad blank.
+            if odd and 'pause' in parts[k + 1] and parts[k + 2][:1] == ' ':
                 r, parts[k + 2] = r + ' ', parts[k + 2][1:]
-            out.extend([r] if r > '~' and len(r) == 1 else latin.cells(r))
+                odd = False
+            if odd and r[-1] in latin.HALF:
+                out.extend([*latin.cells(r[:-1]), r[-1]])
+            else:
+                out.extend([r] if r > '~' and len(r) == 1 else latin.cells(r))
     return out
 
 
@@ -114,7 +120,8 @@ def encode(en, box, codes):
         out += [text.ENC['[page]']] if p else []
         for r, line in enumerate(page):
             out += [text.ENC['[n]']] if r else []
-            out += [text.ENC[c] if c in text.ENC and (c > '~' or CONTROL.fullmatch(c)) else codes[c] for c in cells(line)]
+            out += [text.ENC[c] if c in text.ENC and (c > '~' or CONTROL.fullmatch(c))
+                    else latin.HALF[c] if len(c) == 1 else codes[c] for c in cells(line)]
     return out
 
 

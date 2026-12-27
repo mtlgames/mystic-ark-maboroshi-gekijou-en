@@ -14,6 +14,7 @@
     move t3,zero
     move s1,zero
     addiu t4,zero,10
+    move t9,zero            ; pixels the names in this row have saved so far
     mflo v0
     addu t0,t0,v0
     addu t1,t0,t1
@@ -28,12 +29,20 @@ cell:
     lhu t7,0x50(t7)
     andi t5,t5,0xfff
     sltiu v0,t5,0x600
-    bne v0,zero,draw
-    nop
+    bne v0,zero,single
+    addiu v0,t5,-0x3a0
     andi t6,t5,63
     ori t6,t6,0x400
     srl t5,t5,6
+    b draw
     ori t5,t5,0x400
+single:
+    ; 0x3A0-0x3FF: a letter of the player's name, half a cell wide (latin.NAME_TILES).
+    sltiu v0,v0,0x60
+    beq v0,zero,draw
+    nop
+    addiu t5,t5,-0x1a0
+    addiu t9,t9,6
 draw:
     beq t0,t1,finish
     andi a0,t5,0x1ff
@@ -69,16 +78,17 @@ draw:
     beq t6,zero,next
     move t5,t6
     addiu t3,t3,6
-    j draw
+    b draw
     move t6,zero
 next:
     ; Recompute x from the cell counter even after drawing a right half.
     addiu s1,s1,12
     sltiu v0,s1,312
     bne v0,zero,same_row
-    move t3,s1
+    subu t3,s1,t9
     move s1,zero
     move t3,zero
+    move t9,zero
     addiu t4,t4,16
 same_row:
     addiu a3,a3,2
@@ -88,4 +98,14 @@ finish:
     j 0x2c81c
     nop
 .endarea
+
+; The message interpreter stores one letter of [name]: page-0 codes 0x20-0x7F become 0x3A0-0x3FF. This replaces the
+; wide flag (0x795), which English never sets. v1 = the letter; a1 is still loaded in between, as before.
+.org 0x37210
+    sltiu a2,v1,0x80
+.org 0x37218
+    subu a2,zero,a2
+    andi a2,a2,0x380
+.org 0x37224
+    addu a2,a2,v1
 .close

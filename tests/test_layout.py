@@ -19,6 +19,9 @@ class Lines(unittest.TestCase):
         self.assertEqual(layout.width('Hi, [name]!'), 4 + 16 + 2)
         self.assertEqual(layout.width('a.[pause:16].'), 4)
         self.assertEqual(layout.cells('Well...[pause:32] I see'), ['We', 'll', '..', '. ', '[pause:32]', 'I ', 'se', 'e '])
+        # before a name: a half-width letter, no gap
+        self.assertEqual(layout.cells('Now, [name]!'), ['No', 'w,', ' ', '[name]', '! '])
+        self.assertEqual(layout.encode('a.b[pause:16]c', 'dialogue', {'a.': 0x600, 'c ': 0x601}), [0x600, 0x3e2, 0x14, 0x601])
 
     def test_wrap(self):
         line = 'one two three four five six seven eight nine ten eleven twelve'

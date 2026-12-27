@@ -22,7 +22,9 @@ import subtitles
 import text
 
 FONT = 8
-HOOK = (0x2c6a0 - 0xf800, 0x2c81c - 0xf800)  # pairs.asm
+# pairs.asm: the sprite loop, and the four words that make a name's letters half-width
+HOOKS = [(a - 0xf800, b - 0xf800) for a, b in ((0x2c6a0, 0x2c81c), (0x37210, 0x37214), (0x37218, 0x37220),
+                                               (0x37224, 0x37228))]
 # The name-entry grid, written out by hand: ten keys a row, 　 = no key, 戻 = Back. The list wraps, so it is stored twice.
 GRID = ("ABCDEFGHIJ", "KLMNOPQRST", "UVWXYZ　　　　", "abcdefghij", "klmnopqrst", "uvwxyz　　　　", "0123456789",
         ",.!?'\"-:&~", "()[]{}+*/=", "#$%;<>@|　　", "♥♦♠♣★☾☀[$0141][$0142]　", "　　　←　→　戻　♪") * 2
@@ -78,8 +80,8 @@ class English(unittest.TestCase):
                        check=True)
         name, title = (row["en"] for row in extract.load(extract.SCRIPT / "exe.json"))
         wide = "".join("　" if c == " " else chr(ord(c) + 0xFEE0) for c in title)
-        new = [(HOOK[0], (asm / "SLPM_861.47").read_bytes()[slice(*HOOK)], "pairs.asm"),
-               (0xa2e64, name.encode("utf-16le").ljust(14, b"\0"), "hero name"),
+        new = [(hook[0], (asm / "SLPM_861.47").read_bytes()[slice(*hook)], "pairs.asm") for hook in HOOKS]
+        new += [(0xa2e64, name.encode("utf-16le").ljust(14, b"\0"), "hero name"),
                (0xa41f4, wide.encode("cp932").ljust(34, b"\0"), "save title")]
         new += [(ram - 0x8000f800, struct.pack("<I", word), f"monologue {ram:#x}")
                 for ram, (_, word) in subtitles.MONOLOGUE.items()]
@@ -119,9 +121,10 @@ class English(unittest.TestCase):
                     self.diff(a, b, writes.get(n, []))
 
     def check_font(self, a, b):
-        """Only the tiles of the split alphabet, the assigned pairs and the Back key change. Page 0 (the names,
-        numerals and symbols) and the button icons stay."""
+        """Only the tiles of the split alphabet, the half-width letters, the assigned pairs and the Back key change.
+        Page 0 (the names on the entry screen, numerals and symbols) and the button icons stay."""
         tiles = [(0x400 + i, ch + " ") for i, ch in enumerate(latin.ALPHABET)]
+        tiles += [(0x200 + c - 0x20, latin.NAME_TILES[0x200 + c - 0x20] + " ") for c in range(0x20, 0x80)]
         tiles += [(code, pair) for pair, code in self.codes.items() if code < 0x600] + [(0x48d, "Bk")]
         writes = []
         for code, pair in tiles:
@@ -191,6 +194,9 @@ class English(unittest.TestCase):
     def test_every_slot_says_the_script(self):
         english = {row["id"]: row["en"] for _, _, row, _ in layout.slots()}
         shown = {code: pair for pair, code in self.codes.items()}
+        half = {0x380 + ord(c): c for c in map(chr, range(0x20, 0x7e)) if c not in "\\^_`"}  # pairs.asm draws these
+        self.assertFalse(half.keys() & shown.keys())
+        shown.update(half)
         kept = set()
         messages = {n: datbin.messages(self.new_data[n] if n == 3 else datbin.parts(self.new_data[n])[5])
                     for n in self.blocks}

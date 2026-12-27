@@ -43,7 +43,12 @@ ROWS = {
 # The low six bits pick the right letter. Left indices start at 24 (code 0x600).
 ALPHABET = "BCDEFGJKLMNPQRUVXYZ:;\"-)" + "abcdefghijklmnopqrstuvwxyz .,?!'AITHOSW("
 BUTTONS = range(0x4ce, 0x4d2)  # controller buttons: cross, circle, square, triangle
-STATIC = [p * 512 + i for p in (1, 2) for i in range(64 if p == 2 else 0, datbin.PAGE)
+# The player's name in dialogue: pairs.asm turns page-0 code c (0x20-0x7F) into 0x380 + c, which draws the half-width
+# letter in cell 0x200 + c - 0x20 and pulls the rest of the row six pixels left.
+NAME_TILES = {0x200 + c - 0x20: {0x40: ' ', 0x5c: '\\', 0x5e: '~', 0x5f: '@', 0x60: ' ', 0x7e: ' ', 0x7f: '-'}.get(c, chr(c))
+              for c in range(0x20, 0x80)}
+HALF = {ch: cell + 0x1a0 for cell, ch in reversed(NAME_TILES.items())}  # letter -> its code
+STATIC = [p * 512 + i for p in (1, 2) for i in range(64 if p == 2 else len(NAME_TILES), datbin.PAGE)
           if p * 512 + i != 0x48d and p * 512 + i not in BUTTONS]  # 0x48d: name-entry Back key
 
 
@@ -77,6 +82,7 @@ def pixels(pair):
 def font(original, codes):
     out = bytearray(original)
     tiles = {0x400 + i: ch + ' ' for i, ch in enumerate(ALPHABET)}
+    tiles.update({code: ch + ' ' for code, ch in NAME_TILES.items()})
     tiles.update({code: pair for pair, code in codes.items() if code < 0x600})
     tiles[0x48d] = 'Bk'  # the name-entry Back key, 戻 on the original
     for code, pair in tiles.items():

@@ -5,7 +5,8 @@ local bit = require("bit")
 local ffi = require("ffi")
 
 local GAME_PTR = 0xBC39C          -- $gp (0xBBC44) + 0x758
-local WARP_FRAME = 6000           -- theatre scene, player in control
+-- theatre scene, player in control. WARP_AT=60 when the run starts from a state saved there (tools/tour.py)
+local WARP_FRAME = WARP_AT or 6000
 
 local function ptr32(a)
   if bit.band(a, 0x1fff0000) == 0x1f800000 then  -- the game struct pointer is in the scratchpad
@@ -70,14 +71,15 @@ if SCREENS[SCENE] then
 elseif SCENE and SCENE ~= "" then
   -- rMM_NN loads a room; m_rMM_NN also opens the field menu in it; e_rMM_NN clicks through its events
   -- (e_r04_04: ending narration, epilogue, staff roll); c_rMM_NN starts the card game there (needs --debugger)
-  menu, major, minor = SCENE:match("^([mec]?_?)r(%d%d)_(%d%d)$")
+  -- k_rMM_NN shows the room's act card (needs --debugger)
+  menu, major, minor = SCENE:match("^([meck]?_?)r(%d%d)_(%d%d)$")
   major, minor = tonumber(major), tonumber(minor)
   if not major then error("warp.lua: unknown scene " .. SCENE) end
   if NEWGAME then  -- pick a name, start, and click through the intro: an initialised game, warp much later
     route(NAME .. ";800 -;6 start;200 -;6 circle;200 -;6 circle")
     for _ = 1, 250 do route("60 -;4 circle") end
     WARP_FRAME = 27000
-  else
+  elseif not WARP_AT then
     route(THEATRE)
   end
 elseif SCENE_FLAG then
@@ -122,6 +124,37 @@ if menu == "c_" then
   end)
 end
 
+-- Act card: room command 0xBA (part 2, section 11: u32 count, 32-byte records, u16 op at +4), run by 0x37610(a0 -> u16
+-- index), which creates task 0x3E. Called here by redirecting one flag-getter return, as for the card game. A room
+-- whose data holds a card picture but no such command (r01_03, r03_03: never shown by the game) gets one in RAM.
+if menu == "k_" then
+  local index = ({r03_04 = 48})[SCENE:sub(3)] or 0
+  local back, called
+  L.on_exec(0x38F8C, function()
+    if called or L.frame < WARP_FRAME + 900 then return end
+    local g = PCSX.getRegisters().GPR.n
+    called, back = true, g.ra
+    g.ra = 0x37610
+  end)
+  L.on_exec(0x37610, function()
+    if not back then return end
+    local g = PCSX.getRegisters().GPR.n
+    ffi.cast("uint16_t*", ptr32(g.sp - 0x400))[0] = index
+    g.a0, g.ra, back = g.sp - 0x400, back, nil
+  end)
+  L.on_exec(0x3765C, function()
+    local at = PCSX.getRegisters().GPR.n.v0
+    local op = ffi.cast("uint16_t*", ptr32(at + 4 + 32 * index)) + 2
+    if called and op[0] ~= 0xBA then
+      ptr32(at)[0] = math.max(r32(at), 1)
+      op[0], op[1] = 0xBA, 6
+    end
+  end)
+  L.on_exec(0x1415c, function()
+    if called and PCSX.getRegisters().GPR.n.a3 == 0x3e then L.log("SCENE_OK " .. SCENE) end
+  end)
+end
+
 local warped, last = false, nil
 L.on_frame(function(n)
   if not major then return end
@@ -143,7 +176,7 @@ L.on_frame(function(n)
   end
   local a, b = current_room()
   -- reached once is enough: many rooms' events move on to another room by themselves
-  if menu ~= "c_" and not last and a == major and b == minor then
+  if menu ~= "c_" and menu ~= "k_" and not last and a == major and b == minor then
     L.log("SCENE_OK " .. SCENE .. " frame " .. n)
     last = true
   end
