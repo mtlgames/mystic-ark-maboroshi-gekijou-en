@@ -51,7 +51,7 @@
   "id": "e003:0008",
   "at": 1558,
   "jp": "を呼び出す",
-  "en": ": call out"
+  "en": ": summon"
  },
  {
   "id": "e003:0009",
@@ -208,7 +208,7 @@
   "id": "e003:0034",
   "at": 2476,
   "jp": "どのデータですか?",
-  "en": "Which data?"
+  "en": "Which save file?"
  },
  {
   "id": "e003:0035",
@@ -990,13 +990,13 @@
   "id": "e003:0164",
   "at": 4132,
   "jp": "「　回以内に　全てのコインを銀色にしたまえ」",
-  "en": "In　 moves, turn every coin silver."
+  "en": "\"In　 moves or fewer, turn all coins silver.\""
  },
  {
   "id": "e003:0165",
   "at": 4178,
   "jp": "「　回以内に　全てのコインを金色にしたまえ」",
-  "en": "In　 moves, turn every coin gold."
+  "en": "\"In　 moves or fewer, turn all coins gold.\""
  },
  {
   "id": "e003:0166",
@@ -1522,13 +1522,13 @@
   "id": "e003:0252",
   "at": 5124,
   "jp": "自分が選んだカードの数字と",
-  "en": "make the number on your card"
+  "en": "give it the same number"
  },
  {
   "id": "e003:0253",
   "at": 5152,
   "jp": "同じにします",
-  "en": "the same as its number."
+  "en": "as your chosen card."
  },
  {
   "id": "e003:0254",
@@ -1601,7 +1601,7 @@
   "id": "e003:0265",
   "at": 5366,
   "jp": "選ぶことができます",
-  "en": "which way it faces.",
+  "en": "turn it upright or sideways.",
   "same": "e003:0261"
  },
  {
@@ -4079,7 +4079,7 @@
   "id": "e003:0676",
   "at": 11296,
   "jp": "バケツの中で死んでいた[n]トカゲのフン[n]黄色い薬を　気化させないために必要",
-  "en": "Lizard dung from the one that died in the bucket. Needed to keep the Yellow Medicine from evaporating."
+  "en": "Lizard Dung, from the lizard found dead in the bucket. Needed to keep the Yellow Medicine from evaporating."
  },
  {
   "id": "e003:0677",
@@ -4362,7 +4362,7 @@
   "id": "e003:0723",
   "at": 12670,
   "jp": "モンストロルムに力の帽子をうばわれ[n]妖精の姿に戻っている[n]効果:宿った者に力をあたえる",
-  "en": "Robbed of the Strength Hat by[n]Monstrorum, and a fairy once more[n]Effect: gives its host strength"
+  "en": "A fairy again since Monstrorum[n]stole the Strength Hat[n]Effect: gives its host strength"
  },
  {
   "id": "e003:0724",
@@ -4374,7 +4374,7 @@
   "id": "e003:0725",
   "at": 12842,
   "jp": "思い出のオカリナの音色を聞けば[n]アークになれると信じている[n]効果:宿った者の記憶を呼び戻す",
-  "en": "Sure that the Memory Ocarina's[n]song is the way to become an Ark[n]Effect: restores its host's memory"
+  "en": "Sure that hearing the Memory[n]Ocarina would make him an Ark[n]Effect: restores its host's memory"
  },
  {
   "id": "e003:0726",
@@ -4392,13 +4392,13 @@
   "id": "e003:0728",
   "at": 13028,
   "jp": "手に持った　勇気のオノは[n]心のカギを壊して　勇気を開放する[n]効果:火をつける",
-  "en": "The Courage Axe in hand breaks the[n]lock on a heart and frees courage[n]Effect: lights fires"
+  "en": "The Courage Axe he holds breaks[n]the heart's lock, freeing courage[n]Effect: lights fires"
  },
  {
   "id": "e003:0729",
   "at": 13106,
   "jp": "大きな本の形をした[n]知恵のつばさを　背負っている[n]効果:音をかなでる",
-  "en": "On its back are the Wings of[n]Wisdom, shaped like a great book[n]Effect: plays music"
+  "en": "On her back are the Wings of[n]Wisdom, shaped like a great book[n]Effect: plays music"
  },
  {
   "id": "e003:0730",
@@ -4410,7 +4410,7 @@
   "id": "e003:0731",
   "at": 13262,
   "jp": "サーカスの曲芸師の格好をした女性[n]力の帽子は　電気をも生み出す[n]効果:電力をあたえる",
-  "en": "A woman dressed as an acrobat. The[n]Strength Hat even makes lightning.[n]Effect: supplies electric power"
+  "en": "A woman dressed as an acrobat. Her[n]Strength Hat makes electricity.[n]Effect: supplies electric power"
  },
  {
   "id": "e003:0732",
@@ -4422,13 +4422,13 @@
   "id": "e003:0733",
   "at": 13430,
   "jp": "手にした思い出のユーリアンパイプは[n]時と記憶をあやつる事ができる[n]効果:時間をあやつる",
-  "en": "The Memory uilleann pipes hold[n]sway over time and memory[n]Effect: controls time"
+  "en": "The Memory uilleann pipes he holds[n]control time and memory[n]Effect: controls time"
  },
  {
   "id": "e003:0734",
   "at": 13518,
   "jp": "葉で身をまとった　ふたばの精[n]頭にある希望の花は人々の心を照らす[n]効果:希望の光を解き放つ",
-  "en": "A seedling sprite clad in leaves.[n]Its Hope Flower lights up hearts.[n]Effect: releases the light of hope"
+  "en": "A seedling sprite clad in leaves.[n]Her Hope Flower lights up hearts.[n]Effect: releases the light of hope"
  },
  {
   "id": "e003:0735",

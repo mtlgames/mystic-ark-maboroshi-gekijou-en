@@ -3,7 +3,7 @@
   "id": "e201:0000",
   "at": 56,
   "jp": "知恵の書を手に入れた",
-  "en": "Got a Book of Wisdom!"
+  "en": "Got the Book of Wisdom!"
  },
  {
   "id": "e201:0001",
@@ -28,7 +28,7 @@
   "id": "e201:0004",
   "at": 166,
   "jp": "しかし[n]高いところにあるので[n]届かない",
-  "en": "But it's up high, and you can't reach it."
+  "en": "But it's too high up to reach."
  },
  {
   "id": "e201:0005",

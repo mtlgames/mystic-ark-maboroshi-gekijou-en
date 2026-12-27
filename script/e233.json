@@ -83,7 +83,7 @@
   "id": "e233:0013",
   "at": 1108,
   "jp": "そこに置いてあるやつナリ[n]今にも　動き出しそうな　置物ナリよ![page]",
-  "en": "It's the one sitting over there. Looks like it might up and move any minute, that ornament, indeed![page]"
+  "en": "It's that ornament over there, indeed. Looks like it might up and move any minute![page]"
  },
  {
   "id": "e233:0014",
@@ -95,7 +95,7 @@
   "id": "e233:0015",
   "at": 1188,
   "jp": "ショーケースの中に　ネジが置いてある[n][pause:32]オルゴールのネジ・・・[pause:16]と書いてある[page]",
-  "en": "There is a key in the showcase.[n][pause:32]\"Music box Winding Key,\"[pause:16] says the label.[page]"
+  "en": "There is a key in the showcase.[n][pause:32]\"Winding Key for a music box...\"[pause:16] reads the label.[page]"
  },
  {
   "id": "e233:0016",
@@ -114,7 +114,7 @@
   "id": "e233:0018",
   "at": 1340,
   "jp": "このジャックの工具はねぇ[pause:16]・[pause:16]・[pause:16]・[pause:16]2　3日前に　[n]黒いシルクハットの男が　やって来て[page]",
-  "en": "These here, Jack's Tools[pause:16].[pause:16].[pause:16].[pause:16] Two or three days back, in came that man in the silk hat, a black one.[page]"
+  "en": "Now, Jack's Tools[pause:16].[pause:16].[pause:16].[pause:16] Two or three days back, in walked the man in the silk hat. Black silk, it was.[page]"
  },
  {
   "id": "e233:0019",
@@ -248,7 +248,7 @@
   "id": "e233:0039",
   "at": 2062,
   "jp": "ショーケースに閉じ込められている[n]店員を　助ける[page]",
-  "en": "You free the shop clerk who was locked in the showcase.[page]"
+  "en": "You freed the shop clerk who was locked in the showcase.[page]"
  },
  {
   "id": "e233:0040",
@@ -266,7 +266,7 @@
   "id": "e233:0042",
   "at": 2280,
   "jp": "もし　どこかで私のことについて[n]わかったら　教えて下さい[page]",
-  "en": "If you should learn anything about me somewhere, please tell me.[page]"
+  "en": "If you should happen to learn anything about me, please tell me.[page]"
  },
  {
   "id": "e233:0043",
@@ -360,13 +360,13 @@
   "id": "e233:0057",
   "at": 2896,
   "jp": "それをあんたは[pause:8]・[pause:8]・[pause:8]・[pause:32]![pause:32][n]ひどいナリよ![page]",
-  "en": "And then you go and.[pause:8].[pause:8].[pause:8].[pause:32]![pause:32][n]That's cruel, indeed![page]"
+  "en": "And then you go and[pause:8].[pause:8].[pause:8].[pause:32]![pause:32][n]That's cruel, indeed![page]"
  },
  {
   "id": "e233:0058",
   "at": 2948,
   "jp": "大事なオークションなのに[pause:8]・[pause:8]・[pause:8]・[pause:8][page]",
-  "en": "And with such an important auction coming up.[pause:8].[pause:8].[pause:8].[pause:8][page]"
+  "en": "And with such an important auction coming up[pause:8].[pause:8].[pause:8].[pause:8][page]"
  },
  {
   "id": "e233:0059",
@@ -481,7 +481,7 @@
   "id": "e233:0077",
   "at": 3836,
   "jp": "この人形は　たしか[pause:8]・[pause:8]・[pause:8]・[pause:8][n]んー　[pause:8]記憶にないナリなー[page]",
-  "en": "Now, this doll, if I'm not mistaken.[pause:8].[pause:8].[pause:8].[pause:8][n]Hmm,[pause:8] I've no memory of it, indeed.[page]"
+  "en": "Now, this doll, if I'm not mistaken[pause:8].[pause:8].[pause:8].[pause:8][n]Hmm,[pause:8] I've no memory of it, indeed.[page]"
  },
  {
   "id": "e233:0078",
@@ -505,7 +505,7 @@
   "id": "e233:0081",
   "at": 4026,
   "jp": "聞いてくれる[pause:16]?[n]ぼくはさぁー　[pause:16][n]もともと　ツボじゃないんだよ![page]だから　ツボなんかやめて[n]自由に[pause:8]・[pause:8]・[pause:8]・[pause:16][page]",
-  "en": "Will you listen[pause:16]?[n]You see,[pause:16] I wasn't always a jar![page]So I want to quit being a jar and be free.[pause:8].[pause:8].[pause:8].[pause:16][page]"
+  "en": "Will you listen[pause:16]?[n]You see,[pause:16] I wasn't always a jar![page]So I want to quit being a jar and be free[pause:8].[pause:8].[pause:8].[pause:16][page]"
  },
  {
   "id": "e233:0082",
@@ -764,7 +764,7 @@
   "id": "e233:0123",
   "at": 6106,
   "jp": "もちろん　ジャックの工具と交換するわ![n]はい!たしかに交換ね![page]",
-  "en": "Of course I'll trade it for Jack's Tools![n]There! A fair trade, done![page]"
+  "en": "Of course I'll give you Jack's Tools for it![n]There! It's a deal![page]"
  },
  {
   "id": "e233:0124",
@@ -980,7 +980,7 @@
   "id": "e233:0158",
   "at": 7014,
   "jp": "ショーケースの中に　[n]オルゴールのネジが　置いてある[page]",
-  "en": "There is a music box Winding Key in the showcase.[page]"
+  "en": "There is a Winding Key for a music box in the showcase.[page]"
  },
  {
   "id": "e233:0159",
@@ -1113,7 +1113,7 @@
   "id": "e233:0180",
   "at": 7986,
   "jp": "さっきから　話を聞いてると[n]どうやら　友達みたいだねぇ[n]でも　店の入り口で　やることはないナリよ[page]",
-  "en": "I've been listening to them a while now, and it seems they're friends. But they needn't do it in my doorway, indeed.[page]"
+  "en": "I've been listening to them a while now, and it seems they're friends. But why fight in my doorway, indeed?[page]"
  },
  {
   "id": "e233:0181",
@@ -1156,7 +1156,7 @@
   "id": "e233:0187",
   "at": 8276,
   "jp": "シルクハットの男が　そのジャックの工具を[n]置いていったんだけど[n]いらないから君にあげるよ[page]",
-  "en": "The man in the silk hat left those Jack's Tools here. I don't need them, so you can have them.[page]"
+  "en": "The man in the silk hat left Jack's Tools here. I don't need them, so you can have them.[page]"
  },
  {
   "id": "e233:0188",
@@ -1251,7 +1251,7 @@
   "id": "e233:0202",
   "at": 8912,
   "jp": "私が　彼らの友情を[n]取り戻してあげます[page]",
-  "en": "I'll bring their friendship back for them.[page]"
+  "en": "I'll help them become friends again.[page]"
  },
  {
   "id": "e233:0203",

@@ -94,7 +94,7 @@
   "id": "e239:0015",
   "at": 1236,
   "jp": "それなら　舞踏大会に出れば?[n]どうして　舞踏大会に出ないの?",
-  "en": "Then how about the dance contest?[n]Why don't you enter the contest?"
+  "en": "Then how about the dance contest?[n]What's stopping you from entering?"
  },
  {
   "id": "e239:0016",
@@ -112,7 +112,7 @@
   "id": "e239:0018",
   "at": 1460,
   "jp": "やってみないと　わからないよ[n]じゃあ　他に夢は持ってるの?[n]最後の夢を　あきらめてもいいの?",
-  "en": "You won't know until you try[n]So do you have any other dreams?[n]Will you give up your last dream?"
+  "en": "You won't know until you try[n]So do you have any other dreams?[n]Could you let your last dream go?"
  },
  {
   "id": "e239:0019",
@@ -426,13 +426,13 @@
   "id": "e239:0070",
   "at": 4442,
   "jp": "ホウリンちゃんが　大会に出るって!![pause:32][n]って[pause:8]・[pause:8]・[pause:8]・[pause:32]　何の　大会だったナリィ?[page]",
-  "en": "Houlin-chan's entering the contest!![pause:32][n]Wait[pause:8].[pause:8].[pause:8].[pause:32] What contest was it again, indeeed?[page]"
+  "en": "Houlin-chan's entering the contest!![pause:32][n]Wait[pause:8].[pause:8].[pause:8].[pause:32] What contest was it again, indeed?[page]"
  },
  {
   "id": "e239:0071",
   "at": 4530,
   "jp": "おたがいに　カードを引いて　[n]3枚の合計が　[pause:16]大きい方の勝ちよ[page]",
-  "en": "We each draw cards, and whoever's 3 cards[pause:16] add up to more wins.[page]"
+  "en": "We each draw 3 cards.[pause:16] Whoever has the higher total wins.[page]"
  },
  {
   "id": "e239:0072",
@@ -511,7 +511,7 @@
   "id": "e239:0084",
   "at": 5182,
   "jp": "やっぱり・・・[n]こんなカードやってるホウリンより[n]踊ってた頃のほうが　ずっといいよ![page]",
-  "en": "I knew it... You were way better back when you danced, Houlin, not playing dumb cards![page]"
+  "en": "I knew it... I liked it way better when Houlin was dancing, not playing these dumb cards![page]"
  },
  {
   "id": "e239:0085",
@@ -693,7 +693,7 @@
   "id": "e239:0114",
   "at": 6244,
   "jp": "さあ　どっち!",
-  "en": "Now, which one!"
+  "en": "Now, which one!?"
  },
  {
   "id": "e239:0115",
@@ -950,7 +950,7 @@
   "id": "e239:0155",
   "at": 7950,
   "jp": "擬人化っていう魔法で[pause:16]　変身とかするの[page]",
-  "en": "He uses a kind of magic called personification[pause:16] to transform and so on.[page]"
+  "en": "He uses a kind of magic called personification[pause:16] to do things like change shape.[page]"
  },
  {
   "id": "e239:0156",
@@ -998,7 +998,7 @@
   "id": "e239:0163",
   "at": 8374,
   "jp": "でも　いったい誰が　何のために[pause:16][n]こんなことをしたのかしら・・・[pause:16][n][name][pause:32]　わかる?[page]",
-  "en": "But who could have done such a thing, and why...?[pause:16][pause:16] Do you know,[pause:32] [name]?[page]"
+  "en": "But who could have done this,[pause:16] and why...?[pause:16] [name],[pause:32] do you know?[page]"
  },
  {
   "id": "e239:0164",
@@ -1119,7 +1119,7 @@
   "id": "e239:0183",
   "at": 9570,
   "jp": "私もそう思うの　気が付いた時には[n][pause:16]これを　にぎりしめていたから[page]",
-  "en": "I think so too. When I came to myself,[pause:16] I was holding it tightly.[page]"
+  "en": "I think so too. When I came to my senses,[pause:16] I was clutching it tightly.[page]"
  },
  {
   "id": "e239:0184",
@@ -1193,7 +1193,7 @@
   "id": "e239:0195",
   "at": 10188,
   "jp": "やっぱり　大会に出るべきだよ![n]最後の夢を　あきらめてもいいの?",
-  "en": "I still say enter the contest![n]Will you give up your last dream?"
+  "en": "I still say enter the contest![n]Could you let your last dream go?"
  },
  {
   "id": "e239:0196",

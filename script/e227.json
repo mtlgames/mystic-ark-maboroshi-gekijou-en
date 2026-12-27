@@ -39,7 +39,7 @@
   "id": "e227:0006",
   "at": 890,
   "jp": "と言いつつ　配ってしまったから[n]勝負するナリ![page]",
-  "en": "So I say, but I've already dealt the cards. Let's play, indeed![page]"
+  "en": "Why am I asking? I've already dealt the cards! Let's play, indeed![page]"
  },
  {
   "id": "e227:0007",
@@ -101,7 +101,7 @@
   "id": "e227:0016",
   "at": 1410,
   "jp": "不思議だわ[pause:8]・[pause:8]・[pause:8]・[pause:32]　昔の記憶が[n]蘇って来るみたい[pause:8]・[pause:8]・[pause:8]・[page]",
-  "en": "How strange.[pause:8].[pause:8].[pause:8].[pause:32] It feels as if my old memories are coming back to me.[pause:8].[pause:8].[pause:8].[page]"
+  "en": "How strange[pause:8].[pause:8].[pause:8].[pause:32] It feels as if my old memories are coming back to me[pause:8].[pause:8].[pause:8].[page]"
  },
  {
   "id": "e227:0017",
@@ -160,13 +160,13 @@
   "id": "e227:0025",
   "at": 1694,
   "jp": "あなたを　うたがっていたなんて[pause:8]・[pause:8]・[pause:16]・[n]ごめんなさい[pause:8]・[pause:8]・[pause:16]・[page]",
-  "en": "To think I ever doubted you.[pause:8].[pause:8].[pause:16].[n]I'm sorry.[pause:8].[pause:8].[pause:16].[page]"
+  "en": "To think I ever doubted you[pause:8].[pause:8].[pause:16].[n]I'm sorry[pause:8].[pause:8].[pause:16].[page]"
  },
  {
   "id": "e227:0026",
   "at": 1766,
   "jp": "どうしたら[n]あなたに　許してもらえるかしら[pause:8]・[pause:8]・[pause:16]・[n]許してもらえるわけ　ないわよね[pause:8]・[pause:8]・[pause:16]・[page]",
-  "en": "What could I do to make you forgive me?[pause:8].[pause:8].[pause:16].[n]But of course you can't, can you?[pause:8].[pause:8].[pause:16].[page]"
+  "en": "How could I ever earn your forgiveness[pause:8].[pause:8].[pause:16].[n]But of course you can't forgive me[pause:8].[pause:8].[pause:16].[page]"
  },
  {
   "id": "e227:0027",
@@ -184,7 +184,7 @@
   "id": "e227:0029",
   "at": 1942,
   "jp": "やさしいのね[pause:8]・[pause:8]・[pause:8]・[pause:32][n][name][pause:8]・[pause:8]・[pause:8]・[page]",
-  "en": "You're so kind.[pause:8].[pause:8].[pause:8].[pause:32][n][name].[pause:8].[pause:8].[pause:8].[page]"
+  "en": "You're so kind[pause:8].[pause:8].[pause:8].[pause:32][n][name][pause:8].[pause:8].[pause:8].[page]"
  },
  {
   "id": "e227:0030",
@@ -216,7 +216,7 @@
   "id": "e227:0034",
   "at": 2186,
   "jp": "ま　この知恵のカードでも[n]持っていってくれナリ[page]",
-  "en": "Oh well, take this Wisdom Card with you, at least, indeed.[page]"
+  "en": "Well, here's a Wisdom Card for you, indeed.[page]"
  },
  {
   "id": "e227:0035",
@@ -265,7 +265,7 @@
   "id": "e227:0042",
   "at": 2570,
   "jp": "大変じゃ![n]ホウリンが　さらわれたんじゃ![page]",
-  "en": "This is terrible, eh![n]Houlin's been carried off![page]"
+  "en": "This is terrible![n]Houlin's been carried off![page]"
  },
  {
   "id": "e227:0043",
@@ -363,7 +363,7 @@
   "id": "e227:0058",
   "at": 3100,
   "jp": "???[pause:16]?[page]",
-  "en": ""
+  "en": "???[pause:16]?[page]"
  },
  {
   "id": "e227:0059",
@@ -388,7 +388,7 @@
   "id": "e227:0062",
   "at": 3272,
   "jp": "・[pause:8]・[pause:8]・[pause:16]きれいなオカリナね[pause:16]・[pause:16]・[pause:16]・[pause:16][page]",
-  "en": ".[pause:8].[pause:8].[pause:16]What a pretty ocarina.[pause:16].[pause:16].[pause:16].[pause:16][page]"
+  "en": ".[pause:8].[pause:8].[pause:16]What a pretty ocarina[pause:16].[pause:16].[pause:16].[pause:16][page]"
  },
  {
   "id": "e227:0063",
@@ -550,7 +550,7 @@
   "id": "e227:0087",
   "at": 3656,
   "jp": "・・・!?　体が光につつまれる![page]",
-  "en": "...!? Light surrounds your body![page]"
+  "en": "...!?[n]Light surrounds your body![page]"
  },
  {
   "id": "e227:0088",

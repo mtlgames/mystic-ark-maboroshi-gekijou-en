@@ -3,7 +3,9 @@ import struct
 import subprocess
 
 import datbin
+import gfx
 import latin
+import subtitles
 
 SYSTEM = 0x4000
 ROOM = 0x40000
@@ -69,9 +71,19 @@ def patch(tree, blocks, codes, name, title):
         if len(block) > limit(n):
             raise ValueError(f'e{n:03d}: {len(block)} bytes exceed {limit(n)}')
         changed[n] = block if n == 3 else room_entry(n, block)
+
+
+    def payload(n):
+        changed[n] = bytearray(changed.get(n) or datbin.entry(n))
+        return changed[n]
+    for n, parts in gfx.patches().items():
+        for pos, data in parts:
+            payload(n)[pos:pos + len(data)] = data
+    subtitles.rooms(payload)
     path.write_bytes(archive(original, changed))
     exe = tree / 'SLPM_861.47'
     raw = bytearray(exe.read_bytes())
+    subtitles.exe(raw)
     if len(name) > 6 or len(title) > 32:
         raise ValueError("EXE field overflow")
     raw[0xa2e64:0xa2e72] = name.encode('utf-16le').ljust(14, b'\0')

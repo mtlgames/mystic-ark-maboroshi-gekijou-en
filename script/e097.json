@@ -113,7 +113,7 @@
   "id": "e097:0018",
   "at": 824,
   "jp": "それじゃあ　[pause:8]ゲーム　[pause:8][pause:8][pause:8]スタート",
-  "en": "All right, then![pause:8] Game[pause:8][pause:8][pause:8] start!"
+  "en": "All right, then![pause:8] Let's[pause:8][pause:8][pause:8] play!"
  },
  {
   "id": "e097:0019",
@@ -254,7 +254,7 @@
   "id": "e097:0041",
   "at": 1758,
   "jp": "私は他の国へ行くけど[n]何か　あったら　草木の精霊に聞いてね[page]それと　私達の力が　こもっている[n]花のつぼみをあげるわ",
-  "en": "I'm off to another country now, but if you ever need anything, ask the spirits of the grass and trees.[page]And here, I'll give you a flower bud filled with our power."
+  "en": "I'm off to another country now, but if you ever need anything, ask the spirits of the grass and trees.[page]And here, I'll give you a Flower Bud filled with our power."
  },
  {
   "id": "e097:0042",
@@ -416,7 +416,7 @@
   "id": "e097:0068",
   "at": 3088,
   "jp": "今回の勝負は・[pause:16]・[pause:16]・[pause:16]",
-  "en": "And this match goes to.[pause:16].[pause:16].[pause:16]"
+  "en": "And the result of this match is.[pause:16].[pause:16].[pause:16]"
  },
  {
   "id": "e097:0069",

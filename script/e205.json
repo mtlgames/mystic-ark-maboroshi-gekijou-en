@@ -486,7 +486,7 @@
   "id": "e205:0079",
   "at": 3920,
   "jp": "ワシの　長年の夢[n]怪物に　心を入れることが[n]ついに　できたぞ!",
-  "en": "My dream of many long years! At last, I've put a heart into a monster!"
+  "en": "I've dreamed of this for years! At last, I've put a heart into a monster!"
  },
  {
   "id": "e205:0080",
@@ -674,7 +674,7 @@
   "id": "e205:0110",
   "at": 5252,
   "jp": "あ　あんなに博しぇが嫌っていた[n]ママしゃんを　どうして・・・",
-  "en": "Y-you disliked Mama-shan sho much...[n]Why would you..."
+  "en": "Y-you hated Mama-shan sho much...[n]Why would you..."
  },
  {
   "id": "e205:0111",
@@ -735,7 +735,7 @@
   "id": "e205:0120",
   "at": 5866,
   "jp": "だって　博しぇは[n]しょういう人でしゅから・・・[n]しょれを信じて　待っていましゅ",
-  "en": "That's jusht the kind of person he is, after all...[n]I'll believe in that, and wait for him."
+  "en": "That's jusht the kind of person he is, after all...[n]I believe in him, and I'll wait for him."
  },
  {
   "id": "e205:0121",
@@ -765,7 +765,7 @@
   "id": "e205:0125",
   "at": 6174,
   "jp": "どうやら　ここにある3色の薬を[n]まぜ合わせることによって[n]別の薬が　作り出せるようだ",
-  "en": "It seems you can make other medicines by mixing the three colors of medicine here."
+  "en": "It seems you can make other medicines by mixing two of the three colored medicines here."
  },
  {
   "id": "e205:0126",
@@ -801,7 +801,7 @@
   "id": "e205:0131",
   "at": 6528,
   "jp": "飲んでみる[n]手に入れる[n]すてる",
-  "en": "Drink it[n]Take it[n]Throw it away"
+  "en": "Drink it[n]Keep it[n]Throw it away"
  },
  {
   "id": "e205:0132",

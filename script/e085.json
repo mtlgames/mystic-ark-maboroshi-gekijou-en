@@ -180,7 +180,7 @@
   "id": "e085:0029",
   "at": 1956,
   "jp": "・持ちたい物の近くで○ボタンを押すと持つ[n]・置きたい場所の近くで○ボタンを押すと置く[n]・持ったまま方向キーで移動できる",
-  "en": "- Press ○ near a thing to pick it up[n]- Press ○ near a place to put it down[n]- Directional buttons: move while holding"
+  "en": "- Press ○ near an object to pick it up[n]- Press ○ near the spot to set it down[n]- Use directional buttons to carry it"
  },
  {
   "id": "e085:0030",
@@ -246,7 +246,7 @@
   "id": "e085:0040",
   "at": 2778,
   "jp": "やり方は　もう言うまでもないが[n]調べたい物に近づいて[n]○ボタンを押せば　ウインドウが開く",
-  "en": "You hardly need telling how by now. Go up to the thing you want to examine and press the ○ button, and a window opens."
+  "en": "You know the drill by now. Go up to the object you wish to examine and press the ○ button to open a window."
  },
  {
   "id": "e085:0041",
@@ -276,7 +276,7 @@
   "id": "e085:0045",
   "at": 3176,
   "jp": "やり方は　もう言うまでもないが[n]アイテムを使いたい人や物に近づいて[n]○ボタンを押せば　ウインドウが開く",
-  "en": "You hardly need telling how by now. Go up to whoever or whatever you want to use the item on.[page]Press the ○ button, and a window opens."
+  "en": "You know the drill by now. Go up to whoever or whatever you wish to use the item on.[page]Press the ○ button, and a window opens."
  },
  {
   "id": "e085:0046",
@@ -522,7 +522,7 @@
   "id": "e085:0086",
   "at": 5912,
   "jp": "それぞれの効果を理解して[n]うまく　私の劇を[n]進行していってくれたまえ",
-  "en": "Learn what effect each of them has, and do steer my play along skillfully."
+  "en": "Learn what effect each of them has, and do keep my play running smoothly."
  },
  {
   "id": "e085:0087",
@@ -558,13 +558,13 @@
   "id": "e085:0092",
   "at": 6292,
   "jp": "それならば[n]信頼度は　3だ",
-  "en": "In that case, the trust is 3."
+  "en": "In that case, your trust level is 3."
  },
  {
   "id": "e085:0093",
   "at": 6320,
   "jp": "さてと・・・[n]一通り　説明したところで[n]操作を　体験してみるかね?",
-  "en": "Well now... That is a full run through it. Would you care to try it out?"
+  "en": "Well now... That covers the basics. Would you care to try it out?"
  },
  {
   "id": "e085:0094",
@@ -684,7 +684,7 @@
   "id": "e085:0113",
   "at": 7234,
   "jp": "また　使ったカードの数字が[n]大きければ　大きいほど[n]長い間　君について来るのだ",
-  "en": "Also, the higher the number on the card you used, the longer it will follow you."
+  "en": "Also, the higher the number on the card you use, the longer the fairy or Ark will follow you."
  },
  {
   "id": "e085:0114",

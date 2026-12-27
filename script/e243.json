@@ -9,7 +9,7 @@
   "id": "e243:0001",
   "at": 228,
   "jp": "ぶっそうだから　[n]怪しい[奴$0352]を　通すわけにはいかんのだ![page]",
-  "en": "It's dangerous times, so I can't let any shady characters through![page]"
+  "en": "These are dangerous times, so I can't let any shady characters through![page]"
  },
  {
   "id": "e243:0002",
@@ -224,7 +224,7 @@
   "id": "e243:0036",
   "at": 1926,
   "jp": "はい　これで許してね![page]",
-  "en": "Here. Now we're even, okay![page]"
+  "en": "Here. Forgive me now, okay?[page]"
  },
  {
   "id": "e243:0037",
@@ -347,7 +347,7 @@
   "id": "e243:0056",
   "at": 2854,
   "jp": "何処なんだここは?[page]",
-  "en": "Where is this place?[page]"
+  "en": "Where am I?[page]"
  },
  {
   "id": "e243:0057",

@@ -58,7 +58,7 @@
   "id": "e247:0009",
   "at": 1238,
   "jp": "くやしいけど　おまえが　特別な力を[n]持ってるのは　気づいていたよ[n]だから　ホウリンを　助けに行ってくれよ![page]",
-  "en": "It galls me, but I always knew you had some special power. So go save Houlin, okay!?[page]"
+  "en": "I hate to admit it, but I knew you had some special power. So go save Houlin, okay!?[page]"
  },
  {
   "id": "e247:0010",
@@ -77,7 +77,7 @@
   "id": "e247:0012",
   "at": 1380,
   "jp": "今の妖精が　竜の迷宮の場所を[n]知ってたんじゃないのか?[page]",
-  "en": "Would that fairy just now not have known where the Dragon's Labyrinth is?[page]"
+  "en": "Did that fairy we just saw not know where the Dragon's Labyrinth is?[page]"
  },
  {
   "id": "e247:0013",
@@ -410,7 +410,7 @@
   "id": "e247:0067",
   "at": 4836,
   "jp": "![page]",
-  "en": ""
+  "en": "![page]"
  },
  {
   "id": "e247:0068",

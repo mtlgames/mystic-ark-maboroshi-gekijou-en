@@ -40,7 +40,7 @@
   "id": "e215:0006",
   "at": 492,
   "jp": "冷凍保存装置が[n]止まったようだ",
-  "en": "The freezer unit seems to have stopped."
+  "en": "It seems the freezer unit has stopped."
  },
  {
   "id": "e215:0007",
@@ -77,7 +77,7 @@
   "id": "e215:0012",
   "at": 810,
   "jp": "とびらを開けるのに[n]使った　たいまつは[n]ママ・キャシュのでしゅか?",
-  "en": "The torch you used to open the door... Is that Mama Cass's, pleashe?"
+  "en": "The torch you used to open the door... Does it belong to Mama Cass?"
  },
  {
   "id": "e215:0013",
@@ -90,7 +90,7 @@
   "id": "e215:0014",
   "at": 924,
   "jp": "その間に　ボクが[n]体を　持って行きましゅから・・・",
-  "en": "I'll take the body while you do that, sho..."
+  "en": "I'll take the body to the Doctor while you do that..."
  },
  {
   "id": "e215:0015",
@@ -169,7 +169,7 @@
   "id": "e215:0026",
   "at": 1492,
   "jp": "次の色のボタンを押す[n]ボタンを押しなおす[n]操作をやめる",
-  "en": "Press the next color's button[n]Press this color's button again[n]Stop using the panel"
+  "en": "Press the next color's button[n]Choose the button again[n]Stop using the panel"
  },
  {
   "id": "e215:0027",

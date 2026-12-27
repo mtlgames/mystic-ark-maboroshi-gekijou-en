@@ -181,7 +181,7 @@
   "id": "e123:0029",
   "at": 1396,
   "jp": "お年よりなら　作り方を知っているかも[pause:16]・[pause:16]・[pause:16]・[n]私も　探してみるわ",
-  "en": "Someone elderly might know how to make it.[pause:16].[pause:16].[pause:16]. I'll go and look for it, too."
+  "en": "An older person might know how to make it[pause:16].[pause:16].[pause:16]. I'll look around, too."
  },
  {
   "id": "e123:0030",
@@ -253,7 +253,7 @@
   "id": "e123:0041",
   "at": 2208,
   "jp": "これを使えば　私が呼び出せるの[pause:32][n]私が　宿れば　仲良くなれるわ",
-  "en": "Use one of these, and you can call me.[pause:32] If I dwell in someone, you'll be able to get along."
+  "en": "Use one of these, and you can call me.[pause:32][n]If I dwell in someone, I can help them make friends."
  },
  {
   "id": "e123:0042",
@@ -373,7 +373,7 @@
   "id": "e123:0061",
   "at": 3212,
   "jp": "カードが　たりなくなったら[n]ここに来てね[n]私のカードをあげるわ",
-  "en": "If you run short of cards, come here. I'll give you one of mine."
+  "en": "If you run short of cards, come here. I'll give you some of mine."
  },
  {
   "id": "e123:0062",
@@ -566,7 +566,7 @@
   "id": "e123:0092",
   "at": 4642,
   "jp": "いくらやっても　なにも出んぞ",
-  "en": "Keep at it all you like, nothing's going to fall out."
+  "en": "Keep at it all you like. Nothing's going to fall out."
  },
  {
   "id": "e123:0093",
@@ -590,7 +590,7 @@
   "id": "e123:0096",
   "at": 4830,
   "jp": "カードが欲しいの?",
-  "en": "Would you like a card?"
+  "en": "Would you like some cards?"
  },
  {
   "id": "e123:0097",

@@ -54,7 +54,7 @@
   "id": "e197:0008",
   "at": 510,
   "jp": "わたくしの力を　使いたいときは[n]カードで　お呼びください[page]もし　カードがなくなったなら[n]精霊と　カードゲームをして[n]もらって下さい[page]このあたりなら　下水のランプに[n]精霊が　いるはずです[page]では　失礼します",
-  "en": "Whenever you wish to use my power, please call upon me with a card.[page]Should you run out of cards, please have a spirit play a card game with you.[page]Around here, there ought to be a spirit in the lamp in the sewer.[page]Now, if you will excuse me."
+  "en": "Whenever you wish to use my power, please call upon me with a card.[page]Should you run out of cards, please win some more by playing the card game with a spirit.[page]Around here, there ought to be a spirit in the lamp in the sewer.[page]Now, if you will excuse me."
  },
  {
   "id": "e197:0009",
@@ -227,7 +227,7 @@
   "id": "e197:0036",
   "at": 2200,
   "jp": "ワシは　たびに[n]出ようと思う[n]頭を冷やすために・・・",
-  "en": "I think I shall go on a journey.[n]To cool my head..."
+  "en": "I think I shall go on a journey.[n]To clear my head..."
  },
  {
   "id": "e197:0037",
@@ -288,7 +288,7 @@
   "id": "e197:0046",
   "at": 2700,
   "jp": "もし　薬ができたとしても[n]飲ませる者の体に　合わなければ[n]蘇生できないのじゃ",
-  "en": "Even if the medicine gets made, it can't revive anyone unless it agrees with the body of the one who takes it."
+  "en": "Even if I make the medicine, it won't revive the patient unless it agrees with their body."
  },
  {
   "id": "e197:0047",
@@ -354,7 +354,7 @@
   "id": "e197:0057",
   "at": 3320,
   "jp": "ここに　ないところをみると[n]エレベーターの前の　本棚に[n]あるかもしれん",
-  "en": "If it isn't in here, it may be in the bookshelf in front of the elevator."
+  "en": "If it isn't in here, it may be on the bookshelf in front of the elevator."
  },
  {
   "id": "e197:0058",
@@ -439,7 +439,7 @@
   "id": "e197:0071",
   "at": 4194,
   "jp": "それ以外にも　いろいろあるが[n]あとはワシが　何とかするから[n]今言った　3つの物を頼む!",
-  "en": "It takes plenty of other things too, but I'll manage those somehow. You get me the 3 things I just told you!"
+  "en": "It takes plenty of other things too, but I'll manage those somehow. You fetch the 3 I just named!"
  },
  {
   "id": "e197:0072",
@@ -481,7 +481,7 @@
   "id": "e197:0078",
   "at": 4550,
   "jp": "こうなったのも[n]元はといえば　ワシのせいだ",
-  "en": "That it came to this is my own fault, from the very start."
+  "en": "When I think about it, it's my own fault that things came to this."
  },
  {
   "id": "e197:0079",

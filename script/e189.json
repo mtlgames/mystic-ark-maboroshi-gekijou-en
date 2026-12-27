@@ -93,7 +93,7 @@
   "id": "e189:0014",
   "at": 730,
   "jp": "その　墓の番人が[n]ろくでなしの　せがれに[n]呪いを　かけられちまってねぇ",
-  "en": "And that graveyard keeper has gone and had a curse put on her by her good-for-nothing son."
+  "en": "And that good-for-nothing son of mine has gone and put a curse on me."
  },
  {
   "id": "e189:0015",
@@ -117,7 +117,7 @@
   "id": "e189:0018",
   "at": 1008,
   "jp": "・・・どうだい[n]こんな情けない　おいぼれの頼みを[n]聞いてくれるかい?",
-  "en": "...How about it? Will you listen to the request of a pitiful old crone like me?"
+  "en": "...How about it? Will you do a pitiful old crone like me a favor?"
  },
  {
   "id": "e189:0019",
@@ -419,7 +419,7 @@
   "id": "e189:0068",
   "at": 2678,
   "jp": "ここで　休めば[n]つかれが　取れそうだ",
-  "en": "It looks like a rest here would take your tiredness away."
+  "en": "It looks like a rest here would leave you feeling refreshed."
  },
  {
   "id": "e189:0069",
@@ -499,7 +499,7 @@
   "id": "e189:0081",
   "at": 3136,
   "jp": "・・・!?[n]う　動くよ[n]ちゃんと　体が動くよ!",
-  "en": "...!?[n]I-it moves! My body's moving, right as rain!"
+  "en": "...!?[n]I-I can move! I can move again, just like before!"
  },
  {
   "id": "e189:0082",
@@ -662,7 +662,7 @@
   "id": "e189:0108",
   "at": 4614,
   "jp": "いにしえのしょしぇい術というのが[n]あるらしいんでしゅよ",
-  "en": "He said there's an ancient art of revival, yesh."
+  "en": "He told me about thish ancient art of revival."
  },
  {
   "id": "e189:0109",
@@ -752,7 +752,7 @@
   "id": "e189:0123",
   "at": 5648,
   "jp": "君の言う通り　悪い[奴$0352][n]ピッケの言う通り　本当はいい人[n]もう一度聞く",
-  "en": "You're right, he's a bad man[n]Pikke's right, he's a good person[n]Ask again"
+  "en": "You're right, he's a bad man[n]He's really a good person (Pikke)[n]Ask again"
  },
  {
   "id": "e189:0124",
@@ -818,7 +818,7 @@
   "id": "e189:0134",
   "at": 6202,
   "jp": "蘇生の秘薬を[n]ママ・キャスの口に[n]ふくませた",
-  "en": "You put the Revival Elixir to Mama Cass's lips and let her drink."
+  "en": "You put the Revival Elixir into Mama Cass's mouth."
  },
  {
   "id": "e189:0135",
@@ -842,7 +842,7 @@
   "id": "e189:0138",
   "at": 6350,
   "jp": "・[pause:16]・[pause:16]・[pause:16]ダ[pause:16]メ[pause:16]・[pause:16]・[pause:16]だ!",
-  "en": ".[pause:16].[pause:16].[pause:16]It's[pause:16] no[pause:16].[pause:16].[pause:16]use!"
+  "en": ".[pause:16].[pause:16].[pause:16]It's[pause:16] no[pause:16].[pause:16].[pause:16].use!"
  },
  {
   "id": "e189:0139",
@@ -1010,7 +1010,7 @@
   "id": "e189:0166",
   "at": 7752,
   "jp": "ママ・キャスが　生き返ったんだね[n]よかったね",
-  "en": "So Mama Cass came back to life.[n]Good for her, eh?"
+  "en": "So Mama Cass came back to life.[n]I'm so glad."
  },
  {
   "id": "e189:0167",

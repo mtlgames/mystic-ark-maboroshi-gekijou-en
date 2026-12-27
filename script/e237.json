@@ -159,7 +159,7 @@
   "id": "e237:0025",
   "at": 1944,
   "jp": "お客さんには　悪いけど　[n]今は　からからメンは　作れないナリ[page]",
-  "en": "Sorry, customer, but I can't make Hot-Hot Noodles right now, indeed.[page]"
+  "en": "Sorry, but I can't make Hot-Hot Noodles right now, indeed.[page]"
  },
  {
   "id": "e237:0026",
@@ -232,7 +232,7 @@
   "id": "e237:0037",
   "at": 2454,
   "jp": "ありゃウソだな[n]そんなウマイ話は　ないナリよな?[page]",
-  "en": "That's got to be a lie. Nothing's ever that good, indeed?[page]"
+  "en": "That's got to be a lie. Sounds too good to be true, indeed?[page]"
  },
  {
   "id": "e237:0038",
@@ -250,7 +250,7 @@
   "id": "e237:0040",
   "at": 2648,
   "jp": "体力が回復した!![page]",
-  "en": "Your strength has returned!![page]"
+  "en": "Your HP was restored![page]"
  },
  {
   "id": "e237:0041",
@@ -508,7 +508,7 @@
   "id": "e237:0081",
   "at": 4188,
   "jp": "コウライのとこのトマトだな![n]あいつんとこのトマトは　出来がいいナリ[page]",
-  "en": "That's one of Koulai's tomatoes! He grows a good tomato, indeed.[page]"
+  "en": "That's one of Koulai's tomatoes! He's got some fine tomatoes, indeed.[page]"
  },
  {
   "id": "e237:0082",
@@ -792,7 +792,7 @@
   "id": "e237:0127",
   "at": 6412,
   "jp": "小皿を　3つ渡しとくから　[n]調味料を　運ぶのに　使えばいいナリ[page]",
-  "en": "Here's 3 small dishes. Use them to carry the seasonings, indeed.[page]"
+  "en": "Here are 3 small dishes. Use them to carry the seasonings, indeed.[page]"
  },
  {
   "id": "e237:0128",
@@ -900,7 +900,7 @@
   "id": "e237:0145",
   "at": 7138,
   "jp": "いけるぞ![pause:16]ウマイぞこのスープはぁ![n]なかなかやるじゃないか![n]あんたが　料理出来るってことはわかった[page]",
-  "en": "That works![pause:16] This soup is GOOD! Not bad at all, you! All right, now I know you can cook.[page]"
+  "en": "That works![pause:16] This soup is GOOD! Hey, you know your stuff! All right, now I know you can cook.[page]"
  },
  {
   "id": "e237:0146",
@@ -1035,7 +1035,7 @@
   "id": "e237:0167",
   "at": 8080,
   "jp": "とにかく作りなおしナリィ![page]",
-  "en": "Anyway, make it again, indeeed![page]"
+  "en": "Anyway, make it again, indeed!![page]"
  },
  {
   "id": "e237:0168",
@@ -1047,7 +1047,7 @@
   "id": "e237:0169",
   "at": 8148,
   "jp": "塩味はと・・・[page]",
-  "en": "And the saltiness is...[page]"
+  "en": "Now, how's the salt...[page]"
  },
  {
   "id": "e237:0170",
@@ -1266,7 +1266,7 @@
   "id": "e237:0204",
   "at": 9440,
   "jp": "体力が回復した![page]",
-  "en": "Your strength has returned![page]"
+  "en": "Your HP was restored![page]"
  },
  {
   "id": "e237:0205",
@@ -1278,7 +1278,7 @@
   "id": "e237:0206",
   "at": 9758,
   "jp": "お!　なんだい!?[n]調理場まで入ってきても[n]からからメンは　ないナリよ![page]",
-  "en": "Oh! What is it!? You can come right into the kitchen, but there's still no Hot-Hot Noodles, indeed![page]"
+  "en": "Oh! What is it!? Coming into the kitchen won't get you any Hot-Hot Noodles, indeed![page]"
  },
  {
   "id": "e237:0207",

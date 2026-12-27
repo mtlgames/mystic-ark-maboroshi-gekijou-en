@@ -606,14 +606,18 @@ e205:0054	e205:0054	Ferguson
 e205:0056	e205:0056	Ferguson
 e205:0061	e205:0062	Ferguson ?
 e205:0066	e205:0066	Ferguson
-e205:0072	e205:0081	Monstrorum
+e205:0072	e205:0079	Monstrorum
+e205:0080	e205:0080	Ferguson
+e205:0081	e205:0081	Monstrorum
 e205:0082	e205:0087	Pikke
 e205:0088	e205:0090	Monstrorum
 e205:0092	e205:0093	Strength Fairy ?
 e205:0094	e205:0094	Pikke
 e205:0095	e205:0095	Monstrorum
 e205:0096	e205:0096	Pikke
-e205:0097	e205:0101	Monstrorum
+e205:0097	e205:0097	Monstrorum
+e205:0098	e205:0098	Pikke
+e205:0099	e205:0101	Monstrorum
 e205:0102	e205:0103	Pikke
 e205:0104	e205:0105	Monstrorum
 e205:0106	e205:0106	Pikke
@@ -1106,7 +1110,9 @@ e289:0027	e289:0027	Father's actor (goose keeper)
 e289:0029	e289:0031	Troupe actor
 e289:0032	e289:0032	Father (goose keeper)
 e289:0035	e289:0035	Hero
-e289:0036	e289:0038	Father (goose keeper)
+e289:0036	e289:0036	Father (goose keeper)
+e289:0037	e289:0037	Hero
+e289:0038	e289:0038	Father (goose keeper)
 e289:0039	e289:0039	Hero
 e289:0040	e289:0040	Father (goose keeper)
 e289:0041	e289:0041	Hero

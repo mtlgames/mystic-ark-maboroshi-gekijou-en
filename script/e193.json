@@ -3,7 +3,7 @@
   "id": "e193:0000",
   "at": 160,
   "jp": "しょこにある　パネルが[n]冷凍保じょんしょう置の[n]しょうしゃパネルでしゅ",
-  "en": "The panel over there is the control panel for the freezer unit, yesh."
+  "en": "See that control panel over there? It's for thish freezer unit."
  },
  {
   "id": "e193:0001",
@@ -57,7 +57,7 @@
   "id": "e193:0009",
   "at": 560,
   "jp": "あっ!　どうやら[n]しょう置が　止まったようでしゅね[n]ありがとうごじゃいましゅ",
-  "en": "Ah! It looks like the unit has stopped. Thank you very much, yesh!"
+  "en": "Ah! It looks like the unit has stopped. Thank you sho much!"
  },
  {
   "id": "e193:0010",
@@ -336,7 +336,7 @@
   "id": "e193:0055",
   "at": 2554,
   "jp": "フーッ[n]何とか　しょうしゃパネルの方は[n]なおったようでしゅ",
-  "en": "Phew...[n]It looks like the control panel is fixed, jusht about."
+  "en": "Phew...[n]Looks like we got thish control panel working again."
  },
  {
   "id": "e193:0056",

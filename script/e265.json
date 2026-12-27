@@ -10,13 +10,13 @@
   "id": "e265:0001",
   "at": 214,
   "jp": "ぶっそうだから　[n]怪しい[奴$0352]を通すわけにはいかんのだ![page]",
-  "en": "It's not safe these days, so I can't let anybody suspicious through![page]"
+  "en": "These are dangerous times, so I can't let any shady characters through![page]"
  },
  {
   "id": "e265:0002",
   "at": 270,
   "jp": "関係の無い者を通すわけにはいかん[page]",
-  "en": "I can't let anybody through who's got no business here.[page]"
+  "en": "I can't let anyone through who has no business here.[page]"
  },
  {
   "id": "e265:0003",
@@ -190,7 +190,7 @@
   "id": "e265:0029",
   "at": 1362,
   "jp": "そっちの負けだから　[n]皇帝には取り合わないよ![page]",
-  "en": "You lost, so no word to the Emperor for you![page]"
+  "en": "You lost, so I won't put in a word with the Emperor for you![page]"
  },
  {
   "id": "e265:0030",
@@ -202,7 +202,7 @@
   "id": "e265:0031",
   "at": 1506,
   "jp": "負けてしまった・・・[n]しかたない　皇帝に話して来よう[page]",
-  "en": "I lost...[n]Oh, well. I'll go and talk to the Emperor.[page]"
+  "en": "I have been defeated... So be it. I shall go and speak to the Emperor.[page]"
  },
  {
   "id": "e265:0032",

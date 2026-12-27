@@ -193,7 +193,7 @@
   "id": "e103:0031",
   "at": 1406,
   "jp": "友情の妖精を宿した",
-  "en": "Placed the Friendship Fairy in the pixie."
+  "en": "The Friendship Fairy now dwells within."
  },
  {
   "id": "e103:0032",
@@ -304,7 +304,7 @@
   "id": "e103:0049",
   "at": 2004,
   "jp": "泉から地下水を通って　ここまで来たけど[n]力の使いすぎで　帰れなくなっちゃった",
-  "en": "I came here from the spring through the underground water, but I used up too much power, and now I can't get home..."
+  "en": "I came here from the spring through an underground stream, but I used up too much power, and now I can't get home..."
  },
  {
   "id": "e103:0050",
@@ -425,7 +425,7 @@
   "id": "e103:0069",
   "at": 2840,
   "jp": "上下　[pause:16]左右で　[pause:16]クルクルみがく[n]左右　[pause:16]クルクル　[pause:16]上下で　みがくだよ",
-  "en": "Scrub up and down, [pause:16]side to side, [pause:16]round and round, then side to side, [pause:16]round and round, [pause:16]up and down."
+  "en": "Up and down, [pause:16]side to side, [pause:16]round and round, then side to side, [pause:16]round and round, [pause:16]up and down. Scrub it like that."
  },
  {
   "id": "e103:0070",

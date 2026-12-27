@@ -127,7 +127,7 @@
   "id": "e211:0019",
   "at": 832,
   "jp": "・・・えーと[n]ちゃんと　5しゃつありましゅね[page]残りの1しゃつは　博しぇが持っているので[n]これで　6しゃつ[n]じぇん部　しょろったことになりましゅね",
-  "en": "...Let me see...[n]Yesh, all five of them are here.[page]The Doctor has the last one, sho that makes six. Now you have the whole set!"
+  "en": "...Let me see...[n]Yesh, all five of them are here.[page]The Doctor has the last one,[n]sho that makes six.[n]That's the whole set!"
  },
  {
   "id": "e211:0020",
@@ -175,7 +175,7 @@
   "id": "e211:0027",
   "at": 1146,
   "jp": "難しい本が[n]たくさん　ならんでいる",
-  "en": "Rows and rows of difficult books are lined up here."
+  "en": "There are rows and rows of difficult books."
  },
  {
   "id": "e211:0028",
@@ -320,7 +320,7 @@
   "id": "e211:0051",
   "at": 2216,
   "jp": "きっと　使ったら返してくれるよ[n]何としてでも　取り返そう[n]アークになるのは　あきらめよう",
-  "en": "He'll surely return them after use[n]Get them back, whatever it takes[n]Give up on becoming an Ark"
+  "en": "He'll return them when he's done[n]Get them back, whatever it takes[n]Give up on becoming an Ark"
  },
  {
   "id": "e211:0052",
@@ -507,7 +507,7 @@
   "id": "e211:0082",
   "at": 3176,
   "jp": "しょしぇいが　おくれると[n]ママしゃんが[n]しょしぇいできなくなるので",
-  "en": "If the revival comes too late, we won't be able to revive Mama-shan, sho..."
+  "en": "If we wait too long, we won't be able to bring Mama-shan back, sho..."
  },
  {
   "id": "e211:0083",
@@ -682,7 +682,7 @@
   "id": "e211:0111",
   "at": 4550,
   "jp": "しょれ・・・",
-  "en": "Thish..."
+  "en": "That..."
  },
  {
   "id": "e211:0112",
@@ -779,7 +779,7 @@
   "id": "e211:0127",
   "at": 5042,
   "jp": "とりあえず[n]蘇生の書を手に入れた",
-  "en": "For now, you got the Book of Revival!"
+  "en": "Got the Book of Revival, for now!"
  },
  {
   "id": "e211:0128",

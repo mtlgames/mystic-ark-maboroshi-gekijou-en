@@ -57,7 +57,7 @@
   "id": "e113:0009",
   "at": 1124,
   "jp": "おっ[pause:32]　おい[pause:32][n]せっかちな妖精だな",
-  "en": "Oh![pause:32] H-hey![pause:32][n]What a hasty fairy."
+  "en": "Oh![pause:32] H-hey![pause:32][n]That fairy sure is in a hurry!"
  },
  {
   "id": "e113:0010",
@@ -241,7 +241,7 @@
   "id": "e113:0039",
   "at": 2266,
   "jp": "また　笛を作ってもらう[n]何か　武器を作ってもらう",
-  "en": "Have him make a flute again[n]Have him make some weapon"
+  "en": "Have him make a flute again[n]Have him make a weapon"
  },
  {
   "id": "e113:0040",
@@ -385,7 +385,7 @@
   "id": "e113:0063",
   "at": 3396,
   "jp": "ジャックの記憶を　呼び戻した",
-  "en": "Jack's memories were called back."
+  "en": "Jack's memories were restored."
  },
  {
   "id": "e113:0064",
@@ -535,7 +535,7 @@
   "id": "e113:0088",
   "at": 4536,
   "jp": "しつこい[奴$0352]は　カードゲームで[n]こらしめてやる",
-  "en": "Pests like you need a good thrashing at the card game!"
+  "en": "I'll teach you a lesson with a card game, you little pest!"
  },
  {
   "id": "e113:0089",
@@ -882,7 +882,7 @@
   "id": "e113:0145",
   "at": 7078,
   "jp": "これが　防虫剤だよ",
-  "en": "Here it is, one Bug Repellent."
+  "en": "Here it is, the Bug Repellent!"
  },
  {
   "id": "e113:0146",
@@ -900,7 +900,7 @@
   "id": "e113:0148",
   "at": 7182,
   "jp": "もう少しで　プレミアになる良いカードだけど[n]アークブレードの作り方を　思い出せたし[n]ボクに希望をくれた　お礼だよ",
-  "en": "It's a good card, just short of a Premium. I remembered how to make the Arkblade, and you gave me hope. This is my thanks."
+  "en": "It's just shy of a Premium Card! Thanks for helping me remember how to make the Arkblade and for giving me hope."
  },
  {
   "id": "e113:0149",
@@ -961,7 +961,7 @@
   "id": "e113:0158",
   "at": 7764,
   "jp": "思い出のオカリナ?[n]今は　それどころじゃないんだ[page]友情の妖精に　黄金を　作るように[n]頼まれたからね",
-  "en": "The Memory Ocarina? I can't be bothered with that right now.[page]The Friendship Fairy asked me to make some gold, you see."
+  "en": "The Memory Ocarina? I've got my hands full right now.[page]The Friendship Fairy asked me to make some gold, you see."
  },
  {
   "id": "e113:0159",
@@ -985,7 +985,7 @@
   "id": "e113:0162",
   "at": 7996,
   "jp": "でも　ボクに作れるだろうか・[pause:16]・[pause:16]・[pause:16][n]そんな　望みは　どこにもないよなぁ",
-  "en": "But could I really make one?[pause:16].[pause:16].[pause:16] There's no hope of that anywhere, is there?"
+  "en": "But could I really make one.[pause:16].[pause:16].[pause:16]? There's no hope of that, is there?"
  },
  {
   "id": "e113:0163",
@@ -1156,7 +1156,7 @@
   "id": "e113:0190",
   "at": 9334,
   "jp": "わたくしの力を宿しましょう",
-  "en": "Allow me to let my power dwell in it."
+  "en": "I shall have my power dwell in it."
  },
  {
   "id": "e113:0191",
@@ -1228,13 +1228,13 @@
   "id": "e113:0202",
   "at": 9596,
   "jp": "勇気　知恵　夢[n]力　友情　思い出　希望のカードを手に入れた",
-  "en": "Got a Courage, Wisdom, Dream, Strength, Friendship, Memory and Hope Card!"
+  "en": "Got 1 card each of Courage, Wisdom, Dream, Strength, Friendship, Memory and Hope!"
  },
  {
   "id": "e113:0203",
   "at": 9656,
   "jp": "アークブレードの作り方を思い出した[n]でも　ボクに作れるだろうか・[pause:16]・[pause:16]・[pause:16][n]そんな　望みは　どこにもないよなぁ",
-  "en": "I've remembered how to make the Arkblade. But could I really make one?[pause:16].[pause:16].[pause:16] There's no hope of that anywhere, is there?"
+  "en": "I've remembered how to make the Arkblade. But could I really make one.[pause:16].[pause:16].[pause:16]? There's no hope of that, is there?"
  },
  {
   "id": "e113:0204",
