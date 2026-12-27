@@ -256,15 +256,15 @@ def signs(path):
     return img
 
 
-def main():
-    gfx.EN.mkdir(parents=True, exist_ok=True)
+def main(out=gfx.EN):
+    out.mkdir(parents=True, exist_ok=True)
     images = {path: page(path) for path in PAGES} | {path: label(path) for path in LABELS}
     images['94.1'] = character_select()
     images['408.3'] = logo()
     images |= {path: signs(path) for path in SIGNS}
     for path, img in images.items():
-        img.save(gfx.EN / f'{path}_0.png')
-    print(len(images), 'images in', gfx.EN.relative_to(datbin.ROOT))
+        img.save(out / f'{path}_0.png')
+    print(len(images), 'images in', out)
 
 
 if __name__ == '__main__':

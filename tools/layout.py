@@ -21,6 +21,12 @@ MAX_CODES = 255  # 8-bit read position (docs/re/marker.md)
 TAIL = 12  # a shorter last line looks orphaned: narrow the page until it fills up
 
 
+_KEYS = ('ABCDEFGHIJ', 'KLMNOPQRST', 'UVWXYZ　　　　', 'abcdefghij', 'klmnopqrst', 'uvwxyz　　　　',
+         '0123456789', ',.!?\'"-:&~', '()[]{}+*/=', '#$%;<>@|　　', '♥♦♠♣★☾☀[$0141][$0142]　', '　　　←　→　戻　♪')
+# e411:0000-0023 are the name-entry rows (one code per key, 戻 = back). The list wraps, so the set repeats.
+KEYBOARD = _KEYS * 2
+
+
 def symbol(c):
     """A character outside ASCII whose glyph the English font leaves alone: font page 0 and the button icons."""
     return c > '~' and ((code := text.ENC.get(c, 0x1000)) < 0x143 or code in latin.BUTTONS)
@@ -122,7 +128,8 @@ def plan():
     codes = latin.dictionary(lines)
     blocks = {}
     for n, i, row, box, en in shown:
-        blocks.setdefault(n, []).append(encode(en, box, codes) if box and en else text.encode(row['jp']))
+        jp = KEYBOARD[i] if n == 411 and i < len(KEYBOARD) else row['jp']
+        blocks.setdefault(n, []).append(encode(en, box, codes) if box and en else text.encode(jp))
     return codes, blocks
 
 

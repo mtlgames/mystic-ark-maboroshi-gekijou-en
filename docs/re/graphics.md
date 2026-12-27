@@ -64,6 +64,7 @@ A sprite shows one rectangle of the page at a time. Text must stay inside its ba
   (0x800B3424) are unchanged.
 - The monologue scene is letterboxed: nothing shows below line 209.
 
-The name-entry kana grid (seen after choosing a character) is drawn with the font: it needs a Latin grid (phase 7).
+The name-entry grid is drawn with the font: `layout.KEYBOARD` replaces e411:0000-0023 with a Latin set (repeated, as
+the list wraps) and `latin.font` draws `Bk` over the 戻 key (seen in a cold boot, `work/qa/keys/`).
 
 Phase 8 still tours the game: a sweep misses lettering split into sprites.

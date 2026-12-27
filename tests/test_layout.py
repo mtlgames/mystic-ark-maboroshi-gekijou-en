@@ -66,7 +66,7 @@ class Script(unittest.TestCase):
             messages = datbin.messages(block)
             self.assertEqual(len(messages), len(blocks[n]))
             for i, (jp, new) in enumerate(zip(messages, blocks[n])):
-                if not shown[f'e{n:03d}:{i:04d}']:
+                if not shown[f'e{n:03d}:{i:04d}'] and not (n == 411 and i < len(layout.KEYBOARD)):
                     self.assertEqual(jp, new)
             self.assertEqual(datbin.messages(insert.pack(blocks[n])), blocks[n])
 

@@ -78,6 +78,7 @@ def font(original, codes):
     out = bytearray(original)
     tiles = {0x400 + i: ch + ' ' for i, ch in enumerate(ALPHABET)}
     tiles.update({code: pair for pair, code in codes.items() if code < 0x600})
+    tiles[0x48d] = 'Bk'  # the name-entry Back key, 戻 on the original
     for code, pair in tiles.items():
         page, cell = divmod(code, 512)
         row, col = divmod(cell, 21)

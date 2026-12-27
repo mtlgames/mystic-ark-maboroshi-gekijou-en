@@ -2,29 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check. Phases 0-6 passed.
-- **Done:** phase 6: the whole script is in English (`python -X utf8 tools/batches.py lint`: 8,823 entries, 0 problems),
-  reviewed per batch and per chapter by codex: every Critical and Important finding fixed or settled, all 12 chapters
-  `ok` (reports in `work/review/`, `work/qa/story/`; runner `work/review/run.py`). 13 Minors wait in `docs/polish.md`. The phase review's four Important
-  findings are fixed: diary clock clue, "health" for "HP", Cleaver, Cathay's signs (a second survey in the right palettes
-  found more of them: 230, 232, 238). Text images redrawn (`docs/re/graphics.md`, `tools/gen_gfx.py`), vertical cutscene
-  subtitles moved to the bottom of the screen (`tools/subtitles.py`). `python -X utf8 tools/build.py` already builds the
-  English disc with script, font, graphics and the EXE name and title. Seen in cold boots: title, name screen, whole intro,
-  act 1 and 2 cards, ending narration, epilogue, credits.
-  Earlier: marker disc and boxes (`docs/re/marker.md`), extraction, identity build, debug tool (`docs/re/debug.md`).
-- **Next:** phase 7. Set its `check` in `status.json` when it starts. Then:
-  1. Name entry: the kana grid needs Latin letters (`e411` keyboard data; keep one code per key). The hero's default
-     names already show in English. The EXE default name field holds 6 letters.
-  2. One command that builds and checks everything: pack limits (`insert.limit`), 255 codes a message, dictionary
-     capacity (`latin.dictionary`), leftover Japanese (`jp_left.py`), `gen_gfx.py` output equal to `gfx/en/`.
-  3. Look at the act 3 and act 4 cards, the Cathay and Fairyland labels and Character Select in the game: drawn, not yet
+- **Phase:** 8. QA in the emulator. Phases 0-7 passed.
+- **Done:** phase 7: `python -X utf8 tools/check.py` covers lint (codes, widths, 255-code messages, font tiles, block
+  sizes), a fresh build (only DATA.BIN and the EXE change, writes in range, no kana left in any message), `gfx/en/` equal
+  to `gen_gfx.py`, and `docs/polish.md` ticked. Name entry has a Latin grid (seen in a cold boot, `work/qa/keys/`). All
+  polish notes applied (one waived); the edited chapters were re-reviewed by codex, all 12 `ok`.
+  Earlier: whole script and text images in English, marker disc and boxes (`docs/re/marker.md`), debug tool
+  (`docs/re/debug.md`). Seen in cold boots: title, name screen, whole intro, act 1 and 2 cards, ending narration,
+  epilogue, credits.
+- **Next:** phase 8. Its `check` in `status.json` still says `$SKILL`: replace with
+  `python -X utf8 tools/skill.py qa_gate.py check work/qa/manifest.tsv work/qa/verdicts` when starting.
+  1. Look at the act 3 and act 4 cards, the Cathay and Fairyland labels and Character Select in the game: drawn, not yet
      seen on screen (the warps to `r03_04`, `r04_00`, `r01_03`, `r03_03` don't trigger them). Of Cathay's signs WELCOME,
      FAIR DEAL (`r03_04`), LUCK (`r03_06`) and RESTAURANT (`r03_07`) were read in a cold boot; NO CLOUDS NO RAIN and FRESH
      GOODS (`r03_05`) were seen from afar, at half size and not readable there. Not yet seen: PROSPERITY, TEA, HOUSE MENU,
      PALACE OF GLORY, VIRTUE, HOPE FOR THE WORLD, PALACE (some may be unused: no quad in the room models shows them).
-  4. Polish pass over `docs/polish.md` before phase 8's first sheet review. Any script edit drops its chapter's story
-     verdict: run `batches.py chapters`, `qa_gate.py init`, `run.py story <chapter>` (skips a report only if chapter and
-     brief are unchanged) and `qa_gate.py verdict` again.
+  2. Tours, contact sheets, codex verdicts; type a name on the new grid and see it in dialogue and on a save.
+  3. A script edit drops its chapter's story verdict: run `batches.py chapters`, `qa_gate.py init`,
+     `work/review/run.py story <chapter>` and `qa_gate.py verdict` again (phase 6's check).
 - **Open bugs:** none.
 - **Not covered by the debug tool:** rooms `r00_19`, `r00_29` (game exception on warp), `r04_30` (stays black);
   CONFIG, some field-menu submenus, other minigames, two ending variants. No save editor (the fixture is game-written);

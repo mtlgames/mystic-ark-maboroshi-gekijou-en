@@ -306,7 +306,7 @@
   "id": "e193:0050",
   "at": 2290,
   "jp": "ドライバーを[n]持って来たんでしゅね",
-  "en": "You brought the screwdriver, yesh?"
+  "en": "Sho you brought the screwdriver!"
  },
  {
   "id": "e193:0051",
@@ -330,7 +330,7 @@
   "id": "e193:0054",
   "at": 2492,
   "jp": "・・・ネジを　はじゅしましたね[n]しゃっしょく　なおしましょう",
-  "en": "...You got the screws out, yesh? Then let's fix it right away."
+  "en": "...You got the screws out. Sho let's fix it right away!"
  },
  {
   "id": "e193:0055",
@@ -361,7 +361,7 @@
   "id": "e193:0059",
   "at": 2738,
   "jp": "[name]しゃん[n]なおしゅのは　しょれじゃなくて[n]しょうしゃパネルでしゅよ",
-  "en": "[name]-shan, that's not the thing to fix. It's the control panel, yesh?"
+  "en": "[name]-shan, that's not what we need to fix. It's the control panel!"
  },
  {
   "id": "e193:0060",

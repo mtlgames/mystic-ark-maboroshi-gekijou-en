@@ -1,8 +1,11 @@
 """The redrawn text images and the subtitle geometry reach the entries, and nothing but text rows changes."""
 import re
 import sys
+import tempfile
 import unittest
 from pathlib import Path
+
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
@@ -56,6 +59,14 @@ class Graphics(unittest.TestCase):
                     self.assertTrue(any(old[i] != new[i] for i in spots))
                     if path != "236.0" or ground != 1:  # the diamond keeps its frame
                         self.assertEqual({new[i] for i in spots}, {ground, ink})
+
+    def test_committed_images_are_the_generators(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            gen_gfx.main(Path(tmp))
+            self.assertEqual({p.name for p in Path(tmp).glob("*.png")}, {p.name for p in gfx.EN.glob("*.png")})
+            for new in Path(tmp).glob("*.png"):
+                with self.subTest(png=new.name), Image.open(new) as a, Image.open(gfx.EN / new.name) as b:
+                    self.assertEqual((a.size, a.convert("RGBA").tobytes()), (b.size, b.convert("RGBA").tobytes()))
 
     def test_import_keeps_size_and_changes_pixels(self):
         for png in gfx.EN.glob("*.png"):
