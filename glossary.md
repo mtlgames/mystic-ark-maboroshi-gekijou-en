@@ -196,7 +196,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ユーリアンパイプ | uilleann pipes | | | |
 
 ## Decisions from earlier batches
-- 体力 is health, in full, never "HP": "Your health was restored.", "Heals [n] points of health".
+- 体力 is health, in full, never "HP": "Your health was restored.", "Heals [n] health" (right for a 1 too).
 - Act cards (graphics, `tools/gen_gfx.py`): Fairyland / Dr. Monstrorum's Eerie Laboratory / The Mysterious Dancer of Cathay / The Phantom Theatre.
 - Fingertips-sama keeps -sama when others or Black say it (e289:0005, e293:0009).
 - Pikke's lisp uses only the spellings of the style reference; no "yesh" or "pleashe" as a filler at the end of a line.

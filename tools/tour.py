@@ -204,8 +204,7 @@ def main():
             first = 4400 if name in MENUS else cases[name][3]
             shots = [p for p in sorted(out.glob("f[0-9]*.png")) if int(p.stem[1:]) >= first]
             # rooms: a new view or window counts, a line typing out doesn't (the text cases show every line).
-            # Sheets over 1300 px wide come out too small to read: four columns, or two beside the original's sheet
-            # (vqa.py --jp, for the screens)
+            # Sheets over 1300 px wide come out too small to read. Review without vqa.py --jp: it halves the pairs
             opts = (["--div", 1, "--cols", 4, "--max", 16, "--changed", 0.15] if name in rooms else
                     ["--div", 1, "--cols", 2, "--max", 8, "--changed", 0.02])
             if name in MENUS:

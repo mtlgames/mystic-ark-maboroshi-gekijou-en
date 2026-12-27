@@ -29,6 +29,16 @@ Standing non-bugs, `ok`:
   puts a name or number there; lines that end in "...";
 - a last line that is a whole short cry, sentence or signature ("Hi-yah!", "*Hic!*", "-- Jack"): only a leftover piece
   of the sentence above it is a bad break;
+- `e_r04_04`: the drawn card "15 years / later." on two centred lines (the texture is 64 pixels wide); the last-line
+  rule is for message windows;
+- `z_*`: tiny sideways lettering on Cathay's narrow signs (NO CLOUDS NO RAIN on a red strip 14 pixels wide, FRESH GOODS):
+  small in the original too. An issue only if a letter is Japanese or cut off by the sign's own edge;
+- `r05_29`: the warp opens the name screen without its background, on the original disc too (same pink noise there). The
+  screen itself is `s_name`;
+- `menu_*`: Fairy's Memory has no description (`e003:0706` is empty in the Japanese too);
+- the player's name alone on a last line: the break leaves room for a name of eight wide letters;
+- text cases: a choice drawn on the second or third row under blank rows ("No thanks": the game prints the choices one by
+  one), and a lone "?" or "!" that starts a line (the character notices something, then a pause);
 - a quotation that opens on one tile and closes on a later one (one speech or note over several messages);
 - `name_*`: the player's name is set to WWWWWWWW on purpose;
 - Pikke's lisp ("sh" for "s": pleashe, thish, jusht, -shan) and other marked voices; honorifics (-san, -chan, -kun);

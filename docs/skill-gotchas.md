@@ -8,3 +8,5 @@
 - references/graphics.md §Survey: a 4-bit PS1 TIM can carry 16 sub-palettes, one per part of the page. A sweep in the first palette hid readable shop signs from three reviewers, and an RGB redraw in that palette left the kanji under the new lettering. Render each tile in its likeliest sub-palette (`tools/subpal.py`) and redraw in palette indices.
 - references/pipeline.md §Insert: a default name the player can edit must be one code per character; a pair code is one key in the name field.
 - references/graphics.md §Survey: a sign's direction in the game comes from its quad, UVs against vertices; the texture alone doesn't show it (one board is stored lying down, shown standing with its right end up, and also cut in two).
+- scripts/vqa.py `--jp`: a pair already 900 px wide goes to `sheet.py --compare --zoom 1`, which halves it (`div = 2` unless zoomed), and the reviewer answers "unreadable at sheet scale". Pass `--div 1` there; until then review without `--jp`.
+- scripts/sheet.py on Windows: 500 frame paths exceed the command-line limit; pass a quoted glob.

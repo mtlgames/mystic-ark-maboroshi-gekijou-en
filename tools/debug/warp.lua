@@ -179,5 +179,8 @@ L.on_frame(function(n)
   if menu ~= "c_" and menu ~= "k_" and not last and a == major and b == minor then
     L.log("SCENE_OK " .. SCENE .. " frame " .. n)
     last = true
+    -- the theatre skips the naming: without a name [name] draws nothing. 8 codes and a zero at 0xC5A08
+    local name = ffi.cast("uint16_t*", PCSX.getMemPtr() + 0xC5A08)
+    if name[0] == 0 then for i = 0, 5 do name[i] = ("Alice"):byte(i + 1) or 0 end end
   end
 end)
