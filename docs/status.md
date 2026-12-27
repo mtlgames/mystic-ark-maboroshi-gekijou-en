@@ -4,8 +4,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 7. Insert, fit, check. Phases 0-6 passed.
 - **Done:** phase 6: the whole script is in English (`python -X utf8 tools/batches.py lint`: 8,823 entries, 0 problems),
-  reviewed per batch and per chapter by codex (all Critical, Important and Minor findings fixed or settled; reports in
-  `work/review/`, `work/qa/story/`). Text images redrawn (`docs/re/graphics.md`, `tools/gen_gfx.py`), vertical cutscene
+  reviewed per batch and per chapter by codex: every Critical and Important finding fixed or settled, all 12 chapters
+  `ok` (reports in `work/review/`, `work/qa/story/`; runner `work/review/run.py`). 8 Minors wait in `docs/polish.md`. Text images redrawn (`docs/re/graphics.md`, `tools/gen_gfx.py`), vertical cutscene
   subtitles moved to the bottom of the screen (`tools/subtitles.py`). `python -X utf8 tools/build.py` already builds the
   English disc with script, font, graphics and the EXE name and title. Seen in cold boots: title, name screen, whole intro,
   act 1 and 2 cards, ending narration, epilogue, credits.
@@ -17,6 +17,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
      capacity (`latin.dictionary`), leftover Japanese (`jp_left.py`), `gen_gfx.py` output equal to `gfx/en/`.
   3. Look at the act 3 and act 4 cards, the Cathay and Fairyland labels, Character Select and the RESTAURANT signs in the
      game: drawn, not yet seen on screen (the warps to `r03_04`, `r04_00`, `r01_03`, `r03_03` don't trigger them).
+  4. Polish pass over `docs/polish.md` before phase 8's first sheet review. Any script edit drops its chapter's story
+     verdict: run `batches.py chapters`, `qa_gate.py init`, and `run.py story <chapter>` again.
 - **Open bugs:** none.
 - **Not covered by the debug tool:** rooms `r00_19`, `r00_29` (game exception on warp), `r04_30` (stays black);
   CONFIG, some field-menu submenus, other minigames, two ending variants. No save editor (the fixture is game-written);
