@@ -87,7 +87,7 @@
   "id": "e091:0012",
   "at": 514,
   "jp": "このコインは[n]あなたの注では　ないようですね",
-  "en": "This coin is not yours.",
+  "en": "It would seem that this coin is not yours.",
   "same": "e089:0012"
  },
  {
@@ -185,14 +185,14 @@
   "id": "e091:0026",
   "at": 906,
   "jp": "そうか[pause:32]・[pause:32]・[pause:32]・[pause:32]ボクだけじゃむりだな・・・",
-  "en": "Oh.[pause:32].[pause:32].[pause:32][pause:32] I can't do that by myself.",
+  "en": "Oh[pause:32].[pause:32].[pause:32].[pause:32] I guess I can't do that by myself...",
   "same": "e089:0026"
  },
  {
   "id": "e091:0027",
   "at": 954,
   "jp": "[pause:32][pause:32]そうだ[pause:32][n]ボクの竜を王えるキミが文機けしてくれれば",
-  "en": "[pause:32][pause:32]I know![pause:32] Use my power, and lend me a hand...",
+  "en": "[pause:32][pause:32]I know![pause:32] You can use my power. If you'd lend me a hand...",
   "same": "e089:0027"
  },
  {
@@ -234,7 +234,7 @@
   "id": "e091:0033",
   "at": 1138,
   "jp": "コインは[$018F]につつまれると　三の[$0155]に起わった",
-  "en": "The coin turned into the Silver Axe.",
+  "en": "The coin was wrapped in light and turned into the Silver Axe.",
   "same": "e089:0033"
  },
  {

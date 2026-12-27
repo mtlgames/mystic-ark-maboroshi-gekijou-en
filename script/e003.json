@@ -1485,7 +1485,7 @@
   "id": "e003:0246",
   "at": 5000,
   "jp": "自分の選んだカードに足します",
-  "en": "add its number to your card."
+  "en": "add its number to your pick."
  },
  {
   "id": "e003:0247",
@@ -4374,7 +4374,7 @@
   "id": "e003:0725",
   "at": 12842,
   "jp": "思い出のオカリナの音色を聞けば[n]アークになれると信じている[n]効果:宿った者の記憶を呼び戻す",
-  "en": "Sure that hearing the Memory[n]Ocarina would make him an Ark[n]Effect: restores its host's memory"
+  "en": "Believes hearing the Memory[n]Ocarina will make him an Ark[n]Effect: restores his host's memory"
  },
  {
   "id": "e003:0726",

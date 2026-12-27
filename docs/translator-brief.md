@@ -53,7 +53,11 @@ Dry-run a long line: `python -X utf8 tools/batches.py fit "text[n]more" --box di
 - Broken or leftover test text (`〓`, debug menus, gags): translate what can be read, keep it short.
 
 ## Mistakes from earlier batches
-- (added as reviews come in)
+- A timed ellipsis has three dots: `you[pause:8].[pause:8].[pause:8].`, not a period before the first pause.
+- Quirks are not fillers: no "yesh" or "pleashe" tacked on, no stretched "indeeed".
+- Calques that came back in review: "please be good to me", "stood it back", "memories were called back", "the theatre's time".
+- Lines that repeat a cue (diary, quiz option, item name) must repeat the exact words.
+- Item names are capitalised wherever the item itself is meant (Flower Bud, Perfect Apple).
 
 ## Consistency
 For a recurring name or term not in the glossary, pick a form, use it consistently, and report it.

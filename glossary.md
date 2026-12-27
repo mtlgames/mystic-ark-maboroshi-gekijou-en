@@ -69,7 +69,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 |---|---|---|---|---|
 | まぼろし劇場 | Phantom Theatre | | the title and the building; "theatre" in running talk too | Theater, Illusion |
 | 妖精郷 | Fairyland | | act 1 world | Fairy Land, Fairy Village |
-| キャセイ | Cathay | | act 3 world | |
+| キャセイ | Cathay | | act 3 world; its label 中国の国 too | |
 | 水の世界 | Water World | | act 1 | |
 | 賢者の塔 | Sage's Tower | | the last stage | |
 | 竜の迷宮 | Dragon's Labyrinth | | act 3 | |
@@ -96,6 +96,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 封印の証 | Proof of the Seal | | | |
 | 力の帽子 | Strength Hat | | | Power Hat |
 | 創立祭 | Founding Festival | | | |
+| ヘソクリ | Secret Stash | | Jack's | secret savings |
 | からからメン | Hot-Hot Noodles | | from 辛い | |
 | コショコショめん / コショコショメン | Pep-Pep Noodles | | pepper + tickle, pairs with Hot-Hot | |
 | 小道具 | prop | | | |
@@ -194,3 +195,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ユーリアンパイプ | uilleann pipes | | | |
 
 ## Decisions from earlier batches
+- 体力 in system lines and card help is HP: "Your HP was restored."
+- Act cards (graphics, `tools/gen_gfx.py`): Fairyland / Dr. Monstrorum's Eerie Laboratory / The Mysterious Dancer of Cathay / The Phantom Theatre.
+- Fingertips-sama keeps -sama when others or Black say it (e289:0005, e293:0009).
+- Pikke's lisp uses only the spellings of the style reference; no "yesh" or "pleashe" as a filler at the end of a line.

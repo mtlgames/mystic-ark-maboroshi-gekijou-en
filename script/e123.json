@@ -187,7 +187,7 @@
   "id": "e123:0030",
   "at": 1466,
   "jp": "トレントに　トカゲを渡した",
-  "en": "You gave Trent the Lizard."
+  "en": "You gave Trent the Smoked Lizard."
  },
  {
   "id": "e123:0031",
@@ -596,7 +596,7 @@
   "id": "e123:0097",
   "at": 4850,
   "jp": "欲しい[n]いらない",
-  "en": "",
+  "en": "Yes, please[n]No thanks",
   "same": "e097:0046"
  },
  {
