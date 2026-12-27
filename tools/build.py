@@ -1,4 +1,5 @@
-"""Build build/mystic-ark_en.bin + .cue from the dump in rom/: check it, unpack (dumpsxiso), repack (mkpsxiso).
+"""Build build/mystic-ark_en.bin + .cue from the dump in rom/: check it, unpack (dumpsxiso), insert script/'s
+English, repack (mkpsxiso).
 
 With no patch callback the repack is byte-identical to the dump (tests/test_identity.py)."""
 import shutil
@@ -32,5 +33,16 @@ def build(work=WORK, out=OUT, patch=None):
     return out
 
 
+def english(tree):
+    import extract  # these import build
+    import insert
+    import layout
+    codes, blocks = layout.plan()
+    name, title = (row["en"] for row in extract.load(extract.SCRIPT / "exe.json"))
+    # The BIOS card manager shows the title in full-width Shift-JIS.
+    wide = "".join("　" if c == " " else chr(ord(c) + 0xFEE0) for c in title)
+    insert.patch(tree, blocks, codes, name, wide.encode("cp932"))
+
+
 if __name__ == "__main__":
-    print(build())
+    print(build(patch=english))

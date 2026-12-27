@@ -159,12 +159,12 @@
   "id": "e037:0026",
   "at": 108,
   "jp": "ゲームを続ける[n]DMに入る(デバッガーはゲームオーバーだよ",
-  "en": ""
+  "en": "Continue the game[n]Enter DM (debuggers: game over!)"
  },
  {
   "id": "e037:0027",
   "at": 168,
   "jp": "りんごGET[n]レコードセット[n]キャンセル",
-  "en": ""
+  "en": "Apple GET[n]Set record[n]Cancel"
  }
 ]

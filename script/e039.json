@@ -3,49 +3,49 @@
   "id": "e039:0000",
   "at": 108,
   "jp": "操作パネルのような[n]ものがある",
-  "en": ""
+  "en": "There is something that looks like a control panel."
  },
  {
   "id": "e039:0001",
   "at": 140,
   "jp": "パネルには　ボタンが3つあり[n]それぞれにランプがある",
-  "en": ""
+  "en": "The panel has three buttons, each with its own lamp."
  },
  {
   "id": "e039:0002",
   "at": 194,
   "jp": "左のボタン[n]真ん中のボタン[n]右のボタン",
-  "en": ""
+  "en": "Left button[n]Middle button[n]Right button"
  },
  {
   "id": "e039:0003",
   "at": 234,
   "jp": "ボタンを押す[n]やめておく",
-  "en": ""
+  "en": "Press it[n]Leave it alone"
  },
  {
   "id": "e039:0004",
   "at": 260,
   "jp": "ボタンを押した[n]・・・しかし　ランプがつかない[n]何も　起こらなかったようだ",
-  "en": ""
+  "en": "You pressed the button.[n]...But the lamp won't light. It seems nothing happened."
  },
  {
   "id": "e039:0005",
   "at": 336,
   "jp": "ボタンを押した[n]・・・ランプが消えた",
-  "en": ""
+  "en": "You pressed the button.[n]...The lamp went out."
  },
  {
   "id": "e039:0006",
   "at": 374,
   "jp": "しょく台が置いてある",
-  "en": ""
+  "en": "There is a candlestick."
  },
  {
   "id": "e039:0007",
   "at": 396,
   "jp": "勇気のアークを[n]ろうそくに宿した",
-  "en": ""
+  "en": "Placed the Courage Ark in the candle."
  },
  {
   "id": "e039:0008",
@@ -72,61 +72,61 @@
   "id": "e039:0011",
   "at": 482,
   "jp": "ろうそくに　火がついた",
-  "en": ""
+  "en": "The candle is now lit."
  },
  {
   "id": "e039:0012",
   "at": 506,
   "jp": "ろうそくの火が[n]ポスターに　燃え移って[n]焼けてしまった",
-  "en": ""
+  "en": "The candle flame spread to the poster and burned it up."
  },
  {
   "id": "e039:0013",
   "at": 562,
   "jp": "・・・!![n]ポスターのウラから[n]ドクロのレリーフが出てきた",
-  "en": ""
+  "en": "...![n]A skull relief appeared from behind the poster."
  },
  {
   "id": "e039:0014",
   "at": 622,
   "jp": "ドクロのレリーフがある",
-  "en": ""
+  "en": "There is a skull relief."
  },
  {
   "id": "e039:0015",
   "at": 646,
   "jp": "ポスターがある",
-  "en": ""
+  "en": "There is a poster."
  },
  {
   "id": "e039:0016",
   "at": 662,
   "jp": "よく調べる[n]何もしない",
-  "en": ""
+  "en": "Take a closer look[n]Do nothing"
  },
  {
   "id": "e039:0017",
   "at": 686,
   "jp": "・・・!?[n]すごい勢いで[n]ドクロの口に　吸い込まれた",
-  "en": ""
+  "en": "...!?[n]You were sucked into the skull's mouth with great force!"
  },
  {
   "id": "e039:0018",
   "at": 740,
   "jp": "知恵のアークを[n]操作パネルに宿した",
-  "en": ""
+  "en": "Placed the Wisdom Ark in the control panel."
  },
  {
   "id": "e039:0019",
   "at": 776,
   "jp": "力のアークを[n]操作パネルに宿した",
-  "en": ""
+  "en": "Placed the Strength Ark in the control panel."
  },
  {
   "id": "e039:0020",
   "at": 810,
   "jp": "舞台照明がある",
-  "en": ""
+  "en": "There are some stage lights."
  },
  {
   "id": "e039:0021",
@@ -146,25 +146,25 @@
   "id": "e039:0023",
   "at": 898,
   "jp": "さあ　これで[n]左のボタンが　押せるはずだよ",
-  "en": ""
+  "en": "There ya go. Now you oughta be able to push that left button."
  },
  {
   "id": "e039:0024",
   "at": 942,
   "jp": "・・・!?[n]とびらの向こうで　話し声が聞こえる",
-  "en": ""
+  "en": "...!?[n]You hear voices on the other side of the door."
  },
  {
   "id": "e039:0025",
   "at": 990,
   "jp": "聞き耳を立てる[n]何もしない",
-  "en": ""
+  "en": "Listen closely[n]Do nothing"
  },
  {
   "id": "e039:0026",
   "at": 1018,
   "jp": "かすかに　聞こえるが[n]小さくて　うまく聞き取れない",
-  "en": ""
+  "en": "You can just barely hear them, but they're too quiet to make out."
  },
  {
   "id": "e039:0027",
@@ -182,85 +182,85 @@
   "id": "e039:0029",
   "at": 1074,
   "jp": "しょく台に[n]明かりが　ともっている",
-  "en": ""
+  "en": "The candle in the candlestick is lit."
  },
  {
   "id": "e039:0030",
   "at": 1110,
   "jp": "この　ろうそくに[n]火をつけるよ",
-  "en": ""
+  "en": "I'll light this candle for you!"
  },
  {
   "id": "e039:0031",
   "at": 1142,
   "jp": "そばにある　ポスターに[n]燃え移らなきゃ[n]いいんだけど・・・",
-  "en": ""
+  "en": "I just hope it doesn't spread to that poster next to it..."
  },
  {
   "id": "e039:0032",
   "at": 1202,
   "jp": "あちゃー![n]燃えちゃったよ・・・",
-  "en": ""
+  "en": "Uh-oh![n]It burned right up..."
  },
  {
   "id": "e039:0033",
   "at": 1236,
   "jp": "・・・!?[n]な　なんか　ポスターのウラから[n]変なものが　出てきたよ",
-  "en": ""
+  "en": "...!?[n]H-hey, something weird came out from behind the poster!"
  },
  {
   "id": "e039:0034",
   "at": 1304,
   "jp": "・・・ガイコツの[n]レリーフみたいだね",
-  "en": ""
+  "en": "...Looks like some kinda skull relief, huh?"
  },
  {
   "id": "e039:0035",
   "at": 1342,
   "jp": "ボタンを押した[n]・・・ランプがついた",
-  "en": ""
+  "en": "You pressed the button.[n]...The lamp came on."
  },
  {
   "id": "e039:0036",
   "at": 1380,
   "jp": "どうやら　何も[n]起こっていないようだ",
-  "en": ""
+  "en": "It seems nothing has happened."
  },
  {
   "id": "e039:0037",
   "at": 1418,
   "jp": "・・・!?[n]声がする",
-  "en": ""
+  "en": "...!?[n]You hear a voice."
  },
  {
   "id": "e039:0038",
   "at": 1440,
   "jp": "劇場の舞台照明が[n]ついたようだ",
-  "en": ""
+  "en": "It seems the theatre's stage lights have come on."
  },
  {
   "id": "e039:0039",
   "at": 1472,
   "jp": "どうやら　このウラ[n]・・・舞台の方からのようだ",
-  "en": ""
+  "en": "It seems to be coming from behind here... from the stage."
  },
  {
   "id": "e039:0040",
   "at": 1520,
   "jp": "・・・!?[n]どこかで[n]カギの開く音がした",
-  "en": ""
+  "en": "...!?[n]Somewhere, a lock clicked open."
  },
  {
   "id": "e039:0041",
   "at": 1562,
   "jp": "操作パネルがある　[n]左のボタンが押されており[n]ランプがついている",
-  "en": ""
+  "en": "There is a control panel. The left button is pressed in, and its lamp is lit."
  },
  {
   "id": "e039:0042",
   "at": 1628,
   "jp": "操作パネルがある[n]真ん中と　右のボタンが押されており[n]ランプがついている",
-  "en": ""
+  "en": "There is a control panel. The middle and right buttons are pressed in, and their lamps are lit."
  },
  {
   "id": "e039:0043",
@@ -278,54 +278,54 @@
   "id": "e039:0045",
   "at": 1706,
   "jp": "この　操作パネルは[n]何なのでしょうか?",
-  "en": ""
+  "en": "Whatever could this control panel be for?"
  },
  {
   "id": "e039:0046",
   "at": 1746,
   "jp": "わたくしが　宿ることで[n]何か　わかるかもしれません",
-  "en": ""
+  "en": "Perhaps we shall learn something if I dwell in it."
  },
  {
   "id": "e039:0047",
   "at": 1798,
   "jp": "・・・どうやら[n]真ん中と　右のボタンは[n]舞台の照明装置のようですね",
-  "en": ""
+  "en": "...It would appear that the middle and right buttons control the stage lighting."
  },
  {
   "id": "e039:0048",
   "at": 1866,
   "jp": "左のボタンは[n]どこかの　とびらを開ける[n]スイッチのようです",
-  "en": ""
+  "en": "The left button seems to be a switch that opens a door somewhere."
  },
  {
   "id": "e039:0049",
   "at": 1926,
   "jp": "・・・けれど　左のスイッチは[n]何かの力が宿らないと[n]動かないようですね",
-  "en": ""
+  "en": "...The left switch, however, will not move unless some power dwells in it."
  },
  {
   "id": "e039:0050",
   "at": 1998,
   "jp": "今　ボタンを押せば[n]照明が　つくようです",
-  "en": ""
+  "en": "If you press the buttons now, the lights should come on."
  },
  {
   "id": "e039:0051",
   "at": 2040,
   "jp": "あたいの力があれば[n]左のスイッチが　動くかもよ",
-  "en": ""
+  "en": "Lend it some of my muscle, and that left switch just might budge."
  },
  {
   "id": "e039:0052",
   "at": 2088,
   "jp": "操作パネルがある[n]真ん中のボタンが押されており[n]ランプがついている",
-  "en": ""
+  "en": "There is a control panel. The middle button is pressed in, and its lamp is lit."
  },
  {
   "id": "e039:0053",
   "at": 2156,
   "jp": "操作パネルがある[n]右のボタンが押されており[n]ランプがついている",
-  "en": ""
+  "en": "There is a control panel. The right button is pressed in, and its lamp is lit."
  }
 ]

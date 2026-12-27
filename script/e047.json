@@ -3,19 +3,19 @@
   "id": "e047:0000",
   "at": 48,
   "jp": "ポスターが　はってある",
-  "en": ""
+  "en": "A poster is up on the wall."
  },
  {
   "id": "e047:0001",
   "at": 72,
   "jp": "化粧台がある[n]とびらは　閉じてある",
-  "en": ""
+  "en": "There is a dressing table. Its doors are shut."
  },
  {
   "id": "e047:0002",
   "at": 108,
   "jp": "・・・!?[n]すごい　勢いで[n]カガミに吸い込まれた",
-  "en": ""
+  "en": "...!?[n]You were sucked into the mirror with great force!"
  },
  {
   "id": "e047:0003",
@@ -28,25 +28,25 @@
   "id": "e047:0004",
   "at": 176,
   "jp": "化粧台がある[n]とびらは　開いている",
-  "en": ""
+  "en": "There is a dressing table. Its doors are open."
  },
  {
   "id": "e047:0005",
   "at": 212,
   "jp": "・・・!?[n]向こうにある　化粧台の[n]とびらが開いた",
-  "en": ""
+  "en": "...!?[n]The doors of the dressing table over there opened."
  },
  {
   "id": "e047:0006",
   "at": 264,
   "jp": "星の形をした　机がある[n]机の上には[n]オルゴールが　置いてある",
-  "en": ""
+  "en": "There is a star-shaped desk. On top of it sits a music box."
  },
  {
   "id": "e047:0007",
   "at": 326,
   "jp": "・・・しかし[n]かたくて　開かない",
-  "en": ""
+  "en": "...But it's stuck and won't open."
  },
  {
   "id": "e047:0008",
@@ -80,25 +80,25 @@
   "id": "e047:0012",
   "at": 474,
   "jp": "知恵のアークを[n]オルゴールに宿した",
-  "en": ""
+  "en": "Placed the Wisdom Ark in the music box."
  },
  {
   "id": "e047:0013",
   "at": 510,
   "jp": "オルゴールの中に[n]ペンダントを入れた",
-  "en": ""
+  "en": "You put the pendant inside the music box."
  },
  {
   "id": "e047:0014",
   "at": 548,
   "jp": "この　オルゴールに[n]わたくしが　宿ればいいのですね?[n]それでは・・・",
-  "en": ""
+  "en": "You wish me to dwell in this music box? Very well, then..."
  },
  {
   "id": "e047:0015",
   "at": 618,
   "jp": "・・・!![n]ポスターに[n]何か　強い力で引きよせられた",
-  "en": ""
+  "en": "...!![n]Some strong power dragged you toward the poster."
  },
  {
   "id": "e047:0016",
@@ -110,13 +110,13 @@
   "id": "e047:0017",
   "at": 674,
   "jp": "オルゴールに[n]ネジを　セットした[n]・・・しかし　音はならない",
-  "en": ""
+  "en": "You fitted the Winding Key into the music box.[n]...But it makes no sound."
  },
  {
   "id": "e047:0018",
   "at": 736,
   "jp": "のぞきこむ[n]何もしない",
-  "en": ""
+  "en": "Peek in[n]Do nothing"
  },
  {
   "id": "e047:0019",
@@ -129,24 +129,24 @@
   "id": "e047:0020",
   "at": 784,
   "jp": "カップは　あったわ[n]ありがとう",
-  "en": ""
+  "en": "So the cup was here after all.[n]Thank you, dear."
  },
  {
   "id": "e047:0021",
   "at": 816,
   "jp": "これで　もてなしの準備は[n]終わったわ[n]じゃあね",
-  "en": ""
+  "en": "Now I'm all ready to receive my guest.[n]Ta-ta!"
  },
  {
   "id": "e047:0022",
   "at": 864,
   "jp": "衣装が　かかっている",
-  "en": ""
+  "en": "Costumes are hanging here."
  },
  {
   "id": "e047:0023",
   "at": 886,
   "jp": "しかし　オルゴールの[n]ネジがない[n]このままでは　動かない",
-  "en": ""
+  "en": "But the music box has no Winding Key. It won't play like this."
  }
 ]

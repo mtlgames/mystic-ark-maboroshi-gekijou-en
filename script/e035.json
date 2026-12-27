@@ -10,31 +10,31 @@
   "id": "e035:0001",
   "at": 54,
   "jp": "どうやら　ドアのノブが[n]ゆるんでいるようだ",
-  "en": ""
+  "en": "It seems the doorknob is loose."
  },
  {
   "id": "e035:0002",
   "at": 98,
   "jp": "ノブをしめる[n]何もしない",
-  "en": ""
+  "en": "Tighten the knob[n]Do nothing"
  },
  {
   "id": "e035:0003",
   "at": 124,
   "jp": "ノブをしめた[n]これで[n]とびらが　開きそうだ",
-  "en": ""
+  "en": "You tightened the knob.[n]It looks like the door will open now."
  },
  {
   "id": "e035:0004",
   "at": 168,
   "jp": "開ける[n]開けない",
-  "en": ""
+  "en": "Open it[n]Don't open it"
  },
  {
   "id": "e035:0005",
   "at": 186,
   "jp": "ランプがある[n]明かりが　ともっている",
-  "en": ""
+  "en": "There is a lamp.[n]It is lit."
  },
  {
   "id": "e035:0006",

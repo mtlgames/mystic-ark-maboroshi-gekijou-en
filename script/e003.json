@@ -3,73 +3,73 @@
   "id": "e003:0000",
   "at": 1472,
   "jp": "アークを見る",
-  "en": ""
+  "en": "View Arks"
  },
  {
   "id": "e003:0001",
   "at": 1486,
   "jp": "アイテムを使う",
-  "en": ""
+  "en": "Use Item"
  },
  {
   "id": "e003:0002",
   "at": 1502,
   "jp": "カードを使う",
-  "en": ""
+  "en": "Use Card"
  },
  {
   "id": "e003:0003",
   "at": 1516,
   "jp": "カードを見る",
-  "en": ""
+  "en": "View Cards"
  },
  {
   "id": "e003:0004",
   "at": 1530,
   "jp": "調べる",
-  "en": ""
+  "en": "Examine"
  },
  {
   "id": "e003:0005",
   "at": 1538,
   "jp": "使う",
-  "en": ""
+  "en": "Use"
  },
  {
   "id": "e003:0006",
   "at": 1544,
   "jp": "装備",
-  "en": ""
+  "en": "Equip"
  },
  {
   "id": "e003:0007",
   "at": 1550,
   "jp": "信頼度",
-  "en": ""
+  "en": "Trust"
  },
  {
   "id": "e003:0008",
   "at": 1558,
   "jp": "を呼び出す",
-  "en": ""
+  "en": ": call out"
  },
  {
   "id": "e003:0009",
   "at": 1570,
   "jp": "体力を　　ポイント　回復する",
-  "en": ""
+  "en": "Heals      HP"
  },
  {
   "id": "e003:0010",
   "at": 1600,
   "jp": "　　　(カードを消費します)",
-  "en": ""
+  "en": "      (Uses up the card)"
  },
  {
   "id": "e003:0011",
   "at": 1630,
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "e003:0012",
@@ -82,109 +82,109 @@
   "id": "e003:0013",
   "at": 1644,
   "jp": "装備をはずす",
-  "en": ""
+  "en": "Unequip"
  },
  {
   "id": "e003:0014",
   "at": 1658,
   "jp": "アークを宿す",
-  "en": ""
+  "en": "Place Ark"
  },
  {
   "id": "e003:0015",
   "at": 1672,
   "jp": "体力を　全回復する",
-  "en": ""
+  "en": "Heals all HP"
  },
  {
   "id": "e003:0016",
   "at": 1692,
   "jp": "データがありません",
-  "en": ""
+  "en": "No data"
  },
  {
   "id": "e003:0017",
   "at": 1712,
   "jp": "上書きしますか?",
-  "en": ""
+  "en": "Overwrite this data?"
  },
  {
   "id": "e003:0018",
   "at": 1730,
   "jp": "ミスティックアークのデータがありません",
-  "en": ""
+  "en": "There is no Mystic Ark data."
  },
  {
   "id": "e003:0019",
   "at": 1770,
   "jp": "さらにデータをセーブしますか?",
-  "en": ""
+  "en": "Save more data?"
  },
  {
   "id": "e003:0020",
   "at": 1802,
   "jp": "メモリーカードをチェック中です[n]メモリーカードとコントローラを[n]抜き差し　しないでください",
-  "en": ""
+  "en": "Checking the MEMORY CARD. Do not insert or remove the MEMORY CARD or controller."
  },
  {
   "id": "e003:0021",
   "at": 1894,
   "jp": "メモリーカードがメモリーカード差込口1に[n]差されていません[n]メモリーカードを差してください",
-  "en": ""
+  "en": "There is no MEMORY CARD in MEMORY CARD slot 1. Please insert a MEMORY CARD."
  },
  {
   "id": "e003:0022",
   "at": 1986,
   "jp": "メモリーカードが壊れています[n]別のメモリーカードを[n]メモリーカード差込口1に差してください",
-  "en": ""
+  "en": "The MEMORY CARD is damaged. Please insert another MEMORY CARD into MEMORY CARD slot 1."
  },
  {
   "id": "e003:0023",
   "at": 2078,
   "jp": "このメモリーカードは[n]フォーマットされていません",
-  "en": ""
+  "en": "This MEMORY CARD is not formatted."
  },
  {
   "id": "e003:0024",
   "at": 2128,
   "jp": "フォーマットしますか?",
-  "en": ""
+  "en": "Format it?"
  },
  {
   "id": "e003:0025",
   "at": 2152,
   "jp": "はい",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "e003:0026",
   "at": 2158,
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "e003:0027",
   "at": 2166,
   "jp": "空きブロックがありません[n]別のメモリーカードを[n]メモリーカード差込口1に差してください",
-  "en": ""
+  "en": "There are no free blocks. Please insert another MEMORY CARD into MEMORY CARD slot 1."
  },
  {
   "id": "e003:0028",
   "at": 2254,
   "jp": "セーブしました",
-  "en": ""
+  "en": "Data saved."
  },
  {
   "id": "e003:0029",
   "at": 2270,
   "jp": "フォーマットに失敗しました",
-  "en": ""
+  "en": "Formatting failed."
  },
  {
   "id": "e003:0030",
   "at": 2298,
   "jp": "ロードしました",
-  "en": ""
+  "en": "Data loaded."
  },
  {
   "id": "e003:0031",
@@ -196,19 +196,19 @@
   "id": "e003:0032",
   "at": 2316,
   "jp": "セーブ中です・・・[n]メモリーカードとコントローラを[n]抜き差し　しないでください",
-  "en": ""
+  "en": "Saving... Do not insert or remove the MEMORY CARD or controller."
  },
  {
   "id": "e003:0033",
   "at": 2396,
   "jp": "ロード中です・・・[n]メモリーカードとコントローラを[n]抜き差し　しないでください",
-  "en": ""
+  "en": "Loading... Do not insert or remove the MEMORY CARD or controller."
  },
  {
   "id": "e003:0034",
   "at": 2476,
   "jp": "どのデータですか?",
-  "en": ""
+  "en": "Which data?"
  },
  {
   "id": "e003:0035",
@@ -220,73 +220,73 @@
   "id": "e003:0036",
   "at": 2498,
   "jp": "セーブをとりやめますか?",
-  "en": ""
+  "en": "Stop saving?"
  },
  {
   "id": "e003:0037",
   "at": 2524,
   "jp": "ロードをとりやめますか?",
-  "en": ""
+  "en": "Stop loading?"
  },
  {
   "id": "e003:0038",
   "at": 2550,
   "jp": "ロードします",
-  "en": ""
+  "en": "Loading data."
  },
  {
   "id": "e003:0039",
   "at": 2564,
   "jp": "古いバージョンのセーブデータです[n]メモリーカードかんりがめんで[n]データを消してください",
-  "en": ""
+  "en": "This save data is from an old version. Please delete it on the MEMORY CARD management screen."
  },
  {
   "id": "e003:0040",
   "at": 2652,
   "jp": "フォーマット中です[n]メモリーカードとコントローラを[n]抜き差し　しないでください",
-  "en": ""
+  "en": "Formatting. Do not insert or remove the MEMORY CARD or controller."
  },
  {
   "id": "e003:0041",
   "at": 2732,
   "jp": "セーブしますか?",
-  "en": ""
+  "en": "Save your game?"
  },
  {
   "id": "e003:0042",
   "at": 2750,
   "jp": "ロードしますか?",
-  "en": ""
+  "en": "Load this data?"
  },
  {
   "id": "e003:0043",
   "at": 2768,
   "jp": "セーブに失敗しました",
-  "en": ""
+  "en": "Saving failed."
  },
  {
   "id": "e003:0044",
   "at": 2790,
   "jp": "ロードに失敗しました",
-  "en": ""
+  "en": "Loading failed."
  },
  {
   "id": "e003:0045",
   "at": 2812,
   "jp": "ミスティックアークのデータが[n]全て壊れています",
-  "en": ""
+  "en": "All of the Mystic Ark data is damaged."
  },
  {
   "id": "e003:0046",
   "at": 2860,
   "jp": "新しいデータを作成しますか?",
-  "en": ""
+  "en": "Create new data?"
  },
  {
   "id": "e003:0047",
   "at": 2890,
   "jp": "ミスティックアークのデータを消去しますか?",
-  "en": ""
+  "en": "Erase the Mystic Ark data?"
  },
  {
   "id": "e003:0048",
@@ -388,145 +388,145 @@
   "id": "e003:0064",
   "at": 2966,
   "jp": "勇気の妖精",
-  "en": ""
+  "en": "Courage Fairy"
  },
  {
   "id": "e003:0065",
   "at": 2978,
   "jp": "知恵の妖精",
-  "en": ""
+  "en": "Wisdom Fairy"
  },
  {
   "id": "e003:0066",
   "at": 2990,
   "jp": "夢の妖精",
-  "en": ""
+  "en": "Dream Fairy"
  },
  {
   "id": "e003:0067",
   "at": 3000,
   "jp": "力の妖精",
-  "en": ""
+  "en": "Strength Fairy"
  },
  {
   "id": "e003:0068",
   "at": 3010,
   "jp": "友情の妖精",
-  "en": ""
+  "en": "Friendship Fairy"
  },
  {
   "id": "e003:0069",
   "at": 3022,
   "jp": "思い出の妖精",
-  "en": ""
+  "en": "Memory Fairy"
  },
  {
   "id": "e003:0070",
   "at": 3036,
   "jp": "希望の妖精",
-  "en": ""
+  "en": "Hope Fairy"
  },
  {
   "id": "e003:0071",
   "at": 3048,
   "jp": "FCの妖精",
-  "en": ""
+  "en": "FC Fairy"
  },
  {
   "id": "e003:0072",
   "at": 3060,
   "jp": "勇気のアーク",
-  "en": ""
+  "en": "Courage Ark"
  },
  {
   "id": "e003:0073",
   "at": 3074,
   "jp": "知恵のアーク",
-  "en": ""
+  "en": "Wisdom Ark"
  },
  {
   "id": "e003:0074",
   "at": 3088,
   "jp": "夢のアーク",
-  "en": ""
+  "en": "Dream Ark"
  },
  {
   "id": "e003:0075",
   "at": 3100,
   "jp": "力のアーク",
-  "en": ""
+  "en": "Strength Ark"
  },
  {
   "id": "e003:0076",
   "at": 3112,
   "jp": "友情のアーク",
-  "en": ""
+  "en": "Friendship Ark"
  },
  {
   "id": "e003:0077",
   "at": 3126,
   "jp": "思い出のアーク",
-  "en": ""
+  "en": "Memory Ark"
  },
  {
   "id": "e003:0078",
   "at": 3142,
   "jp": "希望のアーク",
-  "en": ""
+  "en": "Hope Ark"
  },
  {
   "id": "e003:0079",
   "at": 3156,
   "jp": "FCのアーク",
-  "en": ""
+  "en": "FC Ark"
  },
  {
   "id": "e003:0080",
   "at": 3170,
   "jp": "勇気のカード",
-  "en": ""
+  "en": "Courage"
  },
  {
   "id": "e003:0081",
   "at": 3184,
   "jp": "知恵のカード",
-  "en": ""
+  "en": "Wisdom"
  },
  {
   "id": "e003:0082",
   "at": 3198,
   "jp": "夢のカード",
-  "en": ""
+  "en": "Dream"
  },
  {
   "id": "e003:0083",
   "at": 3210,
   "jp": "力のカード",
-  "en": ""
+  "en": "Strength"
  },
  {
   "id": "e003:0084",
   "at": 3222,
   "jp": "友情のカード",
-  "en": ""
+  "en": "Friendship"
  },
  {
   "id": "e003:0085",
   "at": 3236,
   "jp": "思い出のカード",
-  "en": ""
+  "en": "Memory"
  },
  {
   "id": "e003:0086",
   "at": 3252,
   "jp": "希望のカード",
-  "en": ""
+  "en": "Hope"
  },
  {
   "id": "e003:0087",
   "at": 3266,
   "jp": "FCのカード",
-  "en": ""
+  "en": "FC Card"
  },
  {
   "id": "e003:0088",
@@ -580,19 +580,19 @@
   "id": "e003:0096",
   "at": 3296,
   "jp": "アリス",
-  "en": ""
+  "en": "Alice"
  },
  {
   "id": "e003:0097",
   "at": 3304,
   "jp": "レミール",
-  "en": ""
+  "en": "Remeer"
  },
  {
   "id": "e003:0098",
   "at": 3314,
   "jp": "リディア",
-  "en": ""
+  "en": "Lydia"
  },
  {
   "id": "e003:0099",
@@ -676,43 +676,43 @@
   "id": "e003:0112",
   "at": 3350,
   "jp": "カードがいっぱいです[pause:16]",
-  "en": ""
+  "en": "You can't carry any more cards.[pause:16]"
  },
  {
   "id": "e003:0113",
   "at": 3374,
   "jp": "手持ちのカードを　すてる",
-  "en": ""
+  "en": "Discard one of your cards"
  },
  {
   "id": "e003:0114",
   "at": 3400,
   "jp": "を　あきらめる",
-  "en": ""
+  "en": ": leave it"
  },
  {
   "id": "e003:0115",
   "at": 3416,
   "jp": "を　すてますか?[pause:32]",
-  "en": ""
+  "en": ": discard it?[pause:32]"
  },
  {
   "id": "e003:0116",
   "at": 3436,
   "jp": "を　すてて",
-  "en": ""
+  "en": " discarded,"
  },
  {
   "id": "e003:0117",
   "at": 3448,
   "jp": "を　手に入れた!",
-  "en": ""
+  "en": " obtained!"
  },
  {
   "id": "e003:0118",
   "at": 3466,
   "jp": "を　あきらめますか?[pause:32]",
-  "en": ""
+  "en": ": leave it?[pause:32]"
  },
  {
   "id": "e003:0119",
@@ -732,13 +732,13 @@
   "id": "e003:0121",
   "at": 3504,
   "jp": "を　あきらめた",
-  "en": ""
+  "en": " left behind"
  },
  {
   "id": "e003:0122",
   "at": 3520,
   "jp": "すてるカードを　選んでください",
-  "en": ""
+  "en": "Choose a card to discard."
  },
  {
   "id": "e003:0123",
@@ -774,73 +774,73 @@
   "id": "e003:0128",
   "at": 3562,
   "jp": "(あなたからカードを引いて下さい。)",
-  "en": ""
+  "en": "(You draw the first card.)"
  },
  {
   "id": "e003:0129",
   "at": 3600,
   "jp": "(あいてが、考え中です。)",
-  "en": ""
+  "en": "(Your opponent is thinking.)"
  },
  {
   "id": "e003:0130",
   "at": 3628,
   "jp": "(あなたの番です)",
-  "en": ""
+  "en": "(It's your turn.)"
  },
  {
   "id": "e003:0131",
   "at": 3648,
   "jp": "(あいての勝ちですね。)",
-  "en": ""
+  "en": "(Your opponent wins.)"
  },
  {
   "id": "e003:0132",
   "at": 3674,
   "jp": "(あなたの勝ちです!)",
-  "en": ""
+  "en": "(You win!)"
  },
  {
   "id": "e003:0133",
   "at": 3698,
   "jp": "(引き分けです。)",
-  "en": ""
+  "en": "(It's a draw.)"
  },
  {
   "id": "e003:0134",
   "at": 3718,
   "jp": "あいての合計",
-  "en": ""
+  "en": "Opponent's total"
  },
  {
   "id": "e003:0135",
   "at": 3732,
   "jp": "あなたの合計",
-  "en": ""
+  "en": "Your total"
  },
  {
   "id": "e003:0136",
   "at": 3746,
   "jp": "方向キーの左右で",
-  "en": ""
+  "en": "Press Left or Right to choose"
  },
  {
   "id": "e003:0137",
   "at": 3764,
   "jp": "船に乗せる駒を選び",
-  "en": ""
+  "en": "the piece to put on the boat,"
  },
  {
   "id": "e003:0138",
   "at": 3784,
   "jp": "○ボタンで　移動させるのだ",
-  "en": ""
+  "en": "then move it with the ○ button."
  },
  {
   "id": "e003:0139",
   "at": 3812,
   "jp": "どの駒を船に乗せて移動させますか?",
-  "en": ""
+  "en": "Which piece will you put on the boat?"
  },
  {
   "id": "e003:0140",
@@ -870,61 +870,61 @@
   "id": "e003:0144",
   "at": 3856,
   "jp": "狼の駒",
-  "en": ""
+  "en": "The wolf piece"
  },
  {
   "id": "e003:0145",
   "at": 3864,
   "jp": "羊の駒",
-  "en": ""
+  "en": "The sheep piece"
  },
  {
   "id": "e003:0146",
   "at": 3872,
   "jp": "野菜の駒",
-  "en": ""
+  "en": "The vegetable piece"
  },
  {
   "id": "e003:0147",
   "at": 3882,
   "jp": "乗せずに移動する",
-  "en": ""
+  "en": "Cross with no piece"
  },
  {
   "id": "e003:0148",
   "at": 3900,
   "jp": "狼の駒を移動します・・・",
-  "en": ""
+  "en": "Moving the wolf piece..."
  },
  {
   "id": "e003:0149",
   "at": 3926,
   "jp": "羊の駒を移動します・・・",
-  "en": ""
+  "en": "Moving the sheep piece..."
  },
  {
   "id": "e003:0150",
   "at": 3952,
   "jp": "野菜の駒を移動します・・・",
-  "en": ""
+  "en": "Moving the vegetable piece..."
  },
  {
   "id": "e003:0151",
   "at": 3980,
   "jp": "乗せずに移動します・・・",
-  "en": ""
+  "en": "Crossing with no piece..."
  },
  {
   "id": "e003:0152",
   "at": 4006,
   "jp": "駒が台座の中に沈んでしまった・・・",
-  "en": ""
+  "en": "The pieces sank into the pedestal..."
  },
  {
   "id": "e003:0153",
   "at": 4042,
   "jp": "しれんを解いた",
-  "en": ""
+  "en": "You passed the trial."
  },
  {
   "id": "e003:0154",
@@ -966,37 +966,37 @@
   "id": "e003:0160",
   "at": 4070,
   "jp": "残りのエサのかず",
-  "en": ""
+  "en": "Feed remaining"
  },
  {
   "id": "e003:0161",
   "at": 4088,
   "jp": "　　　　コです",
-  "en": ""
+  "en": "         left"
  },
  {
   "id": "e003:0162",
   "at": 4104,
   "jp": "あと　回押せます",
-  "en": ""
+  "en": "       presses left"
  },
  {
   "id": "e003:0163",
   "at": 4122,
   "jp": "あと　回",
-  "en": ""
+  "en": "       left"
  },
  {
   "id": "e003:0164",
   "at": 4132,
   "jp": "「　回以内に　全てのコインを銀色にしたまえ」",
-  "en": ""
+  "en": "In　 moves, turn every coin silver."
  },
  {
   "id": "e003:0165",
   "at": 4178,
   "jp": "「　回以内に　全てのコインを金色にしたまえ」",
-  "en": ""
+  "en": "In　 moves, turn every coin gold."
  },
  {
   "id": "e003:0166",
@@ -1008,7 +1008,7 @@
   "id": "e003:0167",
   "at": 4234,
   "jp": "ふれたコインと、　　したコインが　返る",
-  "en": ""
+  "en": "Touched coin and     coins flip."
  },
  {
   "id": "e003:0168",
@@ -1158,13 +1158,13 @@
   "id": "e003:0192",
   "at": 4322,
   "jp": "ノーマルカード",
-  "en": ""
+  "en": "Normal Card"
  },
  {
   "id": "e003:0193",
   "at": 4338,
   "jp": "プレミアカード",
-  "en": ""
+  "en": "Premium Card"
  },
  {
   "id": "e003:0194",
@@ -1254,109 +1254,109 @@
   "id": "e003:0208",
   "at": 4382,
   "jp": "勇気の",
-  "en": ""
+  "en": "Courage"
  },
  {
   "id": "e003:0209",
   "at": 4390,
   "jp": "(ランダム)",
-  "en": ""
+  "en": "(Random)"
  },
  {
   "id": "e003:0210",
   "at": 4404,
   "jp": "知恵の",
-  "en": ""
+  "en": "Wisdom"
  },
  {
   "id": "e003:0211",
   "at": 4412,
   "jp": "(チェンジ)",
-  "en": ""
+  "en": "(Swap)"
  },
  {
   "id": "e003:0212",
   "at": 4426,
   "jp": "夢の",
-  "en": ""
+  "en": "Dream"
  },
  {
   "id": "e003:0213",
   "at": 4432,
   "jp": "(パニック)",
-  "en": ""
+  "en": "(Panic)"
  },
  {
   "id": "e003:0214",
   "at": 4446,
   "jp": "力の",
-  "en": ""
+  "en": "Strength"
  },
  {
   "id": "e003:0215",
   "at": 4452,
   "jp": "(プラス)",
-  "en": ""
+  "en": "(Plus)"
  },
  {
   "id": "e003:0216",
   "at": 4464,
   "jp": "友情の",
-  "en": ""
+  "en": "Friendship"
  },
  {
   "id": "e003:0217",
   "at": 4472,
   "jp": "(コピー)",
-  "en": ""
+  "en": "(Copy)"
  },
  {
   "id": "e003:0218",
   "at": 4484,
   "jp": "思い出の",
-  "en": ""
+  "en": "Memory"
  },
  {
   "id": "e003:0219",
   "at": 4494,
   "jp": "(リセット)",
-  "en": ""
+  "en": "(Reset)"
  },
  {
   "id": "e003:0220",
   "at": 4508,
   "jp": "希望の",
-  "en": ""
+  "en": "Hope"
  },
  {
   "id": "e003:0221",
   "at": 4516,
   "jp": "(セレクト)",
-  "en": ""
+  "en": "(Select)"
  },
  {
   "id": "e003:0222",
   "at": 4530,
   "jp": "FCの",
-  "en": ""
+  "en": "FC"
  },
  {
   "id": "e003:0223",
   "at": 4538,
   "jp": "(ゲット)",
-  "en": ""
+  "en": "(Get)"
  },
  {
   "id": "e003:0224",
   "at": 4550,
   "jp": "自分の出したカードの数字を",
-  "en": ""
+  "en": "Randomly changes the number"
  },
  {
   "id": "e003:0225",
   "at": 4578,
   "jp": "ランダムで変えます",
-  "en": ""
+  "en": "on the card you played."
  },
  {
   "id": "e003:0226",
@@ -1368,13 +1368,13 @@
   "id": "e003:0227",
   "at": 4600,
   "jp": "自分のカードを選び",
-  "en": ""
+  "en": "Choose one of your cards and"
  },
  {
   "id": "e003:0228",
   "at": 4620,
   "jp": "その数字を　ランダムで変えます",
-  "en": ""
+  "en": "randomly change its number."
  },
  {
   "id": "e003:0229",
@@ -1386,50 +1386,50 @@
   "id": "e003:0230",
   "at": 4654,
   "jp": "相手が出したカードの数字と",
-  "en": ""
+  "en": "Swaps the numbers on the"
  },
  {
   "id": "e003:0231",
   "at": 4682,
   "jp": "自分が出したカードの数字とを",
-  "en": ""
+  "en": "cards you and your opponent"
  },
  {
   "id": "e003:0232",
   "at": 4712,
   "jp": "交換します",
-  "en": ""
+  "en": "played."
  },
  {
   "id": "e003:0233",
   "at": 4724,
   "jp": "相手のカードを選び　その数字と",
-  "en": ""
+  "en": "Choose an opponent's card and"
  },
  {
   "id": "e003:0234",
   "at": 4756,
   "jp": "自分の選んだカードの数字とを",
-  "en": ""
+  "en": "swap its number with the one"
  },
  {
   "id": "e003:0235",
   "at": 4786,
   "jp": "交換します",
-  "en": "",
+  "en": "on your chosen card.",
   "same": "e003:0232"
  },
  {
   "id": "e003:0236",
   "at": 4798,
   "jp": "相手の出したカードの数字を",
-  "en": ""
+  "en": "Randomly changes the number"
  },
  {
   "id": "e003:0237",
   "at": 4826,
   "jp": "ランダムで変えます",
-  "en": "",
+  "en": "on your opponent's card.",
   "same": "e003:0225"
  },
  {
@@ -1442,7 +1442,7 @@
   "id": "e003:0239",
   "at": 4848,
   "jp": "相手のカードを選び",
-  "en": ""
+  "en": "Choose an opponent's card and"
  },
  {
   "id": "e003:0240",
@@ -1461,31 +1461,31 @@
   "id": "e003:0242",
   "at": 4902,
   "jp": "相手が出したカードの数字を",
-  "en": ""
+  "en": "Adds the number on your"
  },
  {
   "id": "e003:0243",
   "at": 4930,
   "jp": "自分が出したカードの数字に",
-  "en": ""
+  "en": "opponent's card to the number"
  },
  {
   "id": "e003:0244",
   "at": 4958,
   "jp": "足します",
-  "en": ""
+  "en": "on your card."
  },
  {
   "id": "e003:0245",
   "at": 4968,
   "jp": "相手のカードを選び　その数字を",
-  "en": ""
+  "en": "Choose an opponent's card and"
  },
  {
   "id": "e003:0246",
   "at": 5000,
   "jp": "自分の選んだカードに足します",
-  "en": ""
+  "en": "add its number to your card."
  },
  {
   "id": "e003:0247",
@@ -1497,19 +1497,19 @@
   "id": "e003:0248",
   "at": 5032,
   "jp": "自分が出したカードの数字が",
-  "en": ""
+  "en": "Your card's number becomes"
  },
  {
   "id": "e003:0249",
   "at": 5060,
   "jp": "相手の出したカードの数字と",
-  "en": ""
+  "en": "the same as the number on"
  },
  {
   "id": "e003:0250",
   "at": 5088,
   "jp": "同じになります",
-  "en": ""
+  "en": "your opponent's card."
  },
  {
   "id": "e003:0251",
@@ -1522,62 +1522,62 @@
   "id": "e003:0252",
   "at": 5124,
   "jp": "自分が選んだカードの数字と",
-  "en": ""
+  "en": "make the number on your card"
  },
  {
   "id": "e003:0253",
   "at": 5152,
   "jp": "同じにします",
-  "en": ""
+  "en": "the same as its number."
  },
  {
   "id": "e003:0254",
   "at": 5166,
   "jp": "やりなおしになり",
-  "en": ""
+  "en": "Starts over from the point"
  },
  {
   "id": "e003:0255",
   "at": 5184,
   "jp": "4枚のカードを選んだところまで",
-  "en": ""
+  "en": "where the four cards were"
  },
  {
   "id": "e003:0256",
   "at": 5216,
   "jp": "戻ります",
-  "en": ""
+  "en": "chosen."
  },
  {
   "id": "e003:0257",
   "at": 5226,
   "jp": "やりなおしになり",
-  "en": "",
+  "en": "Starts over, and you choose",
   "same": "e003:0254"
  },
  {
   "id": "e003:0258",
   "at": 5244,
   "jp": "もう一度",
-  "en": ""
+  "en": "four cards"
  },
  {
   "id": "e003:0259",
   "at": 5254,
   "jp": "4枚のカードを選びなおします",
-  "en": ""
+  "en": "all over again."
  },
  {
   "id": "e003:0260",
   "at": 5284,
   "jp": "相手が次に出すカードを",
-  "en": ""
+  "en": "Lets you pick the card your"
  },
  {
   "id": "e003:0261",
   "at": 5308,
   "jp": "選ぶことができます",
-  "en": ""
+  "en": "opponent plays next."
  },
  {
   "id": "e003:0262",
@@ -1589,32 +1589,32 @@
   "id": "e003:0263",
   "at": 5330,
   "jp": "相手が次に出すカードと",
-  "en": ""
+  "en": "Lets you pick the card your"
  },
  {
   "id": "e003:0264",
   "at": 5354,
   "jp": "その向きを",
-  "en": ""
+  "en": "opponent plays next and"
  },
  {
   "id": "e003:0265",
   "at": 5366,
   "jp": "選ぶことができます",
-  "en": "",
+  "en": "which way it faces.",
   "same": "e003:0261"
  },
  {
   "id": "e003:0266",
   "at": 5386,
   "jp": "相手が出したカードを",
-  "en": ""
+  "en": "You get to keep the card"
  },
  {
   "id": "e003:0267",
   "at": 5408,
   "jp": "手に入れることができます",
-  "en": ""
+  "en": "your opponent played."
  },
  {
   "id": "e003:0268",
@@ -1633,7 +1633,7 @@
   "id": "e003:0270",
   "at": 5456,
   "jp": "それを手に入れることができます",
-  "en": ""
+  "en": "it is yours to keep."
  },
  {
   "id": "e003:0271",
@@ -2335,13 +2335,13 @@
   "id": "e003:0387",
   "at": 5720,
   "jp": "鉄の剣",
-  "en": ""
+  "en": "Iron Sword"
  },
  {
   "id": "e003:0388",
   "at": 5728,
   "jp": "アークブレード",
-  "en": ""
+  "en": "Arkblade"
  },
  {
   "id": "e003:0389",
@@ -2419,109 +2419,109 @@
   "id": "e003:0400",
   "at": 5850,
   "jp": "アイテム10",
-  "en": ""
+  "en": "Item 10"
  },
  {
   "id": "e003:0401",
   "at": 5864,
   "jp": "アイテム11",
-  "en": ""
+  "en": "Item 11"
  },
  {
   "id": "e003:0402",
   "at": 5878,
   "jp": "アイテム12",
-  "en": ""
+  "en": "Item 12"
  },
  {
   "id": "e003:0403",
   "at": 5892,
   "jp": "アイテム13",
-  "en": ""
+  "en": "Item 13"
  },
  {
   "id": "e003:0404",
   "at": 5906,
   "jp": "アイテム14",
-  "en": ""
+  "en": "Item 14"
  },
  {
   "id": "e003:0405",
   "at": 5920,
   "jp": "アイテム15",
-  "en": ""
+  "en": "Item 15"
  },
  {
   "id": "e003:0406",
   "at": 5934,
   "jp": "アイテム16",
-  "en": ""
+  "en": "Item 16"
  },
  {
   "id": "e003:0407",
   "at": 5948,
   "jp": "アイテム17",
-  "en": ""
+  "en": "Item 17"
  },
  {
   "id": "e003:0408",
   "at": 5962,
   "jp": "アイテム18",
-  "en": ""
+  "en": "Item 18"
  },
  {
   "id": "e003:0409",
   "at": 5976,
   "jp": "アイテム19",
-  "en": ""
+  "en": "Item 19"
  },
  {
   "id": "e003:0410",
   "at": 5990,
   "jp": "アイテム1A",
-  "en": ""
+  "en": "Item 1A"
  },
  {
   "id": "e003:0411",
   "at": 6004,
   "jp": "アイテム1B",
-  "en": ""
+  "en": "Item 1B"
  },
  {
   "id": "e003:0412",
   "at": 6018,
   "jp": "アイテム1C",
-  "en": ""
+  "en": "Item 1C"
  },
  {
   "id": "e003:0413",
   "at": 6032,
   "jp": "アイテム1D",
-  "en": ""
+  "en": "Item 1D"
  },
  {
   "id": "e003:0414",
   "at": 6046,
   "jp": "アイテム1E",
-  "en": ""
+  "en": "Item 1E"
  },
  {
   "id": "e003:0415",
   "at": 6060,
   "jp": "アイテム1F",
-  "en": ""
+  "en": "Item 1F"
  },
  {
   "id": "e003:0416",
   "at": 6074,
   "jp": "木の皿",
-  "en": ""
+  "en": "Wooden Dish"
  },
  {
   "id": "e003:0417",
   "at": 6082,
   "jp": "ビン",
-  "en": ""
+  "en": "Bottle"
  },
  {
   "id": "e003:0418",
@@ -2539,31 +2539,31 @@
   "id": "e003:0420",
   "at": 6092,
   "jp": "壊れたランプ",
-  "en": ""
+  "en": "Broken Lamp"
  },
  {
   "id": "e003:0421",
   "at": 6106,
   "jp": "チラシ",
-  "en": ""
+  "en": "Flyer"
  },
  {
   "id": "e003:0422",
   "at": 6114,
   "jp": "レコード",
-  "en": ""
+  "en": "Record"
  },
  {
   "id": "e003:0423",
   "at": 6124,
   "jp": "ガチョウ",
-  "en": ""
+  "en": "Goose"
  },
  {
   "id": "e003:0424",
   "at": 6134,
   "jp": "虫めがね",
-  "en": ""
+  "en": "Magnifier"
  },
  {
   "id": "e003:0425",
@@ -2611,415 +2611,415 @@
   "id": "e003:0432",
   "at": 6158,
   "jp": "アイテム30",
-  "en": ""
+  "en": "Item 30"
  },
  {
   "id": "e003:0433",
   "at": 6172,
   "jp": "アイテム31",
-  "en": ""
+  "en": "Item 31"
  },
  {
   "id": "e003:0434",
   "at": 6186,
   "jp": "アイテム32",
-  "en": ""
+  "en": "Item 32"
  },
  {
   "id": "e003:0435",
   "at": 6200,
   "jp": "アイテム33",
-  "en": ""
+  "en": "Item 33"
  },
  {
   "id": "e003:0436",
   "at": 6214,
   "jp": "アイテム34",
-  "en": ""
+  "en": "Item 34"
  },
  {
   "id": "e003:0437",
   "at": 6228,
   "jp": "アイテム35",
-  "en": ""
+  "en": "Item 35"
  },
  {
   "id": "e003:0438",
   "at": 6242,
   "jp": "アイテム36",
-  "en": ""
+  "en": "Item 36"
  },
  {
   "id": "e003:0439",
   "at": 6256,
   "jp": "アイテム37",
-  "en": ""
+  "en": "Item 37"
  },
  {
   "id": "e003:0440",
   "at": 6270,
   "jp": "アイテム38",
-  "en": ""
+  "en": "Item 38"
  },
  {
   "id": "e003:0441",
   "at": 6284,
   "jp": "アイテム39",
-  "en": ""
+  "en": "Item 39"
  },
  {
   "id": "e003:0442",
   "at": 6298,
   "jp": "アイテム3A",
-  "en": ""
+  "en": "Item 3A"
  },
  {
   "id": "e003:0443",
   "at": 6312,
   "jp": "アイテム3B",
-  "en": ""
+  "en": "Item 3B"
  },
  {
   "id": "e003:0444",
   "at": 6326,
   "jp": "アイテム3C",
-  "en": ""
+  "en": "Item 3C"
  },
  {
   "id": "e003:0445",
   "at": 6340,
   "jp": "アイテム3D",
-  "en": ""
+  "en": "Item 3D"
  },
  {
   "id": "e003:0446",
   "at": 6354,
   "jp": "アイテム3E",
-  "en": ""
+  "en": "Item 3E"
  },
  {
   "id": "e003:0447",
   "at": 6368,
   "jp": "アイテム3F",
-  "en": ""
+  "en": "Item 3F"
  },
  {
   "id": "e003:0448",
   "at": 6382,
   "jp": "星の石",
-  "en": ""
+  "en": "Star Stone"
  },
  {
   "id": "e003:0449",
   "at": 6390,
   "jp": "太陽の石",
-  "en": ""
+  "en": "Sun Stone"
  },
  {
   "id": "e003:0450",
   "at": 6400,
   "jp": "山の石",
-  "en": ""
+  "en": "Mountain Stone"
  },
  {
   "id": "e003:0451",
   "at": 6408,
   "jp": "ピクシーの塩",
-  "en": ""
+  "en": "Pixie Salt"
  },
  {
   "id": "e003:0452",
   "at": 6422,
   "jp": "食器棚のカギ",
-  "en": ""
+  "en": "Cupboard Key"
  },
  {
   "id": "e003:0453",
   "at": 6436,
   "jp": "こわれた剣",
-  "en": ""
+  "en": "Broken Sword"
  },
  {
   "id": "e003:0454",
   "at": 6448,
   "jp": "森のたいこ",
-  "en": ""
+  "en": "Forest Drum"
  },
  {
   "id": "e003:0455",
   "at": 6460,
   "jp": "宝石",
-  "en": ""
+  "en": "Gem"
  },
  {
   "id": "e003:0456",
   "at": 6466,
   "jp": "水の入ったビン",
-  "en": ""
+  "en": "Bottle of Water"
  },
  {
   "id": "e003:0457",
   "at": 6482,
   "jp": "泉のコイン",
-  "en": ""
+  "en": "Spring Coin"
  },
  {
   "id": "e003:0458",
   "at": 6494,
   "jp": "銀の斧",
-  "en": ""
+  "en": "Silver Axe"
  },
  {
   "id": "e003:0459",
   "at": 6502,
   "jp": "アイテム4B",
-  "en": ""
+  "en": "Item 4B"
  },
  {
   "id": "e003:0460",
   "at": 6516,
   "jp": "銀の笛",
-  "en": ""
+  "en": "Silver Flute"
  },
  {
   "id": "e003:0461",
   "at": 6524,
   "jp": "タマゴ",
-  "en": ""
+  "en": "Egg"
  },
  {
   "id": "e003:0462",
   "at": 6532,
   "jp": "ジャックの工具",
-  "en": ""
+  "en": "Jack's Tools"
  },
  {
   "id": "e003:0463",
   "at": 6548,
   "jp": "アイテム4F",
-  "en": ""
+  "en": "Item 4F"
  },
  {
   "id": "e003:0464",
   "at": 6562,
   "jp": "アイテム50",
-  "en": ""
+  "en": "Item 50"
  },
  {
   "id": "e003:0465",
   "at": 6576,
   "jp": "ルビーの指輪",
-  "en": ""
+  "en": "Ruby Ring"
  },
  {
   "id": "e003:0466",
   "at": 6590,
   "jp": "ダイヤ",
-  "en": ""
+  "en": "Diamond"
  },
  {
   "id": "e003:0467",
   "at": 6598,
   "jp": "青い土",
-  "en": ""
+  "en": "Blue Clay"
  },
  {
   "id": "e003:0468",
   "at": 6606,
   "jp": "思い出のオカリナ",
-  "en": ""
+  "en": "Memory Ocarina"
  },
  {
   "id": "e003:0469",
   "at": 6624,
   "jp": "アイテム55",
-  "en": ""
+  "en": "Item 55"
  },
  {
   "id": "e003:0470",
   "at": 6638,
   "jp": "花のつぼみ",
-  "en": ""
+  "en": "Flower Bud"
  },
  {
   "id": "e003:0471",
   "at": 6650,
   "jp": "リンゴ",
-  "en": ""
+  "en": "Apple"
  },
  {
   "id": "e003:0472",
   "at": 6658,
   "jp": "クモコロリ",
-  "en": ""
+  "en": "Spider-B-Gone"
  },
  {
   "id": "e003:0473",
   "at": 6670,
   "jp": "防虫剤",
-  "en": ""
+  "en": "Bug Repellent"
  },
  {
   "id": "e003:0474",
   "at": 6678,
   "jp": "月の石",
-  "en": ""
+  "en": "Moon Stone"
  },
  {
   "id": "e003:0475",
   "at": 6686,
   "jp": "とびきりのリンゴ",
-  "en": ""
+  "en": "Perfect Apple"
  },
  {
   "id": "e003:0476",
   "at": 6704,
   "jp": "アイテム5C",
-  "en": ""
+  "en": "Item 5C"
  },
  {
   "id": "e003:0477",
   "at": 6718,
   "jp": "アイテム5D",
-  "en": ""
+  "en": "Item 5D"
  },
  {
   "id": "e003:0478",
   "at": 6732,
   "jp": "アイテム5E",
-  "en": ""
+  "en": "Item 5E"
  },
  {
   "id": "e003:0479",
   "at": 6746,
   "jp": "アイテム5F",
-  "en": ""
+  "en": "Item 5F"
  },
  {
   "id": "e003:0480",
   "at": 6760,
   "jp": "トカゲ",
-  "en": ""
+  "en": "Lizard"
  },
  {
   "id": "e003:0481",
   "at": 6768,
   "jp": "墓場のカギ",
-  "en": ""
+  "en": "Graveyard Key"
  },
  {
   "id": "e003:0482",
   "at": 6780,
   "jp": "たいまつ",
-  "en": ""
+  "en": "Torch"
  },
  {
   "id": "e003:0483",
   "at": 6790,
   "jp": "知恵の書",
-  "en": ""
+  "en": "Book of Wisdom"
  },
  {
   "id": "e003:0484",
   "at": 6800,
   "jp": "木箱のカギ",
-  "en": ""
+  "en": "Crate Key"
  },
  {
   "id": "e003:0485",
   "at": 6812,
   "jp": "鉄格子のカギ",
-  "en": ""
+  "en": "Iron Gate Key"
  },
  {
   "id": "e003:0486",
   "at": 6826,
   "jp": "カエル",
-  "en": ""
+  "en": "Frog"
  },
  {
   "id": "e003:0487",
   "at": 6834,
   "jp": "ケーキ",
-  "en": ""
+  "en": "Cake"
  },
  {
   "id": "e003:0488",
   "at": 6842,
   "jp": "呪いの指輪",
-  "en": ""
+  "en": "Cursed Ring"
  },
  {
   "id": "e003:0489",
   "at": 6854,
   "jp": "まき",
-  "en": ""
+  "en": "Firewood"
  },
  {
   "id": "e003:0490",
   "at": 6860,
   "jp": "クモのいと",
-  "en": ""
+  "en": "Spider Silk"
  },
  {
   "id": "e003:0491",
   "at": 6872,
   "jp": "死者のかみのけ",
-  "en": ""
+  "en": "Hair of the Dead"
  },
  {
   "id": "e003:0492",
   "at": 6888,
   "jp": "ワイン",
-  "en": ""
+  "en": "Wine"
  },
  {
   "id": "e003:0493",
   "at": 6896,
   "jp": "こげたルビー",
-  "en": ""
+  "en": "Charred Ruby"
  },
  {
   "id": "e003:0494",
   "at": 6910,
   "jp": "ゴンドラのレバー",
-  "en": ""
+  "en": "Gondola Lever"
  },
  {
   "id": "e003:0495",
   "at": 6928,
   "jp": "蘇生の書",
-  "en": ""
+  "en": "Book of Revival"
  },
  {
   "id": "e003:0496",
   "at": 6938,
   "jp": "蘇生の秘薬",
-  "en": ""
+  "en": "Revival Elixir"
  },
  {
   "id": "e003:0497",
   "at": 6950,
   "jp": "黄色い薬",
-  "en": ""
+  "en": "Yellow Medicine"
  },
  {
   "id": "e003:0498",
   "at": 6960,
   "jp": "ドライバー",
-  "en": ""
+  "en": "Screwdriver"
  },
  {
   "id": "e003:0499",
   "at": 6972,
   "jp": "魔よけの玉",
-  "en": ""
+  "en": "Warding Orb"
  },
  {
   "id": "e003:0500",
   "at": 6984,
   "jp": "トカゲのフン",
-  "en": ""
+  "en": "Lizard Dung"
  },
  {
   "id": "e003:0501",
@@ -3091,73 +3091,73 @@
   "id": "e003:0512",
   "at": 7020,
   "jp": "トマト",
-  "en": ""
+  "en": "Tomato"
  },
  {
   "id": "e003:0513",
   "at": 7028,
   "jp": "辛いトマト",
-  "en": ""
+  "en": "Spicy Tomato"
  },
  {
   "id": "e003:0514",
   "at": 7040,
   "jp": "ペンダント",
-  "en": ""
+  "en": "Pendant"
  },
  {
   "id": "e003:0515",
   "at": 7052,
   "jp": "トカゲのくんせい",
-  "en": ""
+  "en": "Smoked Lizard"
  },
  {
   "id": "e003:0516",
   "at": 7070,
   "jp": "竜のシンボル",
-  "en": ""
+  "en": "Dragon Symbol"
  },
  {
   "id": "e003:0517",
   "at": 7084,
   "jp": "虎のシンボル",
-  "en": ""
+  "en": "Tiger Symbol"
  },
  {
   "id": "e003:0518",
   "at": 7098,
   "jp": "蛇のシンボル",
-  "en": ""
+  "en": "Snake Symbol"
  },
  {
   "id": "e003:0519",
   "at": 7112,
   "jp": "青い壺",
-  "en": ""
+  "en": "Blue Jar"
  },
  {
   "id": "e003:0520",
   "at": 7120,
   "jp": "包丁",
-  "en": ""
+  "en": "Cleaver"
  },
  {
   "id": "e003:0521",
   "at": 7126,
   "jp": "人形",
-  "en": ""
+  "en": "Doll"
  },
  {
   "id": "e003:0522",
   "at": 7132,
   "jp": "竜の封印",
-  "en": ""
+  "en": "Dragon Seal"
  },
  {
   "id": "e003:0523",
   "at": 7142,
   "jp": "小さなカギ",
-  "en": ""
+  "en": "Small Key"
  },
  {
   "id": "e003:0524",
@@ -3175,7 +3175,7 @@
   "id": "e003:0526",
   "at": 7158,
   "jp": "金色のコケ",
-  "en": ""
+  "en": "Golden Moss"
  },
  {
   "id": "e003:0527",
@@ -3199,85 +3199,85 @@
   "id": "e003:0530",
   "at": 7176,
   "jp": "妖精の記憶",
-  "en": ""
+  "en": "Fairy's Memory"
  },
  {
   "id": "e003:0531",
   "at": 7188,
   "jp": "小皿:お酒",
-  "en": ""
+  "en": "Dish: Liquor"
  },
  {
   "id": "e003:0532",
   "at": 7200,
   "jp": "小皿:コショウ",
-  "en": ""
+  "en": "Dish: Pepper"
  },
  {
   "id": "e003:0533",
   "at": 7216,
   "jp": "小皿:砂糖",
-  "en": ""
+  "en": "Dish: Sugar"
  },
  {
   "id": "e003:0534",
   "at": 7228,
   "jp": "小皿:カラシ",
-  "en": ""
+  "en": "Dish: Mustard"
  },
  {
   "id": "e003:0535",
   "at": 7242,
   "jp": "小皿:小麦粉",
-  "en": ""
+  "en": "Dish: Flour"
  },
  {
   "id": "e003:0536",
   "at": 7256,
   "jp": "小皿:しょう油",
-  "en": ""
+  "en": "Dish: Soy Sauce"
  },
  {
   "id": "e003:0537",
   "at": 7272,
   "jp": "ニンニク",
-  "en": ""
+  "en": "Garlic"
  },
  {
   "id": "e003:0538",
   "at": 7282,
   "jp": "はくさい",
-  "en": ""
+  "en": "Napa Cabbage"
  },
  {
   "id": "e003:0539",
   "at": 7292,
   "jp": "小皿",
-  "en": ""
+  "en": "Small Dish"
  },
  {
   "id": "e003:0540",
   "at": 7298,
   "jp": "オルゴールのネジ",
-  "en": ""
+  "en": "Winding Key"
  },
  {
   "id": "e003:0541",
   "at": 7316,
   "jp": "ピータン",
-  "en": ""
+  "en": "Century Egg"
  },
  {
   "id": "e003:0542",
   "at": 7326,
   "jp": "虎の封印",
-  "en": ""
+  "en": "Tiger Seal"
  },
  {
   "id": "e003:0543",
   "at": 7336,
   "jp": "蛇の封印",
-  "en": ""
+  "en": "Snake Seal"
  },
  {
   "id": "e003:0544",
@@ -3290,31 +3290,31 @@
   "id": "e003:0545",
   "at": 7360,
   "jp": "ぶきを装備する",
-  "en": ""
+  "en": "Equip Weapon"
  },
  {
   "id": "e003:0546",
   "at": 7376,
   "jp": "ぶきをはずす",
-  "en": ""
+  "en": "Unequip Weapon"
  },
  {
   "id": "e003:0547",
   "at": 7390,
   "jp": "カードいちらん",
-  "en": ""
+  "en": "Card List"
  },
  {
   "id": "e003:0548",
   "at": 7406,
   "jp": "アイテムいちらん",
-  "en": ""
+  "en": "Item List"
  },
  {
   "id": "e003:0549",
   "at": 7424,
   "jp": "アークいちらん",
-  "en": ""
+  "en": "Ark List"
  },
  {
   "id": "e003:0550",
@@ -3339,13 +3339,13 @@
   "id": "e003:0553",
   "at": 7452,
   "jp": "カードを消費して　体力を回復する",
-  "en": ""
+  "en": "Uses up a card to heal HP"
  },
  {
   "id": "e003:0554",
   "at": 7486,
   "jp": "使わない",
-  "en": ""
+  "en": "Don't Use"
  },
  {
   "id": "e003:0555",
@@ -3358,7 +3358,7 @@
   "id": "e003:0556",
   "at": 7502,
   "jp": "しらべる",
-  "en": ""
+  "en": "Examine"
  },
  {
   "id": "e003:0557",
@@ -3371,7 +3371,7 @@
   "id": "e003:0558",
   "at": 7526,
   "jp": "アークをやどす",
-  "en": ""
+  "en": "Place Ark"
  },
  {
   "id": "e003:0559",
@@ -3389,835 +3389,835 @@
   "id": "e003:0561",
   "at": 7546,
   "jp": "ほうき",
-  "en": ""
+  "en": "Broom"
  },
  {
   "id": "e003:0562",
   "at": 7554,
   "jp": "じょうろ",
-  "en": ""
+  "en": "Watering Can"
  },
  {
   "id": "e003:0563",
   "at": 7564,
   "jp": "ジャックが作った鉄の剣",
-  "en": ""
+  "en": "An iron sword made by Jack"
  },
  {
   "id": "e003:0564",
   "at": 7588,
   "jp": "勇気のアークが宿った　伝説の剣",
-  "en": ""
+  "en": "The legendary sword, home to the Courage Ark"
  },
  {
   "id": "e003:0565",
   "at": 7620,
   "jp": "知恵のアークが宿った　伝説の剣",
-  "en": ""
+  "en": "The legendary sword, home to the Wisdom Ark"
  },
  {
   "id": "e003:0566",
   "at": 7652,
   "jp": "夢のアークが宿った　伝説の剣",
-  "en": ""
+  "en": "The legendary sword, home to the Dream Ark"
  },
  {
   "id": "e003:0567",
   "at": 7682,
   "jp": "力のアークが宿った　伝説の剣",
-  "en": ""
+  "en": "The legendary sword, home to the Strength Ark"
  },
  {
   "id": "e003:0568",
   "at": 7712,
   "jp": "友情のアークが宿った　伝説の剣",
-  "en": ""
+  "en": "The legendary sword, home to the Friendship Ark"
  },
  {
   "id": "e003:0569",
   "at": 7744,
   "jp": "思い出のアークが宿った　伝説の剣",
-  "en": ""
+  "en": "The legendary sword, home to the Memory Ark"
  },
  {
   "id": "e003:0570",
   "at": 7778,
   "jp": "希望のアークが宿った　伝説の剣",
-  "en": ""
+  "en": "The legendary sword, home to the Hope Ark"
  },
  {
   "id": "e003:0571",
   "at": 7810,
   "jp": "アイテム0Bのせつめいぶん",
-  "en": ""
+  "en": "Item 0B description"
  },
  {
   "id": "e003:0572",
   "at": 7838,
   "jp": "アイテム0Cのせつめいぶん",
-  "en": ""
+  "en": "Item 0C description"
  },
  {
   "id": "e003:0573",
   "at": 7866,
   "jp": "アイテム0Dのせつめいぶん",
-  "en": ""
+  "en": "Item 0D description"
  },
  {
   "id": "e003:0574",
   "at": 7894,
   "jp": "アイテム0Eのせつめいぶん",
-  "en": ""
+  "en": "Item 0E description"
  },
  {
   "id": "e003:0575",
   "at": 7922,
   "jp": "アイテム0Fのせつめいぶん",
-  "en": ""
+  "en": "Item 0F description"
  },
  {
   "id": "e003:0576",
   "at": 7950,
   "jp": "アイテム10のせつめいぶん",
-  "en": ""
+  "en": "Item 10 description"
  },
  {
   "id": "e003:0577",
   "at": 7978,
   "jp": "アイテム11のせつめいぶん",
-  "en": ""
+  "en": "Item 11 description"
  },
  {
   "id": "e003:0578",
   "at": 8006,
   "jp": "アイテム12のせつめいぶん",
-  "en": ""
+  "en": "Item 12 description"
  },
  {
   "id": "e003:0579",
   "at": 8034,
   "jp": "アイテム13のせつめいぶん",
-  "en": ""
+  "en": "Item 13 description"
  },
  {
   "id": "e003:0580",
   "at": 8062,
   "jp": "アイテム14のせつめいぶん",
-  "en": ""
+  "en": "Item 14 description"
  },
  {
   "id": "e003:0581",
   "at": 8090,
   "jp": "アイテム15のせつめいぶん",
-  "en": ""
+  "en": "Item 15 description"
  },
  {
   "id": "e003:0582",
   "at": 8118,
   "jp": "アイテム16のせつめいぶん",
-  "en": ""
+  "en": "Item 16 description"
  },
  {
   "id": "e003:0583",
   "at": 8146,
   "jp": "アイテム17のせつめいぶん",
-  "en": ""
+  "en": "Item 17 description"
  },
  {
   "id": "e003:0584",
   "at": 8174,
   "jp": "アイテム18のせつめいぶん",
-  "en": ""
+  "en": "Item 18 description"
  },
  {
   "id": "e003:0585",
   "at": 8202,
   "jp": "アイテム19のせつめいぶん",
-  "en": ""
+  "en": "Item 19 description"
  },
  {
   "id": "e003:0586",
   "at": 8230,
   "jp": "アイテム1Aのせつめいぶん",
-  "en": ""
+  "en": "Item 1A description"
  },
  {
   "id": "e003:0587",
   "at": 8258,
   "jp": "アイテム1Bのせつめいぶん",
-  "en": ""
+  "en": "Item 1B description"
  },
  {
   "id": "e003:0588",
   "at": 8286,
   "jp": "アイテム1Cのせつめいぶん",
-  "en": ""
+  "en": "Item 1C description"
  },
  {
   "id": "e003:0589",
   "at": 8314,
   "jp": "アイテム1Dのせつめいぶん",
-  "en": ""
+  "en": "Item 1D description"
  },
  {
   "id": "e003:0590",
   "at": 8342,
   "jp": "アイテム1Eのせつめいぶん",
-  "en": ""
+  "en": "Item 1E description"
  },
  {
   "id": "e003:0591",
   "at": 8370,
   "jp": "アイテム1Fのせつめいぶん",
-  "en": ""
+  "en": "Item 1F description"
  },
  {
   "id": "e003:0592",
   "at": 8398,
   "jp": "木でできた　小さな皿",
-  "en": ""
+  "en": "A small dish made of wood"
  },
  {
   "id": "e003:0593",
   "at": 8420,
   "jp": "ガラスで　できたビン[n]中に　何かを入れることができる",
-  "en": ""
+  "en": "A glass bottle. You can put something in it."
  },
  {
   "id": "e003:0594",
   "at": 8474,
   "jp": "高そうな　宝物",
-  "en": ""
+  "en": "A treasure that looks expensive"
  },
  {
   "id": "e003:0595",
   "at": 8490,
   "jp": "アイテム23のせつめいぶん",
-  "en": ""
+  "en": "Item 23 description"
  },
  {
   "id": "e003:0596",
   "at": 8518,
   "jp": "壊れていて[n]火が　つかないランプ[n]油が入っている",
-  "en": ""
+  "en": "A lamp that is broken and won't light. There is oil in it."
  },
  {
   "id": "e003:0597",
   "at": 8568,
   "jp": "フィンガーチップスの[n]ショウを知らせるチラシ",
-  "en": ""
+  "en": "A flyer announcing Fingertips's show"
  },
  {
   "id": "e003:0598",
   "at": 8614,
   "jp": "劇の音楽用レコード",
-  "en": ""
+  "en": "A record with music for the play"
  },
  {
   "id": "e003:0599",
   "at": 8634,
   "jp": "ガチョウ飼いが　飼っている[n]ガチョウ",
-  "en": ""
+  "en": "The goose keeper's goose"
  },
  {
   "id": "e003:0600",
   "at": 8672,
   "jp": "精霊を　見つけやすくする[n]不思議な　虫めがね",
-  "en": ""
+  "en": "A strange magnifying glass that makes spirits easier to find"
  },
  {
   "id": "e003:0601",
   "at": 8718,
   "jp": "アイテム29のせつめいぶん",
-  "en": ""
+  "en": "Item 29 description"
  },
  {
   "id": "e003:0602",
   "at": 8746,
   "jp": "アイテム2Aのせつめいぶん",
-  "en": ""
+  "en": "Item 2A description"
  },
  {
   "id": "e003:0603",
   "at": 8774,
   "jp": "アイテム2Bのせつめいぶん",
-  "en": ""
+  "en": "Item 2B description"
  },
  {
   "id": "e003:0604",
   "at": 8802,
   "jp": "アイテム2Cのせつめいぶん",
-  "en": ""
+  "en": "Item 2C description"
  },
  {
   "id": "e003:0605",
   "at": 8830,
   "jp": "アイテム2Dのせつめいぶん",
-  "en": ""
+  "en": "Item 2D description"
  },
  {
   "id": "e003:0606",
   "at": 8858,
   "jp": "アイテム2Eのせつめいぶん",
-  "en": ""
+  "en": "Item 2E description"
  },
  {
   "id": "e003:0607",
   "at": 8886,
   "jp": "アイテム2Fのせつめいぶん",
-  "en": ""
+  "en": "Item 2F description"
  },
  {
   "id": "e003:0608",
   "at": 8914,
   "jp": "アイテム30のせつめいぶん",
-  "en": ""
+  "en": "Item 30 description"
  },
  {
   "id": "e003:0609",
   "at": 8942,
   "jp": "アイテム31のせつめいぶん",
-  "en": ""
+  "en": "Item 31 description"
  },
  {
   "id": "e003:0610",
   "at": 8970,
   "jp": "アイテム32のせつめいぶん",
-  "en": ""
+  "en": "Item 32 description"
  },
  {
   "id": "e003:0611",
   "at": 8998,
   "jp": "アイテム33のせつめいぶん",
-  "en": ""
+  "en": "Item 33 description"
  },
  {
   "id": "e003:0612",
   "at": 9026,
   "jp": "アイテム34のせつめいぶん",
-  "en": ""
+  "en": "Item 34 description"
  },
  {
   "id": "e003:0613",
   "at": 9054,
   "jp": "アイテム35のせつめいぶん",
-  "en": ""
+  "en": "Item 35 description"
  },
  {
   "id": "e003:0614",
   "at": 9082,
   "jp": "アイテム36のせつめいぶん",
-  "en": ""
+  "en": "Item 36 description"
  },
  {
   "id": "e003:0615",
   "at": 9110,
   "jp": "アイテム37のせつめいぶん",
-  "en": ""
+  "en": "Item 37 description"
  },
  {
   "id": "e003:0616",
   "at": 9138,
   "jp": "アイテム38のせつめいぶん",
-  "en": ""
+  "en": "Item 38 description"
  },
  {
   "id": "e003:0617",
   "at": 9166,
   "jp": "アイテム39のせつめいぶん",
-  "en": ""
+  "en": "Item 39 description"
  },
  {
   "id": "e003:0618",
   "at": 9194,
   "jp": "アイテム3Aのせつめいぶん",
-  "en": ""
+  "en": "Item 3A description"
  },
  {
   "id": "e003:0619",
   "at": 9222,
   "jp": "アイテム3Bのせつめいぶん",
-  "en": ""
+  "en": "Item 3B description"
  },
  {
   "id": "e003:0620",
   "at": 9250,
   "jp": "アイテム3Cのせつめいぶん",
-  "en": ""
+  "en": "Item 3C description"
  },
  {
   "id": "e003:0621",
   "at": 9278,
   "jp": "アイテム3Dのせつめいぶん",
-  "en": ""
+  "en": "Item 3D description"
  },
  {
   "id": "e003:0622",
   "at": 9306,
   "jp": "アイテム3Eのせつめいぶん",
-  "en": ""
+  "en": "Item 3E description"
  },
  {
   "id": "e003:0623",
   "at": 9334,
   "jp": "アイテム3Fのせつめいぶん",
-  "en": ""
+  "en": "Item 3F description"
  },
  {
   "id": "e003:0624",
   "at": 9362,
   "jp": "星の形が　うきぼりにされた　小さな石",
-  "en": ""
+  "en": "A small stone with a star carved in relief"
  },
  {
   "id": "e003:0625",
   "at": 9400,
   "jp": "太陽の形が　うきぼりにされた　小さな石",
-  "en": ""
+  "en": "A small stone with a sun carved in relief"
  },
  {
   "id": "e003:0626",
   "at": 9440,
   "jp": "山の形が　うきぼりにされた　小さな石",
-  "en": ""
+  "en": "A small stone with a mountain carved in relief"
  },
  {
   "id": "e003:0627",
   "at": 9478,
   "jp": "壺を　洗うために使う　特別な塩",
-  "en": ""
+  "en": "A special salt used for washing jars"
  },
  {
   "id": "e003:0628",
   "at": 9510,
   "jp": "食器棚を　開けるために必要な　小さなカギ",
-  "en": ""
+  "en": "The small key you need to open the cupboard"
  },
  {
   "id": "e003:0629",
   "at": 9552,
   "jp": "武器として　使用できない　さびた剣",
-  "en": ""
+  "en": "A rusty sword, no use as a weapon"
  },
  {
   "id": "e003:0630",
   "at": 9588,
   "jp": "ピクシー達が　お祭りなどで　使う[n]小さな　たいこ",
-  "en": ""
+  "en": "A small drum the pixies use at festivals and the like"
  },
  {
   "id": "e003:0631",
   "at": 9638,
   "jp": "にじ色に光る　きれいな宝石",
-  "en": ""
+  "en": "A pretty gem that shines in rainbow colors"
  },
  {
   "id": "e003:0632",
   "at": 9666,
   "jp": "水が　なみなみと　入った　ガラスのビン",
-  "en": ""
+  "en": "A glass bottle filled to the brim with water"
  },
  {
   "id": "e003:0633",
   "at": 9706,
   "jp": "不思議に光る　銀色のコイン",
-  "en": ""
+  "en": "A silver coin with a strange glow"
  },
  {
   "id": "e003:0634",
   "at": 9734,
   "jp": "銀のコインが　形を変えた　銀色の斧",
-  "en": ""
+  "en": "A silver axe the silver coin turned into"
  },
  {
   "id": "e003:0635",
   "at": 9770,
   "jp": "アイテム4Bのせつめいぶん",
-  "en": ""
+  "en": "Item 4B description"
  },
  {
   "id": "e003:0636",
   "at": 9798,
   "jp": "ジャックが作った　銀色の笛",
-  "en": ""
+  "en": "A silver flute made by Jack"
  },
  {
   "id": "e003:0637",
   "at": 9826,
   "jp": "ニワトリのタマゴ",
-  "en": ""
+  "en": "A hen's egg"
  },
  {
   "id": "e003:0638",
   "at": 9844,
   "jp": "ジャックが　大切にしている工具",
-  "en": ""
+  "en": "The tools Jack takes such good care of"
  },
  {
   "id": "e003:0639",
   "at": 9876,
   "jp": "鳥の形をした　黄金",
-  "en": ""
+  "en": "Gold in the shape of a bird"
  },
  {
   "id": "e003:0640",
   "at": 9896,
   "jp": "黄金の鳥から　生み出された[n]金色のタマゴ",
-  "en": ""
+  "en": "A golden egg laid by the golden bird"
  },
  {
   "id": "e003:0641",
   "at": 9938,
   "jp": "大玉のルビーが　はめ込まれた　指輪",
-  "en": ""
+  "en": "A ring set with a large ruby"
  },
  {
   "id": "e003:0642",
   "at": 9974,
   "jp": "うつくしく　カットされた　ダイヤモンド",
-  "en": ""
+  "en": "A beautifully cut diamond"
  },
  {
   "id": "e003:0643",
   "at": 10014,
   "jp": "特別な石から　取り出せる　青い土[n]壺などを　作る時に　使われる",
-  "en": ""
+  "en": "Blue clay that comes from a special stone. Used for making jars and such."
  },
  {
   "id": "e003:0644",
   "at": 10078,
   "jp": "ジャックが作った　青色のオカリナ",
-  "en": ""
+  "en": "A blue ocarina made by Jack"
  },
  {
   "id": "e003:0645",
   "at": 10112,
   "jp": "使いふるされた　ピクシーのほうき",
-  "en": ""
+  "en": "A pixie's well-worn broom"
  },
  {
   "id": "e003:0646",
   "at": 10146,
   "jp": "精霊の力で　枯れない　つぼみ",
-  "en": ""
+  "en": "A bud that never withers, thanks to a spirit's power"
  },
  {
   "id": "e003:0647",
   "at": 10176,
   "jp": "おいしそうな　リンゴ",
-  "en": ""
+  "en": "A tasty-looking apple"
  },
  {
   "id": "e003:0648",
   "at": 10198,
   "jp": "小さなクモならイチコロ",
-  "en": ""
+  "en": "Knocks small spiders dead in one shot"
  },
  {
   "id": "e003:0649",
   "at": 10222,
   "jp": "ジャックが作った　オリジナルの防虫剤[n]虫だけに効果がある　すぐれもの",
-  "en": ""
+  "en": "A bug repellent of Jack's own invention. A fine product that works only on bugs."
  },
  {
   "id": "e003:0650",
   "at": 10292,
   "jp": "月の形が　うきぼりにされた　小さな石",
-  "en": ""
+  "en": "A small stone with a moon carved in relief"
  },
  {
   "id": "e003:0651",
   "at": 10330,
   "jp": "真っ赤な　リンゴ[n]グリンが言うには　とびきりらしい",
-  "en": ""
+  "en": "A bright red apple. A perfect one, according to Greenie."
  },
  {
   "id": "e003:0652",
   "at": 10382,
   "jp": "アイテム5Cのせつめいぶん",
-  "en": ""
+  "en": "Item 5C description"
  },
  {
   "id": "e003:0653",
   "at": 10410,
   "jp": "アイテム5Dのせつめいぶん",
-  "en": ""
+  "en": "Item 5D description"
  },
  {
   "id": "e003:0654",
   "at": 10438,
   "jp": "アイテム5Eのせつめいぶん",
-  "en": ""
+  "en": "Item 5E description"
  },
  {
   "id": "e003:0655",
   "at": 10466,
   "jp": "アイテム5Fのせつめいぶん",
-  "en": ""
+  "en": "Item 5F description"
  },
  {
   "id": "e003:0656",
   "at": 10494,
   "jp": "バケツの中で　死んでいたトカゲ[n]嫌な　においがする",
-  "en": ""
+  "en": "A lizard found dead in a bucket. It smells awful."
  },
  {
   "id": "e003:0657",
   "at": 10546,
   "jp": "墓場への[n]とびらを開くためのカギ",
-  "en": ""
+  "en": "The key to the graveyard door"
  },
  {
   "id": "e003:0658",
   "at": 10580,
   "jp": "ママ・キャスにかりた　たいまつ[n]火をつけて[n]たくわえることができる",
-  "en": ""
+  "en": "A torch borrowed from Mama Cass. Light it, and it will keep its flame."
  },
  {
   "id": "e003:0659",
   "at": 10648,
   "jp": "読んだ者に　知恵や心を[n]与えるという伝説の本",
-  "en": ""
+  "en": "A legendary book said to give its reader wisdom and a heart"
  },
  {
   "id": "e003:0660",
   "at": 10694,
   "jp": "木箱を[n]開けるためのカギ",
-  "en": ""
+  "en": "The key that opens the crate"
  },
  {
   "id": "e003:0661",
   "at": 10720,
   "jp": "鉄格子を[n]開けるためのカギ",
-  "en": ""
+  "en": "The key that opens the iron gate"
  },
  {
   "id": "e003:0662",
   "at": 10748,
   "jp": "バケツの中で　死んでいたカエル[n]嫌な　においがする",
-  "en": ""
+  "en": "A frog found dead in a bucket. It smells awful."
  },
  {
   "id": "e003:0663",
   "at": 10800,
   "jp": "おいしそうな[n]イチゴの　ショートケーキ",
-  "en": ""
+  "en": "A tasty-looking slice of strawberry shortcake"
  },
  {
   "id": "e003:0664",
   "at": 10840,
   "jp": "相手を　動けないように[n]呪いをかけることができる[n]ルビーの指輪",
-  "en": ""
+  "en": "A ruby ring that can put a curse on someone so they can't move"
  },
  {
   "id": "e003:0665",
   "at": 10904,
   "jp": "ママ・キャスの番小屋のそばに[n]置いてあった　まき",
-  "en": ""
+  "en": "Firewood that was lying beside Mama Cass's hut"
  },
  {
   "id": "e003:0666",
   "at": 10954,
   "jp": "クモの巣の[n]ネバネバした　いと",
-  "en": ""
+  "en": "Sticky thread from a spider's web"
  },
  {
   "id": "e003:0667",
   "at": 10986,
   "jp": "ママ・キャスの　かみのけ",
-  "en": ""
+  "en": "Some of Mama Cass's hair"
  },
  {
   "id": "e003:0668",
   "at": 11012,
   "jp": "ふつうの赤ワイン",
-  "en": ""
+  "en": "An ordinary red wine"
  },
  {
   "id": "e003:0669",
   "at": 11030,
   "jp": "呪いの指輪が燃えて[n]黒コゲになったルビー",
-  "en": ""
+  "en": "The ruby from the Cursed Ring, burned to a black crisp"
  },
  {
   "id": "e003:0670",
   "at": 11072,
   "jp": "ゴンドラを[n]操作するためのレバー",
-  "en": ""
+  "en": "The lever that operates the gondola"
  },
  {
   "id": "e003:0671",
   "at": 11106,
   "jp": "古えの　蘇生の秘術が[n]のっている本",
-  "en": ""
+  "en": "A book containing the ancient secret art of revival"
  },
  {
   "id": "e003:0672",
   "at": 11142,
   "jp": "死んだ者を　生き返らせるという[n]伝説の薬",
-  "en": ""
+  "en": "A legendary medicine said to bring the dead back to life"
  },
  {
   "id": "e003:0673",
   "at": 11184,
   "jp": "黄色い色をした薬[n]甘いにおいを　発しているが・・・",
-  "en": ""
+  "en": "A yellow-colored medicine. It smells sweet, but..."
  },
  {
   "id": "e003:0674",
   "at": 11236,
   "jp": "マイナスの　ネジ回し",
-  "en": ""
+  "en": "A flathead screwdriver"
  },
  {
   "id": "e003:0675",
   "at": 11258,
   "jp": "魔よけの効果が[n]あるという　小さな玉",
-  "en": ""
+  "en": "A small orb said to ward off evil"
  },
  {
   "id": "e003:0676",
   "at": 11296,
   "jp": "バケツの中で死んでいた[n]トカゲのフン[n]黄色い薬を　気化させないために必要",
-  "en": ""
+  "en": "Lizard dung from the one that died in the bucket. Needed to keep the Yellow Medicine from evaporating."
  },
  {
   "id": "e003:0677",
   "at": 11370,
   "jp": "アイテム75のせつめいぶん",
-  "en": ""
+  "en": "Item 75 description"
  },
  {
   "id": "e003:0678",
   "at": 11398,
   "jp": "アイテム76のせつめいぶん",
-  "en": ""
+  "en": "Item 76 description"
  },
  {
   "id": "e003:0679",
   "at": 11426,
   "jp": "アイテム77のせつめいぶん",
-  "en": ""
+  "en": "Item 77 description"
  },
  {
   "id": "e003:0680",
   "at": 11454,
   "jp": "アイテム78のせつめいぶん",
-  "en": ""
+  "en": "Item 78 description"
  },
  {
   "id": "e003:0681",
   "at": 11482,
   "jp": "アイテム79のせつめいぶん",
-  "en": ""
+  "en": "Item 79 description"
  },
  {
   "id": "e003:0682",
   "at": 11510,
   "jp": "アイテム7Aのせつめいぶん",
-  "en": ""
+  "en": "Item 7A description"
  },
  {
   "id": "e003:0683",
   "at": 11538,
   "jp": "アイテム7Bのせつめいぶん",
-  "en": ""
+  "en": "Item 7B description"
  },
  {
   "id": "e003:0684",
   "at": 11566,
   "jp": "アイテム7Cのせつめいぶん",
-  "en": ""
+  "en": "Item 7C description"
  },
  {
   "id": "e003:0685",
   "at": 11594,
   "jp": "アイテム7Dのせつめいぶん",
-  "en": ""
+  "en": "Item 7D description"
  },
  {
   "id": "e003:0686",
   "at": 11622,
   "jp": "アイテム7Eのせつめいぶん",
-  "en": ""
+  "en": "Item 7E description"
  },
  {
   "id": "e003:0687",
   "at": 11650,
   "jp": "アイテム7Fのせつめいぶん",
-  "en": ""
+  "en": "Item 7F description"
  },
  {
   "id": "e003:0688",
   "at": 11678,
   "jp": "よく　うれた　あまいトマト",
-  "en": ""
+  "en": "A sweet, nicely ripened tomato"
  },
  {
   "id": "e003:0689",
   "at": 11706,
   "jp": "勇気のアークに　辛くしてもらった　トマト",
-  "en": ""
+  "en": "A tomato the Courage Ark made spicy for you"
  },
  {
   "id": "e003:0690",
   "at": 11748,
   "jp": "ホウリンが大切にしている[n]かわいらしいペンダント",
-  "en": ""
+  "en": "A cute pendant that Houlin treasures"
  },
  {
   "id": "e003:0691",
   "at": 11798,
   "jp": "トカゲを　いぶしたもの[n]カゼに効くと言われている",
-  "en": ""
+  "en": "A lizard that has been smoked. They say it's good for colds."
  },
  {
   "id": "e003:0692",
   "at": 11848,
   "jp": "竜の文字がきざまれた宝玉",
-  "en": ""
+  "en": "A jeweled orb engraved with the character for \"dragon\""
  },
  {
   "id": "e003:0693",
   "at": 11874,
   "jp": "虎の文字がきざまれた宝玉",
-  "en": ""
+  "en": "A jeweled orb engraved with the character for \"tiger\""
  },
  {
   "id": "e003:0694",
   "at": 11900,
   "jp": "蛇の文字がきざまれた宝玉",
-  "en": ""
+  "en": "A jeweled orb engraved with the character for \"snake\""
  },
  {
   "id": "e003:0695",
   "at": 11926,
   "jp": "青い土で作られた　きれいな壺",
-  "en": ""
+  "en": "A pretty jar made of blue clay"
  },
  {
   "id": "e003:0696",
   "at": 11956,
   "jp": "ペイペイが大切にしている　四角い包丁",
-  "en": ""
+  "en": "The square cleaver that Peipei treasures"
  },
  {
   "id": "e003:0697",
   "at": 11994,
   "jp": "大昔に作られた　めずらしい人形",
-  "en": ""
+  "en": "A rare doll made in ancient times"
  },
  {
   "id": "e003:0698",
   "at": 12026,
   "jp": "竜の力を封印した証",
-  "en": ""
+  "en": "Proof that the dragon's power has been sealed"
  },
  {
   "id": "e003:0699",
   "at": 12046,
   "jp": "ショーケースを　開けるための　小さなカギ",
-  "en": ""
+  "en": "The small key that opens the display case"
  },
  {
   "id": "e003:0700",
@@ -4265,43 +4265,43 @@
   "id": "e003:0707",
   "at": 12102,
   "jp": "お酒の入った小皿",
-  "en": ""
+  "en": "A small dish of liquor"
  },
  {
   "id": "e003:0708",
   "at": 12120,
   "jp": "コショウの入った小皿",
-  "en": ""
+  "en": "A small dish of pepper"
  },
  {
   "id": "e003:0709",
   "at": 12142,
   "jp": "砂糖の入った小皿",
-  "en": ""
+  "en": "A small dish of sugar"
  },
  {
   "id": "e003:0710",
   "at": 12160,
   "jp": "カラシの入った小皿",
-  "en": ""
+  "en": "A small dish of mustard"
  },
  {
   "id": "e003:0711",
   "at": 12180,
   "jp": "小麦粉の入った小皿",
-  "en": ""
+  "en": "A small dish of flour"
  },
  {
   "id": "e003:0712",
   "at": 12200,
   "jp": "しょう油の入った小皿",
-  "en": ""
+  "en": "A small dish of soy sauce"
  },
  {
   "id": "e003:0713",
   "at": 12222,
   "jp": "コウライの店に売っていたニンニク",
-  "en": ""
+  "en": "Garlic sold at Koulai's shop"
  },
  {
   "id": "e003:0714",
@@ -4314,73 +4314,73 @@
   "id": "e003:0715",
   "at": 12266,
   "jp": "小さな　受け皿",
-  "en": ""
+  "en": "A small saucer"
  },
  {
   "id": "e003:0716",
   "at": 12282,
   "jp": "オルゴールに使われているネジ",
-  "en": ""
+  "en": "The key that winds up the music box"
  },
  {
   "id": "e003:0717",
   "at": 12312,
   "jp": "ピーカンに　わたすための[n]おいしそうな　ピータン",
-  "en": ""
+  "en": "A tasty-looking century egg to give to Pikan"
  },
  {
   "id": "e003:0718",
   "at": 12362,
   "jp": "虎の力を封印した証",
-  "en": ""
+  "en": "Proof that the tiger's power has been sealed"
  },
  {
   "id": "e003:0719",
   "at": 12382,
   "jp": "蛇の力を封印した証",
-  "en": ""
+  "en": "Proof that the snake's power has been sealed"
  },
  {
   "id": "e003:0720",
   "at": 12402,
   "jp": "アークになる方法を知っている　水の[n]女神ヴィルデ・フラウを探している[n]効果:宿った者に勇気をあたえる",
-  "en": ""
+  "en": "Seeks the water goddess Wilde Frau[n]to learn how to become an Ark[n]Effect: gives its host courage"
  },
  {
   "id": "e003:0721",
   "at": 12504,
   "jp": "アークになるために必要な[n]知恵の書を集めている[n]効果:宿った者に知恵をあたえる",
-  "en": ""
+  "en": "Collecting the Books of Wisdom[n]needed to become an Ark[n]Effect: gives its host wisdom"
  },
  {
   "id": "e003:0722",
   "at": 12584,
   "jp": "リュウに　さらわれた[n]ホウリンを助けるため　洞窟に向う[n]効果:宿った者に夢をあたえる",
-  "en": ""
+  "en": "Off to the cave to rescue Houlin,[n]who was taken by the dragon[n]Effect: gives its host dreams"
  },
  {
   "id": "e003:0723",
   "at": 12670,
   "jp": "モンストロルムに力の帽子をうばわれ[n]妖精の姿に戻っている[n]効果:宿った者に力をあたえる",
-  "en": ""
+  "en": "Robbed of the Strength Hat by[n]Monstrorum, and a fairy once more[n]Effect: gives its host strength"
  },
  {
   "id": "e003:0724",
   "at": 12758,
   "jp": "アークになるために必要な[n]黄金の玉を妖精郷で探している[n]効果:宿った者の不信を解く",
-  "en": ""
+  "en": "Searching Fairyland for the golden[n]orb needed to become an Ark[n]Effect: clears its host's distrust"
  },
  {
   "id": "e003:0725",
   "at": 12842,
   "jp": "思い出のオカリナの音色を聞けば[n]アークになれると信じている[n]効果:宿った者の記憶を呼び戻す",
-  "en": ""
+  "en": "Sure that the Memory Ocarina's[n]song is the way to become an Ark[n]Effect: restores its host's memory"
  },
  {
   "id": "e003:0726",
   "at": 12934,
   "jp": "7つ目の力をさずかる妖精[n]6封印の宝箱に閉じ込められていた[n]効果:宿った者に希望をあたえる",
-  "en": ""
+  "en": "The fairy of the seventh power,[n]once locked in a six-seal chest[n]Effect: gives its host hope"
  },
  {
   "id": "e003:0727",
@@ -4392,43 +4392,43 @@
   "id": "e003:0728",
   "at": 13028,
   "jp": "手に持った　勇気のオノは[n]心のカギを壊して　勇気を開放する[n]効果:火をつける",
-  "en": ""
+  "en": "The Courage Axe in hand breaks the[n]lock on a heart and frees courage[n]Effect: lights fires"
  },
  {
   "id": "e003:0729",
   "at": 13106,
   "jp": "大きな本の形をした[n]知恵のつばさを　背負っている[n]効果:音をかなでる",
-  "en": ""
+  "en": "On its back are the Wings of[n]Wisdom, shaped like a great book[n]Effect: plays music"
  },
  {
   "id": "e003:0730",
   "at": 13176,
   "jp": "子供の姿をしていて　イタズラ好き[n]夢のクツで　人々の夢をかなえる[n]効果:水を生み出す",
-  "en": ""
+  "en": "A childlike prankster whose Dream[n]Shoes make people's dreams real[n]Effect: creates water"
  },
  {
   "id": "e003:0731",
   "at": 13262,
   "jp": "サーカスの曲芸師の格好をした女性[n]力の帽子は　電気をも生み出す[n]効果:電力をあたえる",
-  "en": ""
+  "en": "A woman dressed as an acrobat. The[n]Strength Hat even makes lightning.[n]Effect: supplies electric power"
  },
  {
   "id": "e003:0732",
   "at": 13348,
   "jp": "友情のカサは　わざわいから[n]人々を守り　不幸を　吹きはらう[n]効果:風を巻き起こす",
-  "en": ""
+  "en": "The Friendship Umbrella shields[n]people and blows misfortune away[n]Effect: stirs up wind"
  },
  {
   "id": "e003:0733",
   "at": 13430,
   "jp": "手にした思い出のユーリアンパイプは[n]時と記憶をあやつる事ができる[n]効果:時間をあやつる",
-  "en": ""
+  "en": "The Memory uilleann pipes hold[n]sway over time and memory[n]Effect: controls time"
  },
  {
   "id": "e003:0734",
   "at": 13518,
   "jp": "葉で身をまとった　ふたばの精[n]頭にある希望の花は人々の心を照らす[n]効果:希望の光を解き放つ",
-  "en": ""
+  "en": "A seedling sprite clad in leaves.[n]Its Hope Flower lights up hearts.[n]Effect: releases the light of hope"
  },
  {
   "id": "e003:0735",

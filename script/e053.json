@@ -3,31 +3,31 @@
   "id": "e053:0000",
   "at": 60,
   "jp": "ようこそ!　わが一座へ",
-  "en": ""
+  "en": "Welcome! Welcome to my troupe!"
  },
  {
   "id": "e053:0001",
   "at": 84,
   "jp": "私が　座長の[n]シルバー・フィンガーチップスだ[n]よろしく!",
-  "en": ""
+  "en": "I am the ringmaster, Silver Fingertips. A pleasure to meet you!"
  },
  {
   "id": "e053:0002",
   "at": 142,
   "jp": "勝手に　君を[n]ここに　連れてきたことを[n]許してもらいたい",
-  "en": ""
+  "en": "You must forgive me for bringing you here without so much as asking."
  },
  {
   "id": "e053:0003",
   "at": 200,
   "jp": "なぜなら　それには[n]わけが　あるからさ",
-  "en": ""
+  "en": "You see, I have my reasons."
  },
  {
   "id": "e053:0004",
   "at": 240,
   "jp": "消えた[n]この町の人達を[n]助け出してほしいのだ",
-  "en": ""
+  "en": "The people of this town have vanished, and I want you to rescue them."
  },
  {
   "id": "e053:0005",

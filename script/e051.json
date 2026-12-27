@@ -3,7 +3,7 @@
   "id": "e051:0000",
   "at": 576,
   "jp": "フィンガーチップスの[n]絵がある",
-  "en": ""
+  "en": "There is a picture of Fingertips."
  },
  {
   "id": "e051:0001",
@@ -21,31 +21,31 @@
   "id": "e051:0003",
   "at": 612,
   "jp": "机の上に　日記が置いてある",
-  "en": ""
+  "en": "A diary lies on the desk."
  },
  {
   "id": "e051:0004",
   "at": 640,
   "jp": "読む[n]読まない",
-  "en": ""
+  "en": "Read it[n]Don't read it"
  },
  {
   "id": "e051:0005",
   "at": 656,
   "jp": "日記は　クセのある字で[n]書かれている",
-  "en": ""
+  "en": "The diary is written in a peculiar hand."
  },
  {
   "id": "e051:0006",
   "at": 694,
   "jp": "「・・・今日の観客は　どれくらい[n]このショウを　楽しんでくれるだろうか",
-  "en": ""
+  "en": "\"...How much will today's audience enjoy the show, I wonder?"
  },
  {
   "id": "e051:0007",
   "at": 766,
   "jp": "・・・日記は　ここまでしか[n]書かれていない",
-  "en": ""
+  "en": "...The diary ends here."
  },
  {
   "id": "e051:0008",
@@ -72,7 +72,7 @@
   "id": "e051:0011",
   "at": 862,
   "jp": "宝箱がある",
-  "en": ""
+  "en": "There is a treasure chest."
  },
  {
   "id": "e051:0012",
@@ -85,31 +85,31 @@
   "id": "e051:0013",
   "at": 892,
   "jp": "・・・開かない[n]どうやら[n]カギが　かかっているようだ",
-  "en": ""
+  "en": "...It won't open.[n]It seems to be locked."
  },
  {
   "id": "e051:0014",
   "at": 946,
   "jp": "テーブルの上に[n]ボードゲームが置いてある",
-  "en": ""
+  "en": "A board game sits on the table."
  },
  {
   "id": "e051:0015",
   "at": 988,
   "jp": "・・・!?[n]部屋の外で[n]何か　すごい物音がした",
-  "en": ""
+  "en": "...!?[n]There was a tremendous noise outside the room."
  },
  {
   "id": "e051:0016",
   "at": 1036,
   "jp": "「あいつが　時計を　くるわせたせいで[n]ジャック達の　時間が　止まってしまった」[page]「早く　元の時間に　戻さねば・・・[page]「確か　ボタンを6回押して　1時だった[n]時計のハリを　くるわせていたようだが・・・",
-  "en": ""
+  "en": "\"Because he tampered with the clock, time has stopped for Jack and the others.\"[page]\"I must set it back to the proper time, and soon...\"[page]\"Six presses of the buttons made it one o'clock, if I remember rightly. He seems to have moved the hands...\""
  },
  {
   "id": "e051:0017",
   "at": 1236,
   "jp": "「これで　ジャック達の時間も[n]元に戻っただろう・・・」",
-  "en": ""
+  "en": "\"Now time should be back to normal for Jack and the others as well...\""
  },
  {
   "id": "e051:0018",
@@ -163,7 +163,7 @@
   "id": "e051:0026",
   "at": 1308,
   "jp": "「芝居のけいこは[n]段取りよく　始まったようだ」",
-  "en": ""
+  "en": "\"Rehearsals for the play seem to have got off to a smooth start.\""
  },
  {
   "id": "e051:0027",
@@ -175,13 +175,13 @@
   "id": "e051:0028",
   "at": 1358,
   "jp": "そして　私の見つけて欲しいものを[n]探し出せるだろうか・・・?」",
-  "en": ""
+  "en": "And will that child manage to find what I want found...?\""
  },
  {
   "id": "e051:0029",
   "at": 1422,
   "jp": "どうやら[n]フィンガーチップスの日記らしい",
-  "en": ""
+  "en": "It seems to be Fingertips's diary."
  },
  {
   "id": "e051:0030",
@@ -193,7 +193,7 @@
   "id": "e051:0031",
   "at": 1466,
   "jp": "はい[n]いいえ",
-  "en": ""
+  "en": "Yes[n]No"
  },
  {
   "id": "e051:0032",
@@ -206,25 +206,25 @@
   "id": "e051:0033",
   "at": 1492,
   "jp": "「だが　村長の様子が　変なのが[n]気になる・・・」",
-  "en": ""
+  "en": "\"But the village chief has been acting strangely. It worries me...\""
  },
  {
   "id": "e051:0034",
   "at": 1542,
   "jp": "「・・・そろそろ　あの子に[n]宝物を　あげなければ　ならないようだ」",
-  "en": ""
+  "en": "\"...It seems the time has come to give that child a treasure.\""
  },
  {
   "id": "e051:0035",
   "at": 1610,
   "jp": "「宝箱には　カギが　かかっているから[n]カギを　わたしておこう」",
-  "en": ""
+  "en": "\"The chest is locked, so I had better hand over the key as well.\""
  },
  {
   "id": "e051:0036",
   "at": 1674,
   "jp": "・・・!?[n]日記の　すき間に[n]何かが　はさんである",
-  "en": ""
+  "en": "...!?[n]Something is tucked between the pages of the diary."
  },
  {
   "id": "e051:0037",
@@ -272,37 +272,37 @@
   "id": "e051:0044",
   "at": 1740,
   "jp": "宝箱を開けた[n]もう　中には何もない・・・",
-  "en": ""
+  "en": "You opened the treasure chest.[n]There is nothing left inside..."
  },
  {
   "id": "e051:0045",
   "at": 1782,
   "jp": "机がある",
-  "en": ""
+  "en": "There is a desk."
  },
  {
   "id": "e051:0046",
   "at": 1792,
   "jp": "机の上を調べる[n]しゃがんで　机の下を調べる[n]何もしない",
-  "en": ""
+  "en": "Look on top of the desk[n]Crouch and look under the desk[n]Do nothing"
  },
  {
   "id": "e051:0047",
   "at": 1848,
   "jp": "虫めがねが　落ちていた",
-  "en": ""
+  "en": "A magnifying glass was lying there."
  },
  {
   "id": "e051:0048",
   "at": 1872,
   "jp": "「どうやら　あの子は勇気を見つけたようだ」",
-  "en": ""
+  "en": "\"It seems that child has found Courage.\""
  },
  {
   "id": "e051:0049",
   "at": 1916,
   "jp": "「これなら　博士に会わせても[n]大丈夫だろう」[page]「博士に会うには　勇気の力を借りて[n]カベに　隠された入り口を　[n]探し出さねばならない」[page]「しかし　火を使う場所が　わかるだろうか」",
-  "en": ""
+  "en": "\"Then a meeting with the Doctor should be safe enough.\"[page]\"To meet the Doctor, one must borrow the power of Courage and find the entrance hidden in the wall.\"[page]\"But will that child see where to use fire, I wonder?\""
  },
  {
   "id": "e051:0050",
@@ -315,271 +315,271 @@
   "id": "e051:0051",
   "at": 2138,
   "jp": "「食器棚のカギを　ジャックに[n]ひろわれてしまった」",
-  "en": ""
+  "en": "\"Jack has gone and picked up the Cupboard Key.\""
  },
  {
   "id": "e051:0052",
   "at": 2190,
   "jp": "「これでは　ビンを取り出す事ができない」",
-  "en": ""
+  "en": "\"Now there is no way to get the bottle out.\""
  },
  {
   "id": "e051:0053",
   "at": 2232,
   "jp": "「あの子に　ガチョウ飼いの男の子を任せよう[n]それには　小道具のガチョウが必要だろう」[page]「セリフは・・・[page]「そうだね」[n]「13才」[n]「大丈夫だよ」[page]「どうして?」[n]「ほんとに?」[n]箱の上で「すごいや　おとうさん!」[page]「うん　ガンバルよ」[n]「大丈夫だって!」[n]おばさんに「お城に　行った事があるの?」[page]「城下町って　どんなところ?」[n]「わかったよ」[n]サクの中で「ここには　ないよ?」[page]おじさんに「おこづかいを　ちょうだい!」[page]これで　ガチョウ飼いのシーンは[n]大丈夫だろう」",
-  "en": ""
+  "en": "\"I shall cast that child as the goose keeper's boy. For that, the prop goose will be needed.\"[page]\"The lines are...\"[page]\"I guess so.\"[n]\"Thirteen.\"[n]\"I'll be fine.\"[page]\"How come?\"[n]\"Really?\"[n]On the box: \"You're amazing, Dad!\"[page]\"Okay, I'll do my best.\"[n]\"I said I'll be fine!\"[n]To the woman: \"Been to the castle?\"[page]\"What's the castle town like?\"[n]\"All right.\"[n]In the pen: \"It's not in here.\"[page]To the man:[n]\"Can I have some pocket money?\"[page]\"And that should take care of the goose keeper scene.\""
  },
  {
   "id": "e051:0054",
   "at": 2702,
   "jp": "「城下町のシーンには[n]ピクシーのリンゴが必要だろう」[page]「セリフは・・・[page]「城下町に　ついたぞ」[n]「おなかが　すいたなぁ」[n]カンバンの店に「リンゴちょうだい」[page]「どうして?」[n]「これから　行くんだ」[n]女の人に「何を　うらなうの?」[page]女の人の後ろの店に「お金は　いらないの?」[n]「わかった　注意するね」[n]ここで　魔術師にピクシーのリンゴをわたす[page]「今日　誕生日だよね」[n]「本当の話ですか?」[n]「じゃあ　そいつを　やっつけるんだ」[page]「どうして?」[n]「特別な力?」",
-  "en": ""
+  "en": "\"For the castle town scene, the pixies' apple will be needed.\"[page]\"The lines are...\"[page]\"I'm in the castle town!\"[n]\"I'm hungry...\"[n]Shop with the sign: \"An apple, please.\"[page]\"How come?\"[n]\"I'm on my way there now.\"[n]To the woman: \"What does she tell?\"[page]Shop behind her: \"Don't you want money?\"[n]\"Okay, I'll be careful.\"[n]Here, give the magician the pixies' apple.[page]\"It's her birthday today, right?\"[n]\"Is that a true story?\"[n]\"So they'll beat him up.\"[page]\"How come?\"[n]\"Special power?\""
  },
  {
   "id": "e051:0055",
   "at": 3160,
   "jp": "「そろそろ　博士に　レコードを[n]かえさなければならない」[page]「セリフは・・・[page]「なんだか　緊張するな」[page]舞台の左の方へさがり[n]「この鳥を届けに来たのですが・・・」[page]さらに　舞台の左へさがって[n]「すみません　よくわからなかったので」[page]これで　大広間のシーンは[n]大丈夫だろう」[page]「しかし　村長の様子が気になる」[page]「まるで　人が変わったようだ[n]何か　あったのだろうか・・・」",
-  "en": ""
+  "en": "\"I shall soon have to return the record to the Doctor.\"[page]\"The lines are...\"[page]\"I'm kind of nervous.\"[page]Step back to the left of the stage:[n]\"I've come to deliver this bird...\"[page]Then further left:[n]\"I'm sorry, I didn't know any better.\"[page]\"And that should take care of the great hall scene.\"[page]\"But the village chief worries me.\"[page]\"He's like a different person. Could something have happened to him...?\""
  },
  {
   "id": "e051:0056",
   "at": 3528,
   "jp": "レコードを手に入れた",
-  "en": ""
+  "en": "Got the Record!"
  },
  {
   "id": "e051:0057",
   "at": 3550,
   "jp": "「やはり　村長に　のりうつっていたのは[n]ヤツだったのか・・・」[page]「しかし　なぜ　今になってヤツが・・・」[page]「さては　モンストロルム博士に[n]起こっている　異変も　ヤツのしわざか・・?",
-  "en": ""
+  "en": "\"So it WAS him who had taken possession of the village chief...\"[page]\"But why should he appear now, after all this time...?\"[page]\"Then is the trouble with Dr. Monstrorum his doing as well...?\""
  },
  {
   "id": "e051:0058",
   "at": 3732,
   "jp": "「じゃあ　お姫様は　どうなるの?」[n]「かわいそうだね」[n]「どうして　そんなに　くわしいの?」[page]これで　城下町のシーンは[n]大丈夫だろう」",
-  "en": ""
+  "en": "\"Then what happens to the princess?\"[n]\"Poor thing.\"[n]\"How do you know so much?\"[page]\"And that should take care of the castle town scene.\""
  },
  {
   "id": "e051:0059",
   "at": 3868,
   "jp": "虫めがねを　手に入れた",
-  "en": ""
+  "en": "Got the Magnifier!"
  },
  {
   "id": "e051:0060",
   "at": 3892,
   "jp": "6つの封印が　かけられている",
-  "en": ""
+  "en": "It is locked with six seals."
  },
  {
   "id": "e051:0061",
   "at": 3922,
   "jp": "5つの封印が　かけられている",
-  "en": ""
+  "en": "It is locked with five seals."
  },
  {
   "id": "e051:0062",
   "at": 3952,
   "jp": "4つの封印が　かけられている",
-  "en": ""
+  "en": "It is locked with four seals."
  },
  {
   "id": "e051:0063",
   "at": 3982,
   "jp": "3つの封印が　かけられている",
-  "en": ""
+  "en": "It is locked with three seals."
  },
  {
   "id": "e051:0064",
   "at": 4012,
   "jp": "2つの封印が　かけられている",
-  "en": ""
+  "en": "It is locked with two seals."
  },
  {
   "id": "e051:0065",
   "at": 4042,
   "jp": "1つの封印が　かけられている",
-  "en": ""
+  "en": "It is locked with one seal."
  },
  {
   "id": "e051:0066",
   "at": 4072,
   "jp": "すべての封印が　とけた",
-  "en": ""
+  "en": "All of the seals are broken."
  },
  {
   "id": "e051:0067",
   "at": 4096,
   "jp": "助けてくれて　ありがとう[n]わたしは　希望の妖精[page]本当は　別の世界にいたのに[n]ブラック・フィンガーチップスに　つかまって[n]この宝箱に　閉じ込められていたの",
-  "en": ""
+  "en": "Thank you for rescuing me.[n]I am the Hope Fairy.[page]I really belong to another world, but Black Fingertips caught me and shut me up in this chest."
  },
  {
   "id": "e051:0068",
   "at": 4250,
   "jp": "お礼に　希望のカードをあげるわね",
-  "en": ""
+  "en": "Let me thank you with a Hope Card."
  },
  {
   "id": "e051:0069",
   "at": 4284,
   "jp": "希望のカードを手に入れた",
-  "en": ""
+  "en": "Got the Hope Card!"
  },
  {
   "id": "e051:0070",
   "at": 4310,
   "jp": "わたしは　アークになるため[n]お姫様が持っているという[n]希望の心を探していたの[page]でも　それをブラック・フィンガーチップスに[n]壊されてしまったわ[page]もう　アークに　なれないかも知れない・[pause:16]・[pause:16]・[pause:16][page]わたしの力は　あいつを倒すために[n]きっと　必要になるはず[page]わたしは　他に希望の心を[n]持つ人がいないか探してみるわ[page]だから　あなたも希望を　すてないで!",
-  "en": ""
+  "en": "To become an Ark, I was searching for the heart of hope that they say the princess has.[page]But Black Fingertips has broken it.[page]Perhaps I can never become an Ark now.[pause:16].[pause:16].[pause:16][page]I'm sure you will need my power if you are to defeat him.[page]I'll go and look for somebody else who has a heart of hope.[page]So please, don't you give up hope either!"
  },
  {
   "id": "e051:0071",
   "at": 4654,
   "jp": "勇気のアークを宝箱に宿した",
-  "en": ""
+  "en": "Placed the Courage Ark in the treasure chest."
  },
  {
   "id": "e051:0072",
   "at": 4682,
   "jp": "知恵のアークを宝箱に宿した",
-  "en": ""
+  "en": "Placed the Wisdom Ark in the treasure chest."
  },
  {
   "id": "e051:0073",
   "at": 4710,
   "jp": "夢のアークを宝箱に宿した",
-  "en": ""
+  "en": "Placed the Dream Ark in the treasure chest."
  },
  {
   "id": "e051:0074",
   "at": 4736,
   "jp": "力のアークを宝箱に宿した",
-  "en": ""
+  "en": "Placed the Strength Ark in the treasure chest."
  },
  {
   "id": "e051:0075",
   "at": 4762,
   "jp": "友情のアークを宝箱に宿した",
-  "en": ""
+  "en": "Placed the Friendship Ark in the treasure chest."
  },
  {
   "id": "e051:0076",
   "at": 4790,
   "jp": "思い出のアークを宝箱に宿した",
-  "en": ""
+  "en": "Placed the Memory Ark in the treasure chest."
  },
  {
   "id": "e051:0077",
   "at": 4820,
   "jp": "宝箱には　カギが　かかっている",
-  "en": ""
+  "en": "The treasure chest is locked."
  },
  {
   "id": "e051:0078",
   "at": 4852,
   "jp": "「15年後まで　あかないように[n]宝箱が　細工されたようだ・・・」[page]「このままでは　あの子は[n]大事なものを　見つける前に[n]あっちの世界に行くことになってしまう」[page]「ホールの時計で[n]時を　あやつることができれば・・・",
-  "en": ""
+  "en": "\"It seems the chest has been rigged so that it won't open for 15 years...\"[page]\"At this rate, that child will have to go to the other side before finding what really matters.\"[page]\"If only the hall clock could be used to control time...\""
  },
  {
   "id": "e051:0079",
   "at": 5066,
   "jp": "宝箱には　何も入っていない",
-  "en": ""
+  "en": "There is nothing in the treasure chest."
  },
  {
   "id": "e051:0080",
   "at": 5094,
   "jp": "NEXT[n]勇気のカードをもらう",
-  "en": ""
+  "en": "NEXT[n]Take a Courage Card"
  },
  {
   "id": "e051:0081",
   "at": 5126,
   "jp": "NEXT[n]知恵のカードをもらう[n]BACK",
-  "en": ""
+  "en": "NEXT[n]Take a Wisdom Card[n]BACK"
  },
  {
   "id": "e051:0082",
   "at": 5168,
   "jp": "NEXT[n]夢のカードをもらう[n]BACK",
-  "en": ""
+  "en": "NEXT[n]Take a Dream Card[n]BACK"
  },
  {
   "id": "e051:0083",
   "at": 5208,
   "jp": "NEXT[n]力のカードをもらう[n]BACK",
-  "en": ""
+  "en": "NEXT[n]Take a Strength Card[n]BACK"
  },
  {
   "id": "e051:0084",
   "at": 5248,
   "jp": "NEXT[n]友情のカードをもらう[n]BACK",
-  "en": ""
+  "en": "NEXT[n]Take a Friendship Card[n]BACK"
  },
  {
   "id": "e051:0085",
   "at": 5290,
   "jp": "NEXT[n]思い出のカードをもらう[n]BACK",
-  "en": ""
+  "en": "NEXT[n]Take a Memory Card[n]BACK"
  },
  {
   "id": "e051:0086",
   "at": 5334,
   "jp": "希望のカードをもらう[n]BACK",
-  "en": ""
+  "en": "Take a Hope Card[n]BACK"
  },
  {
   "id": "e051:0087",
   "at": 5366,
   "jp": "・・・それでは[n]また　来るがよい",
-  "en": ""
+  "en": "...Well then, do come again."
  },
  {
   "id": "e051:0088",
   "at": 5400,
   "jp": "勇気のカードを　1枚　手に入れた",
-  "en": ""
+  "en": "Got 1 Courage Card!"
  },
  {
   "id": "e051:0089",
   "at": 5434,
   "jp": "知恵のカードを　1枚　手に入れた",
-  "en": ""
+  "en": "Got 1 Wisdom Card!"
  },
  {
   "id": "e051:0090",
   "at": 5468,
   "jp": "夢のカードを　1枚　手に入れた",
-  "en": ""
+  "en": "Got 1 Dream Card!"
  },
  {
   "id": "e051:0091",
   "at": 5500,
   "jp": "力のカードを　1枚　手に入れた",
-  "en": ""
+  "en": "Got 1 Strength Card!"
  },
  {
   "id": "e051:0092",
   "at": 5532,
   "jp": "友情のカードを　1枚　手に入れた",
-  "en": ""
+  "en": "Got 1 Friendship Card!"
  },
  {
   "id": "e051:0093",
   "at": 5566,
   "jp": "思い出のカードを　1枚　手に入れた",
-  "en": ""
+  "en": "Got 1 Memory Card!"
  },
  {
   "id": "e051:0094",
   "at": 5602,
   "jp": "希望のカードを　1枚　手に入れた",
-  "en": ""
+  "en": "Got 1 Hope Card!"
  },
  {
   "id": "e051:0095",
   "at": 5636,
   "jp": "机の上には[n]ゲームの台らしきものが[n]置かれている",
-  "en": ""
+  "en": "On the desk is something that looks like a game board."
  },
  {
   "id": "e051:0096",
@@ -597,139 +597,139 @@
   "id": "e051:0098",
   "at": 5690,
   "jp": "やってみる[n]ゲームの説明を聞く[n]やめておく",
-  "en": ""
+  "en": "Give it a try[n]Hear the rules[n]Leave it alone"
  },
  {
   "id": "e051:0099",
   "at": 5734,
   "jp": "・・・!?[n]どこからともなく[n]フィンガーチップスの声が聞こえる",
-  "en": ""
+  "en": "...!?[n]You hear Fingertips's voice from out of nowhere."
  },
  {
   "id": "e051:0100",
   "at": 5798,
   "jp": "このゲームは　コインゲームだ[n]ボードの上の　星の形をしたコインを全て[n]金か銀にすると　クリアとなる",
-  "en": ""
+  "en": "This is the coin game. Turn all the star-shaped coins on the board gold, or all of them silver, and you clear it."
  },
  {
   "id": "e051:0101",
   "at": 5898,
   "jp": "方向キーで　コインを選び[n]○ボタンを押すと　コインがウラになる",
-  "en": ""
+  "en": "Choose a coin with the directional buttons, then press the ○ button to flip it over."
  },
  {
   "id": "e051:0102",
   "at": 5962,
   "jp": "このとき　選んだコインだけでなく[n]選んだコインと　となり合っていた[n]コインもウラになる",
-  "en": ""
+  "en": "Mind you, it isn't only the coin you chose. The coins right next to it flip over as well."
  },
  {
   "id": "e051:0103",
   "at": 6050,
   "jp": "コインのならびや[n]ウラにする回数などのノルマは[n]いつもちがうから　注意するようにな",
-  "en": ""
+  "en": "The layout of the coins and the number of flips you're allowed are different every time, so do take care."
  },
  {
   "id": "e051:0104",
   "at": 6134,
   "jp": "見事　解くことができたなら[n]好きな妖精カードを[n]どれか1枚　あげよう",
-  "en": ""
+  "en": "Solve it, and I shall give you any one fairy card you like."
  },
  {
   "id": "e051:0105",
   "at": 6204,
   "jp": "では　どうするかね?",
-  "en": ""
+  "en": "Well now, what will it be?"
  },
  {
   "id": "e051:0106",
   "at": 6226,
   "jp": "このゲームに[n]ちょうせんしてみるかね?",
-  "en": ""
+  "en": "Would you care to try your hand at this game?"
  },
  {
   "id": "e051:0107",
   "at": 6266,
   "jp": "ほほう　解いて見せるとは[n]やるではないか",
-  "en": ""
+  "en": "Oho! So you've solved it. You are rather good at this, aren't you?"
  },
  {
   "id": "e051:0108",
   "at": 6308,
   "jp": "それでは　妖精カードを[n]どれか1枚　あげよう[n]好きなカードを選びたまえ",
-  "en": ""
+  "en": "Then I shall give you one fairy card. Choose whichever one you like."
  },
  {
   "id": "e051:0109",
   "at": 6380,
   "jp": "ん?　どうやら[n]解けなかったようだね[n]・・・まあいい　また来るがよい",
-  "en": ""
+  "en": "Hm? It seems you couldn't solve it. ...Ah, never mind. Do come again."
  },
  {
   "id": "e051:0110",
   "at": 6450,
   "jp": "勇気のカードで　いいのかね?",
-  "en": ""
+  "en": "You're quite happy with the Courage Card?"
  },
  {
   "id": "e051:0111",
   "at": 6480,
   "jp": "知恵のカードで　いいのかね?",
-  "en": ""
+  "en": "You're quite happy with the Wisdom Card?"
  },
  {
   "id": "e051:0112",
   "at": 6510,
   "jp": "夢のカードで　いいのかね?",
-  "en": ""
+  "en": "You're quite happy with the Dream Card?"
  },
  {
   "id": "e051:0113",
   "at": 6538,
   "jp": "力のカードで　いいのかね?",
-  "en": ""
+  "en": "You're quite happy with the Strength Card?"
  },
  {
   "id": "e051:0114",
   "at": 6566,
   "jp": "友情のカードで　いいのかね?",
-  "en": ""
+  "en": "You're quite happy with the Friendship Card?"
  },
  {
   "id": "e051:0115",
   "at": 6596,
   "jp": "思い出のカードで　いいのかね?",
-  "en": ""
+  "en": "You're quite happy with the Memory Card?"
  },
  {
   "id": "e051:0116",
   "at": 6628,
   "jp": "希望のカードで　いいのかね?",
-  "en": ""
+  "en": "You're quite happy with the Hope Card?"
  },
  {
   "id": "e051:0117",
   "at": 6658,
   "jp": "はい[n]いいえ[n]カードをもらわない",
-  "en": ""
+  "en": "Yes[n]No[n]Take no card"
  },
  {
   "id": "e051:0118",
   "at": 6692,
   "jp": "・・・もっとも　君が[n]仲間になっている　妖精やアークの[n]カードにかぎるがね",
-  "en": ""
+  "en": "...Although it must, of course, be the card of a fairy or an Ark who has already joined you."
  },
  {
   "id": "e051:0119",
   "at": 6768,
   "jp": "「イスが　あの子に[n]話しかけたいようだが[n]あの子は　気づくかな・・・?」",
-  "en": ""
+  "en": "\"The chair seems to want a word with that child. Will the child notice, I wonder...?\""
  },
  {
   "id": "e051:0120",
   "at": 6842,
   "jp": "「パネルに　でんきが[n]通っていないようだ・・・」",
-  "en": ""
+  "en": "\"It seems there is no electricity running to the panel...\""
  },
  {
   "id": "e051:0121",
@@ -873,37 +873,37 @@
   "id": "e051:0144",
   "at": 6938,
   "jp": "「あの子の　手の届かない屋根や[n]木の上に引っかけるとは・・・」[page]",
-  "en": ""
+  "en": "\"To think they'd get caught on a rooftop and up a tree, where that child can't reach...\"[page]"
  },
  {
   "id": "e051:0145",
   "at": 7004,
   "jp": "「しかも　3枚目は　あんな恐ろしい怪物に[n]渡してしまうなんて・・・」[page]",
-  "en": ""
+  "en": "\"And the third one, of all things, handed over to that dreadful monster...\"[page]"
  },
  {
   "id": "e051:0146",
   "at": 7076,
   "jp": "「塩が　キャセイに無いと知ったら[n]あの子は　どこを探すだろうか・・・」[page]",
-  "en": ""
+  "en": "\"When that child learns there is no salt in Cathay, where will the search lead next, I wonder...?\"[page]"
  },
  {
   "id": "e051:0147",
   "at": 7150,
   "jp": "「人形は　絵の中・・・[n]包丁は　水の中に・・・」[page]",
-  "en": ""
+  "en": "\"The doll is inside the picture...[n]The cleaver is under the water...\"[page]"
  },
  {
   "id": "e051:0148",
   "at": 7202,
   "jp": "「音が出なくなってしまった　オルゴールか[n]音・・・」[page]",
-  "en": ""
+  "en": "\"A music box that has lost its sound, is it? Sound...\"[page]"
  },
  {
   "id": "e051:0149",
   "at": 7258,
   "jp": "「あれは　オルゴールというよりは[n]宝石箱かな・・・」[page]",
-  "en": ""
+  "en": "\"I'd call that less a music box than a jewel box, perhaps...\"[page]"
  },
  {
   "id": "e051:0150",
@@ -1353,43 +1353,43 @@
   "id": "e051:0224",
   "at": 7462,
   "jp": "・・・!?[n]宝箱は開かない",
-  "en": ""
+  "en": "...!?[n]The treasure chest won't open."
  },
  {
   "id": "e051:0225",
   "at": 7490,
   "jp": "「私の脚本は　[奴$0352]に[n]大きく　書きかえられてしまった」[page]「ラストシーンは賢者の塔で[n]大切なものを　取り戻し[page]フィナーレを　むかえる段取りだったのに」[page]「このままでは　私の招待客は[n]もとの世界にさえ　戻れなくなってしまう」[page]「早く　7つ目の力に出会っていた事を[n]伝えてやらねば・・・」[page]「7つ目の力が　舞台で　待っている事を・・・",
-  "en": ""
+  "en": "\"He has rewritten my script almost beyond recognition.\"[page]\"In the last scene, my guest was to win back what really matters at the Sage's Tower...\"[page]\"And then the finale would begin. That was the plan.\"[page]\"At this rate, my guest won't even be able to return home.\"[page]\"I must hurry and pass on the news: the two of them have already met. My guest and the seventh power...\"[page]\"And the seventh power is waiting on the stage...\""
  },
  {
   "id": "e051:0226",
   "at": 7818,
   "jp": "「希望が閉じ込められた封印を解くには[n]6つの力を使って・・・",
-  "en": ""
+  "en": "\"To break the seals that hold hope prisoner, use the six powers...\""
  },
  {
   "id": "e051:0227",
   "at": 7880,
   "jp": "「いよいよ　[奴$0352]と決着をつける時が来た[n]7つの力を借りれば　[奴$0352]を倒せるはずだ」",
-  "en": ""
+  "en": "\"The time has come at last to settle things with him. With the seven powers, he can surely be defeated.\""
  },
  {
   "id": "e051:0228",
   "at": 7958,
   "jp": "「だが　あの子が[奴$0352]と戦うには[n]きたえられた7つの力が必要だろう・・・」",
-  "en": ""
+  "en": "\"But for that child to fight him, all seven powers will have to be well trained...\""
  },
  {
   "id": "e051:0229",
   "at": 8030,
   "jp": "「後は　7つ目の力が[n]目覚めてくれる事を　祈るだけだ」",
-  "en": ""
+  "en": "\"All I can do now is pray that the seventh power will awaken.\""
  },
  {
   "id": "e051:0230",
   "at": 8086,
   "jp": "・・・!?[n]日記は　途中で　終わっている",
-  "en": ""
+  "en": "...!?[n]The diary breaks off partway through."
  },
  {
   "id": "e051:0231",
@@ -1449,43 +1449,43 @@
   "id": "e051:0240",
   "at": 8146,
   "jp": "ボクが封印を解いてみるよ",
-  "en": ""
+  "en": "Lemme try breaking the seal!"
  },
  {
   "id": "e051:0241",
   "at": 8172,
   "jp": "封印を解いてみましょう",
-  "en": ""
+  "en": "Allow me to break the seal."
  },
  {
   "id": "e051:0242",
   "at": 8196,
   "jp": "おいらが解いてやるって!",
-  "en": ""
+  "en": "I'll crack it, no sweat!"
  },
  {
   "id": "e051:0243",
   "at": 8222,
   "jp": "あたいが封印を解いてあげる",
-  "en": ""
+  "en": "Stand back. I'll bust that seal for ya."
  },
  {
   "id": "e051:0244",
   "at": 8250,
   "jp": "封印を解けばいいのね?",
-  "en": ""
+  "en": "You'd like me to break the seal?"
  },
  {
   "id": "e051:0245",
   "at": 8274,
   "jp": "僕が封印を解きましょう",
-  "en": ""
+  "en": "I shall break the seal for you."
  },
  {
   "id": "e051:0246",
   "at": 8298,
   "jp": "宝箱の封印が解けた",
-  "en": ""
+  "en": "The seal on the treasure chest is broken."
  },
  {
   "id": "e051:0247",

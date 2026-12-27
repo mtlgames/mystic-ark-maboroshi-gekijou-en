@@ -3,102 +3,102 @@
   "id": "e041:0000",
   "at": 34,
   "jp": "かぎがかかっている・・・",
-  "en": ""
+  "en": "It's locked..."
  },
  {
   "id": "e041:0001",
   "at": 60,
   "jp": "いす",
-  "en": ""
+  "en": "A chair"
  },
  {
   "id": "e041:0002",
   "at": 66,
   "jp": "たかさが99なので　のぼれません",
-  "en": ""
+  "en": "Its height is 99, so you can't climb it."
  },
  {
   "id": "e041:0003",
   "at": 100,
   "jp": "とけい",
-  "en": ""
+  "en": "A clock"
  },
  {
   "id": "e041:0004",
   "at": 108,
   "jp": "クロック",
-  "en": ""
+  "en": "A timepiece"
  },
  {
   "id": "e041:0005",
   "at": 118,
   "jp": "みぎのとびらのフラグがたった!",
-  "en": ""
+  "en": "The right door's flag is now set!"
  },
  {
   "id": "e041:0006",
   "at": 150,
   "jp": "フラグがたってないから、ひらかないのだ!",
-  "en": ""
+  "en": "The flag isn't set, so it won't open!"
  },
  {
   "id": "e041:0007",
   "at": 192,
   "jp": "なにもないってば!",
-  "en": ""
+  "en": "I said there's nothing here!"
  },
  {
   "id": "e041:0008",
   "at": 212,
   "jp": "・・・・・・",
-  "en": ""
+  "en": "......"
  },
  {
   "id": "e041:0009",
   "at": 226,
   "jp": "なんと1ゴールドをみつけた!",
-  "en": ""
+  "en": "Wow, you found 1 gold!"
  },
  {
   "id": "e041:0010",
   "at": 256,
   "jp": "スイッチがある",
-  "en": ""
+  "en": "There is a switch."
  },
  {
   "id": "e041:0011",
   "at": 272,
   "jp": "スイッチをおした!",
-  "en": ""
+  "en": "You pressed the switch!"
  },
  {
   "id": "e041:0012",
   "at": 292,
   "jp": "スイッチがおされている!",
-  "en": ""
+  "en": "The switch has been pressed!"
  },
  {
   "id": "e041:0013",
   "at": 318,
   "jp": "かえるにょ",
-  "en": ""
+  "en": "Froggy-nyo."
  },
  {
   "id": "e041:0014",
   "at": 330,
   "jp": "ぱにょーん",
-  "en": ""
+  "en": "Panyooon!"
  },
  {
   "id": "e041:0015",
   "at": 342,
   "jp": "だれか、かって",
-  "en": ""
+  "en": "Somebody buy me!"
  },
  {
   "id": "e041:0016",
   "at": 358,
   "jp": "どっどどどどどどど、どっせーい!",
-  "en": ""
+  "en": "Hea-hea-hea-hea-heave-HO!"
  }
 ]

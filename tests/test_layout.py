@@ -1,0 +1,72 @@
+"""English layout and the batch checks built on it."""
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.append(str(Path(__file__).resolve().parents[1] / 'tools'))
+import batches
+import datbin
+import extract
+import insert
+import latin
+import layout
+import text
+
+
+class Lines(unittest.TestCase):
+    def test_width_counts_full_cells(self):
+        self.assertEqual(layout.width('Hello'), 6)
+        self.assertEqual(layout.width('Hi, [name]!'), 4 + 16 + 2)
+        self.assertEqual(layout.width('a.[pause:16].'), 4)
+        self.assertEqual(layout.cells('Well...[pause:32] I see'), ['We', 'll', '..', '. ', '[pause:32]', 'I ', 'se', 'e '])
+
+    def test_wrap(self):
+        line = 'one two three four five six seven eight nine ten eleven twelve'
+        [page] = layout.pages(line, 'dialogue')
+        self.assertEqual(' '.join(page), line)
+        self.assertTrue(all(layout.width(x) <= 42 for x in page))
+        [page] = layout.pages('x' * 20 + ' ' + 'y' * 20 + ' so.', 'dialogue')
+        self.assertGreaterEqual(layout.width(page[-1]), layout.TAIL)  # no orphan
+        self.assertEqual(layout.pages('Yes[n]No[page]', 'choice'), [['Yes', 'No'], ['']])
+
+    def test_problems(self):
+        self.assertFalse(layout.problems('Yes[n]No', 'choice', 'はい[n]いいえ'))
+        self.assertTrue(layout.problems('word ' * 40, 'dialogue'))
+        self.assertFalse(layout.problems('word ' * 20 + '[page]' + 'word ' * 20, 'dialogue'))
+        self.assertTrue(layout.problems('A menu entry too long', 'menu'))
+        self.assertTrue(layout.problems('[page]'.join(['word ' * 20] * 7), 'dialogue'))  # 8-bit position
+
+    def test_encode(self):
+        codes = latin.dictionary(['Yes ', 'No'])
+        self.assertEqual(layout.encode('Yes[n]No♪', 'choice', codes),
+                         [codes['Ye'], codes['s '], 13, codes['No'], text.ENC['♪']])
+
+    def test_entry_rules(self):
+        entry = dict(jp='[奴$0352]だ！[page]', boxes=['dialogue'], id='x')
+        self.assertEqual(batches.clean(entry['jp']), '奴だ！[page]')
+        self.assertFalse(batches.problems(entry, "It's him![page]", []))
+        self.assertTrue(batches.problems(entry, "It's him!", []))  # the event waits on the page
+        self.assertTrue(batches.problems(dict(entry, jp='だ[pause:16]'), 'Hm', []))
+
+
+@unittest.skipUnless(datbin.DATA_BIN.exists(), 'disc not unpacked')
+class Script(unittest.TestCase):
+    def test_shipped_english(self):
+        entries, terms = batches.index(), batches.glossary()
+        self.assertEqual([(i, p) for i, e in entries.items() if e['en'] for p in batches.problems(e, e['en'], terms)], [])
+        self.assertEqual(layout.capacity(), [])
+
+    def test_untranslated_slots_keep_their_codes(self):
+        _, blocks = layout.plan()
+        shown = {e['id']: e['shown'] for e in batches.index().values()}
+        for n, block in extract.blocks():
+            messages = datbin.messages(block)
+            self.assertEqual(len(messages), len(blocks[n]))
+            for i, (jp, new) in enumerate(zip(messages, blocks[n])):
+                if not shown[f'e{n:03d}:{i:04d}']:
+                    self.assertEqual(jp, new)
+            self.assertEqual(datbin.messages(insert.pack(blocks[n])), blocks[n])
+
+
+if __name__ == '__main__':
+    unittest.main()

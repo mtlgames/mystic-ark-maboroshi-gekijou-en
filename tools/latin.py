@@ -42,8 +42,9 @@ ROWS = {
 
 # The low six bits pick the right letter. Left indices start at 24 (code 0x600).
 ALPHABET = "BCDEFGJKLMNPQRUVXYZ:;\"-)" + "abcdefghijklmnopqrstuvwxyz .,?!'AITHOSW("
+BUTTONS = range(0x4ce, 0x4d2)  # controller buttons: cross, circle, square, triangle
 STATIC = [p * 512 + i for p in (1, 2) for i in range(64 if p == 2 else 0, datbin.PAGE)
-          if p * 512 + i != 0x48d]  # name-entry Back key
+          if p * 512 + i != 0x48d and p * 512 + i not in BUTTONS]  # 0x48d: name-entry Back key
 
 
 def cells(line):

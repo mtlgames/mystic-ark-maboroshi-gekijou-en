@@ -3,37 +3,37 @@
   "id": "e033:0000",
   "at": 34,
   "jp": "・・・!?[n]とびらが　開かない",
-  "en": ""
+  "en": "...!?[n]The door won't open."
  },
  {
   "id": "e033:0001",
   "at": 66,
   "jp": "セーブする[n]セーブしない",
-  "en": ""
+  "en": "Save[n]Don't save"
  },
  {
   "id": "e033:0002",
   "at": 92,
   "jp": "絵が　飾ってある",
-  "en": ""
+  "en": "A picture hangs on the wall."
  },
  {
   "id": "e033:0003",
   "at": 110,
   "jp": "・・・!?",
-  "en": ""
+  "en": "...!?"
  },
  {
   "id": "e033:0004",
   "at": 122,
   "jp": "どうやら[n]このとびらは　開かないようだ",
-  "en": ""
+  "en": "It seems this door won't open."
  },
  {
   "id": "e033:0005",
   "at": 162,
   "jp": "・・・!?[n]どうやら　この像を調べると[n]セーブできるようだ",
-  "en": ""
+  "en": "...!?[n]It seems you can save your game by examining this statue."
  },
  {
   "id": "e033:0006",
@@ -51,19 +51,19 @@
   "id": "e033:0008",
   "at": 226,
   "jp": "効果がないようだ",
-  "en": ""
+  "en": "It has no effect."
  },
  {
   "id": "e033:0009",
   "at": 244,
   "jp": "意味がないようだ",
-  "en": ""
+  "en": "There's no point."
  },
  {
   "id": "e033:0010",
   "at": 262,
   "jp": "使えないようだ",
-  "en": ""
+  "en": "It can't be used here."
  },
  {
   "id": "e033:0011",
@@ -81,13 +81,13 @@
   "id": "e033:0013",
   "at": 282,
   "jp": "はね上げ式の　階段がある",
-  "en": ""
+  "en": "There is a staircase that folds up like a drawbridge."
  },
  {
   "id": "e033:0014",
   "at": 308,
   "jp": "今は　上がっているので[n]上の階に[n]行くことができない",
-  "en": ""
+  "en": "It's raised right now, so you can't get to the floor above."
  },
  {
   "id": "e033:0015",
@@ -99,6 +99,6 @@
   "id": "e033:0016",
   "at": 364,
   "jp": "ふりこ式の時計がある",
-  "en": ""
+  "en": "There is a pendulum clock."
  }
 ]
