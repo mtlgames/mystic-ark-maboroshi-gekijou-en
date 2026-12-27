@@ -1,0 +1,2 @@
+- references/graphics.md §Survey: PS1 fonts can pack two 2bpp glyph layers per 4bpp texel; rendered as 1bpp planes they look like noisy but half-readable glyphs.
+- references/pipeline.md §Recon: relative search over gojuon order with any base found the encoding in one RAM dump after Shift-JIS searches found nothing.

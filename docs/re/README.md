@@ -12,4 +12,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| [disc.md](disc.md) | Disc files, `DATA.BIN` archive, first leads for text and debug menus | archive verified, leads are guesses |
+| [disc.md](disc.md) | Disc files, `DATA.BIN` archive, free space, debug-menu leads | archive verified, free space and leads are guesses |
+| [text.md](text.md) | Message blocks, text codes, window, font | verified except where marked |
+| [graphics.md](graphics.md) | Every Japanese text drawn as an image | static sweep; no marker tour yet |
