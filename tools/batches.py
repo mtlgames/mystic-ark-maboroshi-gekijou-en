@@ -287,8 +287,9 @@ def problems(entry, en, terms):
         out.append('ordinal suffix after a variable (write "No. [var]")')
     jp_plain = TOKEN.sub("", jp)
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
+    broken = entry["id"].startswith("e075")  # trade-show demo on an older font: its kanji decode to wrong words
     for jps, ens, avoid in terms:
-        hit = any(has_term(jp_plain, j) for j in jps)
+        hit = not broken and any(has_term(jp_plain, j) for j in jps)
         if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
         # only where the JP names the term: "Gang" the English word is no misspelt Gangr (gloria-union-en)

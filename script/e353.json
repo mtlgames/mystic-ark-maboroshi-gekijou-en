@@ -3,13 +3,13 @@
   "id": "e353:0000",
   "at": 168,
   "jp": "めssーじテスト001[page]23456789ABCDEFあいうえお[n][name]テスト00123456789ABCD[name]EFあいうえお[n]かきくけ　[name]　そたちつてとなにぬねのはひふへほ[n]ソタチツテトナニ[page]てすと2のメッセージ[n]2ぎょーめ[n]3ぎょーめ[page]てすと3のメッセージ[n]3-2ぎょーめ[n]3-3ぎょーめ",
-  "en": ""
+  "en": "Messssage Test 001[page]23456789ABCDEFabcde[n][name]Test 001[name][n]fghi [name] jklmnop[page]Test 2 message[n]Line 2[n]Line 3[page]Test 3 message[n]Line 3-2[n]Line 3-3"
  },
  {
   "id": "e353:0001",
   "at": 454,
   "jp": "[pause:1]テ[pause:1]ス[pause:1]ト[pause:1]1[pause:1]0[pause:1]1[pause:1]2[pause:1]3[pause:1]4[pause:1]5[pause:1]6[pause:1]7[pause:1]8[pause:1]9[pause:1]ア[pause:1]イ[pause:1]ウ[n][pause:4]カ[pause:4]キ[pause:4]ク[pause:4]ケ[pause:4]コ[pause:4]サ[pause:4]シ[pause:8]ス[pause:8]セ[pause:16]ソ[pause:16]タ[pause:32]チ[pause:32]ツ[pause:4]テ[pause:4]ト[pause:4]ナ[pause:4]ニ[n]ハヒフヘホマミムメモヤユヨワヲン",
-  "en": ""
+  "en": "[pause:1]T[pause:1]e[pause:1]s[pause:1]t[pause:1]0[pause:1]1[pause:1]2[pause:1]3[pause:1]4[pause:1]5[pause:1]6[pause:1]7[pause:1]8[pause:1]9[pause:1]A[pause:1]B[pause:1]C[n][pause:4]D[pause:4]E[pause:4]F[pause:4]G[pause:4]H[pause:4]I[pause:4]J[pause:8]K[pause:8]L[pause:16]M[pause:16]N[pause:32]O[pause:32]P[pause:4]Q[pause:4]R[pause:4]S[pause:4]T[n]UVWXYZ"
  },
  {
   "id": "e353:0002",
@@ -43,13 +43,13 @@
   "id": "e353:0006",
   "at": 740,
   "jp": "あいてむほしいか?",
-  "en": ""
+  "en": "Want an item?"
  },
  {
   "id": "e353:0007",
   "at": 760,
   "jp": "しょうがねーなー。[n]てんぺすと400えんです。",
-  "en": ""
+  "en": "Oh, fine.[n]One Tempest, 400 yen."
  },
  {
   "id": "e353:0008",
@@ -90,7 +90,7 @@
   "id": "e353:0013",
   "at": 908,
   "jp": "このめんでまけたばあい、りょうほうきえます。",
-  "en": ""
+  "en": "If you lose this round, both will vanish."
  },
  {
   "id": "e353:0014",
@@ -103,73 +103,73 @@
   "id": "e353:0015",
   "at": 980,
   "jp": ":てんぺすと:をゲットした!",
-  "en": ""
+  "en": "Got the :Tempest:!"
  },
  {
   "id": "e353:0016",
   "at": 1010,
   "jp": "うごくいべんと:キャラクタA",
-  "en": ""
+  "en": "Moving event: Character A"
  },
  {
   "id": "e353:0017",
   "at": 1040,
   "jp": "うごくいべんと:キャラクタB",
-  "en": ""
+  "en": "Moving event: Character B"
  },
  {
   "id": "e353:0018",
   "at": 1070,
   "jp": "うごくいべんと:キャラクタC",
-  "en": ""
+  "en": "Moving event: Character C"
  },
  {
   "id": "e353:0019",
   "at": 1100,
   "jp": "うごくいべんと:キャラクタD",
-  "en": ""
+  "en": "Moving event: Character D"
  },
  {
   "id": "e353:0020",
   "at": 1130,
   "jp": "おれはいどうするNPCだっ!",
-  "en": ""
+  "en": "I'm an NPC that moves!"
  },
  {
   "id": "e353:0021",
   "at": 1160,
   "jp": "こわざれんだするなっ!",
-  "en": ""
+  "en": "Quit spamming light attacks!"
  },
  {
   "id": "e353:0022",
   "at": 1184,
   "jp": "ずーむがめんてすと",
-  "en": ""
+  "en": "Zoom screen test"
  },
  {
   "id": "e353:0023",
   "at": 1204,
   "jp": "いやがらせのリシドはこののうりょく[n]をうしなって、:エンチャントされて[n]いるクリーチャーはしょうかんよいに",
-  "en": ""
+  "en": "Enraging Licid loses this ability and becomes a creature enchantment that reads :Enchanted creature is not affected"
  },
  {
   "id": "e353:0024",
   "at": 1312,
   "jp": "えいきょうされない:とかかれたエン[n]チャント(クリーチャー)となり、ク[n]リーチャーではなくなる。",
-  "en": ""
+  "en": "by summoning sickness: and is no longer a creature."
  },
  {
   "id": "e353:0025",
   "at": 1410,
   "jp": "すばらしい。ばい。すずき",
-  "en": ""
+  "en": "Wonderful. By. Suzuki"
  },
  {
   "id": "e353:0026",
   "at": 1436,
   "jp": "すばらしすぎる",
-  "en": ""
+  "en": "Too wonderful"
  },
  {
   "id": "e353:0027",
@@ -213,127 +213,127 @@
   "id": "e353:0033",
   "at": 1966,
   "jp": "カードゲームサンプルスクリプト[1]",
-  "en": ""
+  "en": "Card game sample script [1]"
  },
  {
   "id": "e353:0034",
   "at": 2004,
   "jp": "カードゲームテスト[n]　　:カードゲームごのメッセージ:",
-  "en": ""
+  "en": "Card game test[n]    :message after the card game:"
  },
  {
   "id": "e353:0035",
   "at": 2060,
   "jp": "アーク/アイテムしんほうしきイベント[n]テスト　[0]",
-  "en": ""
+  "en": "New-style Ark/item event[n]Test [0]"
  },
  {
   "id": "e353:0036",
   "at": 2114,
   "jp": "はなす　OFF-FLG",
-  "en": ""
+  "en": "Talk OFF-FLG"
  },
  {
   "id": "e353:0037",
   "at": 2138,
   "jp": "はなす　ON-FLG",
-  "en": ""
+  "en": "Talk ON-FLG"
  },
  {
   "id": "e353:0038",
   "at": 2160,
   "jp": "アークせんたくし[0][n]アークせんたくし[1]",
-  "en": ""
+  "en": "Ark option [0][n]Ark option [1]"
  },
  {
   "id": "e353:0039",
   "at": 2208,
   "jp": "それをつかっちゃだめでしょう",
-  "en": ""
+  "en": "You can't go using that!"
  },
  {
   "id": "e353:0040",
   "at": 2238,
   "jp": "だからだめだって!",
-  "en": ""
+  "en": "I told you, no!"
  },
  {
   "id": "e353:0041",
   "at": 2258,
   "jp": "それをつかうくらいなら。。。。。",
-  "en": ""
+  "en": "If you're going to use that....."
  },
  {
   "id": "e353:0042",
   "at": 2292,
   "jp": "せいかいです　ドアがひらいた",
-  "en": ""
+  "en": "Correct! The door opened."
  },
  {
   "id": "e353:0043",
   "at": 2322,
   "jp": "おー!　[3いじょう]",
-  "en": ""
+  "en": "Ooh! [3 or more]"
  },
  {
   "id": "e353:0044",
   "at": 2346,
   "jp": "ぶー!　[3みまん]",
-  "en": ""
+  "en": "Bzzt! [Under 3]"
  },
  {
   "id": "e353:0045",
   "at": 2368,
   "jp": "[しんらいど]アップ",
-  "en": ""
+  "en": "[Trust] up"
  },
  {
   "id": "e353:0046",
   "at": 2390,
   "jp": "[しんらいど]ダウン",
-  "en": ""
+  "en": "[Trust] down"
  },
  {
   "id": "e353:0047",
   "at": 2412,
   "jp": "ん?",
-  "en": ""
+  "en": "Hm?"
  },
  {
   "id": "e353:0048",
   "at": 2418,
   "jp": "[じょうろ]をてにいれた",
-  "en": ""
+  "en": "Got the [Watering Can]!"
  },
  {
   "id": "e353:0049",
   "at": 2444,
   "jp": "カードゲームでしょうぶじゃーーっ!",
-  "en": ""
+  "en": "A card game! I challenge youuu!"
  },
  {
   "id": "e353:0050",
   "at": 2480,
   "jp": "。。。とおもったら[n]まいすうがたりないようじゃな　[n]しかたない　4まいやろう",
-  "en": ""
+  "en": "...Or so I thought, but it seems you don't have enough cards, eh?[n]Oh, well. I'll give you 4."
  },
  {
   "id": "e353:0051",
   "at": 2558,
   "jp": "4まいのカードをてにいれた",
-  "en": ""
+  "en": "Got 4 cards!"
  },
  {
   "id": "e353:0052",
   "at": 2586,
   "jp": "それでは　あらためて",
-  "en": ""
+  "en": "Now then, once again"
  },
  {
   "id": "e353:0053",
   "at": 2608,
   "jp": "ちょうスーパーきゅう　カードバトル[n]レディぃぃーーーーーーー",
-  "en": ""
+  "en": "Ultra-super-class Card Battle![n]Readyyyyyyyyy"
  },
  {
   "id": "e353:0054",
@@ -346,37 +346,37 @@
   "id": "e353:0055",
   "at": 2684,
   "jp": "へ?　　　　やりたくない。。。と",
-  "en": ""
+  "en": "Huh?    You don't want to... I see."
  },
  {
   "id": "e353:0056",
   "at": 2718,
   "jp": "ゴーーーーーー",
-  "en": ""
+  "en": "Goooooooo!"
  },
  {
   "id": "e353:0057",
   "at": 2734,
   "jp": "ふつうーー[page]むっかー[page]がははははっ[page]がっくし。。。[page]",
-  "en": ""
+  "en": "Normaaal[page]Grrr![page]Gahahaha![page]Siiigh...[page]"
  },
  {
   "id": "e353:0058",
   "at": 2746,
   "jp": "むっかー[page]がははははっ[page]がっくし。。。[page]",
-  "en": ""
+  "en": "Grrr![page]Gahahaha![page]Siiigh...[page]"
  },
  {
   "id": "e353:0059",
   "at": 2756,
   "jp": "がははははっ[page]がっくし。。。[page]",
-  "en": ""
+  "en": "Gahahaha![page]Siiigh...[page]"
  },
  {
   "id": "e353:0060",
   "at": 2770,
   "jp": "がっくし。。。[page]",
-  "en": ""
+  "en": "Siiigh...[page]"
  },
  {
   "id": "e353:0061",
@@ -400,25 +400,25 @@
   "id": "e353:0064",
   "at": 2792,
   "jp": "メッセージテスト-00",
-  "en": ""
+  "en": "Message Test-00"
  },
  {
   "id": "e353:0065",
   "at": 2816,
   "jp": "0123456789ABCDEF0123456789[n]あいうえおかきくけこさしすせそたちつてとなにぬねのは[n]ひふへほまみむめもやゆよらりるれろわをんアイウエオカ[n]キクケコサシスセソタチツテトナニヌネノハヒフヘホマミ",
-  "en": ""
+  "en": "0123456789ABCDEF0123456789[n]ABCDEFGHIJKLMNOPQRSTUVWXYZ[n]abcdefghijklmnopqrstuvwxyz"
  },
  {
   "id": "e353:0066",
   "at": 3032,
   "jp": "アークのかおひょうじょうテスト",
-  "en": ""
+  "en": "Ark facial expression test"
  },
  {
   "id": "e353:0067",
   "at": 3064,
   "jp": "ぷろでゅーす",
-  "en": ""
+  "en": "Produced by"
  },
  {
   "id": "e353:0068",
@@ -436,7 +436,7 @@
   "id": "e353:0070",
   "at": 3128,
   "jp": "かんしゅう",
-  "en": ""
+  "en": "Supervised by"
  },
  {
   "id": "e353:0071",
@@ -448,7 +448,7 @@
   "id": "e353:0072",
   "at": 3172,
   "jp": "きかく",
-  "en": ""
+  "en": "Planning"
  },
  {
   "id": "e353:0073",
@@ -472,7 +472,7 @@
   "id": "e353:0076",
   "at": 3264,
   "jp": "ぷろぐらむ",
-  "en": ""
+  "en": "Programming"
  },
  {
   "id": "e353:0077",
@@ -496,7 +496,7 @@
   "id": "e353:0080",
   "at": 3354,
   "jp": "ぐらふぃっく",
-  "en": ""
+  "en": "Graphics"
  },
  {
   "id": "e353:0081",

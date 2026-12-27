@@ -3,61 +3,61 @@
   "id": "e243:0000",
   "at": 186,
   "jp": "最近　宮殿から[n]色々な物が無くなるんだ[page]",
-  "en": ""
+  "en": "Lately all kinds of things have been going missing from the palace.[page]"
  },
  {
   "id": "e243:0001",
   "at": 228,
   "jp": "ぶっそうだから　[n]怪しい[奴$0352]を　通すわけにはいかんのだ![page]",
-  "en": ""
+  "en": "It's dangerous times, so I can't let any shady characters through![page]"
  },
  {
   "id": "e243:0002",
   "at": 286,
   "jp": "関係の無い者を　通すわけにはいかん[page]",
-  "en": ""
+  "en": "I can't let anyone through who has no business here.[page]"
  },
  {
   "id": "e243:0003",
   "at": 324,
   "jp": "友達を探してるんだが・・・[page]",
-  "en": ""
+  "en": "I'm looking for a friend...[page]"
  },
  {
   "id": "e243:0004",
   "at": 354,
   "jp": "像が炎に包まれている[page]",
-  "en": ""
+  "en": "The statue is wrapped in flames.[page]"
  },
  {
   "id": "e243:0005",
   "at": 378,
   "jp": "これぐらいの炎なんかまかしとけって![page]",
-  "en": ""
+  "en": "A little fire like that? Just leave it to me![page]"
  },
  {
   "id": "e243:0006",
   "at": 418,
   "jp": "見てろよ![page]",
-  "en": ""
+  "en": "Watch this![page]"
  },
  {
   "id": "e243:0007",
   "at": 432,
   "jp": "な![pause:32]おれがやりゃーこんなもんよ!![page]",
-  "en": ""
+  "en": "See?[pause:32] Nothing to it when I'm on the job!![page]"
  },
  {
   "id": "e243:0008",
   "at": 472,
   "jp": "じゃな![page]",
-  "en": ""
+  "en": "Later![page]"
  },
  {
   "id": "e243:0009",
   "at": 484,
   "jp": "空間にひずみがある[page]",
-  "en": ""
+  "en": "There is a rift in space.[page]"
  },
  {
   "id": "e243:0010",
@@ -91,127 +91,127 @@
   "id": "e243:0014",
   "at": 564,
   "jp": "木で出来た像がある　右指の所に　[n]何かで　削り取られたような　あとがある[page]",
-  "en": ""
+  "en": "There is a wooden statue. A finger on its right hand has a mark, as if something was gouged out of it.[page]"
  },
  {
   "id": "e243:0015",
   "at": 640,
   "jp": "木で出来た像がある　カブトの所に　[n]何かで　削り取られたような　あとがある[page]",
-  "en": ""
+  "en": "There is a wooden statue. Its helmet has a mark, as if something was gouged out of it.[page]"
  },
  {
   "id": "e243:0016",
   "at": 718,
   "jp": "カブトに　ダイヤを　はめた",
-  "en": ""
+  "en": "You set the diamond in the helmet."
  },
  {
   "id": "e243:0017",
   "at": 746,
   "jp": "指に　ルビーの指輪を　はめた",
-  "en": ""
+  "en": "You put the Ruby Ring on the finger."
  },
  {
   "id": "e243:0018",
   "at": 776,
   "jp": "だめだめ!![n]ここを　通すわけには　いかないナリよ![page]",
-  "en": ""
+  "en": "No, no! I can't let you through here, indeed![page]"
  },
  {
   "id": "e243:0019",
   "at": 832,
   "jp": "おお!![pause:32]よく取り戻してくれた!![pause:32][n]ありがとう![page]",
-  "en": ""
+  "en": "Ohh!![pause:32] You got them back for us!![pause:32] Thank you![page]"
  },
  {
   "id": "e243:0020",
   "at": 886,
   "jp": "皇帝が大変ご立腹だぞ![page]",
-  "en": ""
+  "en": "The Emperor's absolutely furious![page]"
  },
  {
   "id": "e243:0021",
   "at": 912,
   "jp": "オット　またまずい[奴$0352]と出くわして[n]しまったようだな[page]",
-  "en": ""
+  "en": "Oops, look who I've run into again.[page]"
  },
  {
   "id": "e243:0022",
   "at": 966,
   "jp": "もう　おれの用はすんだ・・・[page]",
-  "en": ""
+  "en": "My job here's already done...[page]"
  },
  {
   "id": "e243:0023",
   "at": 998,
   "jp": "今頃は　町の連中の記憶が　[n]竜の迷宮に　吸い込まれている頃だろうぜ![page]",
-  "en": ""
+  "en": "Right about now, the townsfolk's memories oughta be getting sucked into the Dragon's Labyrinth![page]"
  },
  {
   "id": "e243:0024",
   "at": 1070,
   "jp": "君のことを　うたがってるワケじゃないんだ[n]まあ　気を悪くしないでくれ[page]",
-  "en": ""
+  "en": "It's not like I suspect you or anything. So don't take it the wrong way, okay?[page]"
  },
  {
   "id": "e243:0025",
   "at": 1142,
   "jp": "その装飾品は　行方不明になっていたんだ　[n]よく　見つけ出してくれたね　[n]皇帝も　おどろかれることだろう[page]",
-  "en": ""
+  "en": "Those ornaments had gone missing, you know. Nice work finding them. The Emperor's going to be amazed.[page]"
  },
  {
   "id": "e243:0026",
   "at": 1248,
   "jp": "でも　誰の　しわざだったんだろうな・・・[page]",
-  "en": ""
+  "en": "Still, I wonder who did it...[page]"
  },
  {
   "id": "e243:0027",
   "at": 1292,
   "jp": "誰のしわざか　わからないが[n]そこの2つの像も　飾りの宝石が[pause:16][n]盗まれてしまったんだ![page]どうも　さくばん[n]犬を連れていたジジイが[n]あやしいのだが・・・[page]",
-  "en": ""
+  "en": "I don't know who did it, but the jewels on those two statues there[pause:16] got stolen too![page]There was this old geezer with a dog last night. Seems pretty fishy to me...[page]"
  },
  {
   "id": "e243:0028",
   "at": 1444,
   "jp": "私がいながら盗まれるとは[n]情けない・・・[page]",
-  "en": ""
+  "en": "Stolen, with me standing right here... I'm a disgrace...[page]"
  },
  {
   "id": "e243:0029",
   "at": 1488,
   "jp": "そっちの負けだから　[n]皇帝には　取り合わないよ![page]",
-  "en": ""
+  "en": "You lost, so I'm not taking it to the Emperor![page]"
  },
  {
   "id": "e243:0030",
   "at": 1540,
   "jp": "まあ　盗まれた物が　見つかれば[n]皇帝も　取り合ってくれると　思うのだが・・・[page]",
-  "en": ""
+  "en": "Well, if the stolen things turned up, I think the Emperor might hear you out...[page]"
  },
  {
   "id": "e243:0031",
   "at": 1620,
   "jp": "負けてしまった・・・[n]仕方ない　皇帝に話して来よう[page]",
-  "en": ""
+  "en": "I have been defeated... So be it. I shall go and speak to the Emperor.[page]"
  },
  {
   "id": "e243:0032",
   "at": 1674,
   "jp": "ってムリムリ![n]オレにはできないよ![page]",
-  "en": ""
+  "en": "...As if! I can't do that![page]"
  },
  {
   "id": "e243:0033",
   "at": 1714,
   "jp": "いやいや　すまんすまん[n]こう　[pause:8]つっ立ってるのもヒマなもんでね[pause:16][n]でも　おもしろかったでしょ?[page]",
-  "en": ""
+  "en": "Nah, sorry, sorry. It gets boring,[pause:8] just standing here, see.[pause:16] But it was fun, right?[page]"
  },
  {
   "id": "e243:0034",
   "at": 1812,
   "jp": "そうだ　このきれいなカードを[n]あげるから許してくれ![n]2枚あるけど　どっちがイイ?[page]",
-  "en": ""
+  "en": "I know! I'll give you one of these pretty cards, so let me off, okay? I've got 2. Which one d'you like?[page]"
  },
  {
   "id": "e243:0035",
@@ -224,7 +224,7 @@
   "id": "e243:0036",
   "at": 1926,
   "jp": "はい　これで許してね![page]",
-  "en": ""
+  "en": "Here. Now we're even, okay![page]"
  },
  {
   "id": "e243:0037",
@@ -244,13 +244,13 @@
   "id": "e243:0039",
   "at": 2024,
   "jp": "引き分けになったな![n]残念だけど　皇帝に伝えることは出来ないな[page]",
-  "en": ""
+  "en": "It's a draw! Too bad, but I can't pass anything on to the Emperor.[page]"
  },
  {
   "id": "e243:0040",
   "at": 2090,
   "jp": "オレとの勝負に勝ったら[n]皇帝に話をつけて見るよ[page]",
-  "en": ""
+  "en": "Beat me, and I'll try putting in a word with the Emperor.[page]"
  },
  {
   "id": "e243:0041",
@@ -263,109 +263,109 @@
   "id": "e243:0042",
   "at": 2154,
   "jp": "なんでだよ　やろうぜ![page]",
-  "en": ""
+  "en": "Aw, why not? C'mon, let's play![page]"
  },
  {
   "id": "e243:0043",
   "at": 2180,
   "jp": "いっぱいカードもってんだなー[n]じゃ　いらねえなこんなの[page]",
-  "en": ""
+  "en": "Whoa, you've got loads of cards! Guess you don't need one of these, then.[page]"
  },
  {
   "id": "e243:0044",
   "at": 2238,
   "jp": "よしわかった　[page]",
-  "en": ""
+  "en": "All right, you got it.[page]"
  },
  {
   "id": "e243:0045",
   "at": 2256,
   "jp": "どうだ　[pause:16]やってみるか?[page]",
-  "en": ""
+  "en": "So, [pause:16]wanna give it a go?[page]"
  },
  {
   "id": "e243:0046",
   "at": 2284,
   "jp": "おう君か![n]まだ　盗まれた宝石が　見付からないのだ[page]",
-  "en": ""
+  "en": "Oh, it's you! We still haven't found the stolen gems.[page]"
  },
  {
   "id": "e243:0047",
   "at": 2338,
   "jp": "おう君か![n]少しはカードに強くなったか?[n]勝負するか!?[page]",
-  "en": ""
+  "en": "Oh, it's you! Gotten any better at cards? Up for a match!?[page]"
  },
  {
   "id": "e243:0048",
   "at": 2398,
   "jp": "オレに勝っても　ダメだってことは[n]バレちゃったけど[n]気ばらしにまた　カードで勝負するか?[page]",
-  "en": ""
+  "en": "So you found out that beating me won't get you in. How about another game of cards anyway, just for fun?[page]"
  },
  {
   "id": "e243:0049",
   "at": 2490,
   "jp": "なんか　だましちゃったみたいで[n]気がひけるなー[page]",
-  "en": ""
+  "en": "I kinda feel bad, like I tricked you or something...[page]"
  },
  {
   "id": "e243:0050",
   "at": 2540,
   "jp": "オレに勝ったけど[n]ダメなもんは　ダメだって[page]",
-  "en": ""
+  "en": "Sure, you beat me, but no means no.[page]"
  },
  {
   "id": "e243:0051",
   "at": 2586,
   "jp": "ダメだよ![page]",
-  "en": ""
+  "en": "Nah, no can do![page]"
  },
  {
   "id": "e243:0052",
   "at": 2600,
   "jp": "きみの負けだね!![pause:16]ぜんぜん関係ないけど　[n]そういえば　[pause:16]どっちかの像にダイヤが[n]はまってたって聞いたなぁ[page]",
-  "en": ""
+  "en": "You lose!! [pause:16]Nothing to do with this, but come to think of it, [pause:16]I heard one of those statues used to have a diamond in it.[page]"
  },
  {
   "id": "e243:0053",
   "at": 2710,
   "jp": "何を　君はやったんだよ![pause:8]?[pause:16][n]カードで勝負した　仲じゃないか!![pause:16][page]",
-  "en": ""
+  "en": "What did you go and do![pause:8]?[pause:16][n]I thought we were card buddies!![pause:16][page]"
  },
  {
   "id": "e243:0054",
   "at": 2782,
   "jp": "君を[pause:8]・[pause:8]・[pause:8]・[pause:16]信じるよ[pause:8]・[pause:8]・[pause:8]・[page]",
-  "en": ""
+  "en": "I'll[pause:8].[pause:8].[pause:8].[pause:16] believe you[pause:8].[pause:8].[pause:8].[page]"
  },
  {
   "id": "e243:0055",
   "at": 2824,
   "jp": "?・・・[n]オレは誰なんだ?[page]",
-  "en": ""
+  "en": "?...[n]Who am I?[page]"
  },
  {
   "id": "e243:0056",
   "at": 2854,
   "jp": "何処なんだここは?[page]",
-  "en": ""
+  "en": "Where is this place?[page]"
  },
  {
   "id": "e243:0057",
   "at": 2876,
   "jp": "デバッグのセルをふみました[n]ダイヤ　ルビーを取ったことにしますか?[page]",
-  "en": ""
+  "en": "You stepped on the debug cell. Act as if you took the diamond and the ruby?[page]"
  },
  {
   "id": "e243:0058",
   "at": 2946,
   "jp": "取らない[n]手に入れる",
-  "en": ""
+  "en": "Don't take them[n]Get them"
  },
  {
   "id": "e243:0059",
   "at": 2968,
   "jp": "木像にコゲ後がある[page]",
-  "en": ""
+  "en": "There is a scorch mark on the wooden statue.[page]"
  },
  {
   "id": "e243:0060",
@@ -378,7 +378,7 @@
   "id": "e243:0061",
   "at": 3020,
   "jp": "相手が　考え中です",
-  "en": ""
+  "en": "Your opponent is thinking."
  },
  {
   "id": "e243:0062",
@@ -391,49 +391,49 @@
   "id": "e243:0063",
   "at": 3056,
   "jp": "りゅ　竜があの娘を![page]",
-  "en": ""
+  "en": "The d-dragon! It's got that girl![page]"
  },
  {
   "id": "e243:0064",
   "at": 3080,
   "jp": "これには皇帝も頭を　なやましてるんだ[page]",
-  "en": ""
+  "en": "Even the Emperor's racking his brains over this one.[page]"
  },
  {
   "id": "e243:0065",
   "at": 3120,
   "jp": "なに?皇帝が取り合ってくれない?[page]",
-  "en": ""
+  "en": "What? The Emperor won't hear you out?[page]"
  },
  {
   "id": "e243:0066",
   "at": 3156,
   "jp": "フンッ!!",
-  "en": ""
+  "en": "Hmph!!"
  },
  {
   "id": "e243:0067",
   "at": 3168,
   "jp": "きみの　町でのうわさは　ひどいな[n]そんな[奴$0352]を　皇帝に会わすワケにはいかん[page]",
-  "en": ""
+  "en": "The talk about you in town is awful. No way can I let somebody like that see the Emperor.[page]"
  },
  {
   "id": "e243:0068",
   "at": 3244,
   "jp": "えっ　君じゃなかったの?[n]すまなかったな　通っていいぞ[page]",
-  "en": ""
+  "en": "Huh? It wasn't you? Sorry about that. Go on through.[page]"
  },
  {
   "id": "e243:0069",
   "at": 3302,
   "jp": "今回のことで　皇帝は　深く沈んでおられる[n]誰とも　会いたくないそうだ[page]",
-  "en": ""
+  "en": "The Emperor's really down about all this. He says he doesn't want to see anybody.[page]"
  },
  {
   "id": "e243:0070",
   "at": 3374,
   "jp": "記憶がもどったよ[n]ありがとう![page]",
-  "en": ""
+  "en": "My memory has returned! Thank you![page]"
  },
  {
   "id": "e243:0071",
@@ -488,13 +488,13 @@
   "id": "e243:0078",
   "at": 3436,
   "jp": "君からだよ",
-  "en": ""
+  "en": "You go first."
  },
  {
   "id": "e243:0079",
   "at": 3448,
   "jp": "なるほど・・・",
-  "en": ""
+  "en": "Ah, I see..."
  },
  {
   "id": "e243:0080",
@@ -507,43 +507,43 @@
   "id": "e243:0081",
   "at": 3468,
   "jp": "はい　きみの番だよ",
-  "en": ""
+  "en": "Okay, your turn."
  },
  {
   "id": "e243:0082",
   "at": 3488,
   "jp": "むむ![pause:16]　どれを・・・",
-  "en": ""
+  "en": "Hrmm! [pause:16]Which one..."
  },
  {
   "id": "e243:0083",
   "at": 3512,
   "jp": "・・・・",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "e243:0084",
   "at": 3522,
   "jp": "残りは2まいだよ　どっちにする?",
-  "en": ""
+  "en": "Only 2 cards left. Which one'll it be?"
  },
  {
   "id": "e243:0085",
   "at": 3556,
   "jp": "エーっと[pause:16]どれが・・・",
-  "en": ""
+  "en": "Ummm... [pause:16]which one's..."
  },
  {
   "id": "e243:0086",
   "at": 3580,
   "jp": "いろいろと　余計なマネを[n]してくれているようだね[page]おかげで　仕事が思うように[n]進まないじゃないか[page]まあいい　邪魔な　はいゆう達の記憶を[n]うばい取っておいたから[page]これで　このショウも　フィナーレを[n]むかえる事になるだろう[page]それを解決できる　6つ目の力も[n]私が　地底深くに[page]封じ込めてやったから　どうする事も[n]出来ないだろうしな[page]はっはっはっは[page]大人の　仕事の邪魔は[n]ほどほどに　してくれたまえ[page]はっ[pause:16]はっ[pause:16]はっ[pause:16]はっ[pause:16][n]はっ[pause:16]はっ[pause:16]はっ[pause:16]はー[pause:16][page]",
-  "en": ""
+  "en": "It seems you have been meddling in all sorts of things.[page]Thanks to you, my work is not going at all as I would like.[page]Ah, well. I have stolen the memories of those troublesome actors.[page]That should bring this show, too, to its finale.[page]As for the sixth power, which could put everything right...[page]I have sealed it away deep underground, so there is nothing you can do.[page]Ha ha ha ha![page]Do try not to get in the way when grown-ups are working.[page]Ha, [pause:16]ha, [pause:16]ha, [pause:16]ha, [pause:16][n]ha, [pause:16]ha, [pause:16]ha, [pause:16]haaa! [pause:16][page]"
  },
  {
   "id": "e243:0087",
   "at": 4026,
   "jp": "どうやら　封印が戻ったらしい[page]",
-  "en": ""
+  "en": "Looks like the seal's been restored.[page]"
  },
  {
   "id": "e243:0088",

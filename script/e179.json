@@ -3,19 +3,19 @@
   "id": "e179:0000",
   "at": 118,
   "jp": "どうやら[n]カギがかかっているようだ",
-  "en": ""
+  "en": "It seems to be locked."
  },
  {
   "id": "e179:0001",
   "at": 154,
   "jp": "ギルマンを倒した",
-  "en": ""
+  "en": "You defeated Gillman."
  },
  {
   "id": "e179:0002",
   "at": 172,
   "jp": "・・・!?[n]ギルマンを倒した場所に[n]カギが落ちていた",
-  "en": ""
+  "en": "...!?[n]A key was lying where you defeated Gillman."
  },
  {
   "id": "e179:0003",
@@ -27,25 +27,25 @@
   "id": "e179:0004",
   "at": 228,
   "jp": "墓場のカギを手に入れた",
-  "en": ""
+  "en": "Got the Graveyard Key!"
  },
  {
   "id": "e179:0005",
   "at": 252,
   "jp": "・・・!?[n]そばにある　リフトが[n]下がってきた",
-  "en": ""
+  "en": "...!?[n]The lift nearby has come down."
  },
  {
   "id": "e179:0006",
   "at": 300,
   "jp": "墓場のカギを使った",
-  "en": ""
+  "en": "You used the Graveyard Key."
  },
  {
   "id": "e179:0007",
   "at": 320,
   "jp": "とびらが開いた",
-  "en": ""
+  "en": "The door opened."
  },
  {
   "id": "e179:0008",
@@ -72,25 +72,25 @@
   "id": "e179:0011",
   "at": 388,
   "jp": "画面のついた機械がある",
-  "en": ""
+  "en": "There is a machine with a screen."
  },
  {
   "id": "e179:0012",
   "at": 412,
   "jp": "どうやら　あのリフトを[n]動かすために　あるようだ",
-  "en": ""
+  "en": "It seems to be there to move that lift."
  },
  {
   "id": "e179:0013",
   "at": 462,
   "jp": "画面を見る[n]何もしない",
-  "en": ""
+  "en": "Look at the screen[n]Do nothing"
  },
  {
   "id": "e179:0014",
   "at": 486,
   "jp": "今は[n]ギルマンを　どうにかすることが[n]先決だ",
-  "en": ""
+  "en": "Dealing with Gillman comes first."
  },
  {
   "id": "e179:0015",
@@ -110,25 +110,25 @@
   "id": "e179:0017",
   "at": 582,
   "jp": "画面には　何もうつっていない[n]今は　リフトは動かせないようだ",
-  "en": ""
+  "en": "There is nothing on the screen. It seems the lift can't be moved right now."
  },
  {
   "id": "e179:0018",
   "at": 644,
   "jp": "リフトを使わずに[n]向こうに渡る方法が必要だ",
-  "en": ""
+  "en": "You need a way to get across without using the lift."
  },
  {
   "id": "e179:0019",
   "at": 688,
   "jp": "わたくしが　この機械に[n]宿ればいいのですね",
-  "en": ""
+  "en": "You would like me to dwell in this machine. Is that correct?"
  },
  {
   "id": "e179:0020",
   "at": 732,
   "jp": "カードが　落ちている",
-  "en": ""
+  "en": "There is a card lying here."
  },
  {
   "id": "e179:0021",
@@ -162,13 +162,13 @@
   "id": "e179:0025",
   "at": 868,
   "jp": "・・・!?[n]画面に　メッセージが出た",
-  "en": ""
+  "en": "...!?[n]A message appeared on the screen."
  },
  {
   "id": "e179:0026",
   "at": 906,
   "jp": "知恵のアークを[n]機械に宿した",
-  "en": ""
+  "en": "Placed the Wisdom Ark in the machine."
  },
  {
   "id": "e179:0027",
@@ -181,49 +181,49 @@
   "id": "e179:0028",
   "at": 968,
   "jp": "画面には　何もうつっていない",
-  "en": ""
+  "en": "There is nothing on the screen."
  },
  {
   "id": "e179:0029",
   "at": 998,
   "jp": "お　おい[n]何をするのだ　やめてくれ",
-  "en": ""
+  "en": "H-hey! What do you think you're doing!? Stop that!"
  },
  {
   "id": "e179:0030",
   "at": 1034,
   "jp": "オレの住み処を分解する気か?[n]許さん!　カードゲームで勝負だ",
-  "en": ""
+  "en": "Are you taking my home apart!? I won't stand for it! We'll settle this with a card game!"
  },
  {
   "id": "e179:0031",
   "at": 1096,
   "jp": "受けて立つ[n]やめておく",
-  "en": ""
+  "en": "Accept the challenge[n]No thanks"
  },
  {
   "id": "e179:0032",
   "at": 1120,
   "jp": "・・・!?[n]機械から　精霊が現れた",
-  "en": ""
+  "en": "...!?[n]A spirit appeared from the machine."
  },
  {
   "id": "e179:0033",
   "at": 1156,
   "jp": "ドライバーを使って[n]機械のネジを　はずした",
-  "en": ""
+  "en": "You used the screwdriver to take the screws out of the machine."
  },
  {
   "id": "e179:0034",
   "at": 1200,
   "jp": "な　何[n]カードが足りないだと?",
-  "en": ""
+  "en": "Wh-what!?[n]You don't have enough cards!?"
  },
  {
   "id": "e179:0035",
   "at": 1232,
   "jp": "・・・オレのをくれてやる",
-  "en": ""
+  "en": "...Fine, take some of mine!"
  },
  {
   "id": "e179:0036",
@@ -236,13 +236,13 @@
   "id": "e179:0037",
   "at": 1290,
   "jp": "さあ　勝負だ!",
-  "en": ""
+  "en": "Now, let's settle this!"
  },
  {
   "id": "e179:0038",
   "at": 1306,
   "jp": "もうオレの住み処を　分解するような[n]みょうなマネは　やめるんだな",
-  "en": ""
+  "en": "And no more funny business like taking my home apart, you hear!?"
  },
  {
   "id": "e179:0039",
@@ -254,25 +254,25 @@
   "id": "e179:0040",
   "at": 1374,
   "jp": "モウ　ワカッテイルトオモウガ[n]コノキカイハ　リフトヲ[n]アゲサゲスルタメノ　キカイダ",
-  "en": ""
+  "en": "AS YOU HAVE PROBABLY GUESSED, THIS MACHINE IS FOR RAISING AND LOWERING THE LIFT."
  },
  {
   "id": "e179:0041",
   "at": 1458,
   "jp": "オマエハ　ブガイシャノヨウダナ[n]ナラバ　ビジュアルクイズヲ[n]トカナイト　リフトハ　サゲテヤレン",
-  "en": ""
+  "en": "YOU APPEAR TO BE AN OUTSIDER. SOLVE THE VISUAL QUIZ, OR I WILL NOT LOWER THE LIFT."
  },
  {
   "id": "e179:0042",
   "at": 1554,
   "jp": "ビジュアルクイズトハ[n]シーンニカンスル　クイズダ",
-  "en": ""
+  "en": "THE VISUAL QUIZ IS A QUIZ ABOUT SCENES."
  },
  {
   "id": "e179:0043",
   "at": 1604,
   "jp": "ドウダ[n]チョウセンシテミルカ?",
-  "en": ""
+  "en": "WELL? WILL YOU TAKE THE CHALLENGE?"
  },
  {
   "id": "e179:0044",
@@ -285,73 +285,73 @@
   "id": "e179:0045",
   "at": 1660,
   "jp": "ソレデハ　アバヨ・・・",
-  "en": ""
+  "en": "THEN, SO LONG..."
  },
  {
   "id": "e179:0046",
   "at": 1684,
   "jp": "デハ　マズ　ダイ1モン[n]コレハ　ダレノニッキダ?",
-  "en": ""
+  "en": "NOW, QUESTION 1.[n]WHOSE DIARY IS THIS?"
  },
  {
   "id": "e179:0047",
   "at": 1734,
   "jp": "フィンガーチップス[n]モンストロルム[n]ソンチョウ",
-  "en": ""
+  "en": "FINGERTIPS[n]MONSTRORUM[n]VILLAGE CHIEF"
  },
  {
   "id": "e179:0048",
   "at": 1782,
   "jp": "オオ!　ヨクオボエテイルジャナイカ[n]ズバリ　セイカイダ",
-  "en": ""
+  "en": "OH! YOU REMEMBER WELL, DON'T YOU? THAT IS EXACTLY CORRECT."
  },
  {
   "id": "e179:0049",
   "at": 1838,
   "jp": "ダイ2モン[n]コノランプハ　ゲキジョウノ[n]ナントイウヘヤニアッタ?",
-  "en": ""
+  "en": "QUESTION 2.[n]IN WHICH ROOM OF THE THEATRE WAS THIS LAMP?"
  },
  {
   "id": "e179:0050",
   "at": 1904,
   "jp": "カイダンソウサシツ[n]セイギョシツ[n]キカイシツ",
-  "en": ""
+  "en": "STAIR CONTROL ROOM[n]CONTROL ROOM[n]MACHINE ROOM"
  },
  {
   "id": "e179:0051",
   "at": 1950,
   "jp": "ダイ3モン[n]コノホンダナノ　ホンノナラビハ[n]ドコノホンダナト　イッショダ?",
-  "en": ""
+  "en": "QUESTION 3.[n]WHICH BOOKSHELF HAS ITS BOOKS IN THE SAME ORDER AS THIS ONE?"
  },
  {
   "id": "e179:0052",
   "at": 2026,
   "jp": "モンストロルムノ　ヘヤノ　ホンダナ[n]エレベーターノ　マエノ　ホンダナ[n]ガイトウスル　ホンダナハ　ナシ",
-  "en": ""
+  "en": "SHELF IN MONSTRORUM'S ROOM[n]SHELF BY THE ELEVATOR[n]NO SUCH SHELF"
  },
  {
   "id": "e179:0053",
   "at": 2128,
   "jp": "ダイ4モン[n]カンオケガオイテアル　ハカバニ[n]コノハカイシハ　イクツアッタ?",
-  "en": ""
+  "en": "QUESTION 4. IN THE GRAVEYARD WITH THE COFFINS, HOW MANY OF THIS GRAVESTONE WERE THERE?"
  },
  {
   "id": "e179:0054",
   "at": 2204,
   "jp": "1ツ[n]2ツ[n]ナシ",
-  "en": ""
+  "en": "1[n]2[n]NONE"
  },
  {
   "id": "e179:0055",
   "at": 2222,
   "jp": "ゼンモンセイカイデ[n]リフトハ　カンゼンニ　オリタ[n]・・・サア　トオルガヨイ",
-  "en": ""
+  "en": "ALL ANSWERS CORRECT. THE LIFT IS FULLY LOWERED.[n]...NOW, YOU MAY PASS."
  },
  {
   "id": "e179:0056",
   "at": 2298,
   "jp": "マチガイガ　アッタジャナイカ[n]・・・マアイイ[n]マタ　チョウセンスルガイイ",
-  "en": ""
+  "en": "YOU GOT SOMETHING WRONG, DIDN'T YOU?[n]...OH WELL. YOU MAY TRY AGAIN."
  },
  {
   "id": "e179:0057",

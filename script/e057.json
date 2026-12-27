@@ -3,49 +3,49 @@
   "id": "e057:0000",
   "at": 46,
   "jp": "不気味な　コウモリの像が[n]置いてある",
-  "en": ""
+  "en": "There is an eerie bat statue."
  },
  {
   "id": "e057:0001",
   "at": 84,
   "jp": "絵がある",
-  "en": ""
+  "en": "There is a picture."
  },
  {
   "id": "e057:0002",
   "at": 94,
   "jp": "絵の下に[n]何か　書かれている",
-  "en": ""
+  "en": "Something is written under the picture."
  },
  {
   "id": "e057:0003",
   "at": 124,
   "jp": "「階段操作室」",
-  "en": ""
+  "en": "\"Stair Control Room\""
  },
  {
   "id": "e057:0004",
   "at": 140,
   "jp": "彼は　ああ見えても[n]大変　センスがよいのだ",
-  "en": ""
+  "en": "He may not look it, but he has very good taste."
  },
  {
   "id": "e057:0005",
   "at": 184,
   "jp": "たとえば　しき物と[n]色を　同じにするとか・・・",
-  "en": ""
+  "en": "He matches things to the color of the rug, for example..."
  },
  {
   "id": "e057:0006",
   "at": 232,
   "jp": "・・・!?[n]どこかで　カギのはずれるような[n]音がした",
-  "en": ""
+  "en": "...!?[n]Somewhere, you heard what sounded like a lock coming undone."
  },
  {
   "id": "e057:0007",
   "at": 286,
   "jp": "コウモリ像には[n]何か　書いてある",
-  "en": ""
+  "en": "Something is written on the bat statue."
  },
  {
   "id": "e057:0008",
@@ -78,25 +78,25 @@
   "id": "e057:0012",
   "at": 374,
   "jp": "・・・!?[n]そばに立っている　コウモリの像が[n]何か　ささやいたような気がする",
-  "en": ""
+  "en": "...!?[n]You have the feeling that the bat statue beside you whispered something."
  },
  {
   "id": "e057:0013",
   "at": 452,
   "jp": "フィンガーチップスの絵がある",
-  "en": ""
+  "en": "There is a picture of Fingertips."
  },
  {
   "id": "e057:0014",
   "at": 482,
   "jp": "花ビンが[n]階段操作室のとびらを開く[n]スイッチになっているのさ",
-  "en": ""
+  "en": "That vase is the switch that opens the door to the Stair Control Room, you see."
  },
  {
   "id": "e057:0015",
   "at": 544,
   "jp": "・・・!?[n]どこかで　何かが動く音がした",
-  "en": ""
+  "en": "...!?[n]Somewhere, you heard something move."
  },
  {
   "id": "e057:0016",
@@ -108,25 +108,25 @@
   "id": "e057:0017",
   "at": 588,
   "jp": "ん?　そうか[n]君は　力がなくて[n]機械室のハンドルが回せないんだね",
-  "en": ""
+  "en": "Hm? Ah, I see. You're not strong enough to turn the handle in the Machine Room, are you?"
  },
  {
   "id": "e057:0018",
   "at": 654,
   "jp": "・・・よし　そこにある花ビンを[n]元あったところに　戻すがいい[n]そうすれば　階段を下ろしてあげよう",
-  "en": ""
+  "en": "...Very well. Put that vase there back where it was. Do that, and I'll lower the stairs for you."
  },
  {
   "id": "e057:0019",
   "at": 752,
   "jp": "あのハンドルは[n]ロビーにあった階段を[n]下ろすためにあるんだ",
-  "en": ""
+  "en": "That handle is there to lower the stairs you saw in the lobby."
  },
  {
   "id": "e057:0020",
   "at": 812,
   "jp": "だから　このままでは[n]君は　この劇場の2階に[n]行けなくなるな・・・",
-  "en": ""
+  "en": "So as things stand, you won't be able to reach the second floor of this theatre..."
  },
  {
   "id": "e057:0021",

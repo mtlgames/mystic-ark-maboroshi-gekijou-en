@@ -539,7 +539,7 @@
   "id": "e259:0088",
   "at": 762,
   "jp": "虎の頭の石像がある",
-  "en": ""
+  "en": "There is a stone statue of a tiger's head."
  },
  {
   "id": "e259:0089",
@@ -573,7 +573,7 @@
   "id": "e259:0093",
   "at": 782,
   "jp": "口の中に　くぼみがある[page]",
-  "en": ""
+  "en": "There is a hollow in its mouth.[page]"
  },
  {
   "id": "e259:0094",
@@ -586,13 +586,13 @@
   "id": "e259:0095",
   "at": 808,
   "jp": "虎のシンボルを　くぼみにはめこんだ![page]",
-  "en": ""
+  "en": "You set the Tiger Symbol in the hollow![page]"
  },
  {
   "id": "e259:0096",
   "at": 848,
   "jp": "少し大きさが　ちがうようだ[page]",
-  "en": ""
+  "en": "It seems to be slightly the wrong size.[page]"
  },
  {
   "id": "e259:0097",
@@ -612,19 +612,19 @@
   "id": "e259:0099",
   "at": 908,
   "jp": "石像には　使えません",
-  "en": ""
+  "en": "It can't be used on the stone statue."
  },
  {
   "id": "e259:0100",
   "at": 930,
   "jp": "すでにくぼみには[n]虎のシンボルが　はめ込んである[page]",
-  "en": ""
+  "en": "The Tiger Symbol is already set in the hollow.[page]"
  },
  {
   "id": "e259:0101",
   "at": 982,
   "jp": "虎の石像の目が　光っている[page]",
-  "en": ""
+  "en": "The tiger statue's eyes are glowing.[page]"
  },
  {
   "id": "e259:0102",
@@ -742,7 +742,7 @@
   "id": "e259:0120",
   "at": 1046,
   "jp": "石像の目が　光った![page]",
-  "en": ""
+  "en": "The stone statue's eyes lit up![page]"
  },
  {
   "id": "e259:0121",
@@ -778,37 +778,37 @@
   "id": "e259:0126",
   "at": 1080,
   "jp": "この石像は　虎の頭の形をしてるね[page]",
-  "en": ""
+  "en": "This statue's shaped like a tiger's head, huh.[page]"
  },
  {
   "id": "e259:0127",
   "at": 1116,
   "jp": "これに　虎のシンボルを　はめるんだ![page]",
-  "en": ""
+  "en": "The Tiger Symbol goes in this one![page]"
  },
  {
   "id": "e259:0128",
   "at": 1156,
   "jp": "さあ　竜の石像に行こう![page]",
-  "en": ""
+  "en": "All right, off to the dragon statue![page]"
  },
  {
   "id": "e259:0129",
   "at": 1184,
   "jp": "さあ　次は　蛇の石像に行こう![page]",
-  "en": ""
+  "en": "All right, next up's the snake statue![page]"
  },
  {
   "id": "e259:0130",
   "at": 1218,
   "jp": "たぶん　このくぼみに　[n]皇帝にもらったシンボルを　はめるんだよ![page]",
-  "en": ""
+  "en": "I bet the symbol you got from the Emperor goes in this hollow![page]"
  },
  {
   "id": "e259:0131",
   "at": 1286,
   "jp": "虎のシンボルを　はめる[n]蛇のシンボルを　はめる[n]竜のシンボルを　はめる",
-  "en": ""
+  "en": "Set the Tiger Symbol[n]Set the Snake Symbol[n]Set the Dragon Symbol"
  },
  {
   "id": "e259:0132",

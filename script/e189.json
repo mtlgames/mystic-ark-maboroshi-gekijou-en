@@ -3,37 +3,37 @@
   "id": "e189:0000",
   "at": 382,
   "jp": "ネコが　寝そべっている",
-  "en": ""
+  "en": "A cat is lying here, all stretched out."
  },
  {
   "id": "e189:0001",
   "at": 406,
   "jp": "だんろがある",
-  "en": ""
+  "en": "There is a hearth."
  },
  {
   "id": "e189:0002",
   "at": 420,
   "jp": "本が　置いてある",
-  "en": ""
+  "en": "There is a book here."
  },
  {
   "id": "e189:0003",
   "at": 438,
   "jp": "だんろに[n]まきを　くべた",
-  "en": ""
+  "en": "You put the Firewood in the hearth."
  },
  {
   "id": "e189:0004",
   "at": 464,
   "jp": "勇気のアークを使った",
-  "en": ""
+  "en": "You used the Courage Ark."
  },
  {
   "id": "e189:0005",
   "at": 486,
   "jp": "だんろに　火がついた",
-  "en": ""
+  "en": "The hearth is now lit."
  },
  {
   "id": "e189:0006",
@@ -81,67 +81,67 @@
   "id": "e189:0012",
   "at": 614,
   "jp": "まあ・・・[n]客人とは　めずらしいねぇ",
-  "en": ""
+  "en": "Well, well...[n]It's not often I get a visitor, dear."
  },
  {
   "id": "e189:0013",
   "at": 652,
   "jp": "私の名は　キャスリン[n]みんなからは　ママ・キャスと[n]よばれている　墓の番人さ",
-  "en": ""
+  "en": "My name is Cathleen. Everyone calls me Mama Cass. I'm the graveyard keeper."
  },
  {
   "id": "e189:0014",
   "at": 730,
   "jp": "その　墓の番人が[n]ろくでなしの　せがれに[n]呪いを　かけられちまってねぇ",
-  "en": ""
+  "en": "And that graveyard keeper has gone and had a curse put on her by her good-for-nothing son."
  },
  {
   "id": "e189:0015",
   "at": 802,
   "jp": "体が　動かなくなって[n]外へも　出られなくなっちまったんだよ",
-  "en": ""
+  "en": "My body won't move anymore, and I can't even get outdoors, dear."
  },
  {
   "id": "e189:0016",
   "at": 862,
   "jp": "墓の番人である　私が[n]こんなことを言うのは[n]おかしいけれど・・・",
-  "en": ""
+  "en": "I know it's odd, a graveyard keeper like me saying a thing like this..."
  },
  {
   "id": "e189:0017",
   "at": 928,
   "jp": "もしあんたが　呪いを[n]解いてくれるというなら[n]私も　自由になれるのにねぇ・・・",
-  "en": ""
+  "en": "But if you were to break the curse for me, dear, even I could be free again..."
  },
  {
   "id": "e189:0018",
   "at": 1008,
   "jp": "・・・どうだい[n]こんな情けない　おいぼれの頼みを[n]聞いてくれるかい?",
-  "en": ""
+  "en": "...How about it? Will you listen to the request of a pitiful old crone like me?"
  },
  {
   "id": "e189:0019",
   "at": 1078,
   "jp": "・・・そうかい[n]やってくれるかい[n]ありがとね",
-  "en": ""
+  "en": "...You will? You'll do it for me?[n]Thank you, dear."
  },
  {
   "id": "e189:0020",
   "at": 1124,
   "jp": "・・・まあ[n]おいぼれのたわ言さ・・・[n]気にせんでいいよ",
-  "en": ""
+  "en": "...Ah, well. It's only an old crone's rambling... Pay it no mind, dear."
  },
  {
   "id": "e189:0021",
   "at": 1180,
   "jp": "せがれは　私に[n]呪いをかけるとき[n]指輪を　使っていたんだ",
-  "en": ""
+  "en": "When my son put the curse on me, he used a ring."
  },
  {
   "id": "e189:0022",
   "at": 1238,
   "jp": "じゃあ[n]これを　言っとかなきゃ・・・",
-  "en": ""
+  "en": "Then there's something I'd better tell you, dear..."
  },
  {
   "id": "e189:0023",
@@ -153,7 +153,7 @@
   "id": "e189:0024",
   "at": 1278,
   "jp": "きっと　せがれはどこかに[n]すてちまったんだろうねぇ・・・",
-  "en": ""
+  "en": "I expect that son of mine has gone and thrown it away somewhere..."
  },
  {
   "id": "e189:0025",
@@ -172,67 +172,67 @@
   "id": "e189:0027",
   "at": 1362,
   "jp": "そう![n]その指輪だよ!",
-  "en": ""
+  "en": "Yes![n]That's the ring!"
  },
  {
   "id": "e189:0028",
   "at": 1386,
   "jp": "その指輪を[n]そこの　だんろで焼けば[n]呪いは　解けるはず・・・",
-  "en": ""
+  "en": "If you burn that ring in the hearth there, the curse should be broken..."
  },
  {
   "id": "e189:0029",
   "at": 1448,
   "jp": "早くやっとくれ!",
-  "en": ""
+  "en": "Hurry up and do it, dear!"
  },
  {
   "id": "e189:0030",
   "at": 1466,
   "jp": "呪いを　解いてくれて[n]どうも　ありがとね",
-  "en": ""
+  "en": "Thank you ever so much for breaking the curse, dear."
  },
  {
   "id": "e189:0031",
   "at": 1508,
   "jp": "何か[n]お礼を　しなくちゃねぇ",
-  "en": ""
+  "en": "Now, I'll have to thank you somehow, won't I?"
  },
  {
   "id": "e189:0032",
   "at": 1538,
   "jp": "ママ・キャスから[n]たいまつを　かりた",
-  "en": ""
+  "en": "You borrowed the torch from Mama Cass."
  },
  {
   "id": "e189:0033",
   "at": 1576,
   "jp": "すまないが　そのたいまつは[n]1つしかないから[n]使ったら　返しておくれよ",
-  "en": ""
+  "en": "Sorry, dear, but that's the only torch I've got, so bring it back when you're done with it."
  },
  {
   "id": "e189:0034",
   "at": 1648,
   "jp": "呪いの指輪を[n]だんろの中に　なげ入れた",
-  "en": ""
+  "en": "You threw the Cursed Ring into the hearth."
  },
  {
   "id": "e189:0035",
   "at": 1688,
   "jp": "指輪は　だんろの火で[n]燃やされて[n]黒コゲになっている",
-  "en": ""
+  "en": "The ring has been burned pitch-black by the fire in the hearth."
  },
  {
   "id": "e189:0036",
   "at": 1742,
   "jp": "すまないが[n]だんろに　火を[n]つけてくれないかい?",
-  "en": ""
+  "en": "Sorry to trouble you, dear, but would you light the hearth for me?"
  },
  {
   "id": "e189:0037",
   "at": 1792,
   "jp": "呪いを　解いてもらって[n]私は　すっかり元気だよ",
-  "en": ""
+  "en": "Now that you've broken the curse, I'm as fit as a fiddle!"
  },
  {
   "id": "e189:0038",
@@ -244,13 +244,13 @@
   "id": "e189:0039",
   "at": 1842,
   "jp": "えっ　たいまつを[n]返しに来たって?",
-  "en": ""
+  "en": "What's that? You've come to give the torch back?"
  },
  {
   "id": "e189:0040",
   "at": 1878,
   "jp": "わざわざ　どうもありがとね[n]確かに　返してもらったよ",
-  "en": ""
+  "en": "Thank you for coming all this way, dear. There, I've got it back safe and sound."
  },
  {
   "id": "e189:0041",
@@ -268,31 +268,31 @@
   "id": "e189:0043",
   "at": 1936,
   "jp": "こげたルビーを　手に入れた",
-  "en": ""
+  "en": "Got the Charred Ruby!"
  },
  {
   "id": "e189:0044",
   "at": 1964,
   "jp": "・・・ん?",
-  "en": ""
+  "en": "...Hm?"
  },
  {
   "id": "e189:0045",
   "at": 1976,
   "jp": "トカゲのくんせいを[n]手に入れた",
-  "en": ""
+  "en": "Got the Smoked Lizard!"
  },
  {
   "id": "e189:0046",
   "at": 2008,
   "jp": "だんろに　火がついてないせいか[n]うちの　トラちゃん・・・そのネコが[n]そこから　動こうとしないんだよ",
-  "en": ""
+  "en": "Maybe it's because the hearth isn't lit, but my Tora-chan... that cat there... won't budge from that spot."
  },
  {
   "id": "e189:0047",
   "at": 2108,
   "jp": "きっと[n]さむいからだろうねぇ",
-  "en": ""
+  "en": "It must be the cold, I expect."
  },
  {
   "id": "e189:0048",
@@ -310,91 +310,91 @@
   "id": "e189:0050",
   "at": 2142,
   "jp": "ベッドがある",
-  "en": ""
+  "en": "There is a bed."
  },
  {
   "id": "e189:0051",
   "at": 2156,
   "jp": "そのベッド　使っていいよ[n]つかれたら　そこで休むがいいさ",
-  "en": ""
+  "en": "You can use that bed, dear. If you get tired, have yourself a rest there."
  },
  {
   "id": "e189:0052",
   "at": 2214,
   "jp": "休む[n]休まない[n]もう一度聞く",
-  "en": ""
+  "en": "Rest[n]Don't rest[n]Ask again"
  },
  {
   "id": "e189:0053",
   "at": 2244,
   "jp": "クマの　ぬいぐるみがある",
-  "en": ""
+  "en": "There is a teddy bear."
  },
  {
   "id": "e189:0054",
   "at": 2270,
   "jp": "ニャー",
-  "en": ""
+  "en": "Meow."
  },
  {
   "id": "e189:0055",
   "at": 2278,
   "jp": "花が　置いてある[n]・・・しおれている",
-  "en": ""
+  "en": "There is a flower here.[n]...It is wilted."
  },
  {
   "id": "e189:0056",
   "at": 2316,
   "jp": "・・・!?[n]花に　精霊がいた",
-  "en": ""
+  "en": "...!?[n]There was a spirit in the flower."
  },
  {
   "id": "e189:0057",
   "at": 2346,
   "jp": "花が　置いてある",
-  "en": ""
+  "en": "There is a flower here."
  },
  {
   "id": "e189:0058",
   "at": 2364,
   "jp": "水をくれて　ありがとう[n]やっと　元気になったよ",
-  "en": ""
+  "en": "Thank you for the water. I finally feel better."
  },
  {
   "id": "e189:0059",
   "at": 2412,
   "jp": "元気になったところで[n]ボクと　カードゲームで[n]ひと勝負しない?",
-  "en": ""
+  "en": "Now that I'm feeling better, would you like to play a card game with me?"
  },
  {
   "id": "e189:0060",
   "at": 2476,
   "jp": "ビンで[n]花に　水をやった",
-  "en": ""
+  "en": "You used the bottle to water the flower."
  },
  {
   "id": "e189:0061",
   "at": 2502,
   "jp": "・・・どうやら[n]カードが　足りないようだね",
-  "en": ""
+  "en": "...Oh, it looks like you don't have enough cards."
  },
  {
   "id": "e189:0062",
   "at": 2546,
   "jp": "また　やろうね",
-  "en": ""
+  "en": "Let's play again, okay?"
  },
  {
   "id": "e189:0063",
   "at": 2562,
   "jp": "それじゃあ　いくよ",
-  "en": ""
+  "en": "All right, here I go."
  },
  {
   "id": "e189:0064",
   "at": 2582,
   "jp": "相手をしてくれて[n]ありがとう",
-  "en": ""
+  "en": "Thank you for playing with me."
  },
  {
   "id": "e189:0065",
@@ -406,7 +406,7 @@
   "id": "e189:0066",
   "at": 2614,
   "jp": "それじゃあ[n]カードをあげよう",
-  "en": ""
+  "en": "Then I'll give you a card."
  },
  {
   "id": "e189:0067",
@@ -419,19 +419,19 @@
   "id": "e189:0068",
   "at": 2678,
   "jp": "ここで　休めば[n]つかれが　取れそうだ",
-  "en": ""
+  "en": "It looks like a rest here would take your tiredness away."
  },
  {
   "id": "e189:0069",
   "at": 2716,
   "jp": "ママキャスは　死んでいるようだ",
-  "en": ""
+  "en": "It seems Mama Cass is dead."
  },
  {
   "id": "e189:0070",
   "at": 2748,
   "jp": "よし![n]ボクの力で[n]だんろに　火をつけよう",
-  "en": ""
+  "en": "All right![n]I'll light the hearth with my power!"
  },
  {
   "id": "e189:0071",
@@ -443,37 +443,37 @@
   "id": "e189:0072",
   "at": 2794,
   "jp": "フライパンがある",
-  "en": ""
+  "en": "There is a frying pan."
  },
  {
   "id": "e189:0073",
   "at": 2812,
   "jp": "この　番小屋のウラに[n]まきが　置いてあるよ",
-  "en": ""
+  "en": "There's some firewood out behind this keeper's hut, dear."
  },
  {
   "id": "e189:0074",
   "at": 2856,
   "jp": "えっ?[n]冷凍保存室の　とびらが[n]凍りついて　開かないって?",
-  "en": ""
+  "en": "What's that? The door to the freezer room is frozen over and won't open?"
  },
  {
   "id": "e189:0075",
   "at": 2916,
   "jp": "あの　ろくでなしが[n]私の　知らないうちに[n]そんなものを　作っていたとは・・・",
-  "en": ""
+  "en": "To think that good-for-nothing son of mine built such a thing without my knowing..."
  },
  {
   "id": "e189:0076",
   "at": 2994,
   "jp": "・・・わかった[n]これを　貸してあげよう",
-  "en": ""
+  "en": "...I see. I'll lend you this, dear."
  },
  {
   "id": "e189:0077",
   "at": 3034,
   "jp": "だんろの火が　消えている",
-  "en": ""
+  "en": "The fire in the hearth has gone out."
  },
  {
   "id": "e189:0078",
@@ -486,7 +486,7 @@
   "id": "e189:0079",
   "at": 3072,
   "jp": "何か　黒いものが[n]だんろから　はじけ飛んできた",
-  "en": ""
+  "en": "Something black popped out of the hearth."
  },
  {
   "id": "e189:0080",
@@ -499,55 +499,55 @@
   "id": "e189:0081",
   "at": 3136,
   "jp": "・・・!?[n]う　動くよ[n]ちゃんと　体が動くよ!",
-  "en": ""
+  "en": "...!?[n]I-it moves! My body's moving, right as rain!"
  },
  {
   "id": "e189:0082",
   "at": 3184,
   "jp": "呪いが　解けたみたいだよ[n]やった!　やった![n]ありがとう",
-  "en": ""
+  "en": "The curse must be broken![n]Hooray! Hooray! Thank you, dear!"
  },
  {
   "id": "e189:0083",
   "at": 3242,
   "jp": "ママ・キャスさんの　呪いが[n]解けたみたいで　よかったですね",
-  "en": ""
+  "en": "It would appear that Mama Cass-san's curse has been broken. I am so glad."
  },
  {
   "id": "e189:0084",
   "at": 3302,
   "jp": "せがれに　言っといてくれるかい[n]自分の部屋に　自画像なんか飾って[n]いばってんじゃないよ!　ってね",
-  "en": ""
+  "en": "Tell that son of mine something for me, will you? \"Don't hang your own portrait in your room and act so grand!\""
  },
  {
   "id": "e189:0085",
   "at": 3400,
   "jp": "あの子は[n]墓の番人がイヤだって[n]出て行っちまったんだよ",
-  "en": ""
+  "en": "That boy said he hated being a graveyard keeper, and off he went."
  },
  {
   "id": "e189:0086",
   "at": 3456,
   "jp": "いつか　みんなを[n]アッと言わせるんだとか[n]言ってね",
-  "en": ""
+  "en": "He was going to make everyone gasp someday, or so he said."
  },
  {
   "id": "e189:0087",
   "at": 3508,
   "jp": "で　あのありさまだよ[n]まったく　私のしつけが[n]悪かったのかねぇ・・・",
-  "en": ""
+  "en": "And just look at him now. Honestly, maybe I didn't raise him right..."
  },
  {
   "id": "e189:0088",
   "at": 3578,
   "jp": "・・・とは　言うものの[n]お礼なんて　思いつかないねぇ・・・",
-  "en": ""
+  "en": "...But for all my talk, I can't think of a way to thank you, dear..."
  },
  {
   "id": "e189:0089",
   "at": 3638,
   "jp": "何か　こまったときは[n]私のところに　来るがいいさ[n]できるだけのことはするよ",
-  "en": ""
+  "en": "If you're ever in trouble, you come and see me, dear. I'll do whatever I can."
  },
  {
   "id": "e189:0090",
@@ -559,13 +559,13 @@
   "id": "e189:0091",
   "at": 3716,
   "jp": "なるほど　ママ・キャスさんの[n]呪いを　解くには[n]呪いの指輪が　必要なのですね",
-  "en": ""
+  "en": "I see. In order to break Mama Cass-san's curse, the Cursed Ring is required."
  },
  {
   "id": "e189:0092",
   "at": 3794,
   "jp": "あの博士なら[n]何か　知っているかもしれません[n]聞いてみませんか?",
-  "en": ""
+  "en": "That doctor may know something about it. Shall we go and ask him?"
  },
  {
   "id": "e189:0093",
@@ -577,37 +577,37 @@
   "id": "e189:0094",
   "at": 3862,
   "jp": "そうだね　聞いてみよう[n]いや　やめておこう[n]えっ　何だって?",
-  "en": ""
+  "en": "Yes, let's ask him[n]No, let's leave it alone[n]Huh? What was that?"
  },
  {
   "id": "e189:0095",
   "at": 3924,
   "jp": "それでは[n]さっそく　聞きに行きましょう",
-  "en": ""
+  "en": "Then let us go and ask him at once."
  },
  {
   "id": "e189:0096",
   "at": 3964,
   "jp": "しょれは　しゃておき[n]えっと　何かボクに用事でも・・・?",
-  "en": ""
+  "en": "Well, never mind that. Um, did you jusht need me for something...?"
  },
  {
   "id": "e189:0097",
   "at": 4022,
   "jp": "しかし　わたくしが博士に聞いても[n]博士は　聞く耳を持ってくれないでしょう[n]あなたが　博士に聞いて下さい",
-  "en": ""
+  "en": "However, if I were to ask the doctor, he would not listen to me. Please ask him yourself."
  },
  {
   "id": "e189:0098",
   "at": 4126,
   "jp": "そうでしょうか・・・",
-  "en": ""
+  "en": "Do you truly think so...?"
  },
  {
   "id": "e189:0099",
   "at": 4148,
   "jp": "休んで[n]体力が　回復した",
-  "en": ""
+  "en": "You had a rest.[n]Your HP was restored."
  },
  {
   "id": "e189:0100",
@@ -620,175 +620,175 @@
   "id": "e189:0101",
   "at": 4202,
   "jp": "・・・どうやら[n]さっき　だんろになげ入れた[n]呪いの指輪のようだ",
-  "en": ""
+  "en": "...It seems to be the Cursed Ring you threw into the hearth a while ago."
  },
  {
   "id": "e189:0102",
   "at": 4266,
   "jp": "あっ!　[name]しゃん[n]早く　来て下しゃい",
-  "en": ""
+  "en": "Ah! [name]-shan![n]Come quickly, pleashe!"
  },
  {
   "id": "e189:0103",
   "at": 4304,
   "jp": "[name]しゃんが　いない間に[n]ママしゃんが　なくなったんでしゅ",
-  "en": ""
+  "en": "While you were away, [name]-shan... Mama-shan passed away."
  },
  {
   "id": "e189:0104",
   "at": 4362,
   "jp": "きっと　博しぇの使った[n]呪いの指輪の　えいきょうでしょう",
-  "en": ""
+  "en": "It must be because of the Cursed Ring the Doctor used on her."
  },
  {
   "id": "e189:0105",
   "at": 4420,
   "jp": "しょしたら　博しぇが[n]急に　何かの研究を[n]やり始めたみたいなんでしゅ",
-  "en": ""
+  "en": "And then, all of a sudden, the Doctor seems to have started researching something."
  },
  {
   "id": "e189:0106",
   "at": 4490,
   "jp": "もしかしたら　博しぇは[n]ママしゃんを[n]生き返らしぇるのかも知れましぇん",
-  "en": ""
+  "en": "It might be that the Doctor is going to bring Mama-shan back to life."
  },
  {
   "id": "e189:0107",
   "at": 4562,
   "jp": "前に　博しぇから[n]聞いたことがあるんでしゅが・・・",
-  "en": ""
+  "en": "The Doctor told me about it once, a while ago..."
  },
  {
   "id": "e189:0108",
   "at": 4614,
   "jp": "いにしえのしょしぇい術というのが[n]あるらしいんでしゅよ",
-  "en": ""
+  "en": "He said there's an ancient art of revival, yesh."
  },
  {
   "id": "e189:0109",
   "at": 4670,
   "jp": "ただ　しょしぇいの術は[n]大変むじゅかしいと　聞きましゅ[n]しょんなことを　博しぇがなじぇ・・・?",
-  "en": ""
+  "en": "Only, I hear the art of revival is terribly difficult. Why would the Doctor try a thing like that...?"
  },
  {
   "id": "e189:0110",
   "at": 4766,
   "jp": "しょれよりも　ボクがわからないのが[n]なじぇ　嫌っているママしゃんのために[n]研究をしゅるかってことでしゅ",
-  "en": ""
+  "en": "But what I really don't understand is why he'd do research for Mama-shan, when he hates her sho."
  },
  {
   "id": "e189:0111",
   "at": 4870,
   "jp": "今まで　博しぇは[n]自分のためだけに　研究や実験を[n]しゅるような人だったのに・・・",
-  "en": ""
+  "en": "Until now, the Doctor only ever did his research and experiments for himself..."
  },
  {
   "id": "e189:0112",
   "at": 4952,
   "jp": "この前は[n]ムリヤリ　知恵の書を取ったりして[n]しゅみましぇんでした",
-  "en": ""
+  "en": "I'm shorry about last time, taking the Books of Wisdom by force and all."
  },
  {
   "id": "e189:0113",
   "at": 5018,
   "jp": "悪いと　わかっていたんでしゅが[n]博しぇの助手としては・・・[n]本当に　しゅみましぇん",
-  "en": ""
+  "en": "I knew it was wrong, but as the Doctor's helper... I'm truly shorry."
  },
  {
   "id": "e189:0114",
   "at": 5102,
   "jp": "信じては　いただけないと思うのでしゅが[n]博しぇは本当は　いい人なんでしゅ",
-  "en": ""
+  "en": "I don't suppose you'll believe me, but the Doctor is really a good person."
  },
  {
   "id": "e189:0115",
   "at": 5176,
   "jp": "しょれだけは　わかって下しゃい[n]だからきっと　博しぇは[n]ママしゃんを　生き返らしぇようと・・・",
-  "en": ""
+  "en": "Pleashe, understand that much. That's why I'm sure the Doctor means to bring Mama-shan back to life..."
  },
  {
   "id": "e189:0116",
   "at": 5272,
   "jp": "えっ　またバリケードが[n]ふしゃがっているんでしゅか?[n]きっと　博しぇが・・・",
-  "en": ""
+  "en": "Huh? The barricade is blocking the way again? The Doctor must have..."
  },
  {
   "id": "e189:0117",
   "at": 5350,
   "jp": "・・・じゃあ　ボクが[n]通れるようにしておきましゅ",
-  "en": ""
+  "en": "...Then I'll clear it sho you can get through."
  },
  {
   "id": "e189:0118",
   "at": 5400,
   "jp": "博しぇは　きっと[n]自分の部屋にいるはじゅでしゅ",
-  "en": ""
+  "en": "The Doctor should be in his own room, I'm sure of it."
  },
  {
   "id": "e189:0119",
   "at": 5448,
   "jp": "とりあえじゅ　博しぇに会って[n]しょしぇいの話を　聞いてみて下しゃい",
-  "en": ""
+  "en": "For now, pleashe go and see the Doctor, and ask him about the revival."
  },
  {
   "id": "e189:0120",
   "at": 5516,
   "jp": "では・・・",
-  "en": ""
+  "en": "Well then..."
  },
  {
   "id": "e189:0121",
   "at": 5528,
   "jp": "ウソおっしゃい[n]あたいは　あの博士に[n]ひどい目に　あわされたんだから!",
-  "en": ""
+  "en": "Liar![n]That doctor was just horrible to me, I'll have ya know!"
  },
  {
   "id": "e189:0122",
   "at": 5600,
   "jp": "ねえ　[name][n]あなたは　あの博士のこと[n]どう思う?",
-  "en": ""
+  "en": "Hey, [name].[n]What do you think of that doctor?"
  },
  {
   "id": "e189:0123",
   "at": 5648,
   "jp": "君の言う通り　悪い[奴$0352][n]ピッケの言う通り　本当はいい人[n]もう一度聞く",
-  "en": ""
+  "en": "You're right, he's a bad man[n]Pikke's right, he's a good person[n]Ask again"
  },
  {
   "id": "e189:0124",
   "at": 5716,
   "jp": "そうだよね[n]やっぱり　そうだよね",
-  "en": ""
+  "en": "Right?[n]I knew it. I just knew it."
  },
  {
   "id": "e189:0125",
   "at": 5750,
   "jp": "えっ?　何言ってるの?[n]あたいの気も知らないで・・・",
-  "en": ""
+  "en": "Huh? What're ya saying?[n]You've got no idea how I feel..."
  },
  {
   "id": "e189:0126",
   "at": 5804,
   "jp": "まあ　ボクや博しぇが[n]悪く思われても[n]しかたがないでしゅ・・・",
-  "en": ""
+  "en": "Well, if people think badly of me and the Doctor, it can't be helped..."
  },
  {
   "id": "e189:0127",
   "at": 5868,
   "jp": "でも　今[n]博しぇは・・・[n]・・・い　いえ　何でもないでしゅ",
-  "en": ""
+  "en": "But right now, the Doctor is...[n]...N-no, it's nothing."
  },
  {
   "id": "e189:0128",
   "at": 5928,
   "jp": "博しぇ・・・[n]これを機に　昔の博しぇに[n]戻ると　いいんでしゅが・・・",
-  "en": ""
+  "en": "Doctor...[n]I do hope this turns him back into the Doctor he used to be..."
  },
  {
   "id": "e189:0129",
   "at": 5998,
   "jp": "しゅこし　口が悪いのは[n]自分の本音が　なかなか言えない[n]照れかくしなんでしゅよ",
-  "en": ""
+  "en": "If he's a little rude, it's jusht to hide how shy he is. He can never quite say what he really feels."
  },
  {
   "id": "e189:0130",
@@ -800,37 +800,37 @@
   "id": "e189:0131",
   "at": 6080,
   "jp": "ママ・キャスの　かみのけを抜く[n]何もしない",
-  "en": ""
+  "en": "Pull out one of Mama Cass's hairs[n]Do nothing"
  },
  {
   "id": "e189:0132",
   "at": 6124,
   "jp": "死者のかみのけを　手に入れた",
-  "en": ""
+  "en": "Got the Hair of the Dead!"
  },
  {
   "id": "e189:0133",
   "at": 6154,
   "jp": "あっ!　[name]しゃん[n]・・・は　早く　秘薬を・・・",
-  "en": ""
+  "en": "Ah! [name]-shan![n]...H-hurry, the elixir..."
  },
  {
   "id": "e189:0134",
   "at": 6202,
   "jp": "蘇生の秘薬を[n]ママ・キャスの口に[n]ふくませた",
-  "en": ""
+  "en": "You put the Revival Elixir to Mama Cass's lips and let her drink."
  },
  {
   "id": "e189:0135",
   "at": 6248,
   "jp": "・[pause:16]・[pause:16]・[pause:16]・[pause:16]・[pause:16]・[pause:16]・[pause:16]・",
-  "en": ""
+  "en": ".[pause:16].[pause:16].[pause:16].[pause:16].[pause:16].[pause:16].[pause:16]."
  },
  {
   "id": "e189:0136",
   "at": 6280,
   "jp": "・・・な　何も起こらない[n]えっ?　しょんな・・・[n]手後れ・・・!?",
-  "en": ""
+  "en": "...N-nothing's happening.[n]Huh? But that can't be...[n]Are we too late...!?"
  },
  {
   "id": "e189:0137",
@@ -842,265 +842,265 @@
   "id": "e189:0138",
   "at": 6350,
   "jp": "・[pause:16]・[pause:16]・[pause:16]ダ[pause:16]メ[pause:16]・[pause:16]・[pause:16]だ!",
-  "en": ""
+  "en": ".[pause:16].[pause:16].[pause:16]It's[pause:16] no[pause:16].[pause:16].[pause:16]use!"
  },
  {
   "id": "e189:0139",
   "at": 6384,
   "jp": "[name]しゃん[n]ボ　ボクは　博しぇの助手として[n]失格でしゅ・・・",
-  "en": ""
+  "en": "[name]-shan...[n]I-I'm not fit to be the Doctor's helper..."
  },
  {
   "id": "e189:0140",
   "at": 6444,
   "jp": "グスン・・・",
-  "en": ""
+  "en": "*Sniff*..."
  },
  {
   "id": "e189:0141",
   "at": 6458,
   "jp": "・[pause:16]・[pause:16]・[pause:16]ウ[pause:16]ー[pause:16]ン",
-  "en": ""
+  "en": ".[pause:16].[pause:16].[pause:16]M[pause:16]m[pause:16]m"
  },
  {
   "id": "e189:0142",
   "at": 6482,
   "jp": "・・・!?[n]こ　ここは・・・?",
-  "en": ""
+  "en": "...!?[n]Wh-where am I...?"
  },
  {
   "id": "e189:0143",
   "at": 6514,
   "jp": "よっ!　[pause:16]と・・・",
-  "en": ""
+  "en": "Upsy...[pause:16]daisy..."
  },
  {
   "id": "e189:0144",
   "at": 6534,
   "jp": "えっ?[n]マ　ママしゃん![n]・・・生き返ったんでしゅね!",
-  "en": ""
+  "en": "Huh?[n]M-Mama-shan![n]...You've come back to life!"
  },
  {
   "id": "e189:0145",
   "at": 6590,
   "jp": "やった　やった![n]ママしゃんが　生き返った[n][name]しゃん",
-  "en": ""
+  "en": "Hooray! Hooray![n]Mama-shan has come back to life, [name]-shan!"
  },
  {
   "id": "e189:0146",
   "at": 6644,
   "jp": "あれ　[name]",
-  "en": ""
+  "en": "Why, [name]."
  },
  {
   "id": "e189:0147",
   "at": 6654,
   "jp": "それに　ピッケも・・・",
-  "en": ""
+  "en": "And Pikke, too..."
  },
  {
   "id": "e189:0148",
   "at": 6678,
   "jp": "・・・生き返ったって[n]一体　どういうことかねぇ?[n]この私がかい?",
-  "en": ""
+  "en": "...Come back to life, you say? Whatever do you mean, dear? Me, of all people?"
  },
  {
   "id": "e189:0149",
   "at": 6744,
   "jp": "実は・・・",
-  "en": ""
+  "en": "The truth is..."
  },
  {
   "id": "e189:0150",
   "at": 6756,
   "jp": "えっ?[n]あの　ろくでなしのせがれが[n]死んだ私を　生き返らせたって?",
-  "en": ""
+  "en": "What? I was dead, and that good-for-nothing son of mine brought me back to life?"
  },
  {
   "id": "e189:0151",
   "at": 6824,
   "jp": "・・・そ　そうかい",
-  "en": ""
+  "en": "...I-is that so?"
  },
  {
   "id": "e189:0152",
   "at": 6844,
   "jp": "[name]しゃん[n]ボクは　しゃっしょく[n]博しぇに　伝えに行きましゅ",
-  "en": ""
+  "en": "[name]-shan, I'll go and tell the Doctor right away."
  },
  {
   "id": "e189:0153",
   "at": 6904,
   "jp": "後で　[name]しゃんも[n]来て下しゃい",
-  "en": ""
+  "en": "Pleashe come along later too, [name]-shan."
  },
  {
   "id": "e189:0154",
   "at": 6936,
   "jp": "そういえば　私は[n]何か　長い間[n]夢を見ていたような気がするねぇ",
-  "en": ""
+  "en": "Come to think of it, dear, I feel as though I was dreaming for a very long time."
  },
  {
   "id": "e189:0155",
   "at": 7000,
   "jp": "えっ?　どんな夢かって?",
-  "en": ""
+  "en": "Hm? What sort of dream, you ask?"
  },
  {
   "id": "e189:0156",
   "at": 7026,
   "jp": "・・・ウーン?[n]ハッキリ　思い出せないんだけど[n]小さい頃の　せがれの夢さ",
-  "en": ""
+  "en": "...Hmm. I can't recall it clearly, but it was about that son of mine, when he was little."
  },
  {
   "id": "e189:0157",
   "at": 7100,
   "jp": "私が　カゼをひいて寝込んだことがあってね[n]そのときに　あの子が私のために[n]必死で　薬を作ってくれたんだよ",
-  "en": ""
+  "en": "I'd caught a cold once and taken to my bed, you see. And that boy worked desperately to make me some medicine."
  },
  {
   "id": "e189:0158",
   "at": 7206,
   "jp": "あの子も　昔は[n]そんな　やさしいところも[n]あったんだよ",
-  "en": ""
+  "en": "Even that boy had a kind side to him, once upon a time."
  },
  {
   "id": "e189:0159",
   "at": 7262,
   "jp": "とにかく　せがれに会ったら[n]よろしく言っといてくれないかい?",
-  "en": ""
+  "en": "Anyway, if you see my son, give him my best, won't you, dear?"
  },
  {
   "id": "e189:0160",
   "at": 7324,
   "jp": "あの子も　私もそうだけど[n]こういうことは　面と向かってじゃ[n]照れるからねぇ・・・",
-  "en": ""
+  "en": "That boy's the same as me. This sort of thing is embarrassing to say face to face..."
  },
  {
   "id": "e189:0161",
   "at": 7406,
   "jp": "えっ　せがれが[n]そんな　書き置きを残して[n]出て行ったって?",
-  "en": ""
+  "en": "What? My son left a note like that behind and went away?"
  },
  {
   "id": "e189:0162",
   "at": 7466,
   "jp": "あの子は　昔からそういう子さ[n]今さら　そんな事言われたって[n]私は　少しもおどろかないよ[n]むしろ[n]あの子なりの答えだと思って[n]そっとしておくつもりさ",
-  "en": ""
+  "en": "That boy has always been like that. It doesn't surprise me one bit to hear it now.[page]If anything, I'll take it as his own kind of answer, and leave him be."
  },
  {
   "id": "e189:0163",
   "at": 7554,
   "jp": "むしろ[n]あの子なりの答えだと思って[n]そっとしておくつもりさ",
-  "en": ""
+  "en": "If anything, I'll take it as his own kind of answer, and leave him be."
  },
  {
   "id": "e189:0164",
   "at": 7614,
   "jp": "まあ　でも[n]あの子も少しは　昔のあの子に[n]戻ってくれたみたいだしねぇ",
-  "en": ""
+  "en": "Ah, well. It does sound as though he's gone back a little to the boy he used to be."
  },
  {
   "id": "e189:0165",
   "at": 7684,
   "jp": "あの子が[n]いつ帰ってきてもいいように[n]準備だけは　しておこうかねぇ",
-  "en": ""
+  "en": "I'd best have everything ready, at least, so that boy can come home whenever he likes."
  },
  {
   "id": "e189:0166",
   "at": 7752,
   "jp": "ママ・キャスが　生き返ったんだね[n]よかったね",
-  "en": ""
+  "en": "So Mama Cass came back to life.[n]Good for her, eh?"
  },
  {
   "id": "e189:0167",
   "at": 7798,
   "jp": "あたいが　あんたに[n]宿ったかいがあったよ",
-  "en": ""
+  "en": "Guess it was worth my while, dwelling in ya."
  },
  {
   "id": "e189:0168",
   "at": 7840,
   "jp": "・・・・・・・",
-  "en": ""
+  "en": "......."
  },
  {
   "id": "e189:0169",
   "at": 7856,
   "jp": "・・・ま　まあ　あたいは[n]別に　蘇生なんて[n]どうでもよかったんだけどね",
-  "en": ""
+  "en": "...W-well, it's not like I cared one bit about any revival."
  },
  {
   "id": "e189:0170",
   "at": 7928,
   "jp": "あんたが[n]どうしてもって言うからさ[n]しかたなくだよ　しかたなく!",
-  "en": ""
+  "en": "You just wouldn't stop begging me, that's all. I had no choice, got it? No choice!"
  },
  {
   "id": "e189:0171",
   "at": 7994,
   "jp": "あ　ありがとうごじゃいましゅ[n][name]しゃんともども[n]何とお礼を言っていいやら・・・",
-  "en": ""
+  "en": "Th-thank you ever sho much.[n][name]-shan and I jusht don't know how to thank you enough..."
  },
  {
   "id": "e189:0172",
   "at": 8074,
   "jp": "言っとくけど　あの博士には[n]絶対に　言っちゃだめだからね[n]ぜぇーったいにね!",
-  "en": ""
+  "en": "But listen, don't ya dare tell that doctor. Not ever. Ne-e-ever!"
  },
  {
   "id": "e189:0173",
   "at": 8152,
   "jp": "わ　わかってましゅよ・・・",
-  "en": ""
+  "en": "Y-yesh, I understand..."
  },
  {
   "id": "e189:0174",
   "at": 8180,
   "jp": "ここにある　材料を使って[n]簡単な料理が作れそうだ",
-  "en": ""
+  "en": "It seems you could make a simple meal with the ingredients here."
  },
  {
   "id": "e189:0175",
   "at": 8230,
   "jp": "料理を作る[n]作らない",
-  "en": ""
+  "en": "Cook a meal[n]Don't cook"
  },
  {
   "id": "e189:0176",
   "at": 8252,
   "jp": "料理ができた",
-  "en": ""
+  "en": "The meal is ready."
  },
  {
   "id": "e189:0177",
   "at": 8266,
   "jp": "自分で食べる[n]ママ・キャスに食べさせる",
-  "en": ""
+  "en": "Eat it yourself[n]Give it to Mama Cass"
  },
  {
   "id": "e189:0178",
   "at": 8306,
   "jp": "体力が回復した",
-  "en": ""
+  "en": "Your HP was restored."
  },
  {
   "id": "e189:0179",
   "at": 8322,
   "jp": "えっ?　料理を作ってくれたのかい[n]・・・わざわざ　ありがとね[n]それじゃあ　さっそくいただくよ",
-  "en": ""
+  "en": "What's this? You cooked for me?[n]...You shouldn't have, dear. Thank you. Well then, I'll tuck right in."
  },
  {
   "id": "e189:0180",
   "at": 8416,
   "jp": "はい　ごちそうさま[n]・・・本当は　わたしが[n]作ってあげなきゃ　いけないのにねぇ",
-  "en": ""
+  "en": "There, that was lovely.[n]...Really, though, I'm the one who ought to be cooking for you, dear."
  },
  {
   "id": "e189:0181",
   "at": 8496,
   "jp": "しかし　材料がないので[n]料理は作れない",
-  "en": ""
+  "en": "But there are no ingredients, so you can't cook a meal."
  },
  {
   "id": "e189:0182",
@@ -1112,19 +1112,19 @@
   "id": "e189:0183",
   "at": 8538,
   "jp": "ウー　さむいねえ[n][name]も[n]カゼひかないように　気をつけるんだよ",
-  "en": ""
+  "en": "Ooh, it's chilly. You mind you don't catch a cold too, [name]."
  },
  {
   "id": "e189:0184",
   "at": 8600,
   "jp": "もし　カゼをひいたなら[n]トカゲのくんせいが　よく効くよ",
-  "en": ""
+  "en": "If you do catch a cold, dear, Smoked Lizard works wonders."
  },
  {
   "id": "e189:0185",
   "at": 8656,
   "jp": "昔　あの子が[n]トカゲを　そこのだんろでいぶして[n]作ってくれた薬さ",
-  "en": ""
+  "en": "It's a medicine that boy made for me long ago. He smoked a lizard over that very hearth."
  },
  {
   "id": "e189:0186",
@@ -1137,7 +1137,7 @@
   "id": "e189:0187",
   "at": 8754,
   "jp": "あの子は　今ごろ[n]どうしているかねぇ",
-  "en": ""
+  "en": "I wonder what that boy is up to right now..."
  },
  {
   "id": "e189:0188",

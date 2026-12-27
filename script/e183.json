@@ -3,19 +3,19 @@
   "id": "e183:0000",
   "at": 86,
   "jp": "井戸がある",
-  "en": ""
+  "en": "There is a well."
  },
  {
   "id": "e183:0001",
   "at": 98,
   "jp": "のぞきこむ[n]何か　なげ入れる[n]何もしない",
-  "en": ""
+  "en": "Look inside[n]Throw something in[n]Do nothing"
  },
  {
   "id": "e183:0002",
   "at": 140,
   "jp": "深そうな井戸だ",
-  "en": ""
+  "en": "The well looks deep."
  },
  {
   "id": "e183:0003",
@@ -28,25 +28,25 @@
   "id": "e183:0004",
   "at": 168,
   "jp": "み・水・・・",
-  "en": ""
+  "en": "W-water..."
  },
  {
   "id": "e183:0005",
   "at": 182,
   "jp": "イテッ!　だれじゃ?",
-  "en": ""
+  "en": "Ouch! Who's there?"
  },
  {
   "id": "e183:0006",
   "at": 204,
   "jp": "井戸の中から　精霊が現れた",
-  "en": ""
+  "en": "A spirit appeared from the well."
  },
  {
   "id": "e183:0007",
   "at": 232,
   "jp": "かたわらに落ちていた石を[n]井戸の中に　投げ入れてみたが[n]音はしなかった",
-  "en": ""
+  "en": "You threw a stone that was lying nearby into the well, but it made no sound."
  },
  {
   "id": "e183:0008",
@@ -73,181 +73,181 @@
   "id": "e183:0011",
   "at": 356,
   "jp": "今　この不思議な井戸に[n]石を落としたのは　おぬしか?",
-  "en": ""
+  "en": "Was it you who dropped a stone into this mysterious well just now?"
  },
  {
   "id": "e183:0012",
   "at": 410,
   "jp": "はい[n]いいえ[n]えっ　何だって?",
-  "en": ""
+  "en": "Yes[n]No[n]Huh? What was that?"
  },
  {
   "id": "e183:0013",
   "at": 442,
   "jp": "ちゃんと[n]ワシの話を聞かんか![n]もう一度　聞くぞ",
-  "en": ""
+  "en": "Listen properly when I'm talking to you! I'll ask you one more time!"
  },
  {
   "id": "e183:0014",
   "at": 492,
   "jp": "ずいぶん勝ち気じゃのう[n]・・・おぬしみたいな[奴$0352]はのう[n]カードゲームで勝負じゃ!",
-  "en": ""
+  "en": "Feisty one, eh?[n]...For the likes of you, there's only one thing for it. A card game!"
  },
  {
   "id": "e183:0015",
   "at": 572,
   "jp": "・・・何?[n]カードが　足りんじゃと",
-  "en": ""
+  "en": "...What's that?[n]Not enough cards, you say?"
  },
  {
   "id": "e183:0016",
   "at": 608,
   "jp": "・・・ワシのをくれてやる",
-  "en": ""
+  "en": "...Hmph. You can have some of mine."
  },
  {
   "id": "e183:0017",
   "at": 634,
   "jp": "さあ　いくぞい!",
-  "en": ""
+  "en": "Right, here I come!"
  },
  {
   "id": "e183:0018",
   "at": 652,
   "jp": "受けて立つ[n]許してもらう",
-  "en": ""
+  "en": "Accept the challenge[n]Ask for forgiveness"
  },
  {
   "id": "e183:0019",
   "at": 678,
   "jp": "むむむ・・・[n]どうやら　口だけでは[n]ないようじゃな",
-  "en": ""
+  "en": "Hrrrm...[n]It seems you're not all talk after all."
  },
  {
   "id": "e183:0020",
   "at": 730,
   "jp": "最近　この不思議な井戸に[n]おもしろがって　物をすてる[奴$0352]がおる",
-  "en": ""
+  "en": "Lately there are folk who think it's funny to throw things away in this mysterious well."
  },
  {
   "id": "e183:0021",
   "at": 792,
   "jp": "このごにおよんで[n]そんな返事をするとは・・・[n]許さん　こらしめてやる!",
-  "en": ""
+  "en": "You'd give me an answer like that, even now...? I won't have it! I'll teach you a lesson!"
  },
  {
   "id": "e183:0022",
   "at": 864,
   "jp": "恐らく[n]ほとんどが　ゆうれいたちの[n]しわざじゃろう",
-  "en": ""
+  "en": "I'd wager most of it is the ghosts' doing."
  },
  {
   "id": "e183:0023",
   "at": 916,
   "jp": "この前も　変な男が[n]こんな指輪を　すてに来た",
-  "en": ""
+  "en": "Just the other day, some strange man came and threw away this ring, too."
  },
  {
   "id": "e183:0024",
   "at": 962,
   "jp": "あっ!　それは・・・",
-  "en": ""
+  "en": "Ah! That is..."
  },
  {
   "id": "e183:0025",
   "at": 984,
   "jp": "その指輪は　きっと[n]ママ・キャスさんが　探していた[n]呪いの指輪ですわ!",
-  "en": ""
+  "en": "That ring must surely be the Cursed Ring that Mama Cass-san was looking for!"
  },
  {
   "id": "e183:0026",
   "at": 1056,
   "jp": "井戸の精霊さん![n]この人が　石を落としたことは[n]あやまります",
-  "en": ""
+  "en": "Well Spirit-san! Please accept my apologies for the stone this person dropped."
  },
  {
   "id": "e183:0027",
   "at": 1118,
   "jp": "ワシは　井戸の精霊じゃ!",
-  "en": ""
+  "en": "The well spirit, that's what I am!"
  },
  {
   "id": "e183:0028",
   "at": 1144,
   "jp": "ですから　その指輪を[n]ゆずってくれませんか?[n]どうしても　必要なんです",
-  "en": ""
+  "en": "And so, would you please let us have that ring? We need it, whatever it takes."
  },
  {
   "id": "e183:0029",
   "at": 1216,
   "jp": "ワシは別に　かまわん[n]この指輪は　くれてやろう[n]じゃが・・・",
-  "en": ""
+  "en": "I don't mind a bit. This ring is yours for the taking. But..."
  },
  {
   "id": "e183:0030",
   "at": 1278,
   "jp": "もう二度と[n]この井戸に　物をすてないことを[n]約束してくれるか?",
-  "en": ""
+  "en": "Will you promise me never to throw anything away in this well again?"
  },
  {
   "id": "e183:0031",
   "at": 1342,
   "jp": "よし　わかった[n]この指輪は　おぬしに[n]くれてやろう",
-  "en": ""
+  "en": "Good, that settles it. I'll let you have this ring."
  },
  {
   "id": "e183:0032",
   "at": 1394,
   "jp": "呪いの指輪を　手に入れた",
-  "en": ""
+  "en": "Got the Cursed Ring!"
  },
  {
   "id": "e183:0033",
   "at": 1420,
   "jp": "これで　ママ・キャスさんの[n]呪いが　解けますわ[n]さっそく　持って行きましょう",
-  "en": ""
+  "en": "With this, Mama Cass-san's curse can be broken. Let us take it to her at once."
  },
  {
   "id": "e183:0034",
   "at": 1498,
   "jp": "おいおい[n]さっき言ったことは　ウソか?[n]もう一度聞くぞ",
-  "en": ""
+  "en": "Now, hold on. Was that a lie, what you said before? I'll ask you one more time."
  },
  {
   "id": "e183:0035",
   "at": 1554,
   "jp": "もしかしたら[n]前に　指輪をここにすてた[奴$0352]とは[n]モンストロルムとかいう男か?",
-  "en": ""
+  "en": "Could it be that the fellow who threw the ring away here was a man by the name of Monstrorum?"
  },
  {
   "id": "e183:0036",
   "at": 1630,
   "jp": "もしそうならば[n]あいつは　とんでもない[奴$0352]じゃ",
-  "en": ""
+  "en": "If it was, then he's an utter scoundrel, that one."
  },
  {
   "id": "e183:0037",
   "at": 1676,
   "jp": "実験のために[n]地下水を　使いすぎておる",
-  "en": ""
+  "en": "He uses far too much groundwater for his experiments."
  },
  {
   "id": "e183:0038",
   "at": 1716,
   "jp": "おかげで　この井戸も[n]水が　ほとんどないんじゃ・・・",
-  "en": ""
+  "en": "Thanks to him, there's hardly any water left in this well, either..."
  },
  {
   "id": "e183:0039",
   "at": 1770,
   "jp": "ワシも　もう[n]長くはないじゃろう・・・",
-  "en": ""
+  "en": "I don't suppose I've got long left myself..."
  },
  {
   "id": "e183:0040",
   "at": 1810,
   "jp": "また　墓場のゆうれい達は[n]あの博士の　実験の[n]ぎせいになった者達だと聞く・・・",
-  "en": ""
+  "en": "And the ghosts in the graveyard, so I hear, are folk who fell victim to that doctor's experiments..."
  },
  {
   "id": "e183:0041",

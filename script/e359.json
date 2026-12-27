@@ -3,13 +3,13 @@
   "id": "e359:0000",
   "at": 58,
   "jp": "テスト00123456789あいう[n]かきくけこさしすせそたちつてとなに[n]はひふへほまみむめもやゆよわをん",
-  "en": ""
+  "en": "Test 0 0123456789[n]ABCDEFGHIJKLMNOPQRSTUVWXYZ[n]abcdefghijklmnopqrstuvwxyz"
  },
  {
   "id": "e359:0001",
   "at": 164,
   "jp": "テスト10123456789アイウ[n]カキクケコサシスセソタチツテトナニ[n]ハヒフヘホマミムメモヤユヨワヲン",
-  "en": ""
+  "en": "Test 1 0123456789[n]ABCDEFGHIJKLMNOPQRSTUVWXYZ[n]abcdefghijklmnopqrstuvwxyz"
  },
  {
   "id": "e359:0002",
@@ -162,19 +162,19 @@
   "id": "e359:0023",
   "at": 846,
   "jp": "いやがらせのリシドはこののうりょく[n]をうしなって,:エンチャントされて[n]いるクリーチャーはしょうかんよいに",
-  "en": ""
+  "en": "Enraging Licid loses this ability and becomes a creature enchantment that reads :Enchanted creature is not affected"
  },
  {
   "id": "e359:0024",
   "at": 954,
   "jp": "えいきょうされない:とかかれたエン[n]チャント(クリーチャー)となり,ク[n]リーチャーではなくなる。",
-  "en": ""
+  "en": "by summoning sickness: and is no longer a creature."
  },
  {
   "id": "e359:0025",
   "at": 1052,
   "jp": "ずーむ03",
-  "en": ""
+  "en": "Zoom 03"
  },
  {
   "id": "e359:0026",

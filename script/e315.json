@@ -3,7 +3,7 @@
   "id": "e315:0000",
   "at": 36,
   "jp": "まだ　気がつかないのか　[name]よ[n]希望など無いのだ　希望など![page]そんなものを　持ち続けたまま[n]大人になってもらっては　こまるのだ[page]",
-  "en": ""
+  "en": "Do you still not see, [name]? There is no hope. No such thing as hope![page]It simply won't do to have you grow up still holding on to something like that.[page]"
  },
  {
   "id": "e315:0001",
@@ -33,13 +33,13 @@
   "id": "e315:0005",
   "at": 172,
   "jp": "希望など無いのだよ　希望など[page]",
-  "en": ""
+  "en": "There is no hope, I tell you. No such thing as hope.[page]"
  },
  {
   "id": "e315:0006",
   "at": 204,
   "jp": "[name]!![n]希望の光よ!　受けとって!!![page]",
-  "en": ""
+  "en": "[name]!![n]The light of hope! Take it!!![page]"
  },
  {
   "id": "e315:0007",

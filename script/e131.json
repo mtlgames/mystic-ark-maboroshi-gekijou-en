@@ -3,31 +3,31 @@
   "id": "e131:0000",
   "at": 350,
   "jp": "黒犬に　おしりを　かまれてから[n]こわくて家に　かくれていたんだ",
-  "en": ""
+  "en": "Ever since the black dog bit me on the behind, I've been hiding in my house, scared stiff."
  },
  {
   "id": "e131:0001",
   "at": 414,
   "jp": "むかしは　おとなしい　ペットだったのに",
-  "en": ""
+  "en": "And he used to be such a gentle pet..."
  },
  {
   "id": "e131:0002",
   "at": 454,
   "jp": "ヴィルデ・フラウなら[n]何か知っているかも[pause:32]・[pause:32]・[pause:32]・[pause:32]",
-  "en": ""
+  "en": "Wilde Frau might know something[pause:32].[pause:32].[pause:32].[pause:32]"
  },
  {
   "id": "e131:0003",
   "at": 510,
   "jp": "さぁ　黒犬を見つけに行こう",
-  "en": ""
+  "en": "Come on, let's go find the black dog!"
  },
  {
   "id": "e131:0004",
   "at": 538,
   "jp": "今　ヴィルデ・フラウって　言ったよね?[pause:32][n]彼女の　いばしょを　知っているなら　[n]教えてくれよ",
-  "en": ""
+  "en": "Did you just say Wilde Frau?[pause:32] If you know where she is, you gotta tell me!"
  },
  {
   "id": "e131:0005",
@@ -54,7 +54,7 @@
   "id": "e131:0008",
   "at": 760,
   "jp": "たしか　チップ達が持っていたような・・・",
-  "en": ""
+  "en": "If I remember right, Chip and the others had one..."
  },
  {
   "id": "e131:0009",
@@ -74,13 +74,13 @@
   "id": "e131:0011",
   "at": 888,
   "jp": "何かのカギが　おいてある[n]",
-  "en": ""
+  "en": "Some sort of key has been left here."
  },
  {
   "id": "e131:0012",
   "at": 916,
   "jp": "ん?[pause:32]ああ　そのカギか・・・[n]黒犬から　にげている時に　ひろったんだ",
-  "en": ""
+  "en": "Hm?[pause:32] Oh, that key... I picked it up while I was running away from the black dog."
  },
  {
   "id": "e131:0013",
@@ -93,7 +93,7 @@
   "id": "e131:0014",
   "at": 1016,
   "jp": "食器だなのカギを手に入れた",
-  "en": ""
+  "en": "Got the Cupboard Key!"
  },
  {
   "id": "e131:0015",
@@ -106,7 +106,7 @@
   "id": "e131:0016",
   "at": 1096,
   "jp": "だんろの火は　消えている",
-  "en": ""
+  "en": "The fire in the fireplace is out."
  },
  {
   "id": "e131:0017",
@@ -182,7 +182,7 @@
   "id": "e131:0027",
   "at": 1436,
   "jp": "むかし　ボクのふえを　聞いていた黒犬は[n]おとなしかったものさ・・・",
-  "en": ""
+  "en": "The black dog was such a gentle thing back in the old days, when he used to listen to my flute..."
  },
  {
   "id": "e131:0028",
@@ -209,7 +209,7 @@
   "id": "e131:0031",
   "at": 1582,
   "jp": "まったく動かない[n]まるで時が　とまっているようだ",
-  "en": ""
+  "en": "It's not moving at all.[n]It's as if time has stopped."
  },
  {
   "id": "e131:0032",
@@ -236,31 +236,31 @@
   "id": "e131:0035",
   "at": 1762,
   "jp": "だんろの火に　水をかけた",
-  "en": ""
+  "en": "You threw water on the fire in the fireplace."
  },
  {
   "id": "e131:0036",
   "at": 1788,
   "jp": "中に剣が　おちていた",
-  "en": ""
+  "en": "A sword was lying inside."
  },
  {
   "id": "e131:0037",
   "at": 1810,
   "jp": "こわれた剣を手に入れた",
-  "en": ""
+  "en": "Got the Broken Sword!"
  },
  {
   "id": "e131:0038",
   "at": 1834,
   "jp": "あっ　[pause:32]それは　銀の斧じゃないか[n]むかしは　それで作った　ふえを[n]黒犬に聞かせてやったものさ・・・・・",
-  "en": ""
+  "en": "Oh![pause:32] Isn't that the Silver Axe? Long ago I made a flute out of that silver, and I used to play it for the black dog....."
  },
  {
   "id": "e131:0039",
   "at": 1938,
   "jp": "また　ふえを作ってもらう[n]何か　ぶきを作ってもらう",
-  "en": ""
+  "en": "Have him make a flute again[n]Have him make some weapon"
  },
  {
   "id": "e131:0040",
@@ -273,19 +273,19 @@
   "id": "e131:0041",
   "at": 1998,
   "jp": "そうだ　[pause:32]テラが　とびきりのハニーティーを[n]作ったって　言ってたから[n]ごちそうに　なるといい",
-  "en": ""
+  "en": "Oh, I know![pause:32] Terra said he'd made some perfect honey tea. You should go and have him treat you to a cup."
  },
  {
   "id": "e131:0042",
   "at": 2092,
   "jp": "銀のトンカチがあれば・[pause:32]・[pause:32]・[pause:32]",
-  "en": ""
+  "en": "If only I had a silver hammer.[pause:32].[pause:32].[pause:32]"
  },
  {
   "id": "e131:0043",
   "at": 2126,
   "jp": "むかし　アークの力が宿った剣の作り方を[n]本で読んだけど　思い出せないんだ",
-  "en": ""
+  "en": "Long ago I read a book on how to make a sword with an Ark's power dwelling in it, but I can't remember how it went."
  },
  {
   "id": "e131:0044",
@@ -298,19 +298,19 @@
   "id": "e131:0045",
   "at": 2268,
   "jp": "はいっ[pause:32]　これが銀のふえだよ",
-  "en": ""
+  "en": "Here you go![pause:32] One Silver Flute."
  },
  {
   "id": "e131:0046",
   "at": 2298,
   "jp": "銀のふえを手に入れた",
-  "en": ""
+  "en": "Got the Silver Flute!"
  },
  {
   "id": "e131:0047",
   "at": 2320,
   "jp": "むかしの　黒犬が　なつかしいよ・・・",
-  "en": ""
+  "en": "I miss the black dog the way he used to be..."
  },
  {
   "id": "e131:0048",
@@ -337,25 +337,25 @@
   "id": "e131:0051",
   "at": 2482,
   "jp": "それにしても　人の物をぬすむなんて・・・",
-  "en": ""
+  "en": "Still, to think someone would steal another person's things..."
  },
  {
   "id": "e131:0052",
   "at": 2524,
   "jp": "どうせプリン達が　持ってたんだろう?",
-  "en": ""
+  "en": "I bet Pudding and the others had them all along, right?"
  },
  {
   "id": "e131:0053",
   "at": 2562,
   "jp": "プリン達が持っていた[n]アンティークショップで売られていた[n]知らない",
-  "en": ""
+  "en": "Pudding and the others had them[n]The antique shop was selling them[n]I don't know"
  },
  {
   "id": "e131:0054",
   "at": 2630,
   "jp": "やっぱりプリン達だったのか[n]あいつらの事は　2度と信用しないぞ",
-  "en": ""
+  "en": "So it was Pudding and the others after all. I'm never trusting them again!"
  },
  {
   "id": "e131:0055",
@@ -368,25 +368,25 @@
   "id": "e131:0056",
   "at": 2764,
   "jp": "知らないの?[pause:32]たぶんプリン達だよ",
-  "en": ""
+  "en": "You don't know? [pause:32]It was probably Pudding and the others."
  },
  {
   "id": "e131:0057",
   "at": 2798,
   "jp": "プリン達[n]シルクハットの男[n]知らない",
-  "en": ""
+  "en": "Pudding and the others[n]The man in the silk hat[n]I don't know"
  },
  {
   "id": "e131:0058",
   "at": 2836,
   "jp": "そうか　プリン達じゃないのか[n]人を　うたがうのは　良くないよな[n]これからは　気をつけるよ",
-  "en": ""
+  "en": "Oh, so it wasn't Pudding and the others. It's not right to doubt people, is it? I'll be more careful from now on."
  },
  {
   "id": "e131:0059",
   "at": 2926,
   "jp": "チップ達が　ぬすんだのか・・・",
-  "en": ""
+  "en": "So Chip and the others stole them..."
  },
  {
   "id": "e131:0060",
@@ -406,13 +406,13 @@
   "id": "e131:0062",
   "at": 3036,
   "jp": "思い出のオカリナ?[pause:32][n]そう言えば　むかし　作ったなー[n]でも　作り方を　忘れちゃったよ",
-  "en": ""
+  "en": "A Memory Ocarina?[pause:32][n]Come to think of it, I did make one once, ages ago. But I've forgotten how!"
  },
  {
   "id": "e131:0063",
   "at": 3122,
   "jp": "思い出の妖精を宿した",
-  "en": ""
+  "en": "Placed the Memory Fairy in Jack."
  },
  {
   "id": "e131:0064",
@@ -453,7 +453,7 @@
   "id": "e131:0069",
   "at": 3472,
   "jp": "ところで　チップ達は元気にしてるかい?",
-  "en": ""
+  "en": "By the way, are Chip and the others doing all right?"
  },
  {
   "id": "e131:0070",
@@ -494,7 +494,7 @@
   "id": "e131:0075",
   "at": 3796,
   "jp": "まっ黒ゴゲだけど　それはルビーだね?",
-  "en": ""
+  "en": "It's burnt pitch-black, but that's a ruby, isn't it?"
  },
  {
   "id": "e131:0076",
@@ -514,7 +514,7 @@
   "id": "e131:0078",
   "at": 3890,
   "jp": "ルビーのゆびわを手に入れた",
-  "en": ""
+  "en": "Got the Ruby Ring!"
  },
  {
   "id": "e131:0079",
@@ -576,7 +576,7 @@
   "id": "e131:0087",
   "at": 4196,
   "jp": "しつこいぞ　おまえ[n]オレは　タルに住んでいる　怒りの聖霊だ",
-  "en": ""
+  "en": "You just don't quit, do you!?[n]I'm the spirit of anger, and I live in this barrel!"
  },
  {
   "id": "e131:0088",
@@ -610,7 +610,7 @@
   "id": "e131:0092",
   "at": 4402,
   "jp": "これに　こりたら　タルをたたかないことだな",
-  "en": ""
+  "en": "Let that be a lesson to you! No more knocking on barrels!"
  },
  {
   "id": "e131:0093",
@@ -623,7 +623,7 @@
   "id": "e131:0094",
   "at": 4486,
   "jp": "え?　[pause:16]時間が　とまってたって?[pause:32][n]そんなワケないだろー",
-  "en": ""
+  "en": "Huh? [pause:16]Time had stopped?[pause:32][n]Come on, that can't be true!"
  },
  {
   "id": "e131:0095",
@@ -636,7 +636,7 @@
   "id": "e131:0096",
   "at": 4572,
   "jp": "ふむふむ　まあまあだな[pause:32][n]ほかに　良い物を手に入れたら見せてくれよ",
-  "en": ""
+  "en": "Hmm, hmm. Not too bad.[pause:32][n]If you get hold of anything else good, let me see it, okay?"
  },
  {
   "id": "e131:0097",
@@ -691,7 +691,7 @@
   "id": "e131:0104",
   "at": 5020,
   "jp": "ジャックのヘソクリを元に返した",
-  "en": ""
+  "en": "You put Jack's secret savings back where they were."
  },
  {
   "id": "e131:0105",
@@ -704,25 +704,25 @@
   "id": "e131:0106",
   "at": 5070,
   "jp": "ボクが黒犬から　にげている時に[n]ひろったカギだ",
-  "en": ""
+  "en": "It's a key I picked up while I was running away from the black dog."
  },
  {
   "id": "e131:0107",
   "at": 5118,
   "jp": "「げきじょう　食器だな用」と書かれているよ",
-  "en": ""
+  "en": "It says, \"Theatre -- for the cupboard.\""
  },
  {
   "id": "e131:0108",
   "at": 5162,
   "jp": "ピクシーなら　だれでも作れる　たいこだね",
-  "en": ""
+  "en": "That's a drum any pixie can make."
  },
  {
   "id": "e131:0109",
   "at": 5204,
   "jp": "勇気をこめて　たたくと　トレントがおきるよ",
-  "en": ""
+  "en": "Beat it with courage, and Trent will wake up."
  },
  {
   "id": "e131:0110",
@@ -735,19 +735,19 @@
   "id": "e131:0111",
   "at": 5316,
   "jp": "・・・良くできた　つぼだよね[n]ボクも　むかし　持ってたけど　トレントに[n]たべられて　土になったものさ",
-  "en": ""
+  "en": "...That's a well-made jar, isn't it? I used to have one too, but Trent ate it, and it turned into dirt."
  },
  {
   "id": "e131:0112",
   "at": 5418,
   "jp": "あ![pause:32][pause:32][pause:32][n]まあ　ボクの家は　せまいから[n]しょうがないか[pause:16]・[pause:16]・[pause:16]・[pause:16]",
-  "en": ""
+  "en": "Ah![pause:32][pause:32][pause:32][n]Well, my house is pretty small, so I guess it can't be helped[pause:16].[pause:16].[pause:16].[pause:16]"
  },
  {
   "id": "e131:0113",
   "at": 5490,
   "jp": "待っていたよ　[pause:32]ちょうど　ふえが[n]できたところさ",
-  "en": ""
+  "en": "I've been waiting for you! [pause:32]I just now finished the flute."
  },
  {
   "id": "e131:0114",
@@ -774,7 +774,7 @@
   "id": "e131:0117",
   "at": 5638,
   "jp": "そのまえには　金色の鳥が飛んで行ったし[n]トレントの森では　何かが起っているのかい?",
-  "en": ""
+  "en": "And before that, a golden bird flew off that way. Is something going on in Trent's forest?"
  },
  {
   "id": "e131:0118",
@@ -794,7 +794,7 @@
   "id": "e131:0120",
   "at": 5768,
   "jp": "使いおわったら　返してね",
-  "en": ""
+  "en": "Give it back when you're done with it, okay?"
  },
  {
   "id": "e131:0121",
@@ -863,7 +863,7 @@
   "id": "e131:0130",
   "at": 6104,
   "jp": "最近　虫が　おおいから[n]防虫剤を作っているんだ",
-  "en": ""
+  "en": "There've been so many bugs lately, I'm making some Bug Repellent."
  },
  {
   "id": "e131:0131",
@@ -883,7 +883,7 @@
   "id": "e131:0133",
   "at": 6254,
   "jp": "タマゴと　リンゴと　花のつぼみがあれば[n]防虫剤が作れるんだけど[n]あつめるのが　大変なんだよ",
-  "en": ""
+  "en": "With an egg, an apple and a flower bud, I could make Bug Repellent, but gathering them all is hard work."
  },
  {
   "id": "e131:0134",
@@ -952,13 +952,13 @@
   "id": "e131:0143",
   "at": 6698,
   "jp": "そうか[pause:16]・[pause:16]・[pause:16]・[n]それじゃあ　自分で　あつめてみるよ",
-  "en": ""
+  "en": "Oh[pause:16].[pause:16].[pause:16].[n]Then I'll try gathering them myself."
  },
  {
   "id": "e131:0144",
   "at": 6754,
   "jp": "やっと　材料が　あつまった[n]これで防虫剤が作れるよ",
-  "en": ""
+  "en": "I've finally got all the ingredients! Now I can make the Bug Repellent."
  },
  {
   "id": "e131:0145",
@@ -978,13 +978,13 @@
   "id": "e131:0147",
   "at": 6846,
   "jp": "あと　水があれば　防虫剤ができるんだ",
-  "en": ""
+  "en": "Now all I need is some water, and the Bug Repellent will be ready."
  },
  {
   "id": "e131:0148",
   "at": 6884,
   "jp": "ジャックに　水の入ったビンを渡した",
-  "en": ""
+  "en": "You gave Jack the Bottle of Water."
  },
  {
   "id": "e131:0149",
@@ -1004,7 +1004,7 @@
   "id": "e131:0151",
   "at": 7066,
   "jp": "いいよ[n]すぐに作から　待ってて!",
-  "en": ""
+  "en": "Sure![n]I'll make it right away, so wait here!"
  },
  {
   "id": "e131:0152",
@@ -1031,7 +1031,7 @@
   "id": "e131:0155",
   "at": 7196,
   "jp": "と　[pause:32]言いたいとこだけど[n]最近　気になってる事があって[n]しごとが　手につかないんだよ",
-  "en": ""
+  "en": "...Or so [pause:32]I'd like to say, but something's been bothering me lately, and I can't keep my mind on my work."
  },
  {
   "id": "e131:0156",
@@ -1088,7 +1088,7 @@
   "id": "e131:0164",
   "at": 7424,
   "jp": "馬は　ひづめ[n]猫は　足[n]蛇は　壺のマークに誘導するんだ",
-  "en": ""
+  "en": "Lead the horse to the hoof mark,[n]the cat to the paw mark,[n]and the snake to the jar mark."
  },
  {
   "id": "e131:0165",

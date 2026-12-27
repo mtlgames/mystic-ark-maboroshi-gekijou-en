@@ -3,7 +3,7 @@
   "id": "e161:0000",
   "at": 56,
   "jp": "次ページ[n]2しゅうめクリア[n]封印の証",
-  "en": ""
+  "en": "Next page[n]Lap 2 clear[n]Proof of the Seal"
  },
  {
   "id": "e161:0001",
@@ -16,7 +16,7 @@
   "id": "e161:0002",
   "at": 122,
   "jp": "次ページ[n]博士かくした[n]ママキャス生き返った",
-  "en": ""
+  "en": "Next page[n]Doctor hid it[n]Mama Cass revived"
  },
  {
   "id": "e161:0003",
@@ -29,19 +29,19 @@
   "id": "e161:0004",
   "at": 184,
   "jp": "本棚がある[n]いろんな本が　ならんでいる",
-  "en": ""
+  "en": "There is a bookshelf. All sorts of books are lined up on it."
  },
  {
   "id": "e161:0005",
   "at": 224,
   "jp": "ふらぐたった",
-  "en": ""
+  "en": "Flag set."
  },
  {
   "id": "e161:0006",
   "at": 238,
   "jp": "次ページ[n]蘇生の秘薬[n]",
-  "en": ""
+  "en": "Next page[n]Revival Elixir[n]"
  },
  {
   "id": "e161:0007",
@@ -74,91 +74,91 @@
   "id": "e161:0011",
   "at": 316,
   "jp": "本をならべなおす[n]何もしない",
-  "en": ""
+  "en": "Rearrange the books[n]Do nothing"
  },
  {
   "id": "e161:0012",
   "at": 346,
   "jp": "まず[n]一番左には・・・",
-  "en": ""
+  "en": "First, on the far left..."
  },
  {
   "id": "e161:0013",
   "at": 370,
   "jp": "青色の本を置く[n]赤色の本を置く[n]緑色の本を置く",
-  "en": ""
+  "en": "Place the blue books[n]Place the red books[n]Place the green books"
  },
  {
   "id": "e161:0014",
   "at": 418,
   "jp": "次に置く本は・・・",
-  "en": ""
+  "en": "The next books to place are..."
  },
  {
   "id": "e161:0015",
   "at": 438,
   "jp": "青色の本を置いた",
-  "en": ""
+  "en": "You placed the blue books."
  },
  {
   "id": "e161:0016",
   "at": 456,
   "jp": "赤色の本を置いた",
-  "en": ""
+  "en": "You placed the red books."
  },
  {
   "id": "e161:0017",
   "at": 474,
   "jp": "緑色の本を置いた",
-  "en": ""
+  "en": "You placed the green books."
  },
  {
   "id": "e161:0018",
   "at": 492,
   "jp": "次に置く本を選ぶ[n]今　置いた本を置きなおす[n]やめる",
-  "en": ""
+  "en": "Choose the next books to place[n]Redo the books you just placed[n]Stop"
  },
  {
   "id": "e161:0019",
   "at": 544,
   "jp": "本をならべた",
-  "en": ""
+  "en": "You arranged the books."
  },
  {
   "id": "e161:0020",
   "at": 558,
   "jp": "・・・!?[n]本の精霊が現れた",
-  "en": ""
+  "en": "...!?[n]A book spirit appeared."
  },
  {
   "id": "e161:0021",
   "at": 588,
   "jp": "キミが　探しているのは[n]この本だろう?[page]この本は先ほど　博士が棚のウラに[n]隠してたものだけど[page]きれいに　本をならびかえてくれたから[n]お礼に　キミにあげるよ[n]・・・博士には　ナイショだよ",
-  "en": ""
+  "en": "This is the book you're looking for, isn't it?[page]The doctor hid it behind the shelf just a little while ago.[page]But you put the books in such lovely order, so I'll give it to you as a thank-you.[page]...Keep it secret from the doctor!"
  },
  {
   "id": "e161:0022",
   "at": 774,
   "jp": "知恵の書を　手に入れた",
-  "en": ""
+  "en": "Got the Book of Wisdom!"
  },
  {
   "id": "e161:0023",
   "at": 798,
   "jp": "本棚に　きれいに[n]本が　ならんでいる",
-  "en": ""
+  "en": "The books are lined up neatly on the bookshelf."
  },
  {
   "id": "e161:0024",
   "at": 836,
   "jp": "本をならべるのをやめた",
-  "en": ""
+  "en": "You stopped arranging the books."
  },
  {
   "id": "e161:0025",
   "at": 860,
   "jp": "いったん[n]本を　全て出した",
-  "en": ""
+  "en": "You took all the books out for now."
  },
  {
   "id": "e161:0026",

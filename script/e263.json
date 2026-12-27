@@ -3,7 +3,7 @@
   "id": "e263:0000",
   "at": 112,
   "jp": "きみは、彼女の知り合いかね?[page]",
-  "en": ""
+  "en": "Are you an acquaintance of hers?[page]"
  },
  {
   "id": "e263:0001",
@@ -16,19 +16,19 @@
   "id": "e263:0002",
   "at": 148,
   "jp": "実は大会を開いたのは、皇女の[n]身代わり探しのためだったのじゃ・・・[n]それが、あのホウリンという娘に・・・[page]",
-  "en": ""
+  "en": "In truth, I held the contest to find a substitute for the imperial princess... And it came to be that girl, Houlin...[page]"
  },
  {
   "id": "e263:0003",
   "at": 256,
   "jp": "おれの力じゃだめだった[n]竜のヤツを迷宮まで[n]追いかけて行ったんだけど[page]",
-  "en": ""
+  "en": "My power just wasn't enough. I chased that dragon all the way to the labyrinth, but...[page]"
  },
  {
   "id": "e263:0004",
   "at": 328,
   "jp": "ヤツにアークの力を吸い取られてしまって[n]妖精に戻ってしまったんだ![page]",
-  "en": ""
+  "en": "He sucked out my Ark power, and now I'm back to being a fairy![page]"
  },
  {
   "id": "e263:0005",
@@ -41,31 +41,31 @@
   "id": "e263:0006",
   "at": 414,
   "jp": "話は聞いたぞ・・・[n]竜の力を封印するためには、竜の迷宮にある[n]3つの力を封印しなくては・・・[page]",
-  "en": ""
+  "en": "I have heard the story... To seal the dragon's power, the three powers in the Dragon's Labyrinth must be sealed...[page]"
  },
  {
   "id": "e263:0007",
   "at": 510,
   "jp": "ふむ・・・[n]やはり助けに行くのじゃな・・・[page]",
-  "en": ""
+  "en": "Hm... So you will go to save her after all...[page]"
  },
  {
   "id": "e263:0008",
   "at": 556,
   "jp": "あと、このペンダントのことなんだけど[n]これはホウリンの大事な宝物だったんだ・・・[pause:16][n]でも、[pause:32]おまえに渡しておくよ![page]",
-  "en": ""
+  "en": "Oh, and about this pendant... It was Houlin's precious treasure...[pause:16][n]But [pause:32]I'm handing it over to you![page]"
  },
  {
   "id": "e263:0009",
   "at": 674,
   "jp": "くやしいけど、おまえが特別な力を[n]持ってるのは気づいていたよ[n]だから、ホウリンを助けに行ってくれよ![page]",
-  "en": ""
+  "en": "It galls me, but I always knew you had some special power. So go save Houlin, okay!?[page]"
  },
  {
   "id": "e263:0010",
   "at": 778,
   "jp": "ペンダントを返してもらった!",
-  "en": ""
+  "en": "Got the pendant back!"
  },
  {
   "id": "e263:0011",
@@ -78,7 +78,7 @@
   "id": "e263:0012",
   "at": 808,
   "jp": "今の妖精が、[n]竜の迷宮の場所を知ってたのじゃないのか?[page]",
-  "en": ""
+  "en": "Would that fairy just now not have known where the Dragon's Labyrinth is?[page]"
  },
  {
   "id": "e263:0013",
@@ -91,25 +91,25 @@
   "id": "e263:0014",
   "at": 872,
   "jp": "自分じゃないといった時(封印)[page]",
-  "en": ""
+  "en": "When you say it wasn't you (seal)[page]"
  },
  {
   "id": "e263:0015",
   "at": 906,
   "jp": "竜の封印の事を聞けない[page]",
-  "en": ""
+  "en": "Can't ask about the Dragon Seal[page]"
  },
  {
   "id": "e263:0016",
   "at": 932,
   "jp": "どうして、また、竜の封印を[n]解いたのじゃ、また大変な事が起こるぞ![page]",
-  "en": ""
+  "en": "Why did you break the Dragon Seal again? Something terrible will happen once more![page]"
  },
  {
   "id": "e263:0017",
   "at": 1002,
   "jp": "とにかく、[pause:32]封印の証を返してもらうまでは、[n]おまえとは話す気にならん![page]",
-  "en": ""
+  "en": "In any case, [pause:32]until you return the Proof of the Seal, I have no wish to speak with you![page]"
  },
  {
   "id": "e263:0018",
@@ -122,19 +122,19 @@
   "id": "e263:0019",
   "at": 1118,
   "jp": "たしかに、封印の証を受け取った。[n]しかし、なぜこんな事をやったのじゃ?[page]",
-  "en": ""
+  "en": "I have duly received the Proof of the Seal. But why did you do such a thing?[page]"
  },
  {
   "id": "e263:0020",
   "at": 1192,
   "jp": "竜の魔力にまどわされるな![n]真の道は一つじゃ[page]",
-  "en": ""
+  "en": "Do not be deceived by the dragon's magic! There is only one true path.[page]"
  },
  {
   "id": "e263:0021",
   "at": 1240,
   "jp": "おいらも、もう一度迷宮に向かうから!![page]",
-  "en": ""
+  "en": "I'm heading back to the labyrinth too!![page]"
  },
  {
   "id": "e263:0022",
@@ -161,19 +161,19 @@
   "id": "e263:0025",
   "at": 1362,
   "jp": "皇帝が記憶を取り戻した![page]",
-  "en": ""
+  "en": "The Emperor's memory has returned![page]"
  },
  {
   "id": "e263:0026",
   "at": 1390,
   "jp": "おまえは、何者だ?[n]私は、いったいだれなんだ・・・[page]",
-  "en": ""
+  "en": "Who are you? And who in the world am I...?[page]"
  },
  {
   "id": "e263:0027",
   "at": 1444,
   "jp": "わたしったら、どうして[n]この人をあおいでるのかしら?[page]",
-  "en": ""
+  "en": "Goodness me, why am I fanning this person?[page]"
  },
  {
   "id": "e263:0028",
@@ -193,25 +193,25 @@
   "id": "e263:0030",
   "at": 1544,
   "jp": "そなたに、この3つのシンボルをあずけよう[n]竜の迷宮を探し出し、この3つのシンボルで[n]竜の力を封印してくれ・・・[page]",
-  "en": ""
+  "en": "I entrust these three symbols to you. Find the Dragon's Labyrinth, and use them to seal the dragon's power...[page]"
  },
  {
   "id": "e263:0031",
   "at": 1658,
   "jp": "封印してみせます![n]出来ません!",
-  "en": ""
+  "en": "I'll seal it, you'll see![n]I can't do it!"
  },
  {
   "id": "e263:0032",
   "at": 1692,
   "jp": "出来ない!?[n]大切な友達じゃないのか![page]",
-  "en": ""
+  "en": "You cannot!? Is she not your dear friend!?[page]"
  },
  {
   "id": "e263:0033",
   "at": 1734,
   "jp": "竜、虎、蛇のシンボルを手に入れた",
-  "en": ""
+  "en": "Got the Dragon, Tiger and Snake Symbols!"
  },
  {
   "id": "e263:0034",
@@ -224,37 +224,37 @@
   "id": "e263:0035",
   "at": 1792,
   "jp": "まあ、幼いそなたにこの国のモンダイを話しても[n]意味のないことじゃな・・・[page]",
-  "en": ""
+  "en": "Ah, but there is no point in telling a small child like you of this country's troubles...[page]"
  },
  {
   "id": "e263:0036",
   "at": 1868,
   "jp": "本当にそなたが[n]あの宝石を探し出してくれたのか・・・[n]そなたは特別な力をひめておるのかもしれんな[page]",
-  "en": ""
+  "en": "So it truly was you who found those gems... It may be that you hold some special power within you.[page]"
  },
  {
   "id": "e263:0037",
   "at": 1968,
   "jp": "もしかしてそなたなら、[n]竜の力を封印できるかもしれん[page]",
-  "en": ""
+  "en": "Perhaps you are the one who could seal the dragon's power.[page]"
  },
  {
   "id": "e263:0038",
   "at": 2024,
   "jp": "これはさらわれた女の子が大事にしていた[n]ペンダントじゃ[page]",
-  "en": ""
+  "en": "This is the pendant that the abducted girl treasured.[page]"
  },
  {
   "id": "e263:0039",
   "at": 2082,
   "jp": "あの子をスクイ出せたら返してやっておくれ[page]",
-  "en": ""
+  "en": "If you are able to rescue her, please give it back to her.[page]"
  },
  {
   "id": "e263:0040",
   "at": 2126,
   "jp": "ペンダントを手に入れた![page]",
-  "en": ""
+  "en": "Got the pendant![page]"
  },
  {
   "id": "e263:0041",

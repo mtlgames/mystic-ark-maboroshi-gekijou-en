@@ -3,79 +3,79 @@
   "id": "e235:0000",
   "at": 446,
   "jp": "トマトが　ある[page]",
-  "en": ""
+  "en": "There is a tomato.[page]"
  },
  {
   "id": "e235:0001",
   "at": 464,
   "jp": "キャベツナリがある[page]",
-  "en": ""
+  "en": "It's a cabbage, indeed.[page]"
  },
  {
   "id": "e235:0002",
   "at": 486,
   "jp": "ものすごく　大きな　かぼちゃがある[page]",
-  "en": ""
+  "en": "There is an enormous pumpkin.[page]"
  },
  {
   "id": "e235:0003",
   "at": 524,
   "jp": "コショウと唐辛子がある[page]",
-  "en": ""
+  "en": "There is pepper and some chilies.[page]"
  },
  {
   "id": "e235:0004",
   "at": 550,
   "jp": "はくさいがある[page]",
-  "en": ""
+  "en": "There is a Chinese cabbage.[page]"
  },
  {
   "id": "e235:0005",
   "at": 568,
   "jp": "よし!　ボクにまかせてよ![n]ボクのねつで　このトマトを[n]辛いトマトにして見るよ![page]",
-  "en": ""
+  "en": "Right! Leave it to me! I'll use my heat to turn this tomato into a spicy tomato![page]"
  },
  {
   "id": "e235:0006",
   "at": 652,
   "jp": "ほら![pause:16]これで　辛いトマトが[n]手に入ったね!　ヤッタ![n]ペイペイの所に　持って行こうよ![page]",
-  "en": ""
+  "en": "There![pause:16] Now we've got a spicy tomato! Yay! Let's take it to Peipei![page]"
  },
  {
   "id": "e235:0007",
   "at": 744,
   "jp": "トマトを　どうするのさぁ?[n]何かに使うの?[page]",
-  "en": ""
+  "en": "What do you want with a tomato? Are you gonna use it for something?[page]"
  },
  {
   "id": "e235:0008",
   "at": 790,
   "jp": "トマトを　持って行きますか?[page]",
-  "en": ""
+  "en": "Take a tomato with you?[page]"
  },
  {
   "id": "e235:0009",
   "at": 822,
   "jp": "持って行く[n]持って行かない",
-  "en": ""
+  "en": "Take it[n]Don't take it"
  },
  {
   "id": "e235:0010",
   "at": 850,
   "jp": "トマトを　手に入れた!",
-  "en": ""
+  "en": "Got the tomato!"
  },
  {
   "id": "e235:0011",
   "at": 874,
   "jp": "![pause:32]　トマトに　何したナリか[pause:16]?[pause:16][n]まあいいナリ　持ってくがいいナリさぁ[page]",
-  "en": ""
+  "en": "![pause:32] What did you do to that tomato[pause:16]?[pause:16] Oh well. Go on and take it, indeed.[page]"
  },
  {
   "id": "e235:0012",
   "at": 950,
   "jp": "そのトマトで　大丈夫だって[n]ペイペイのツケに　しとくから[n]持っていきなよ![page]",
-  "en": ""
+  "en": "He says that tomato will do fine. I'll put it on Peipei's tab, so go on, take it![page]"
  },
  {
   "id": "e235:0013",
@@ -88,31 +88,31 @@
   "id": "e235:0014",
   "at": 1042,
   "jp": "かぼちゃに宿っていた　夢のアークが[n]抜け出した![page]",
-  "en": ""
+  "en": "The Dream Ark slipped out of the pumpkin he was dwelling in![page]"
  },
  {
   "id": "e235:0015",
   "at": 1094,
   "jp": "やりすぎだよ!![n]絶対返さねーぞ!!!![page]",
-  "en": ""
+  "en": "Now you've gone too far!! No way am I giving it back!!![page]"
  },
  {
   "id": "e235:0016",
   "at": 1138,
   "jp": "いらっしゃーい[page]",
-  "en": ""
+  "en": "Welcome, welcome.[page]"
  },
  {
   "id": "e235:0017",
   "at": 1156,
   "jp": "たいていの物は　何でもあるナリさぁ[page]",
-  "en": ""
+  "en": "We've got most everything, indeed.[page]"
  },
  {
   "id": "e235:0018",
   "at": 1194,
   "jp": "でも　言ってたのは　野菜だったナリ[page]",
-  "en": ""
+  "en": "But it was a vegetable you were on about, indeed.[page]"
  },
  {
   "id": "e235:0019",
@@ -125,79 +125,79 @@
   "id": "e235:0020",
   "at": 1246,
   "jp": "辛いトマトを　手に入れた!",
-  "en": ""
+  "en": "Got the Spicy Tomato!"
  },
  {
   "id": "e235:0021",
   "at": 1274,
   "jp": "からからメンが　作れるようになって[n]ペイペイの[奴$0352]　喜んでたナリよ[page]",
-  "en": ""
+  "en": "Peipei was mighty pleased he can make Hot-Hot Noodles again, indeed.[page]"
  },
  {
   "id": "e235:0022",
   "at": 1342,
   "jp": "それで　あんたの買い物は　ツケで[n]はらうんだってさ![page]",
-  "en": ""
+  "en": "So he says your shopping goes on his tab![page]"
  },
  {
   "id": "e235:0023",
   "at": 1398,
   "jp": "トマトかい?[pause:16]　じゃあ[pause:8]　つけとくナリよ[page]",
-  "en": ""
+  "en": "A tomato, is it?[pause:16] Right,[pause:8] I'll put it on the tab, indeed.[page]"
  },
  {
   "id": "e235:0024",
   "at": 1442,
   "jp": "いらっしゃいナリ!![n]食料品店といえば　ウチしかないよ![page]",
-  "en": ""
+  "en": "Welcome, indeed! If it's a grocery you want, we're the only one there is![page]"
  },
  {
   "id": "e235:0025",
   "at": 1502,
   "jp": "色々　置いてあるナリよっ![page]",
-  "en": ""
+  "en": "We've got all sorts in stock, indeed![page]"
  },
  {
   "id": "e235:0026",
   "at": 1532,
   "jp": "ワシの　ジャンボカボチャがぁ![n]あわあわ[page]",
-  "en": ""
+  "en": "My jumbo pumpkin![n]Oh no, oh no...[page]"
  },
  {
   "id": "e235:0027",
   "at": 1576,
   "jp": "![pause:32]辛いトマト?[n]うっ　[pause:32]それは　なかなか手に入らなくてね[n]今は　きらしてるんだ[page]",
-  "en": ""
+  "en": "![pause:32] A spicy tomato? Urk...[pause:32] Those are hard to come by, see. I'm clean out right now.[page]"
  },
  {
   "id": "e235:0028",
   "at": 1660,
   "jp": "コウライが　記憶を取り戻した!",
-  "en": ""
+  "en": "Koulai's memory has returned!"
  },
  {
   "id": "e235:0029",
   "at": 1692,
   "jp": "キャベツの中から　虫の精霊が現れた![page]",
-  "en": ""
+  "en": "An insect spirit appeared from inside the cabbage![page]"
  },
  {
   "id": "e235:0030",
   "at": 1732,
   "jp": "私と　カードゲームをします?[page]",
-  "en": ""
+  "en": "Would you care to play a card game with me?[page]"
  },
  {
   "id": "e235:0031",
   "at": 1764,
   "jp": "また　気が向いたらやりましょう[page]",
-  "en": ""
+  "en": "Do let us play when you next feel like it.[page]"
  },
  {
   "id": "e235:0032",
   "at": 1798,
   "jp": "あ　[pause:32]カードを4枚持ってないので[n]勝負は　出来ませんね![pause:16][page]この1枚を　持って行って下さい[n]カードが4枚そろったら　やりましょう![page]",
-  "en": ""
+  "en": "Ah,[pause:32] you do not have 4 cards, so we cannot have a match![pause:16][page]Please take this one with you. Once you have 4 cards, let us play![page]"
  },
  {
   "id": "e235:0033",
@@ -210,19 +210,19 @@
   "id": "e235:0034",
   "at": 1936,
   "jp": "あ　やるんですか?[page]",
-  "en": ""
+  "en": "Ah, you will play?[page]"
  },
  {
   "id": "e235:0035",
   "at": 1958,
   "jp": "?君は?私は?[page]",
-  "en": ""
+  "en": "? Who are you? Who am I?[page]"
  },
  {
   "id": "e235:0036",
   "at": 1976,
   "jp": "記憶をとりもどした[page]",
-  "en": ""
+  "en": "The memory has returned.[page]"
  },
  {
   "id": "e235:0037",
@@ -235,19 +235,19 @@
   "id": "e235:0038",
   "at": 2012,
   "jp": "何もおこらない[page]",
-  "en": ""
+  "en": "Nothing happens.[page]"
  },
  {
   "id": "e235:0039",
   "at": 2030,
   "jp": "そんなに　いらないと思うよ![n]一つでいいでしょう[page]",
-  "en": ""
+  "en": "I don't reckon you need that many! One's plenty, isn't it?[page]"
  },
  {
   "id": "e235:0040",
   "at": 2082,
   "jp": "妖精っ!?[pause:32]もしかして・・・　[pause:16][n]今さっき　光の玉みたいなのが[n]飛んできたナリ![page]店の奥に行って　見えなくなったナリ![page]",
-  "en": ""
+  "en": "A fairy!?[pause:32] You don't mean...[pause:16] Something like a ball of light came flying in just now, indeed![page]It went to the back of the shop, and I lost sight of it, indeed![page]"
  },
  {
   "id": "e235:0041",
@@ -260,13 +260,13 @@
   "id": "e235:0042",
   "at": 2218,
   "jp": "塩?[n]ごめんナリ　今はないナリ![page]",
-  "en": ""
+  "en": "Salt? Sorry, haven't got any just now, indeed![page]"
  },
  {
   "id": "e235:0043",
   "at": 2254,
   "jp": "ペイペイは　たしか[n]トマトは　1つでいいと　言ってたナリ[page]",
-  "en": ""
+  "en": "If I remember right, Peipei said one tomato was enough, indeed.[page]"
  },
  {
   "id": "e235:0044",
@@ -335,7 +335,7 @@
   "id": "e235:0053",
   "at": 2564,
   "jp": "私と　カードゲームを　してくれたお礼に[n]このカードの中から　持っていって下さい[page]",
-  "en": ""
+  "en": "In thanks for playing a card game with me, please choose one of these cards to take with you.[page]"
  },
  {
   "id": "e235:0054",
@@ -355,7 +355,7 @@
   "id": "e235:0056",
   "at": 2654,
   "jp": "ん?ニンニク?[n]あー　ペイペイの　ニンニクな![n]でも　きみが何で　お使いしてるの?[page]",
-  "en": ""
+  "en": "Hm? Garlic? Ahh, Peipei's garlic, right! But how come you're running his errands?[page]"
  },
  {
   "id": "e235:0057",
@@ -368,55 +368,55 @@
   "id": "e235:0058",
   "at": 2744,
   "jp": "ペイペイから　ちゅうもん?[pause:16][n]ニンジンと　ブタのちょう?[pause:16][n]わかったナリ[page]",
-  "en": ""
+  "en": "An order from Peipei?[pause:16] Carrots and pig's intestines?[pause:16] Got it, indeed.[page]"
  },
  {
   "id": "e235:0059",
   "at": 2820,
   "jp": "キミに頼んでばっかりで　[n]ペイペイのやつも　ヒドイなぁ[page]",
-  "en": ""
+  "en": "Always asking you to do things... That Peipei's a hard one, isn't he?[page]"
  },
  {
   "id": "e235:0060",
   "at": 2878,
   "jp": "ペイペイも　忙しいのかな?[n]はい　ニンニク[page]",
-  "en": ""
+  "en": "Maybe Peipei's got his hands full too, eh? Here you go, garlic.[page]"
  },
  {
   "id": "e235:0061",
   "at": 2924,
   "jp": "ペイペイが　辛いトマトが　欲しいって?[page]",
-  "en": ""
+  "en": "Peipei wants a spicy tomato, you say?[page]"
  },
  {
   "id": "e235:0062",
   "at": 2966,
   "jp": "そこのカゴの　トマトじゃだめ?[n]いちおトマトだよ[page]",
-  "en": ""
+  "en": "Won't the tomatoes in that basket do? They're tomatoes, more or less.[page]"
  },
  {
   "id": "e235:0063",
   "at": 3018,
   "jp": "ニンニクを手に入れた!",
-  "en": ""
+  "en": "Got the garlic!"
  },
  {
   "id": "e235:0064",
   "at": 3042,
   "jp": "記憶がもどったよ!　助かったナリ![n]これでまた　商売が出来るナリ![page]",
-  "en": ""
+  "en": "My memory has returned! You're a lifesaver! Now I can do business again, indeed![page]"
  },
  {
   "id": "e235:0065",
   "at": 3112,
   "jp": "悪いうわさは[n]きみじゃなかった　なかったナリね![page]",
-  "en": ""
+  "en": "Those nasty rumors... It wasn't you.[n]Wasn't you, indeed![page]"
  },
  {
   "id": "e235:0066",
   "at": 3164,
   "jp": "君が　なんだか悪さをしてると　聞いたよ[page]",
-  "en": ""
+  "en": "I hear you've been up to no good somehow.[page]"
  },
  {
   "id": "e235:0067",
@@ -1500,12 +1500,12 @@
   "id": "e235:0221",
   "at": 3822,
   "jp": "私の勝ちのようですね![n]また　今度会いましょう![n]それでは・・・[page]",
-  "en": ""
+  "en": "It seems that I win! Let us meet again soon! Until then...[page]"
  },
  {
   "id": "e235:0222",
   "at": 3890,
   "jp": "引き分けに　なりましたね![n]次の勝負が楽しみですね![n]それでは![page]",
-  "en": ""
+  "en": "It seems we have a draw! I look forward to our next match! Until then![page]"
  }
 ]

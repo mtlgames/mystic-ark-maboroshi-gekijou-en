@@ -3,31 +3,31 @@
   "id": "e171:0000",
   "at": 144,
   "jp": "エレベーターがある[n]わきに　レバーがついている",
-  "en": ""
+  "en": "There is an elevator.[n]It has a lever beside it."
  },
  {
   "id": "e171:0001",
   "at": 192,
   "jp": "カギが　かかっているようだ",
-  "en": ""
+  "en": "It seems to be locked."
  },
  {
   "id": "e171:0002",
   "at": 220,
   "jp": "バケツがある",
-  "en": ""
+  "en": "There is a bucket."
  },
  {
   "id": "e171:0003",
   "at": 234,
   "jp": "中には[n]水が少したまっているだけで[n]何もない",
-  "en": ""
+  "en": "There is only a little water left in the bottom, and nothing else."
  },
  {
   "id": "e171:0004",
   "at": 280,
   "jp": "中には[n]カエルが　入っている",
-  "en": ""
+  "en": "There is a frog inside."
  },
  {
   "id": "e171:0005",
@@ -40,31 +40,31 @@
   "id": "e171:0006",
   "at": 326,
   "jp": "・・・や　やるじゃないか[n]オレと　ごかくに[n]勝負できるとは・・・",
-  "en": ""
+  "en": "...N-not bad![n]You played me to a draw..."
  },
  {
   "id": "e171:0007",
   "at": 392,
   "jp": "フン　しょせんは[n]そのていどか・・・",
-  "en": ""
+  "en": "Hmph. So that's the best you've got..."
  },
  {
   "id": "e171:0008",
   "at": 430,
   "jp": "また　だれかが[n]閉めてしまったようだ",
-  "en": ""
+  "en": "It seems someone has closed it again."
  },
  {
   "id": "e171:0009",
   "at": 468,
   "jp": "カエルを　手に入れた",
-  "en": ""
+  "en": "Got the Frog!"
  },
  {
   "id": "e171:0010",
   "at": 490,
   "jp": "そのほうがいいだろう・・・",
-  "en": ""
+  "en": "Probably the smart move..."
  },
  {
   "id": "e171:0011",
@@ -76,31 +76,31 @@
   "id": "e171:0012",
   "at": 520,
   "jp": "レバーを動かす[n]何もしない",
-  "en": ""
+  "en": "Move the lever[n]Do nothing"
  },
  {
   "id": "e171:0013",
   "at": 548,
   "jp": "鉄格子のカギを使った",
-  "en": ""
+  "en": "You used the Iron Gate Key."
  },
  {
   "id": "e171:0014",
   "at": 570,
   "jp": "これで　鉄格子を[n]開けることができそうだ",
-  "en": ""
+  "en": "Now it looks like the iron gate can be opened."
  },
  {
   "id": "e171:0015",
   "at": 612,
   "jp": "中には[n]トカゲが　入っている",
-  "en": ""
+  "en": "There is a lizard inside."
  },
  {
   "id": "e171:0016",
   "at": 642,
   "jp": "トカゲを　手に入れた",
-  "en": ""
+  "en": "Got the Lizard!"
  },
  {
   "id": "e171:0017",
@@ -134,7 +134,7 @@
   "id": "e171:0021",
   "at": 754,
   "jp": "・・・!?[n]鉄格子が開かない",
-  "en": ""
+  "en": "...!?[n]The iron gate won't open."
  },
  {
   "id": "e171:0022",
@@ -147,13 +147,13 @@
   "id": "e171:0023",
   "at": 802,
   "jp": "ドライバーを使って[n]鉄格子のカギ穴を　こじ開けた",
-  "en": ""
+  "en": "You used the screwdriver to force open the iron gate keyhole."
  },
  {
   "id": "e171:0024",
   "at": 852,
   "jp": "カードが　落ちていた",
-  "en": ""
+  "en": "A card was lying on the ground."
  },
  {
   "id": "e171:0025",
@@ -171,13 +171,13 @@
   "id": "e171:0027",
   "at": 878,
   "jp": "・・・!?[n]ランプの火から　精霊が現れた",
-  "en": ""
+  "en": "...!?[n]A spirit appeared from the lamp's flame."
  },
  {
   "id": "e171:0028",
   "at": 920,
   "jp": "お前も相当　カードゲームに[n]入れ込んでいるようだな[n]どうだ　オレと勝負しないか?",
-  "en": ""
+  "en": "Looks like you're in pretty deep with the card game yourself. How about it? Care to take me on?"
  },
  {
   "id": "e171:0029",
@@ -203,7 +203,7 @@
   "id": "e171:0032",
   "at": 1032,
   "jp": "オレを負かすとはな・・・[n]また　いつか勝負してやるぜ!",
-  "en": ""
+  "en": "So you beat me, huh...[n]I'll take you on again someday!"
  },
  {
   "id": "e171:0033",
@@ -216,43 +216,43 @@
   "id": "e171:0034",
   "at": 1122,
   "jp": "・・・じゃあな",
-  "en": ""
+  "en": "...See you around."
  },
  {
   "id": "e171:0035",
   "at": 1138,
   "jp": "・・・何　カードが足りないって?[n]オレのをあげよう",
-  "en": ""
+  "en": "...What? You don't have enough cards? I'll give you some of mine."
  },
  {
   "id": "e171:0036",
   "at": 1190,
   "jp": "虫めがねを使って[n]ランプを見た",
-  "en": ""
+  "en": "You looked at the lamp with the magnifying glass."
  },
  {
   "id": "e171:0037",
   "at": 1222,
   "jp": "・・・!?[n]ランプに　精霊がいるのが見える",
-  "en": ""
+  "en": "...!?[n]You can see there is a spirit in the lamp."
  },
  {
   "id": "e171:0038",
   "at": 1266,
   "jp": "しょうだ![n]しょの　ドライバーを使って[n]カギをこじ開ければ　開くかも・・・",
-  "en": ""
+  "en": "Oh, yesh! If you use that screwdriver to force the lock, maybe it'll open..."
  },
  {
   "id": "e171:0039",
   "at": 1342,
   "jp": "虫めがねで[n]バケツの中を　見てみた",
-  "en": ""
+  "en": "You looked inside the bucket with the magnifying glass."
  },
  {
   "id": "e171:0040",
   "at": 1378,
   "jp": "・・・!?[n]バケツのすみに[n]トカゲのフンが　こびりついている",
-  "en": ""
+  "en": "...!?[n]There is some Lizard Dung stuck in a corner of the bucket."
  },
  {
   "id": "e171:0041",
@@ -264,19 +264,19 @@
   "id": "e171:0042",
   "at": 1442,
   "jp": "トカゲのフンを　手に入れた",
-  "en": ""
+  "en": "Got the Lizard Dung!"
  },
  {
   "id": "e171:0043",
   "at": 1470,
   "jp": "いくぜ!",
-  "en": ""
+  "en": "Here goes!"
  },
  {
   "id": "e171:0044",
   "at": 1480,
   "jp": "しかし　精霊の気配はない",
-  "en": ""
+  "en": "But there is no sign of a spirit."
  },
  {
   "id": "e171:0045",
@@ -325,7 +325,7 @@
   "id": "e171:0052",
   "at": 1548,
   "jp": "1しゅうめ最後[n]2しゅうめ最後[n]何もしない",
-  "en": ""
+  "en": "End of lap 1[n]End of lap 2[n]Do nothing"
  },
  {
   "id": "e171:0053",
@@ -345,73 +345,73 @@
   "id": "e171:0055",
   "at": 1656,
   "jp": "あっ!　[name]しゃん[n]鉄格子が　開かないんでしゅ",
-  "en": ""
+  "en": "Oh! [name]-shan! Thish iron gate won't open."
  },
  {
   "id": "e171:0056",
   "at": 1702,
   "jp": "どうも[n]カギ穴が　壊れている[n]みたいなんでしゅ",
-  "en": ""
+  "en": "I think the keyhole might jusht be broken."
  },
  {
   "id": "e171:0057",
   "at": 1750,
   "jp": "どうも　シャビついている[n]みたいなんでしゅよ",
-  "en": ""
+  "en": "It's all rusty, sho I think that's why."
  },
  {
   "id": "e171:0058",
   "at": 1796,
   "jp": "これじゃあ　カギがあっても[n]開かないと思いましゅ[n]何かで　こじ開けないと・・・",
-  "en": ""
+  "en": "I don't think it'll open like thish, even with a key. We'll have to force it open with something..."
  },
  {
   "id": "e171:0059",
   "at": 1876,
   "jp": "何度も　開けようとしているんでしゅが[n]なじぇか　開かないんでしゅ",
-  "en": ""
+  "en": "I've tried to open it over and over, but it jusht won't open. I don't know why."
  },
  {
   "id": "e171:0060",
   "at": 1942,
   "jp": "んしょ　んしょ[n]・・・ダメだ[n]力が出ないでしゅー・・・",
-  "en": ""
+  "en": "Hnngh... Hnngh...[n]...It's no good. I'm jusht not strong enough..."
  },
  {
   "id": "e171:0061",
   "at": 1998,
   "jp": "よし　あたいが宿って[n]力を与えよう",
-  "en": ""
+  "en": "Right! I'll dwell in him and lend him some muscle."
  },
  {
   "id": "e171:0062",
   "at": 2034,
   "jp": "・・・!?[n]ち　力が・・・",
-  "en": ""
+  "en": "...!?[n]I-I feel strong...!"
  },
  {
   "id": "e171:0063",
   "at": 2062,
   "jp": "やった　鉄格子が開いた",
-  "en": ""
+  "en": "Yesh! The iron gate opened!"
  },
  {
   "id": "e171:0064",
   "at": 2086,
   "jp": "実は　[name]しゃん[n]大変なことが[n]起こったんでしゅよ",
-  "en": ""
+  "en": "Actually, [name]-shan, something terrible has happened."
  },
  {
   "id": "e171:0065",
   "at": 2136,
   "jp": "ボクは　今　いしょいでいるんで[n]くわしい話は　ママしゃんの家で[n]話しましゅ",
-  "en": ""
+  "en": "I'm in a hurry right now, sho I'll tell you all about it at Mama-shan's house."
  },
  {
   "id": "e171:0066",
   "at": 2212,
   "jp": "でしゅから　後で[n]ママしゃんの家まで　来て下しゃい[n]しょれでは・・・",
-  "en": ""
+  "en": "Sho pleashe come to Mama-shan's house later. Well then..."
  },
  {
   "id": "e171:0067",
@@ -424,7 +424,7 @@
   "id": "e171:0068",
   "at": 2310,
   "jp": "鉄格子がある",
-  "en": ""
+  "en": "There is an iron gate."
  },
  {
   "id": "e171:0069",
@@ -444,6 +444,6 @@
   "id": "e171:0071",
   "at": 2390,
   "jp": "これなら　できるかも[n]・・・んしょ!　んしょ![n]えーい!",
-  "en": ""
+  "en": "Maybe I can do it with thish![n]...Hnngh! Hnngh![n]Hi-yah!"
  }
 ]

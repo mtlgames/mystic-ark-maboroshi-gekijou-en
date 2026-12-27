@@ -57,7 +57,7 @@
   "id": "e257:0009",
   "at": 256,
   "jp": "空間にひずみがある",
-  "en": ""
+  "en": "There is a rift in space."
  },
  {
   "id": "e257:0010",
@@ -142,49 +142,49 @@
   "id": "e257:0023",
   "at": 316,
   "jp": "やっと来たか![page]",
-  "en": ""
+  "en": "Took you long enough![page]"
  },
  {
   "id": "e257:0024",
   "at": 334,
   "jp": "この迷宮で　ホウリンを探してたら　[n]竜の魔力で　おいらのアークの力が　[n]かき消されたんだよ![page]",
-  "en": ""
+  "en": "I was looking for Houlin in this labyrinth when the dragon's magic snuffed out my Ark power![page]"
  },
  {
   "id": "e257:0025",
   "at": 430,
   "jp": "皇帝が言ってた[n]3つのシンボルを　はめる石像を[n]おいらの力で　探してみるよ![page]",
-  "en": ""
+  "en": "The Emperor said there are statues the three symbols go in. I'll use my power to find 'em![page]"
  },
  {
   "id": "e257:0026",
   "at": 510,
   "jp": "もし竜の魔力で　おいらが消えたら[n]カードで　呼んでくれれば　たぶん　[n]また　現れることが　出来るはずだ・・・[page]",
-  "en": ""
+  "en": "If the dragon's magic makes me vanish, call me with a card. Then I should be able to show up again, I think...[page]"
  },
  {
   "id": "e257:0027",
   "at": 622,
   "jp": "これがそのカードだ　渡しておくよ[page]",
-  "en": ""
+  "en": "This is the card I mean. Here, take it.[page]"
  },
  {
   "id": "e257:0028",
   "at": 658,
   "jp": "夢のカードを　3枚　手に入れた",
-  "en": ""
+  "en": "Got 3 Dream Cards!"
  },
  {
   "id": "e257:0029",
   "at": 690,
   "jp": "そうだ![n]カードは　16枚までしか[n]持てないんだ　覚えといてね![page]あとカードが　無くなったら[n]精霊達から　もらうといいよ[page]まあ　カード勝負に勝たないと[n]もらえないけどね[n]どこに　精霊がいるかって?[page]アンティークショップに　いるのを[n]見たことがあるよ![page]",
-  "en": ""
+  "en": "Oh yeah! You can only hold up to 16 cards, so don't forget it![page]And if you run out, just get some more from the spirits.[page]Course, they won't give you any unless you beat 'em at cards. Where are the spirits, you ask?[page]I've seen one in the antique shop![page]"
  },
  {
   "id": "e257:0030",
   "at": 944,
   "jp": "いろんな所を　調べると[n]現れたりするんだ![page]さあ!　ホウリンを助けに行こう![page]",
-  "en": ""
+  "en": "Check all sorts of places, and they might just pop up![page]All right! Let's go save Houlin![page]"
  },
  {
   "id": "e257:0031",
@@ -663,7 +663,7 @@
   "id": "e257:0109",
   "at": 1470,
   "jp": "あ",
-  "en": ""
+  "en": "Ah"
  },
  {
   "id": "e257:0110",

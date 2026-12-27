@@ -3,193 +3,193 @@
   "id": "e289:0000",
   "at": 128,
   "jp": "さっき　村長が　探していたぞ",
-  "en": ""
+  "en": "The village chief was looking for you just now."
  },
  {
   "id": "e289:0001",
   "at": 158,
   "jp": "そう言えば　さっき　村長が[n]あんたのこと　探していたよ",
-  "en": ""
+  "en": "Come to think of it, the village chief was looking for you a little while ago."
  },
  {
   "id": "e289:0002",
   "at": 214,
   "jp": "どこへ　行っていたのかね?[n]急がないと　創立祭に　間に合わないぞ",
-  "en": ""
+  "en": "And where have you been? Hurry up, or we won't be ready in time for the Founding Festival!"
  },
  {
   "id": "e289:0003",
   "at": 280,
   "jp": "君の　役は[pause:8]・[pause:8]・[pause:8]・[n]ガチョウ飼いの　男の子だ[pause:32][n]セリフは　おぼえたかね?",
-  "en": ""
+  "en": "Your part is[pause:8].[pause:8].[pause:8].[n]the goose keeper's boy.[pause:32][n]Have you learned your lines?"
  },
  {
   "id": "e289:0004",
   "at": 358,
   "jp": "なんのこと?[n]おぼえた",
-  "en": ""
+  "en": "What do you mean?[n]I've learned them"
  },
  {
   "id": "e289:0005",
   "at": 382,
   "jp": "ちゃんと　セリフは　おぼえておいでよ[n]台本は　フィンガーチップス様の[n]お部屋にあるからね",
-  "en": ""
+  "en": "Make sure you learn your lines, now. The script is in Fingertips-sama's room."
  },
  {
   "id": "e289:0006",
   "at": 472,
   "jp": "やる気のないヤツは　出て行け!",
-  "en": ""
+  "en": "Anyone who doesn't mean to work, get out!"
  },
  {
   "id": "e289:0007",
   "at": 504,
   "jp": "それでは　通し稽古を　始めるから[n]照明を　調節してきてくれ",
-  "en": ""
+  "en": "Right, we're starting the run-through. Go and adjust the lights."
  },
  {
   "id": "e289:0008",
   "at": 564,
   "jp": "もうじき　お城で　お姫様の[n]誕生日祭が　おこなわれるな[pause:32][n]ま　オレたちには　関係ないがな",
-  "en": ""
+  "en": "They'll be holding the princess's birthday festival at the castle soon.[pause:32] Not that it's anything to do with the likes of us."
  },
  {
   "id": "e289:0009",
   "at": 654,
   "jp": "そうだね[n]そんなことないよ",
-  "en": ""
+  "en": "I guess so[n]That's not true"
  },
  {
   "id": "e289:0010",
   "at": 682,
   "jp": "ちがう　ちがう　ぜんぜん台本を[n]おぼえていないじゃないか[page]ちゃんと　おぼえてきてから[n]やりなおしだ",
-  "en": ""
+  "en": "Wrong, wrong! You don't know the script at all![page]Go and learn it properly, then we do it over!"
  },
  {
   "id": "e289:0011",
   "at": 782,
   "jp": "お姫様は　今年たしか[pause:8]・[pause:8]・[pause:8]・",
-  "en": ""
+  "en": "This year the princess turns[pause:8].[pause:8].[pause:8]."
  },
  {
   "id": "e289:0012",
   "at": 816,
   "jp": "12才だよ[n]13才だよ[n]14才だよ",
-  "en": ""
+  "en": "Twelve[n]Thirteen[n]Fourteen"
  },
  {
   "id": "e289:0013",
   "at": 852,
   "jp": "そうだったな　早いものだ[page]ところで　お前に　おつかいを[n]頼みたいのだが　できるかい?",
-  "en": ""
+  "en": "So she does. How time flies![page]Now then, my boy, I'd like you to run an errand for me. Can you manage it?"
  },
  {
   "id": "e289:0014",
   "at": 938,
   "jp": "大丈夫だよ[n]自信ないよ[n]嫌だよ",
-  "en": ""
+  "en": "I'll be fine[n]I'm not so sure[n]I don't want to"
  },
  {
   "id": "e289:0015",
   "at": 970,
   "jp": "そうか　それでは　ガチョウを[n]お城に届けて　くれるかい?",
-  "en": ""
+  "en": "Good! Then will you take the goose to the castle for me?"
  },
  {
   "id": "e289:0016",
   "at": 1028,
   "jp": "うん　いいよ[n]簡単だよ[n]どうして?",
-  "en": ""
+  "en": "Okay, sure[n]That's easy[n]How come?"
  },
  {
   "id": "e289:0017",
   "at": 1064,
   "jp": "うちの　ガチョウは　元気が　いいから[n]認められたのさ",
-  "en": ""
+  "en": "Our goose is so full of life, it's won the castle's approval, that's how!"
  },
  {
   "id": "e289:0018",
   "at": 1118,
   "jp": "ふーん　すごいね[n]とうぜんだね[n]ほんとに?",
-  "en": ""
+  "en": "Wow, that's great[n]Well, of course[n]Really?"
  },
  {
   "id": "e289:0019",
   "at": 1162,
   "jp": "本当さ!　おとうさんは　すごいだろ?",
-  "en": ""
+  "en": "It's true! Isn't your dad amazing?"
  },
  {
   "id": "e289:0020",
   "at": 1200,
   "jp": "すごいね[n]そうかな[n]みなおしたよ",
-  "en": ""
+  "en": "You're amazing[n]You think so?[n]I see you in a new light"
  },
  {
   "id": "e289:0021",
   "at": 1234,
   "jp": "それでは　日がくれないうちに[n]ガチョウを　届けてきておくれ",
-  "en": ""
+  "en": "Then off you go, and deliver the goose before the sun goes down."
  },
  {
   "id": "e289:0022",
   "at": 1294,
   "jp": "うん　ガンバルよ[n]すぐに　行ってくるね[n]まかせておいて",
-  "en": ""
+  "en": "Okay, I'll do my best[n]I'll be right back[n]Leave it to me"
  },
  {
   "id": "e289:0023",
   "at": 1350,
   "jp": "よくできた[n]ガチョウ飼いのシーンは　これで[n]大丈夫だろう[page]次は　城下町の舞台準備だ",
-  "en": ""
+  "en": "Well done. And that should take care of the goose keeper scene.[page]Next, get the stage ready for the castle town!"
  },
  {
   "id": "e289:0024",
   "at": 1434,
   "jp": "さあ　早く小道具の　ガチョウを[n]探してくるんだ",
-  "en": ""
+  "en": "Now hurry up and find the prop goose!"
  },
  {
   "id": "e289:0025",
   "at": 1482,
   "jp": "今年の村長は　いつにもまして[n]がんばっているねー",
-  "en": ""
+  "en": "The village chief's working even harder than usual this year, isn't he?"
  },
  {
   "id": "e289:0026",
   "at": 1532,
   "jp": "小道具のガチョウを　探しておくれ[page]アンティークショップに　あるような[n]ちゃんとしたものだよ",
-  "en": ""
+  "en": "Go and find the prop goose, would you?[page]A proper one, like you'd see in an antique shop."
  },
  {
   "id": "e289:0027",
   "at": 1624,
   "jp": "これで　おれの出番は終わりだな[n]セリフは　ちゃんと　覚えた方がいいぞ[n]村長が　うるさいからな",
-  "en": ""
+  "en": "Well, that's my part over. You'd better learn your lines properly. The village chief's a real stickler."
  },
  {
   "id": "e289:0028",
   "at": 1718,
   "jp": "DMに入る(デバッガーはゲームオーバーだよ[n]ゲームを続ける",
-  "en": ""
+  "en": "Enter DM (debuggers: game over!)[n]Continue the game"
  },
  {
   "id": "e289:0029",
   "at": 1778,
   "jp": "どこに　行っていたんだ?[n]村長が探していたぞ",
-  "en": ""
+  "en": "Where have you been? The village chief was looking for you."
  },
  {
   "id": "e289:0030",
   "at": 1824,
   "jp": "セリフは　覚えておけよ[n]村長が　うるさいからな[page]台本かい?　たしか　チップス座長が[n]何かに　書きとめていたなぁ",
-  "en": ""
+  "en": "Learn your lines, all right? The village chief's a real stickler.[page]The script? I'm pretty sure Ringmaster Fingertips was writing it down in something."
  },
  {
   "id": "e289:0031",
   "at": 1936,
   "jp": "舞台うらの照明ボタンは[n]真ん中と　右のボタンだよ",
-  "en": ""
+  "en": "The buttons for the lights backstage are the middle one and the right one."
  },
  {
   "id": "e289:0032",
@@ -272,13 +272,13 @@
   "id": "e289:0043",
   "at": 2522,
   "jp": "すごいや　おとうさん![n]そうかな[n]みなおしたよ",
-  "en": ""
+  "en": "You're amazing, Dad![n]You think so?[n]I see you in a new light"
  },
  {
   "id": "e289:0044",
   "at": 2570,
   "jp": "それでは　日が　くれないうちに[n]ガチョウを　届けてきておくれ",
-  "en": ""
+  "en": "Then off you go, and deliver the goose before the sun goes down."
  },
  {
   "id": "e289:0045",
@@ -298,102 +298,102 @@
   "id": "e289:0047",
   "at": 2772,
   "jp": "悪いが　舞台うらまで　行ってきてくれ",
-  "en": ""
+  "en": "Sorry, but I need you to go backstage."
  },
  {
   "id": "e289:0048",
   "at": 2810,
   "jp": "そうだ!　かあさん[n]お城までの道を　書いてあげなさい",
-  "en": ""
+  "en": "I know! Mother, write down the way to the castle, would you?"
  },
  {
   "id": "e289:0049",
   "at": 2864,
   "jp": "そうだね[n]いらないよ[n]大丈夫だって!",
-  "en": ""
+  "en": "I guess so[n]I don't need it[n]I said I'll be fine!"
  },
  {
   "id": "e289:0050",
   "at": 2902,
   "jp": "まぁ　[pause:16]念のために　書いてもらいなさい",
-  "en": ""
+  "en": "Now, now,[pause:16] have her write it down, just in case."
  },
  {
   "id": "e289:0051",
   "at": 2942,
   "jp": "早く　書いてよ[n]お城に　行った事があるの?[n]おとうさんは　心配なんだね",
-  "en": ""
+  "en": "Hurry up and write it[n]Been to the castle?[n]You're worried, aren't you, Dad?"
  },
  {
   "id": "e289:0052",
   "at": 3014,
   "jp": "お城に　入った事はないけれど[n]城下町は　買い物のために　よく行ったからね",
-  "en": ""
+  "en": "I've never been inside the castle, but I often went to the castle town to do my shopping."
  },
  {
   "id": "e289:0053",
   "at": 3088,
   "jp": "城下町って　楽しいの?[n]城下町って　どんなところ?[n]城下町って　おいしいの?",
-  "en": ""
+  "en": "Is the castle town fun?[n]What's the castle town like?[n]Does the castle town taste good?"
  },
  {
   "id": "e289:0054",
   "at": 3166,
   "jp": "城下町には　人が　たくさんいるんだよ[n]だから　道に　まよわないでね[page]それと　こまった人がいたら[n]助けてあげなさい",
-  "en": ""
+  "en": "There are lots and lots of people in the castle town, so mind you don't lose your way.[page]And if you meet someone in trouble, be sure to help them."
  },
  {
   "id": "e289:0055",
   "at": 3280,
   "jp": "わかったよ[n]嫌だよ[n]どうして?",
-  "en": ""
+  "en": "All right[n]I don't want to[n]How come?"
  },
  {
   "id": "e289:0056",
   "at": 3312,
   "jp": "それじゃあ　ガチョウを入れるから[n]ふくろを　取ってきてくれ",
-  "en": ""
+  "en": "Right, we'll need something to put the goose in. Go and fetch the bag, would you?"
  },
  {
   "id": "e289:0057",
   "at": 3372,
   "jp": "これだね![n]これかな?[n]ここには　ないよ?",
-  "en": ""
+  "en": "This is it![n]Is this it?[n]It's not in here"
  },
  {
   "id": "e289:0058",
   "at": 3416,
   "jp": "そうだ　そうだ[n]かあさんに　つくろってもらって[n]この箱に　しまったんだ",
-  "en": ""
+  "en": "Ah, that's right! I had your mother mend it, and then I put it away in this box."
  },
  {
   "id": "e289:0059",
   "at": 3488,
   "jp": "それじゃあ　このふくろに　ガチョウを入れて[n]お城まで　持って行ってくれ",
-  "en": ""
+  "en": "There, put the goose in this bag and carry it to the castle for me."
  },
  {
   "id": "e289:0060",
   "at": 3560,
   "jp": "まかせておいて![n]おこづかいを　ちょうだい![n]すぐに　行ってくるね!",
-  "en": ""
+  "en": "Leave it to me![n]Can I have some pocket money?[n]I'll be right back!"
  },
  {
   "id": "e289:0061",
   "at": 3630,
   "jp": "しょうがないなぁ[n]あまり　むだ使いするんじゃないぞ",
-  "en": ""
+  "en": "Oh, all right, then. Don't go wasting it, now."
  },
  {
   "id": "e289:0062",
   "at": 3682,
   "jp": "まずは　小道具のガチョウを探してくれ",
-  "en": ""
+  "en": "First of all, find the prop goose."
  },
  {
   "id": "e289:0063",
   "at": 3720,
   "jp": "時間があるから　台本でも　読んでいてくれ",
-  "en": ""
+  "en": "There's still time, so read the script or something."
  }
 ]

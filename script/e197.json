@@ -3,19 +3,19 @@
   "id": "e197:0000",
   "at": 338,
   "jp": "机の上に[n]本が　開いたままで[n]置いてある",
-  "en": ""
+  "en": "A book lies open on the desk."
  },
  {
   "id": "e197:0001",
   "at": 380,
   "jp": "帽子かけがある",
-  "en": ""
+  "en": "There is a hat rack."
  },
  {
   "id": "e197:0002",
   "at": 396,
   "jp": "絵を取る[n]何もしない",
-  "en": ""
+  "en": "Take the painting down[n]Do nothing"
  },
  {
   "id": "e197:0003",
@@ -35,13 +35,13 @@
   "id": "e197:0005",
   "at": 454,
   "jp": "蓄音機がある",
-  "en": ""
+  "en": "There is a gramophone."
  },
  {
   "id": "e197:0006",
   "at": 468,
   "jp": "絵のウラには　隠し穴がある",
-  "en": ""
+  "en": "There is a hidden hole behind the painting."
  },
  {
   "id": "e197:0007",
@@ -54,55 +54,55 @@
   "id": "e197:0008",
   "at": 510,
   "jp": "わたくしの力を　使いたいときは[n]カードで　お呼びください[page]もし　カードがなくなったなら[n]精霊と　カードゲームをして[n]もらって下さい[page]このあたりなら　下水のランプに[n]精霊が　いるはずです[page]では　失礼します",
-  "en": ""
+  "en": "Whenever you wish to use my power, please call upon me with a card.[page]Should you run out of cards, please have a spirit play a card game with you.[page]Around here, there ought to be a spirit in the lamp in the sewer.[page]Now, if you will excuse me."
  },
  {
   "id": "e197:0009",
   "at": 714,
   "jp": "机の上には[n]モンストロルムの日記が[n]開いたままで　置いてある",
-  "en": ""
+  "en": "Monstrorum's diary lies open on the desk."
  },
  {
   "id": "e197:0010",
   "at": 776,
   "jp": "・・・どうやら　これは[n]モンストロルム博士の[n]日記のようだ",
-  "en": ""
+  "en": "...It seems this is Dr. Monstrorum's diary."
  },
  {
   "id": "e197:0011",
   "at": 836,
   "jp": "・・・今日　変な妖精が[n]ワシに「知恵の書が欲しい」と[n]言いよって来た",
-  "en": ""
+  "en": "...Today a strange fairy came up to me and said, \"I want the Books of Wisdom.\""
  },
  {
   "id": "e197:0012",
   "at": 906,
   "jp": "実験に使えそうな　妖精や精霊は[n]なかなか　見つからないが[n]こいつは　使えそうだ",
-  "en": ""
+  "en": "Fairies and spirits fit for my experiments are hard to come by, but this one looks useful."
  },
  {
   "id": "e197:0013",
   "at": 986,
   "jp": "しかし　知恵の書は渡せない[n]とにかく　うるさいからつかまえた[n]そのうち　実験にでも　やくに立つだろう",
-  "en": ""
+  "en": "But I can't hand over the Books of Wisdom. She was a nuisance about it, so I caught her.[page]Sooner or later, she'll come in handy for an experiment."
  },
  {
   "id": "e197:0014",
   "at": 1088,
   "jp": "逃げ出すと　こまるので[n]とりあえず　いつものところに[n]閉じ込めておくことにした",
-  "en": ""
+  "en": "It would be a bother if she ran away, so for now I've locked her up in the usual place."
  },
  {
   "id": "e197:0015",
   "at": 1168,
   "jp": "ドライバーを使った",
-  "en": ""
+  "en": "You used the screwdriver."
  },
  {
   "id": "e197:0016",
   "at": 1188,
   "jp": "ん?　だれだ?[n]ガチャガチャと　うるさくしてるヤツは[n]目が　覚めてしまっただろっ!",
-  "en": ""
+  "en": "Hm? Who's there?[n]Who's making all that racket?[n]Now you've woken me up!"
  },
  {
   "id": "e197:0017",
@@ -115,49 +115,49 @@
   "id": "e197:0018",
   "at": 1288,
   "jp": "モンストロルムの絵がある",
-  "en": ""
+  "en": "There is a painting of Monstrorum."
  },
  {
   "id": "e197:0019",
   "at": 1314,
   "jp": "・・・!?[n]絵から　何か声がする",
-  "en": ""
+  "en": "...!?[n]Some kind of voice is coming from the painting."
  },
  {
   "id": "e197:0020",
   "at": 1348,
   "jp": "・・・どうやら　この中に[n]何かが　いるようだ",
-  "en": ""
+  "en": "...It seems there is something inside."
  },
  {
   "id": "e197:0021",
   "at": 1394,
   "jp": "・[pause:16]・[pause:16]・[pause:16]た[pause:16]す[pause:16]け[pause:16]て",
-  "en": ""
+  "en": ".[pause:16].[pause:16].[pause:16]H[pause:16]e[pause:16]l[pause:16]p"
  },
  {
   "id": "e197:0022",
   "at": 1422,
   "jp": "ありがとうございます[n]やっと出られた・・・",
-  "en": ""
+  "en": "Thank you very much.[n]I am free at last..."
  },
  {
   "id": "e197:0023",
   "at": 1466,
   "jp": "知恵のカードを　3枚　手に入れた",
-  "en": ""
+  "en": "Got 3 Wisdom Cards!"
  },
  {
   "id": "e197:0024",
   "at": 1500,
   "jp": "わたくしは　知恵の妖精です",
-  "en": ""
+  "en": "I am the Wisdom Fairy."
  },
  {
   "id": "e197:0025",
   "at": 1528,
   "jp": "モンストロルム博士　とかいう人が[n]知恵の書を持っていると　聞きつけ[page]それを[n]ゆずっていただこうと[n]ここにやって来たのですが[page]知恵の書を　ゆずってもらうどころか[n]あんなところに[n]閉じ込められてしまったのです[page]本当に　恐ろしい人です[page]でも　わたくしは　アークになるために[n]どうしても　博士の持っている[n]6さつの　知恵の書が必要なのです[page]もし　博士のお知り合いでしたら[n]知恵の書を　ゆずっていただけるように[n]頼んでいただけないでしょうか?",
-  "en": ""
+  "en": "I heard that a person by the name of Dr. Monstrorum had the Books of Wisdom.[page]I came here to ask whether he would let me have them.[page]But far from letting me have the Books of Wisdom, he locked me up in that awful place.[page]He is a truly dreadful person.[page]Even so, in order to become an Ark, I simply must have the 6 Books of Wisdom that the doctor owns.[page]If you are acquainted with the doctor, could you please ask him to let me have the Books of Wisdom?"
  },
  {
   "id": "e197:0026",
@@ -182,13 +182,13 @@
   "id": "e197:0029",
   "at": 1972,
   "jp": "知恵の書を　ゆずっていただけるように[n]頼んでいただけないでしょうか?",
-  "en": ""
+  "en": "Could you please ask him to let me have the Books of Wisdom?"
  },
  {
   "id": "e197:0030",
   "at": 2042,
   "jp": "そうですか[n]どうも　ありがとうございます",
-  "en": ""
+  "en": "I see.[n]Thank you so very much."
  },
  {
   "id": "e197:0031",
@@ -208,7 +208,7 @@
   "id": "e197:0033",
   "at": 2106,
   "jp": "では　さっそく[n]博士のところに　行きましょう",
-  "en": ""
+  "en": "Then let us go and see the doctor at once."
  },
  {
   "id": "e197:0034",
@@ -221,49 +221,49 @@
   "id": "e197:0035",
   "at": 2180,
   "jp": "絵を　取りはずした",
-  "en": ""
+  "en": "You took the painting down."
  },
  {
   "id": "e197:0036",
   "at": 2200,
   "jp": "ワシは　たびに[n]出ようと思う[n]頭を冷やすために・・・",
-  "en": ""
+  "en": "I think I shall go on a journey.[n]To cool my head..."
  },
  {
   "id": "e197:0037",
   "at": 2254,
   "jp": "今となっては[n]天才などと　名乗っていた[n]自分が　はずかしい・・・",
-  "en": ""
+  "en": "Now, after all this, I'm ashamed that I ever called myself a genius..."
  },
  {
   "id": "e197:0038",
   "at": 2320,
   "jp": "最後に　ワシの力を[n]初めて　人のために・・・",
-  "en": ""
+  "en": "At the very end, for the first time, I used my power for someone else..."
  },
  {
   "id": "e197:0039",
   "at": 2366,
   "jp": "それも　おふくろのために[n]使えたことが[n]せめてもの　救いだった[page]長い間　自分が何のために[n]研究を　始めるようになったのか[n]忘れていたようだ・・・",
-  "en": ""
+  "en": "And I was able to use it for Mother. That, at least, was some consolation.[page]It seems that for a long time I had forgotten why I ever took up my research..."
  },
  {
   "id": "e197:0040",
   "at": 2512,
   "jp": "・・・!?[n]音の精霊が現れた",
-  "en": ""
+  "en": "...!?[n]A spirit of sound appeared."
  },
  {
   "id": "e197:0041",
   "at": 2542,
   "jp": "ちょっと　カードゲームで[n]おしおきしてやる!",
-  "en": ""
+  "en": "I'll teach you a lesson, with a little card game!"
  },
  {
   "id": "e197:0042",
   "at": 2588,
   "jp": "・・・カードが足りないのか[n]ほら　これを持ってけ!",
-  "en": ""
+  "en": "...You don't have enough cards?[n]Here, take this!"
  },
  {
   "id": "e197:0043",
@@ -276,157 +276,157 @@
   "id": "e197:0044",
   "at": 2652,
   "jp": "な　何![n]どうやって入って来たんだ?",
-  "en": ""
+  "en": "Wh-what!?[n]How did you get in here?"
  },
  {
   "id": "e197:0045",
   "at": 2690,
   "jp": "いくぞ!",
-  "en": ""
+  "en": "Here I come!"
  },
  {
   "id": "e197:0046",
   "at": 2700,
   "jp": "もし　薬ができたとしても[n]飲ませる者の体に　合わなければ[n]蘇生できないのじゃ",
-  "en": ""
+  "en": "Even if the medicine gets made, it can't revive anyone unless it agrees with the body of the one who takes it."
  },
  {
   "id": "e197:0047",
   "at": 2778,
   "jp": "・・・どうやら[n]ピッケから　話を聞いたようだな",
-  "en": ""
+  "en": "...So! It seems you've heard the story from Pikke."
  },
  {
   "id": "e197:0048",
   "at": 2826,
   "jp": "ピッケめ[n]いらぬことを[n]言いおってからに・・・",
-  "en": ""
+  "en": "Bah, that Pikke![n]Blabbing things that are none of your business..."
  },
  {
   "id": "e197:0049",
   "at": 2874,
   "jp": "・・・そうじゃ　今　ワシは[n]死んだ　おふくろを[n]生き返らせようと　しておるのじゃ",
-  "en": ""
+  "en": "...That's right! Mother is dead, and I'm trying to bring her back to life."
  },
  {
   "id": "e197:0050",
   "at": 2956,
   "jp": "・・・おい　言っとくが[n]かんちがいするんじゃないぞ",
-  "en": ""
+  "en": "...But I'm telling you now, don't get the wrong idea!"
  },
  {
   "id": "e197:0051",
   "at": 3008,
   "jp": "ワシは　あんな[n]おいぼれのために[n]やってるわけじゃないからな",
-  "en": ""
+  "en": "It's not as if I'm doing it for that old crone!"
  },
  {
   "id": "e197:0052",
   "at": 3070,
   "jp": "ピッケのために[n]仕方なく　やっているのじゃ[n]仕方なく　な!・・・",
-  "en": ""
+  "en": "I'm doing it for Pikke.[n]I have no choice, got it?[n]No choice!..."
  },
  {
   "id": "e197:0053",
   "at": 3136,
   "jp": "わかったか!",
-  "en": ""
+  "en": "Is that clear!?"
  },
  {
   "id": "e197:0054",
   "at": 3150,
   "jp": "・・・わかったら[n]ボサっと　つっ立っとらんで[n]ワシの手伝いをせんか!",
-  "en": ""
+  "en": "...If it's clear, then don't just stand there gawping! Give me a hand!"
  },
  {
   "id": "e197:0055",
   "at": 3220,
   "jp": "こら![n]人の日記を[n]勝手に　見るな!",
-  "en": ""
+  "en": "Hey![n]Don't you go reading a man's diary!"
  },
  {
   "id": "e197:0056",
   "at": 3258,
   "jp": "実験室の　となりに[n]エレベーターのある部屋が[n]あったじゃろ?",
-  "en": ""
+  "en": "There was a room with an elevator next to the laboratory, wasn't there?"
  },
  {
   "id": "e197:0057",
   "at": 3320,
   "jp": "ここに　ないところをみると[n]エレベーターの前の　本棚に[n]あるかもしれん",
-  "en": ""
+  "en": "If it isn't in here, it may be in the bookshelf in front of the elevator."
  },
  {
   "id": "e197:0058",
   "at": 3392,
   "jp": "まあ　恐らくお前には[n]難しすぎて　読めんじゃろうからな[n]見つけたら　持って来てくれ",
-  "en": ""
+  "en": "Well, it's bound to be far too difficult for you to read. When you find it, bring it to me."
  },
  {
   "id": "e197:0059",
   "at": 3476,
   "jp": "頼むから[n]起こさないでくれよ・・・",
-  "en": ""
+  "en": "I'm begging you, just don't wake me up..."
  },
  {
   "id": "e197:0060",
   "at": 3512,
   "jp": "・・・蘇生の書　という[n]緑色の本を　探しておるんじゃが[n]ここには　見当たらん",
-  "en": ""
+  "en": "...I'm looking for a green book called the Book of Revival, but it's nowhere to be seen in here."
  },
  {
   "id": "e197:0061",
   "at": 3590,
   "jp": "おお　これじゃこれじゃ![n]・・・どれどれ　見せてみろ[n]お前じゃ　わからんじゃろうからな",
-  "en": ""
+  "en": "Ooh, that's it, that's it![n]...Now then, let me have a look. You wouldn't understand it anyway."
  },
  {
   "id": "e197:0062",
   "at": 3678,
   "jp": "・・・うむむ[n]・・・ほほう[n]なるほどなるほど・・・",
-  "en": ""
+  "en": "...Hrmmm...[n]...Oho![n]I see, I see..."
  },
  {
   "id": "e197:0063",
   "at": 3730,
   "jp": "・・・どうやら　まず[n]薬を作るには　ある材料が[n]必要らしいな",
-  "en": ""
+  "en": "...It seems that to make the medicine, I need certain ingredients first."
  },
  {
   "id": "e197:0064",
   "at": 3792,
   "jp": "その本には[n]蘇生の秘薬という薬の[n]作り方が　のっているんじゃ",
-  "en": ""
+  "en": "That book tells you how to make a medicine called the Revival Elixir, you see."
  },
  {
   "id": "e197:0065",
   "at": 3854,
   "jp": "・・・しかし　その薬は[n]作るのが　大変難しいのだ",
-  "en": ""
+  "en": "...But that medicine is terribly difficult to make."
  },
  {
   "id": "e197:0066",
   "at": 3904,
   "jp": "ワシだとて[n]生き返らせる　自信はない・・・[n]やってみなきゃ　わからんのじゃ",
-  "en": ""
+  "en": "Even I can't be sure of bringing her back to life... I won't know until I try!"
  },
  {
   "id": "e197:0067",
   "at": 3980,
   "jp": "そんなワシの目を[n]覚ましてくれたのが[n]あの子だった",
-  "en": ""
+  "en": "The one who opened my eyes was that child."
  },
  {
   "id": "e197:0068",
   "at": 4032,
   "jp": "もし　この日記を読んでいるなら[n]帽子かけにある　帽子を[n]うけ取ってほしい",
-  "en": ""
+  "en": "If you are reading this diary, I want you to accept the hat on the hat rack."
  },
  {
   "id": "e197:0069",
   "at": 4106,
   "jp": "おろかな　博士が[n]子供に　助けられた[n]証として・・・",
-  "en": ""
+  "en": "As proof that a foolish doctor was saved by a child..."
  },
  {
   "id": "e197:0070",
@@ -439,25 +439,25 @@
   "id": "e197:0071",
   "at": 4194,
   "jp": "それ以外にも　いろいろあるが[n]あとはワシが　何とかするから[n]今言った　3つの物を頼む!",
-  "en": ""
+  "en": "It takes plenty of other things too, but I'll manage those somehow. You get me the 3 things I just told you!"
  },
  {
   "id": "e197:0072",
   "at": 4282,
   "jp": "ワシは　仕度がすみしだい[n]実験室で　準備をする",
-  "en": ""
+  "en": "As soon as I've got my things together, I'll be in the laboratory, setting up."
  },
  {
   "id": "e197:0073",
   "at": 4330,
   "jp": "材料が　手に入ったら[n]実験室まで　持って来てくれ[n]待ってるぞ!",
-  "en": ""
+  "en": "Once you have the ingredients, bring them to the laboratory. I'll be waiting!"
  },
  {
   "id": "e197:0074",
   "at": 4394,
   "jp": "ついに　おふくろが[n]なくなった",
-  "en": ""
+  "en": "Mother has finally passed away."
  },
  {
   "id": "e197:0075",
@@ -469,43 +469,43 @@
   "id": "e197:0076",
   "at": 4428,
   "jp": "博士になって[n]ずいぶん　月日がたった",
-  "en": ""
+  "en": "A good many years have gone by since I became a doctor."
  },
  {
   "id": "e197:0077",
   "at": 4466,
   "jp": "・・・しかし　ワシは[n]その力を　世のため人のために[n]使ったことが　あっただろうか?",
-  "en": ""
+  "en": "...But have I ever once used that power for the world, or for other people?"
  },
  {
   "id": "e197:0078",
   "at": 4550,
   "jp": "こうなったのも[n]元はといえば　ワシのせいだ",
-  "en": ""
+  "en": "That it came to this is my own fault, from the very start."
  },
  {
   "id": "e197:0079",
   "at": 4594,
   "jp": "モンストロルムの日記が[n]開いたままで　置いてある",
-  "en": ""
+  "en": "Monstrorum's diary is lying open."
  },
  {
   "id": "e197:0080",
   "at": 4644,
   "jp": "帽子かけに[n]力の帽子があった",
-  "en": ""
+  "en": "The Strength Hat was on the hat rack."
  },
  {
   "id": "e197:0081",
   "at": 4674,
   "jp": "力の帽子を手に入れた",
-  "en": ""
+  "en": "Got the Strength Hat!"
  },
  {
   "id": "e197:0082",
   "at": 4696,
   "jp": "力の妖精が[n]力のアークになった",
-  "en": ""
+  "en": "The Strength Fairy became the Strength Ark."
  },
  {
   "id": "e197:0083",
@@ -518,67 +518,67 @@
   "id": "e197:0084",
   "at": 4778,
   "jp": "・・・ふむふむ[n]薬を作るには　いろんな物が[n]必要なわけだな・・・",
-  "en": ""
+  "en": "...Hm, hm.[n]So it takes all sorts of things to make the medicine..."
  },
  {
   "id": "e197:0085",
   "at": 4844,
   "jp": "とりあえず　お前には[n]このうちの・・・[n]えーっと　そうだな・・・",
-  "en": ""
+  "en": "For now, out of all these, you can get me...[n]Errr, let me see..."
  },
  {
   "id": "e197:0086",
   "at": 4910,
   "jp": "カエル・・・[n]クモのいと・・・",
-  "en": ""
+  "en": "A frog...[n]Some spider silk..."
  },
  {
   "id": "e197:0087",
   "at": 4942,
   "jp": "そして[n]死んだ本人・・・おふくろの[n]かみのけを1本　用意してくれるか?",
-  "en": ""
+  "en": "And one hair from the dead person herself... from Mother.[n]Will you get those for me?"
  },
  {
   "id": "e197:0088",
   "at": 5014,
   "jp": "はい[n]いいえ[n]もう一度聞く",
-  "en": ""
+  "en": "Yes[n]No[n]Ask again"
  },
  {
   "id": "e197:0089",
   "at": 5042,
   "jp": "ワシに向かって[n]「いいえ」などと言うとは・・・[n]・・・まあいい　もう一度聞くぞ?",
-  "en": ""
+  "en": "You dare say \"No\" to me...?[n]...Bah, never mind. I'll ask you one more time, all right?"
  },
  {
   "id": "e197:0090",
   "at": 5124,
   "jp": "よし!　やってくれるか",
-  "en": ""
+  "en": "Good! So you'll do it!"
  },
  {
   "id": "e197:0091",
   "at": 5148,
   "jp": "・・・!?[n]蓄音機から　精霊が現れた",
-  "en": ""
+  "en": "...!?[n]A spirit appeared from the gramophone."
  },
  {
   "id": "e197:0092",
   "at": 5186,
   "jp": "あっ!　そうですわ[n]あなたに　いいことを[n]教えてあげましょう",
-  "en": ""
+  "en": "Ah! But of course.[n]Allow me to tell you something useful."
  },
  {
   "id": "e197:0093",
   "at": 5248,
   "jp": "魔物と　戦うことがあれば[n]カードで　わたくし達を[n]お呼び下さい",
-  "en": ""
+  "en": "Should you ever have to fight a monster, please call upon us with a card."
  },
  {
   "id": "e197:0094",
   "at": 5312,
   "jp": "妖精や　アークなら[n]いっしょに　戦えないものの[n]手助けぐらいは　することができます",
-  "en": ""
+  "en": "Fairies and Arks cannot fight at your side, but we can at least lend you a helping hand."
  },
  {
   "id": "e197:0095",
@@ -597,79 +597,79 @@
   "id": "e197:0097",
   "at": 5424,
   "jp": "ねえ　蘇生だか何だか[n]知らないけど[n]あたいの　力の帽子はどこだい?",
-  "en": ""
+  "en": "Hey, I dunno about this revival or whatever it is, but where's my Strength Hat?"
  },
  {
   "id": "e197:0098",
   "at": 5492,
   "jp": "あたい　疲れてきたよ",
-  "en": ""
+  "en": "I'm gettin' tired here."
  },
  {
   "id": "e197:0099",
   "at": 5514,
   "jp": "このままだったら[n]いつまでたっても[n]アークに戻れないじゃないか",
-  "en": ""
+  "en": "If things go on like this, I'm never gonna get back to being an Ark!"
  },
  {
   "id": "e197:0100",
   "at": 5578,
   "jp": "こ　この帽子は!",
-  "en": ""
+  "en": "Th-this hat!"
  },
  {
   "id": "e197:0101",
   "at": 5596,
   "jp": "・・・やっぱりそうだよ[n]力の帽子だよ[n]やっと　見つかったよ",
-  "en": ""
+  "en": "...It is! I knew it![n]It's the Strength Hat![n]Found it at last!"
  },
  {
   "id": "e197:0102",
   "at": 5656,
   "jp": "ふーっ　やっとあたいも[n]アークに戻れたよ[n]ありがとう",
-  "en": ""
+  "en": "Phew! I'm finally back to being an Ark. Thank you."
  },
  {
   "id": "e197:0103",
   "at": 5710,
   "jp": "あたいの力を使いたいときは[n]カードで　あたいを呼んでね",
-  "en": ""
+  "en": "When ya wanna use my strength, just call me with a card."
  },
  {
   "id": "e197:0104",
   "at": 5766,
   "jp": "あたい　アークに戻って[n]電気の力が　使えるようになったよ",
-  "en": ""
+  "en": "Now that I'm an Ark again, I can use the power of electricity!"
  },
  {
   "id": "e197:0105",
   "at": 5824,
   "jp": "じゃあ・・・",
-  "en": ""
+  "en": "See ya..."
  },
  {
   "id": "e197:0106",
   "at": 5838,
   "jp": "博士は・・・っと",
-  "en": ""
+  "en": "Now, where's that doctor..."
  },
  {
   "id": "e197:0107",
   "at": 5856,
   "jp": "ねえ　ちょっと[n][name]![n]来てよ　来てよ",
-  "en": ""
+  "en": "Hey, [name]! Over here![n]C'mere, c'mere!"
  },
  {
   "id": "e197:0108",
   "at": 5894,
   "jp": "日記に　何か書き置きがあるよ[n]これ　あの博士のじゃないかい?[n]読んでみようか",
-  "en": ""
+  "en": "There's some kinda note left in the diary. Ain't this that doctor's? Let's give it a read."
  },
  {
   "id": "e197:0109",
   "at": 5972,
   "jp": "ね　ねえ　[name][n]この書き置きに書いてある帽子って[n]ひょっとしたら・・・",
-  "en": ""
+  "en": "H-hey, [name].[n]The hat it talks about in this note... Ya don't suppose..."
  },
  {
   "id": "e197:0110",
@@ -682,7 +682,7 @@
   "id": "e197:0111",
   "at": 6054,
   "jp": "な　何![n]どうやって入ったんだ?",
-  "en": ""
+  "en": "Wh-what!?[n]However did you get in?"
  },
  {
   "id": "e197:0112",
@@ -695,13 +695,13 @@
   "id": "e197:0113",
   "at": 6110,
   "jp": "・・・ピッケから　話を聞いたのか",
-  "en": ""
+  "en": "...Did you hear the story from Pikke?"
  },
  {
   "id": "e197:0114",
   "at": 6144,
   "jp": "ピッケめ　いらぬことを[n]言いおってからに・・・",
-  "en": ""
+  "en": "Oh, that Pikke! Blabbing things that are none of your business..."
  },
  {
   "id": "e197:0115",
@@ -714,13 +714,13 @@
   "id": "e197:0116",
   "at": 6274,
   "jp": "・・・と　いうわけで[n]ワシの手伝いを[n]してほしいんじゃが・・・",
-  "en": ""
+  "en": "...And so, you see, I was hoping you might give me a hand..."
  },
  {
   "id": "e197:0117",
   "at": 6338,
   "jp": "おい!　人の日記を[n]勝手に　見るんじゃない!",
-  "en": ""
+  "en": "Hey! You mustn't go reading a man's diary!"
  },
  {
   "id": "e197:0118",
@@ -740,25 +740,25 @@
   "id": "e197:0120",
   "at": 6518,
   "jp": "まあ　難しい本じゃから[n]読めんじゃろう[n]見つけたら　持って来てくれんか",
-  "en": ""
+  "en": "Well, it's a difficult book, so I don't suppose you can read it. When you find it, would you bring it to me?"
  },
  {
   "id": "e197:0121",
   "at": 6590,
   "jp": "おお　これじゃこれじゃ![n]・・・どれどれ[n]・・・しかし　その薬は[n]作るのが　大変難しいんじゃ",
-  "en": ""
+  "en": "Ooh, that's it, that's it![n]...Let me see...[page]...But that medicine is terribly difficult to make."
  },
  {
   "id": "e197:0122",
   "at": 6632,
   "jp": "・・・しかし　その薬は[n]作るのが　大変難しいんじゃ",
-  "en": ""
+  "en": "...But that medicine is terribly difficult to make."
  },
  {
   "id": "e197:0123",
   "at": 6684,
   "jp": "材料が　手に入ったら[n]実験室まで　持って来てくれんか[n]待ってるぞ!",
-  "en": ""
+  "en": "Once you have the ingredients, would you bring them to the laboratory? I'll be waiting!"
  },
  {
   "id": "e197:0124",
@@ -771,7 +771,7 @@
   "id": "e197:0125",
   "at": 6818,
   "jp": "とりあえず　このうちの・・・[n]えーっと　そうだな・・・",
-  "en": ""
+  "en": "For now, out of all these...[n]Errr, let me see..."
  },
  {
   "id": "e197:0126",
@@ -798,7 +798,7 @@
   "id": "e197:0129",
   "at": 7006,
   "jp": "・・・もう一度聞くぞ?",
-  "en": ""
+  "en": "...I'll ask you one more time, all right?"
  },
  {
   "id": "e197:0130",
@@ -811,7 +811,7 @@
   "id": "e197:0131",
   "at": 7054,
   "jp": "もちろん　人に力を与えるのも[n]今まで通り　できるからね",
-  "en": ""
+  "en": "And I can still give people strength, of course, same as always."
  },
  {
   "id": "e197:0132",
@@ -823,43 +823,43 @@
   "id": "e197:0133",
   "at": 7112,
   "jp": "・・・!?[n]机の下に[n]何かの　メモがある",
-  "en": ""
+  "en": "...!?[n]There is some kind of memo under the desk."
  },
  {
   "id": "e197:0134",
   "at": 7154,
   "jp": "ひろって読む[n]ひろわない",
-  "en": ""
+  "en": "Pick it up and read it[n]Don't pick it up"
  },
  {
   "id": "e197:0135",
   "at": 7180,
   "jp": "レコードを[n]蓄音機に　セットした",
-  "en": ""
+  "en": "You put the record on the gramophone."
  },
  {
   "id": "e197:0136",
   "at": 7214,
   "jp": "・・・!?[n]音楽が　鳴り出した",
-  "en": ""
+  "en": "...!?[n]Music began to play."
  },
  {
   "id": "e197:0137",
   "at": 7246,
   "jp": "[name]がいなければ[n]もう絶対　アークに[n]戻れていなかったよ",
-  "en": ""
+  "en": "If it wasn't for you, [name], I'd never, ever have gotten back to being an Ark."
  },
  {
   "id": "e197:0138",
   "at": 7302,
   "jp": "ありがとう[n][name]",
-  "en": ""
+  "en": "Thank you, [name]."
  },
  {
   "id": "e197:0139",
   "at": 7318,
   "jp": "・・・!?[n]体が　光につつまれた",
-  "en": ""
+  "en": "...!?[n]Your body was wrapped in light."
  },
  {
   "id": "e197:0140",
@@ -872,7 +872,7 @@
   "id": "e197:0141",
   "at": 7362,
   "jp": "机の上を調べる[n]何もしない",
-  "en": ""
+  "en": "Look on top of the desk[n]Do nothing"
  },
  {
   "id": "e197:0142",
@@ -885,49 +885,49 @@
   "id": "e197:0143",
   "at": 7446,
   "jp": "「ギルマンを　弱らせる方法",
-  "en": ""
+  "en": "\"How to weaken Gillman:"
  },
  {
   "id": "e197:0144",
   "at": 7474,
   "jp": "黄色い薬を　下水に流す",
-  "en": ""
+  "en": "Pour yellow medicine into the sewage."
  },
  {
   "id": "e197:0145",
   "at": 7498,
   "jp": "黄色い薬の作り方は[n]赤い薬と　緑の薬を[n]まぜ合わせる",
-  "en": ""
+  "en": "To make yellow medicine, mix red medicine and green medicine."
  },
  {
   "id": "e197:0146",
   "at": 7552,
   "jp": "ただし　そのままでは[n]気化してしまうので[n]トカゲのフンをまぜる」",
-  "en": ""
+  "en": "However, it will evaporate as it is, so mix in some lizard dung.\""
  },
  {
   "id": "e197:0147",
   "at": 7618,
   "jp": "「冷凍保存装置の止め方[n]真ん中・下・下・真ん中」",
-  "en": ""
+  "en": "\"How to stop the freezer unit:[n]middle, bottom, bottom, middle.\""
  },
  {
   "id": "e197:0148",
   "at": 7668,
   "jp": "どうやら　さっきのとは[n]ちがうメモのようだ",
-  "en": ""
+  "en": "It seems to be a different memo from the last one."
  },
  {
   "id": "e197:0149",
   "at": 7712,
   "jp": "本棚がある",
-  "en": ""
+  "en": "There is a bookshelf."
  },
  {
   "id": "e197:0150",
   "at": 7724,
   "jp": "・・・!?[n]こんなところに[n]ドライバーが　隠してある",
-  "en": ""
+  "en": "...!?[n]There is a screwdriver hidden here, of all places."
  },
  {
   "id": "e197:0151",
@@ -940,7 +940,7 @@
   "id": "e197:0152",
   "at": 7794,
   "jp": "ドライバーを　手に入れた",
-  "en": ""
+  "en": "Got the Screwdriver!"
  },
  {
   "id": "e197:0153",
@@ -952,7 +952,7 @@
   "id": "e197:0154",
   "at": 7822,
   "jp": "これで　あの劇場で[n]音楽が　聞こえるのだろうか・・・?",
-  "en": ""
+  "en": "Will this bring music to that theatre, I wonder...?"
  },
  {
   "id": "e197:0155",
@@ -964,49 +964,49 @@
   "id": "e197:0156",
   "at": 7880,
   "jp": "な　何?　[name][n]こいつを　逃がしたのか[n]余計なことをしおってからに",
-  "en": ""
+  "en": "Wh-what!? [name], did you let this one out? Meddling where you've no business!"
  },
  {
   "id": "e197:0157",
   "at": 7946,
   "jp": "モ　モンストロルム博士・・・![n]・・・お願いします[n]知恵の書を　ゆずって下さい",
-  "en": ""
+  "en": "D-Dr. Monstrorum...![n]...I beg of you. Please let me have the Books of Wisdom."
  },
  {
   "id": "e197:0158",
   "at": 8026,
   "jp": "[name]も[n]こんな[奴$0352]は　どうでもいいから[n]早く　体を持って来るんじゃ",
-  "en": ""
+  "en": "And you, [name]! Never mind the likes of her. Hurry up and fetch me that body!"
  },
  {
   "id": "e197:0159",
   "at": 8090,
   "jp": "・・・まったく　しつこい[奴$0352]じゃ[n]よし　こうなったら　知恵の書は[n]絶対に　わからんところに隠してやる!",
-  "en": ""
+  "en": "...Bah, what a pest! Right, then! I'll hide the Books of Wisdom where you'll never, ever find them!"
  },
  {
   "id": "e197:0160",
   "at": 8192,
   "jp": "まあ　探すだけムダじゃから[n]あきらめることじゃな",
-  "en": ""
+  "en": "Looking for them is a waste of time, so you may as well give up."
  },
  {
   "id": "e197:0161",
   "at": 8242,
   "jp": "あっ　ダメじゃダメじゃ[n]こいつを逃がしては・・・",
-  "en": ""
+  "en": "Ah, no, no, no![n]You can't let this one out..."
  },
  {
   "id": "e197:0162",
   "at": 8292,
   "jp": "こいつは　知恵の書をくれと[n]うるさいから[n]閉じ込めてやったんじゃ",
-  "en": ""
+  "en": "This one kept pestering me to give her the Books of Wisdom, so I locked her up."
  },
  {
   "id": "e197:0163",
   "at": 8358,
   "jp": "[name]さん[n]ち　知恵の書を・・・",
-  "en": ""
+  "en": "[name]-san...[n]Th-the Books of Wisdom..."
  },
  {
   "id": "e197:0164",
@@ -1019,7 +1019,7 @@
   "id": "e197:0165",
   "at": 8400,
   "jp": "受けて立つ[n]ことわる",
-  "en": ""
+  "en": "Accept the challenge[n]Refuse"
  },
  {
   "id": "e197:0166",
@@ -1032,12 +1032,12 @@
   "id": "e197:0167",
   "at": 8456,
   "jp": "ん?　これは[n]確かに　緑色の本じゃが[n]蘇生の書ではないな・・・",
-  "en": ""
+  "en": "Hm? It's a green book, sure enough, but it isn't the Book of Revival..."
  },
  {
   "id": "e197:0168",
   "at": 8520,
   "jp": "確か　あの棚には[n]緑色の本が　3さつあったはず[page]そのうちの　一番左にある本が[n]確か　蘇生の書だったと[n]思うのじゃが・・・",
-  "en": ""
+  "en": "If I'm not mistaken, there were 3 green books on that shelf.[page]And the one on the far left, I do believe, was the Book of Revival..."
  }
 ]

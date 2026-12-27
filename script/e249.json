@@ -3,43 +3,43 @@
   "id": "e249:0000",
   "at": 238,
   "jp": "ごめんごめん[page]",
-  "en": ""
+  "en": "Sorry, sorry![page]"
  },
  {
   "id": "e249:0001",
   "at": 254,
   "jp": "このどうくつは　竜の魔力が強すぎて[n]おれの　妖精としての力も[n]かき消されちゃうんだ![page]",
-  "en": ""
+  "en": "The dragon's magic is so strong in this cave, it even snuffs out my fairy power![page]"
  },
  {
   "id": "e249:0002",
   "at": 342,
   "jp": "気を取りなおして行こう![page]",
-  "en": ""
+  "en": "C'mon, let's shake it off and get going![page]"
  },
  {
   "id": "e249:0003",
   "at": 370,
   "jp": "おいらがいるのに　カードで呼んでも[n]むだ使いだよ![page]",
-  "en": ""
+  "en": "I'm right here, so calling me with a card's just a waste![page]"
  },
  {
   "id": "e249:0004",
   "at": 424,
   "jp": "カードを使う時は　[n]よーく　まわりを見てから使えよ![page]",
-  "en": ""
+  "en": "Before you use a card, take a gooood look around first![page]"
  },
  {
   "id": "e249:0005",
   "at": 480,
   "jp": "先を急ごう![page]",
-  "en": ""
+  "en": "Let's hurry on ahead![page]"
  },
  {
   "id": "e249:0006",
   "at": 496,
   "jp": "夢のカードが　1枚　手に入った![page]",
-  "en": ""
+  "en": "Got 1 Dream Card![page]"
  },
  {
   "id": "e249:0007",
@@ -69,7 +69,7 @@
   "id": "e249:0011",
   "at": 540,
   "jp": "テスト(夢が今消えたよ)",
-  "en": ""
+  "en": "Test (Dream just vanished)"
  },
  {
   "id": "e249:0012",
@@ -531,43 +531,43 @@
   "id": "e249:0088",
   "at": 718,
   "jp": "蛇の頭の　せき像がある",
-  "en": ""
+  "en": "There is a stone statue of a snake's head."
  },
  {
   "id": "e249:0089",
   "at": 742,
   "jp": "蛇のかたちをしている[n]たまを　ひろった",
-  "en": ""
+  "en": "Picked up a ball shaped like a snake."
  },
  {
   "id": "e249:0090",
   "at": 782,
   "jp": "竜の頭の　せき像がある",
-  "en": ""
+  "en": "There is a stone statue of a dragon's head."
  },
  {
   "id": "e249:0091",
   "at": 806,
   "jp": "竜のかたちをしている[n]たまを　ひろった",
-  "en": ""
+  "en": "Picked up a ball shaped like a dragon."
  },
  {
   "id": "e249:0092",
   "at": 846,
   "jp": "虎の頭の　せき像がある",
-  "en": ""
+  "en": "There is a stone statue of a tiger's head."
  },
  {
   "id": "e249:0093",
   "at": 870,
   "jp": "虎のかたちをしている[n]たまを　ひろった",
-  "en": ""
+  "en": "Picked up a ball shaped like a tiger."
  },
  {
   "id": "e249:0094",
   "at": 910,
   "jp": "こっそり　じゅうようアイテムを[n]ひろった",
-  "en": ""
+  "en": "Secretly picked up an important item."
  },
  {
   "id": "e249:0095",
@@ -615,49 +615,49 @@
   "id": "e249:0101",
   "at": 952,
   "jp": "こっそり　竜せき像へGO!",
-  "en": ""
+  "en": "Secretly GO to the dragon statue!"
  },
  {
   "id": "e249:0102",
   "at": 980,
   "jp": "こっそり　虎せき像へGO!",
-  "en": ""
+  "en": "Secretly GO to the tiger statue!"
  },
  {
   "id": "e249:0103",
   "at": 1008,
   "jp": "こっそり　蛇せき像へGO!",
-  "en": ""
+  "en": "Secretly GO to the snake statue!"
  },
  {
   "id": "e249:0104",
   "at": 1036,
   "jp": "今は　とりあえず　カケラをあつめた事とする[n]どのカケラか?",
-  "en": ""
+  "en": "For now, let's say the fragments have been collected.[n]Which fragment?"
  },
  {
   "id": "e249:0105",
   "at": 1096,
   "jp": "皇帝　ホウリン　ろうせん[n]調理人　アンティてんいん[n]うらないしの　カケラ",
-  "en": ""
+  "en": "Fragments: Emperor, Houlin, Old Sage,[n]cook, antique shop clerk,[n]fortune-teller"
  },
  {
   "id": "e249:0106",
   "at": 1170,
   "jp": "思い出のアーク「私は　思い出のオカリナを　手に入れる事で[n]アークの力を　授かります",
-  "en": ""
+  "en": "Memory Ark: By obtaining the Memory Ocarina, I shall be granted the power of an Ark."
  },
  {
   "id": "e249:0107",
   "at": 1254,
   "jp": "どうか　きょう力していただけませんか?",
-  "en": ""
+  "en": "Would you please lend me your help?"
  },
  {
   "id": "e249:0108",
   "at": 1294,
   "jp": "かんがえさせて[n]きょう力するよ[n]ムリです",
-  "en": ""
+  "en": "Let me think about it[n]I'll help[n]I can't"
  },
  {
   "id": "e249:0109",

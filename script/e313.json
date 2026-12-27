@@ -3,7 +3,7 @@
   "id": "e313:0000",
   "at": 36,
   "jp": "見つけたものなど　すててしまえ![n]大人になって　忘れてしまえばいいんだ![page]",
-  "en": ""
+  "en": "Throw away those things you found![n]Just grow up and forget them all![page]"
  },
  {
   "id": "e313:0001",
@@ -33,13 +33,13 @@
   "id": "e313:0005",
   "at": 120,
   "jp": "もういい　あきらめるんだ　[name][page]",
-  "en": ""
+  "en": "That's enough. Give up, [name].[page]"
  },
  {
   "id": "e313:0006",
   "at": 152,
   "jp": "僕達が　いつも　そばにいた事を[n]忘れないでください[page]",
-  "en": ""
+  "en": "Please don't forget that we were always beside you.[page]"
  },
  {
   "id": "e313:0007",

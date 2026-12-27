@@ -10,7 +10,7 @@
   "id": "e255:0001",
   "at": 314,
   "jp": "このどうくつは　竜の魔力が強すぎて　[n]おれの　妖精としての力も[n]かき消されちゃうんだ![page]",
-  "en": ""
+  "en": "The dragon's magic is so strong in this cave, it even snuffs out my fairy power![page]"
  },
  {
   "id": "e255:0002",
@@ -538,13 +538,13 @@
   "id": "e255:0088",
   "at": 778,
   "jp": "蛇の頭の石像がある[page]",
-  "en": ""
+  "en": "There is a stone statue of a snake's head.[page]"
  },
  {
   "id": "e255:0089",
   "at": 800,
   "jp": "口の中にまるいくぼみがある[page]",
-  "en": ""
+  "en": "There is a round hollow in its mouth.[page]"
  },
  {
   "id": "e255:0090",
@@ -585,19 +585,19 @@
   "id": "e255:0095",
   "at": 830,
   "jp": "くぼみにはめこんだ![page]",
-  "en": ""
+  "en": "You set it in the hollow![page]"
  },
  {
   "id": "e255:0096",
   "at": 854,
   "jp": "少し大きさがちがうようだ[page]",
-  "en": ""
+  "en": "It seems to be slightly the wrong size.[page]"
  },
  {
   "id": "e255:0097",
   "at": 882,
   "jp": "石像の目が光っている[page]",
-  "en": ""
+  "en": "The stone statue's eyes are glowing.[page]"
  },
  {
   "id": "e255:0098",
@@ -645,7 +645,7 @@
   "id": "e255:0104",
   "at": 906,
   "jp": "皇帝の記憶を見つけた[page]",
-  "en": ""
+  "en": "Found the Emperor's memory.[page]"
  },
  {
   "id": "e255:0105",
@@ -735,13 +735,13 @@
   "id": "e255:0117",
   "at": 930,
   "jp": "妖精の記憶を見つけた[page]",
-  "en": ""
+  "en": "Found the fairy's memory.[page]"
  },
  {
   "id": "e255:0118",
   "at": 954,
   "jp": "ホウリンの記憶を見つけた[page]",
-  "en": ""
+  "en": "Found Houlin's memory.[page]"
  },
  {
   "id": "e255:0119",
@@ -754,7 +754,7 @@
   "id": "e255:0120",
   "at": 1016,
   "jp": "石像の目が光った[page]",
-  "en": ""
+  "en": "The stone statue's eyes lit up.[page]"
  },
  {
   "id": "e255:0121",
@@ -790,31 +790,31 @@
   "id": "e255:0126",
   "at": 1046,
   "jp": "この石像は蛇の頭の形をしてるね[page]",
-  "en": ""
+  "en": "This statue's shaped like a snake's head, huh.[page]"
  },
  {
   "id": "e255:0127",
   "at": 1080,
   "jp": "これに蛇のシンボルをはめるんだ![page]",
-  "en": ""
+  "en": "The Snake Symbol goes in this one![page]"
  },
  {
   "id": "e255:0128",
   "at": 1116,
   "jp": "さあ　次は竜の石像に行こう![page]",
-  "en": ""
+  "en": "All right, next up's the dragon statue![page]"
  },
  {
   "id": "e255:0129",
   "at": 1148,
   "jp": "さあ　次は虎の石像に行こう![page]",
-  "en": ""
+  "en": "All right, next up's the tiger statue![page]"
  },
  {
   "id": "e255:0130",
   "at": 1180,
   "jp": "たぶんこのくぼみに　[n]皇帝にもらったシンボルをはめるんだよ![page]",
-  "en": ""
+  "en": "I bet the symbol you got from the Emperor goes in this hollow![page]"
  },
  {
   "id": "e255:0131",
@@ -827,25 +827,25 @@
   "id": "e255:0132",
   "at": 1310,
   "jp": "蛇のシンボルをはめる[n]竜のシンボルをはめる",
-  "en": ""
+  "en": "Set the Snake Symbol[n]Set the Dragon Symbol"
  },
  {
   "id": "e255:0133",
   "at": 1354,
   "jp": "あっ・・・　・・・[n]・・・　・・・[n]お・思い出しました![page]私は　思い出の妖精で[n]アークになるために・・・[page]この国に　思い出のオカリナを探しに[n]やって来たのです・・・[page]そうだ!・・・[n]・・・　・・・[page]そして　あの男[n]ブラック・フィンガーチップスに会って・・・[n]・・・　・・・[page]私の力が　邪魔だと言って[n]私の記憶を　うばって行ったんです・・・[page]とおい昔にも・・・[n]私は　あの男に　会った事があります[page]その時は・・・[n]あんな力は　持っていませんでした[page]",
-  "en": ""
+  "en": "Ah... ...[n]... ...[n]I... I remember![page]I am the Memory Fairy, and in order to become an Ark...[page]I came to this country to search for the Memory Ocarina...[page]Yes, that is it!...[n]... ...[page]And then I met that man, Black Fingertips...[n]... ...[page]He said that my power was in his way, and he stole my memory from me...[page]In the distant past, too...[n]I have met that man before.[page]At that time...[n]he did not have such a power.[page]"
  },
  {
   "id": "e255:0134",
   "at": 1802,
   "jp": "あの男は　きけんです　あの男が[n]すべてを消し去って　しまわないうちに[n]早く私はアークにならなくては・・・[page]お願いです[n]どうか　思い出のオカリナを探すのを[n]手伝って　いただけませんか?[page]私は　人々に　思い出や記憶を[n]呼び戻させる事が　出来ます[page]",
-  "en": ""
+  "en": "That man is dangerous. Before he wipes everything away, I must become an Ark, and soon...[page]I beg of you. Would you please help me search for the Memory Ocarina?[page]I am able to call people's memories and recollections back to them.[page]"
  },
  {
   "id": "e255:0135",
   "at": 2046,
   "jp": "私の力が　必要な時は[n]このカードで　呼んで下さい[page]",
-  "en": ""
+  "en": "When you need my power, please call me with this card.[page]"
  },
  {
   "id": "e255:0136",
@@ -858,13 +858,13 @@
   "id": "e255:0137",
   "at": 2102,
   "jp": "それでは　私は先に　思い出のオカリナを[n]探しに行きますので[page]",
-  "en": ""
+  "en": "Now then, I shall go on ahead and search for the Memory Ocarina.[page]"
  },
  {
   "id": "e255:0138",
   "at": 2164,
   "jp": "思い出のカードを　3枚　手に入れた!",
-  "en": ""
+  "en": "Got 3 Memory Cards!"
  },
  {
   "id": "e255:0139",

@@ -3,49 +3,49 @@
   "id": "e061:0000",
   "at": 72,
   "jp": "ランプがある[n]・・・どうやら　壊れているようだ",
-  "en": ""
+  "en": "There is a lamp.[n]...It seems to be broken."
  },
  {
   "id": "e061:0001",
   "at": 120,
   "jp": "振る[n]倒す[n]何もしない",
-  "en": ""
+  "en": "Shake it[n]Tip it over[n]Do nothing"
  },
  {
   "id": "e061:0002",
   "at": 144,
   "jp": "・・・!?[n]どうやら[n]油が　入っているようだ",
-  "en": ""
+  "en": "...!?[n]It seems there is oil inside."
  },
  {
   "id": "e061:0003",
   "at": 190,
   "jp": "倒す[n]取る[n]何もしない",
-  "en": ""
+  "en": "Tip it over[n]Take it[n]Do nothing"
  },
  {
   "id": "e061:0004",
   "at": 214,
   "jp": "壊れたランプを　手に入れた",
-  "en": ""
+  "en": "Got the Broken Lamp!"
  },
  {
   "id": "e061:0005",
   "at": 242,
   "jp": "ランプを倒すと[n]油が　こぼれ出てきた",
-  "en": ""
+  "en": "You tipped the lamp over, and oil spilled out."
  },
  {
   "id": "e061:0006",
   "at": 280,
   "jp": "ランプが　倒れている[n]中に入っていた　油がこぼれて[n]木箱の　シミになっている",
-  "en": ""
+  "en": "The lamp is lying on its side. The oil inside has spilled and left a stain on the crate."
  },
  {
   "id": "e061:0007",
   "at": 358,
   "jp": "ランプを振ってみた",
-  "en": ""
+  "en": "You shook the lamp."
  },
  {
   "id": "e061:0008",
@@ -72,73 +72,73 @@
   "id": "e061:0011",
   "at": 430,
   "jp": "ハンドルの根元は　サビついているが[n]油を差したので　回せるだろう",
-  "en": ""
+  "en": "The base of the handle is rusty, but you've oiled it, so it should turn."
  },
  {
   "id": "e061:0012",
   "at": 496,
   "jp": "壁から[n]ハンドルが　突き出ている",
-  "en": ""
+  "en": "A handle sticks out of the wall."
  },
  {
   "id": "e061:0013",
   "at": 530,
   "jp": "回す[n]よく調べる[n]何もしない",
-  "en": ""
+  "en": "Turn it[n]Take a closer look[n]Do nothing"
  },
  {
   "id": "e061:0014",
   "at": 560,
   "jp": "ハンドルは　かたくて[n]回せそうにない",
-  "en": ""
+  "en": "The handle is stiff. It doesn't look like it will turn."
  },
  {
   "id": "e061:0015",
   "at": 598,
   "jp": "回す[n]回さない",
-  "en": ""
+  "en": "Turn it[n]Don't turn it"
  },
  {
   "id": "e061:0016",
   "at": 614,
   "jp": "よく見ると[n]ハンドルの根元が　サビついている[n]このままでは　動きそうにない",
-  "en": ""
+  "en": "Looking closely, you see that the base of the handle is rusty. It won't move like this."
  },
  {
   "id": "e061:0017",
   "at": 690,
   "jp": "油でも差せば[n]動くかもしれないが・・・",
-  "en": ""
+  "en": "A little oil might get it moving, though..."
  },
  {
   "id": "e061:0018",
   "at": 730,
   "jp": "壊れたランプの[n]油を差した",
-  "en": ""
+  "en": "You oiled the handle from the Broken Lamp."
  },
  {
   "id": "e061:0019",
   "at": 758,
   "jp": "これで[n]ハンドルを　回せそうだ",
-  "en": ""
+  "en": "It looks like you can turn the handle now."
  },
  {
   "id": "e061:0020",
   "at": 790,
   "jp": "ハンドルを回すと[n]どこかで[n]何かが　動く音が聞こえた",
-  "en": ""
+  "en": "You turned the handle. Somewhere, you heard something move."
  },
  {
   "id": "e061:0021",
   "at": 844,
   "jp": "ハンドルは　いっぱいまで[n]回しきってある",
-  "en": ""
+  "en": "The handle is turned as far as it will go."
  },
  {
   "id": "e061:0022",
   "at": 886,
   "jp": "どうやら　これで[n]あの階段を[n]上げ下げできるようだ",
-  "en": ""
+  "en": "It seems you can raise and lower that staircase with this."
  },
  {
   "id": "e061:0023",
@@ -150,61 +150,61 @@
   "id": "e061:0024",
   "at": 940,
   "jp": "どうやら　これが[n]階段を操作する装置らしい",
-  "en": ""
+  "en": "It seems this is the device that works the staircase."
  },
  {
   "id": "e061:0025",
   "at": 984,
   "jp": "そこの　ハンドルを回すと[n]動くようだが・・・",
-  "en": ""
+  "en": "It seems to move when you turn the handle there..."
  },
  {
   "id": "e061:0026",
   "at": 1030,
   "jp": "モップと　バケツがある",
-  "en": ""
+  "en": "There is a mop and a bucket."
  },
  {
   "id": "e061:0027",
   "at": 1054,
   "jp": "この　モップを使えば[n]ランプの　こぼれた油を[n]回収できるかもしれない",
-  "en": ""
+  "en": "With this mop, you might be able to collect the oil that spilled from the lamp."
  },
  {
   "id": "e061:0028",
   "at": 1124,
   "jp": "モップで　油を回収する[n]何もしない",
-  "en": ""
+  "en": "Collect the oil with the mop[n]Do nothing"
  },
  {
   "id": "e061:0029",
   "at": 1160,
   "jp": "モップを使って[n]こぼれた油を　壊れたランプに[n]回収した",
-  "en": ""
+  "en": "You used the mop to collect the spilled oil in the Broken Lamp."
  },
  {
   "id": "e061:0030",
   "at": 1216,
   "jp": "木箱がある",
-  "en": ""
+  "en": "There is a wooden crate."
  },
  {
   "id": "e061:0031",
   "at": 1228,
   "jp": "ハンドルは[n]とても　[name]の力では[n]回せそうにない",
-  "en": ""
+  "en": "[name] isn't nearly strong enough to turn the handle."
  },
  {
   "id": "e061:0032",
   "at": 1276,
   "jp": "しかし　ハンドルは[n]とても　[name]の力では[n]回せそうにない",
-  "en": ""
+  "en": "But [name] isn't nearly strong enough to turn the handle."
  },
  {
   "id": "e061:0033",
   "at": 1332,
   "jp": "何かの　装置がある",
-  "en": ""
+  "en": "There is some sort of device."
  },
  {
   "id": "e061:0034",

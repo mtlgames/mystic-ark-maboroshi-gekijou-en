@@ -3,7 +3,7 @@
   "id": "e059:0000",
   "at": 22,
   "jp": "不気味な　コウモリの像が[n]置いてある[n]今にも　動き出しそうな感じだ",
-  "en": ""
+  "en": "There is an eerie bat statue. It looks as if it might start moving at any moment."
  },
  {
   "id": "e059:0001",
@@ -16,25 +16,25 @@
   "id": "e059:0002",
   "at": 122,
   "jp": "見たこともないような絵が[n]飾ってある",
-  "en": ""
+  "en": "On the wall hangs a picture like nothing you've ever seen."
  },
  {
   "id": "e059:0003",
   "at": 160,
   "jp": "本棚がある[n]何さつかの　本がある",
-  "en": ""
+  "en": "There is a bookshelf with a few books on it."
  },
  {
   "id": "e059:0004",
   "at": 194,
   "jp": "・・・しかし　どの本も[n]見たこともない字で[n]書かれていて　読めない",
-  "en": ""
+  "en": "...But every one of them is written in letters you've never seen before. You can't read them."
  },
  {
   "id": "e059:0005",
   "at": 262,
   "jp": "カギが　かかっているようだ[n]カギ穴は　ないようだが・・・",
-  "en": ""
+  "en": "It seems to be locked. There doesn't seem to be a keyhole, though..."
  },
  {
   "id": "e059:0006",

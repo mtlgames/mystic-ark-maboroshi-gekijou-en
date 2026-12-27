@@ -38,7 +38,7 @@
   "id": "e067:0005",
   "at": 202,
   "jp": "・・・!?[n]なぜか　ボタンが押せない",
-  "en": ""
+  "en": "...!?[n]For some reason, the button won't go in."
  },
  {
   "id": "e067:0006",
@@ -77,25 +77,25 @@
   "id": "e067:0011",
   "at": 296,
   "jp": "押す[n]押さない",
-  "en": ""
+  "en": "Press it[n]Don't press it"
  },
  {
   "id": "e067:0012",
   "at": 312,
   "jp": "これで　妖精郷の[n]時間が　流れるはずだ",
-  "en": ""
+  "en": "Now time should flow in Fairyland."
  },
  {
   "id": "e067:0013",
   "at": 352,
   "jp": "・・・しかし[n]ボタンは　かたくて押せない",
-  "en": ""
+  "en": "...But the button is stiff and won't go in."
  },
  {
   "id": "e067:0014",
   "at": 394,
   "jp": "・・・!?[n]3時を示したまま[n]止まっている",
-  "en": ""
+  "en": "...!?[n]The clock has stopped, still showing 3 o'clock."
  },
  {
   "id": "e067:0015",
@@ -107,7 +107,7 @@
   "id": "e067:0016",
   "at": 440,
   "jp": "時計には　ボタンが3つあり[n]「3つのボタンで　操作せよ」[n]と　書いてある",
-  "en": ""
+  "en": "The clock has 3 buttons. On it is written:[n]\"Operate with the 3 buttons.\""
  },
  {
   "id": "e067:0017",
@@ -119,25 +119,25 @@
   "id": "e067:0018",
   "at": 516,
   "jp": "三角形のボタンを押す[n]四角形のボタンを押す[n]五角形のボタンを押す",
-  "en": ""
+  "en": "Press the triangle button[n]Press the square button[n]Press the pentagon button"
  },
  {
   "id": "e067:0019",
   "at": 582,
   "jp": "ボタンが[n]押せなくなってしまった・・・",
-  "en": ""
+  "en": "The button won't go in any more..."
  },
  {
   "id": "e067:0020",
   "at": 622,
   "jp": "僕が劇場の時間を　進めてみましょう",
-  "en": ""
+  "en": "I shall try moving the theatre's time forward."
  },
  {
   "id": "e067:0021",
   "at": 658,
   "jp": "思い出のアークが　劇場の時を進めた",
-  "en": ""
+  "en": "The Memory Ark moved the theatre's time forward."
  },
  {
   "id": "e067:0022",

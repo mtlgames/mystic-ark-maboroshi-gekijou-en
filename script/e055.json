@@ -3,49 +3,49 @@
   "id": "e055:0000",
   "at": 26,
   "jp": "コウモリの像が　置いてある[n]不気味な感じがする・・・",
-  "en": ""
+  "en": "There is a bat statue. Something about it is eerie..."
  },
  {
   "id": "e055:0001",
   "at": 80,
   "jp": "おいらが　この絵に[n]宿れば　いいんだな",
-  "en": ""
+  "en": "So I just gotta dwell in this picture, right?"
  },
  {
   "id": "e055:0002",
   "at": 120,
   "jp": "人形の絵が　飾ってある",
-  "en": ""
+  "en": "A picture of a doll hangs on the wall."
  },
  {
   "id": "e055:0003",
   "at": 144,
   "jp": "・・・!?[n]人形が　絵から飛び出した",
-  "en": ""
+  "en": "...!?[n]The doll jumped out of the picture!"
  },
  {
   "id": "e055:0004",
   "at": 182,
   "jp": "・・・!?[n]とびらは　開かない",
-  "en": ""
+  "en": "...!?[n]The door won't open."
  },
  {
   "id": "e055:0005",
   "at": 214,
   "jp": "壁の絵に[n]夢のアークを宿した",
-  "en": ""
+  "en": "Placed the Dream Ark in the picture on the wall."
  },
  {
   "id": "e055:0006",
   "at": 244,
   "jp": "人形を手に入れた",
-  "en": ""
+  "en": "Got the Doll!"
  },
  {
   "id": "e055:0007",
   "at": 262,
   "jp": "・・・どうやら　カギが[n]かかっているようだ",
-  "en": ""
+  "en": "...It seems to be locked."
  },
  {
   "id": "e055:0008",
@@ -79,6 +79,6 @@
   "id": "e055:0012",
   "at": 376,
   "jp": "とびらには[n]「機械室　責任者はあちら」と[n]書かれており　矢印がしてある",
-  "en": ""
+  "en": "The door reads \"Machine Room - Supervisor That Way,\" with an arrow."
  }
 ]

@@ -10,7 +10,7 @@
   "id": "e079:0001",
   "at": 120,
   "jp": "ふる[n]倒す[n]何もしない",
-  "en": ""
+  "en": "Shake it[n]Tip it over[n]Do nothing"
  },
  {
   "id": "e079:0002",
@@ -51,7 +51,7 @@
   "id": "e079:0007",
   "at": 358,
   "jp": "ランプをふってみた",
-  "en": ""
+  "en": "You shook the lamp."
  },
  {
   "id": "e079:0008",
@@ -162,7 +162,7 @@
   "id": "e079:0023",
   "at": 938,
   "jp": "恐らく　あの階段が[n]下がった音だろう・・・",
-  "en": ""
+  "en": "That was probably the sound of that staircase coming down..."
  },
  {
   "id": "e079:0024",
@@ -175,7 +175,7 @@
   "id": "e079:0025",
   "at": 1026,
   "jp": "そこの　ハンドルを回すと[n]動くようだ",
-  "en": ""
+  "en": "It seems to move when you turn the handle there."
  },
  {
   "id": "e079:0026",

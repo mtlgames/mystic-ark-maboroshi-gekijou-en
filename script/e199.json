@@ -3,37 +3,37 @@
   "id": "e199:0000",
   "at": 72,
   "jp": "棚の上に　トランペットが[n]置いてある",
-  "en": ""
+  "en": "There is a trumpet on the shelf."
  },
  {
   "id": "e199:0001",
   "at": 110,
   "jp": "何かの注意書きがある",
-  "en": ""
+  "en": "There is a warning notice of some kind."
  },
  {
   "id": "e199:0002",
   "at": 132,
   "jp": "テスト用カードを手に入れた",
-  "en": ""
+  "en": "Got a test card!"
  },
  {
   "id": "e199:0003",
   "at": 160,
   "jp": "・・・!?[n]トランペットから[n]音の精霊が現れた",
-  "en": ""
+  "en": "...!?[n]A spirit of sound appeared from the trumpet."
  },
  {
   "id": "e199:0004",
   "at": 208,
   "jp": "・・・!?[n]カギが　オリの中に落ちている",
-  "en": ""
+  "en": "...!?[n]There is a key lying in the cage."
  },
  {
   "id": "e199:0005",
   "at": 250,
   "jp": "「注意　イエティーに手を出すと[n]怒って　物を投げてくるぞ!」[n]・・・と　書かれている",
-  "en": ""
+  "en": "\"WARNING: If you bother the yeti, it will get angry and throw things!\"[n]...So it says."
  },
  {
   "id": "e199:0006",
@@ -46,19 +46,19 @@
   "id": "e199:0007",
   "at": 370,
   "jp": "感動したわ!",
-  "en": ""
+  "en": "Oh, I'm so moved!"
  },
  {
   "id": "e199:0008",
   "at": 384,
   "jp": "わたしは　音の精霊だよ!",
-  "en": ""
+  "en": "I'm a spirit of sound!"
  },
  {
   "id": "e199:0009",
   "at": 410,
   "jp": "ねーねー[n]わたしと　カードゲームしない?[n]ちょうど　ヒマだったの",
-  "en": ""
+  "en": "Hey, hey! Wanna play a card game with me? I was just getting bored!"
  },
  {
   "id": "e199:0010",
@@ -78,49 +78,49 @@
   "id": "e199:0012",
   "at": 522,
   "jp": "それじゃあ　いくわよ[n]言っとくけど[n]手かげんしないわよ!",
-  "en": ""
+  "en": "Okay, here I come! And I'm warning you, I won't go easy on you!"
  },
  {
   "id": "e199:0013",
   "at": 580,
   "jp": "そうこなくっちゃ",
-  "en": ""
+  "en": "Now that's more like it!"
  },
  {
   "id": "e199:0014",
   "at": 598,
   "jp": "じゃあまたね・・・",
-  "en": ""
+  "en": "See you later, then..."
  },
  {
   "id": "e199:0015",
   "at": 618,
   "jp": "棚の上に　おいしそうな[n]ショートケーキがある",
-  "en": ""
+  "en": "There is a delicious-looking shortcake on the shelf."
  },
  {
   "id": "e199:0016",
   "at": 664,
   "jp": "食べる[n]何もしない",
-  "en": ""
+  "en": "Eat it[n]Do nothing"
  },
  {
   "id": "e199:0017",
   "at": 684,
   "jp": "ケーキを手に入れた",
-  "en": ""
+  "en": "Got the Cake!"
  },
  {
   "id": "e199:0018",
   "at": 704,
   "jp": "・・・あれ?[n]カード　足りないじゃない[n]じゃあ　私のをあげるね",
-  "en": ""
+  "en": "...Huh? Hey, you don't have enough cards! Okay, I'll give you one of mine."
  },
  {
   "id": "e199:0019",
   "at": 768,
   "jp": "ケーキを食べた[n]体力が　回復した",
-  "en": ""
+  "en": "You ate the cake.[n]Your HP was restored."
  },
  {
   "id": "e199:0020",
@@ -133,25 +133,25 @@
   "id": "e199:0021",
   "at": 836,
   "jp": "うふふ　ありがとっ!",
-  "en": ""
+  "en": "Tee-hee! Thanks!"
  },
  {
   "id": "e199:0022",
   "at": 858,
   "jp": "・・・!?[n]トランペットが鳴ったわ",
-  "en": ""
+  "en": "...!?[n]Why, the trumpet played!"
  },
  {
   "id": "e199:0023",
   "at": 894,
   "jp": "・・・すごい![n]私が　物に宿ることで[n]こんなことも　できるのね",
-  "en": ""
+  "en": "...That's amazing! So I can even do things like this when I dwell in an object."
  },
  {
   "id": "e199:0024",
   "at": 958,
   "jp": "鉄格子のカギを　手に入れた",
-  "en": ""
+  "en": "Got the Iron Gate Key!"
  },
  {
   "id": "e199:0025",
@@ -178,13 +178,13 @@
   "id": "e199:0028",
   "at": 1038,
   "jp": "イタッ!",
-  "en": ""
+  "en": "Ouch!"
  },
  {
   "id": "e199:0029",
   "at": 1048,
   "jp": "・・・!?[n]オリにいた　イエティーが[n]何かを　投げつけた",
-  "en": ""
+  "en": "...!?[n]The yeti in the cage threw something at you."
  },
  {
   "id": "e199:0030",
@@ -203,19 +203,19 @@
   "id": "e199:0032",
   "at": 1136,
   "jp": "えっ?[n]この　トランペットに[n]私が　宿るの?",
-  "en": ""
+  "en": "Oh? You'd like me to dwell in this trumpet?"
  },
  {
   "id": "e199:0033",
   "at": 1182,
   "jp": "どうやら　この勝負[n]私の　勝ちのようね",
-  "en": ""
+  "en": "Looks like I win this one!"
  },
  {
   "id": "e199:0034",
   "at": 1222,
   "jp": "ウーン　なかなか[n]やるようね",
-  "en": ""
+  "en": "Hmmm, you're not half bad!"
  },
  {
   "id": "e199:0035",

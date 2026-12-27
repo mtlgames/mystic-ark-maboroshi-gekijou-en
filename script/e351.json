@@ -45,7 +45,7 @@
   "id": "e351:0006",
   "at": 366,
   "jp": "ステージクリア",
-  "en": ""
+  "en": "Stage Clear"
  },
  {
   "id": "e351:0007",
@@ -121,7 +121,7 @@
   "id": "e351:0017",
   "at": 620,
   "jp": "データを　えらんでください[n]または　1000えん　めぐんでください[page]ページ　かわった?",
-  "en": ""
+  "en": "Please choose your data,[n]or else spare me 1000 yen.[page]Did the page change?"
  },
  {
   "id": "e351:x02c4",

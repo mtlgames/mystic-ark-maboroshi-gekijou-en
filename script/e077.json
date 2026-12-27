@@ -3,55 +3,55 @@
   "id": "e077:0000",
   "at": 132,
   "jp": "さあ　これで[n]ルールは　わかったはずだ",
-  "en": ""
+  "en": "There. You should know the rules now."
  },
  {
   "id": "e077:0001",
   "at": 172,
   "jp": "もしまた　ルールを忘れたなら[n]劇場の　私の部屋の絵を調べるのだ",
-  "en": ""
+  "en": "If you forget the rules again, examine the picture in my room at the theatre."
  },
  {
   "id": "e077:0002",
   "at": 236,
   "jp": "はい[n]いいえ[n]もう一度　ルールを確認する",
-  "en": ""
+  "en": "Yes[n]No[n]Go over the rules once more"
  },
  {
   "id": "e077:0003",
   "at": 278,
   "jp": "基本操作[n]妖精やアークの宿し方[n]妖精カードゲーム",
-  "en": ""
+  "en": "Basic controls[n]Placing fairies and Arks[n]Fairy Card Game"
  },
  {
   "id": "e077:0004",
   "at": 328,
   "jp": "そうか・・・[n]もしまた　ルールを忘れたなら[n]劇場の　私の部屋の絵を調べるのだ",
-  "en": ""
+  "en": "I see...[n]If you forget the rules again, examine the picture in my room at the theatre."
  },
  {
   "id": "e077:0005",
   "at": 406,
   "jp": "そうすれば　また[n]ルールを教えてあげよう",
-  "en": ""
+  "en": "Do that, and I shall teach you the rules again."
  },
  {
   "id": "e077:0006",
   "at": 448,
   "jp": "さあ　これで[n]宿し方は　わかったはずだ",
-  "en": ""
+  "en": "There. You should know how to place them now."
  },
  {
   "id": "e077:0007",
   "at": 488,
   "jp": "もしまた　忘れたというのなら[n]劇場の　私の部屋の絵を調べるのだ",
-  "en": ""
+  "en": "If you find you've forgotten again, examine the picture in my room at the theatre."
  },
  {
   "id": "e077:0008",
   "at": 552,
   "jp": "ん?[n]何か　わからないことでも[n]あるのかな?",
-  "en": ""
+  "en": "Hm?[n]Is there something you're not sure about?"
  },
  {
   "id": "e077:0009",
@@ -64,7 +64,7 @@
   "id": "e077:0010",
   "at": 612,
   "jp": "何が　わからないのかね?",
-  "en": ""
+  "en": "What is it you're not sure about?"
  },
  {
   "id": "e077:0011",
@@ -77,31 +77,31 @@
   "id": "e077:0012",
   "at": 660,
   "jp": "ん?[n]どうやら　ジャックは[n]黒犬獣に　おびえているようだね",
-  "en": ""
+  "en": "Hm?[n]It seems Jack is terrified of the Black Dog Beast."
  },
  {
   "id": "e077:0013",
   "at": 720,
   "jp": "こういうときは[n]カードを使って　妖精を呼び[n]勇気の妖精を宿らせるのだ",
-  "en": ""
+  "en": "At a time like this, use a card to call out a fairy, and place the Courage Fairy in him."
  },
  {
   "id": "e077:0014",
   "at": 790,
   "jp": "基本操作[n]妖精カードゲーム[n]妖精やアークの宿し方",
-  "en": ""
+  "en": "Basic controls[n]Fairy Card Game[n]Placing fairies and Arks"
  },
  {
   "id": "e077:0015",
   "at": 840,
   "jp": "基本操作[n]妖精カードゲーム",
-  "en": ""
+  "en": "Basic controls[n]Fairy Card Game"
  },
  {
   "id": "e077:0016",
   "at": 868,
   "jp": "基本操作",
-  "en": ""
+  "en": "Basic controls"
  },
  {
   "id": "e077:0017",
@@ -113,43 +113,43 @@
   "id": "e077:0018",
   "at": 880,
   "jp": "まず[n]おたがいに　自分の持っている[n]カードの中から・・・",
-  "en": ""
+  "en": "To begin, we each look through the cards we hold..."
  },
  {
   "id": "e077:0019",
   "at": 938,
   "jp": "うまくタイミングを合わせて[n]4枚のカードを決めるのだ",
-  "en": ""
+  "en": "...and choose 4 of them, timing it just right."
  },
  {
   "id": "e077:0020",
   "at": 992,
   "jp": "4枚決まったら[n]好きなカードを選んで[n]1枚ずつ同時に出し合って　勝負するのだ",
-  "en": ""
+  "en": "Once the 4 are chosen, we each pick a card we like and play it at the same moment, one card at a time."
  },
  {
   "id": "e077:0021",
   "at": 1070,
   "jp": "そして　出したカードの[n]数字の高いほうが　勝ちとなる",
-  "en": ""
+  "en": "And the card with the higher number wins."
  },
  {
   "id": "e077:0022",
   "at": 1124,
   "jp": "出したカードの数字が[n]同じだったときは[n]引き分けとなる",
-  "en": ""
+  "en": "If the cards we play have the same number, it's a draw."
  },
  {
   "id": "e077:0023",
   "at": 1180,
   "jp": "ただし　7のカードは[n]1のカードに負けるから[n]注意するようにな",
-  "en": ""
+  "en": "Mind you, a 7 loses to a 1, so do take care."
  },
  {
   "id": "e077:0024",
   "at": 1244,
   "jp": "勝ったカードは[n]数字が1つ上がり・・・",
-  "en": ""
+  "en": "When a card wins, its number goes up by 1..."
  },
  {
   "id": "e077:0025",
@@ -180,55 +180,55 @@
   "id": "e077:0029",
   "at": 1304,
   "jp": "負けたカードは[n]数字が1つ下がる",
-  "en": ""
+  "en": "When a card loses, its number goes down by 1."
  },
  {
   "id": "e077:0030",
   "at": 1338,
   "jp": "こうして　数字を大きくしてゆき[n]数字が7のときに勝つと[n]カードに　星がつくのだ",
-  "en": ""
+  "en": "Keep raising the number like this, and when a card wins at 7, it earns a star."
  },
  {
   "id": "e077:0031",
   "at": 1418,
   "jp": "さらに勝っていき[n]カードに　星が3つつくと[n]そのカードは・・・",
-  "en": ""
+  "en": "Go on winning, and once the card has 3 stars, that card will..."
  },
  {
   "id": "e077:0032",
   "at": 1482,
   "jp": "・・・おっと　それは[n]君の目で[n]確かめてくれたまえ",
-  "en": ""
+  "en": "...Ah, but that you must see with your own eyes."
  },
  {
   "id": "e077:0033",
   "at": 1534,
   "jp": "カードを決める前に[n]方向キーの上下を押すと[n]カードを　タテにしたり　ヨコにしたりできる",
-  "en": ""
+  "en": "Before you settle on a card, press up or down on the directional buttons to turn it upright or sideways."
  },
  {
   "id": "e077:0034",
   "at": 1622,
   "jp": "ヨコにして　カードを決めると[n]そのカード固有の　特殊効果が使える",
-  "en": ""
+  "en": "Settle on a card while it is sideways, and you can use that card's own special effect."
  },
  {
   "id": "e077:0035",
   "at": 1688,
   "jp": "ただし　おたがいがヨコにして出したときは[n]数字で　勝ち負けを決めることになるから[n]注意するようにな",
-  "en": ""
+  "en": "However, if we both play our cards sideways, the numbers decide who wins, so do take care."
  },
  {
   "id": "e077:0036",
   "at": 1788,
   "jp": "1回のカードゲームで[n]特殊効果は　1回しか使えないのだ[n]だから　よく考えて使うようにな",
-  "en": ""
+  "en": "You can use a special effect only once in each card game, so think well before you do."
  },
  {
   "id": "e077:0037",
   "at": 1876,
   "jp": "ルールが　確認できたようだね[n]・・・それでは[n]私と一戦　交える気はないかね?",
-  "en": ""
+  "en": "So you've checked the rules. ...Well then, would you care to play a game against me?"
  },
  {
   "id": "e077:0038",
@@ -241,79 +241,79 @@
   "id": "e077:0039",
   "at": 1960,
   "jp": "・・・さて　一通り[n]カードゲームのルールを説明したが[n]わかってくれたかな",
-  "en": ""
+  "en": "...There. That is a full run through the rules of the card game. Did you follow it all?"
  },
  {
   "id": "e077:0040",
   "at": 2034,
   "jp": "・・・ちょっと一気に[n]説明しすぎたようだな[n]では　もう一回説明しよう",
-  "en": ""
+  "en": "...It seems I explained rather too much at once. Very well, I shall explain it one more time."
  },
  {
   "id": "e077:0041",
   "at": 2104,
   "jp": "・・・さてと[n]ルールが　だいたいわかったところで[n]私と一戦　交える気はないかね?",
-  "en": ""
+  "en": "...Well then, now that you have the gist of the rules, would you care to play a game against me?"
  },
  {
   "id": "e077:0042",
   "at": 2186,
   "jp": "それでは・・・[n]私は　これにて失礼しよう[n]続きを　楽しみたまえ!",
-  "en": ""
+  "en": "Well then...[n]I shall take my leave. Do enjoy the rest of the show!"
  },
  {
   "id": "e077:0043",
   "at": 2252,
   "jp": "・・・ん?[n]どうやら　妖精カードを[n]手に入れたようだね",
-  "en": ""
+  "en": "...Hm?[n]It seems you've got hold of a fairy card."
  },
  {
   "id": "e077:0044",
   "at": 2308,
   "jp": "ここで　ちょっと失礼して[n]この世界の　妖精カードのルールを[n]教えておこう",
-  "en": ""
+  "en": "Allow me to interrupt for a moment and teach you the rules for fairy cards in this world."
  },
  {
   "id": "e077:0045",
   "at": 2382,
   "jp": "どうだね[n]もう一度　やってみるかね?",
-  "en": ""
+  "en": "Well?[n]Would you care to try once more?"
  },
  {
   "id": "e077:0046",
   "at": 2420,
   "jp": "・・・そうか　それでは[n]君に　この私のカードをあげよう",
-  "en": ""
+  "en": "...I see. In that case, I shall give you this card of mine."
  },
  {
   "id": "e077:0047",
   "at": 2476,
   "jp": "フィンガーチップスのカードを[n]手に入れた",
-  "en": ""
+  "en": "Got the Fingertips Card!"
  },
  {
   "id": "e077:0048",
   "at": 2518,
   "jp": "このカードをヨコにして出すと[n]相手のカードをうばい取れる[n]特殊効果があるのだ",
-  "en": ""
+  "en": "It has a special effect: play this card sideways, and you can snatch your opponent's card."
  },
  {
   "id": "e077:0049",
   "at": 2596,
   "jp": "「カードを使う」・「カードいちらん」の[n]コマンドでは　「FCのカード」に[n]なっているから　注意するようにな",
-  "en": ""
+  "en": "In the \"Use Card\" and \"Card List\" commands it appears as \"FC Card,\" so do take care."
  },
  {
   "id": "e077:0050",
   "at": 2704,
   "jp": "それでは[n]お手やわらかに・・・",
-  "en": ""
+  "en": "Well then...[n]Do go easy on me."
  },
  {
   "id": "e077:0051",
   "at": 2736,
   "jp": "それでは　カードを使って[n]妖精や　アークを宿す方法を[n]教えてあげよう",
-  "en": ""
+  "en": "Well then, I shall teach you how to use cards to place fairies and Arks."
  },
  {
   "id": "e077:0052",
@@ -361,7 +361,7 @@
   "id": "e077:0059",
   "at": 2820,
   "jp": "・・・ん?妖精カードのルールを[n]忘れたのかな?",
-  "en": ""
+  "en": "...Hm? Have you forgotten the rules for fairy cards, perhaps?"
  },
  {
   "id": "e077:0060",
@@ -374,19 +374,19 @@
   "id": "e077:0061",
   "at": 2900,
   "jp": "もしまた　わからなくなったら[n]またいつでも　ここに来たまえ",
-  "en": ""
+  "en": "If you ever lose track again, do come back here any time."
  },
  {
   "id": "e077:0062",
   "at": 2960,
   "jp": "たとえば　さっき[n]君が　勇気の妖精からもらった[n]勇気のカード・・・",
-  "en": ""
+  "en": "Take the Courage Card, for example, the one the Courage Fairy gave you just now..."
  },
  {
   "id": "e077:0063",
   "at": 3028,
   "jp": "このカードは　ヨコにして出すと[n]自分の出したカードの数字が[n]ランダムで変わるという　特殊効果があるのだ",
-  "en": ""
+  "en": "It has a special effect: play this card sideways, and the number on the card you played changes at random."
  },
  {
   "id": "e077:0064",
@@ -398,6 +398,6 @@
   "id": "e077:0065",
   "at": 3134,
   "jp": "新しいカードが手に入ったら[n]そのつど「カードいちらん」のコマンドで[n]どんな効果なのか　確かめることだな",
-  "en": ""
+  "en": "Whenever you get a new card, use the \"Card List\" command to check what its effect is."
  }
 ]

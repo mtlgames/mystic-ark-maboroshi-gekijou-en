@@ -73,19 +73,19 @@
   "id": "e181:0011",
   "at": 112,
   "jp": "墓石がある",
-  "en": ""
+  "en": "There is a gravestone."
  },
  {
   "id": "e181:0012",
   "at": 124,
   "jp": "・・・!?[n]墓石から　精霊が現れた",
-  "en": ""
+  "en": "...!?[n]A spirit appeared from the gravestone."
  },
  {
   "id": "e181:0013",
   "at": 160,
   "jp": "ん?[n]ここを　通りたいのかな?",
-  "en": ""
+  "en": "Hm? Would you like to come through here?"
  },
  {
   "id": "e181:0014",
@@ -97,6 +97,6 @@
   "id": "e181:0015",
   "at": 194,
   "jp": "さあ　通るがよい",
-  "en": ""
+  "en": "There now, you may pass."
  }
 ]

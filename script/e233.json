@@ -3,43 +3,43 @@
   "id": "e233:0000",
   "at": 480,
   "jp": "珍しい物が　色々あるナリよ![n][pause:16]何か　欲しいものが　あるナリか?[page]",
-  "en": ""
+  "en": "We've got all sorts of rare things, indeed![n][pause:16]Anything here you fancy?[page]"
  },
  {
   "id": "e233:0001",
   "at": 548,
   "jp": "青い壺[n]オルゴールのネジ[n]ガチョウの置物",
-  "en": ""
+  "en": "Blue Jar[n]Winding Key[n]Goose Ornament"
  },
  {
   "id": "e233:0002",
   "at": 590,
   "jp": "部屋のスミに置いてあるやつナリ[n]まあ　みてってナリ[page]",
-  "en": ""
+  "en": "It's the one sitting in the corner there. Go on, have a look, indeed.[page]"
  },
  {
   "id": "e233:0003",
   "at": 644,
   "jp": "オルゴールのネジが　欲しい?[n]お金なんか　持ってないんだろ?[page]",
-  "en": ""
+  "en": "You want the Winding Key for the music box? But you've got no money, have you?[page]"
  },
  {
   "id": "e233:0004",
   "at": 708,
   "jp": "どうしてもほしいなら[n]金に変わる何かを　やってもらわんとね[page]",
-  "en": ""
+  "en": "If you want it that badly, you'll have to do something for me that's worth the money.[page]"
  },
  {
   "id": "e233:0005",
   "at": 770,
   "jp": "先に2勝した方が　勝ちだからね![n]あたいはこの町でも　[n]けっこう強い方だと思うナリよ![page]",
-  "en": ""
+  "en": "First to win two takes it! I'd say I'm one of the stronger players in this town, indeed![page]"
  },
  {
   "id": "e233:0006",
   "at": 860,
   "jp": "おや　あんたか![n]何か欲しいものでもあるのかい??[page]",
-  "en": ""
+  "en": "Oh, it's you![n]Something here you're after, is there?[page]"
  },
  {
   "id": "e233:0007",
@@ -52,13 +52,13 @@
   "id": "e233:0008",
   "at": 918,
   "jp": "もうウチには　ネジはないナリ[page]",
-  "en": ""
+  "en": "I've got no more winding keys in the shop, indeed.[page]"
  },
  {
   "id": "e233:0009",
   "at": 950,
   "jp": "空間にひずみがある[n]入りますか?[page]",
-  "en": ""
+  "en": "There is a rift in space.[n]Go in?[page]"
  },
  {
   "id": "e233:0010",
@@ -71,31 +71,31 @@
   "id": "e233:0011",
   "at": 1002,
   "jp": "おうかん[n]オルゴール[n]ジャックの工具",
-  "en": ""
+  "en": "Crown[n]Music Box[n]Jack's Tools"
  },
  {
   "id": "e233:0012",
   "at": 1040,
   "jp": "あたいの店も　ここらでは一番大きな[n]アンティークショップなんだよ[page]",
-  "en": ""
+  "en": "Mine's the biggest antique shop round here, you know.[page]"
  },
  {
   "id": "e233:0013",
   "at": 1108,
   "jp": "そこに置いてあるやつナリ[n]今にも　動き出しそうな　置物ナリよ![page]",
-  "en": ""
+  "en": "It's the one sitting over there. Looks like it might up and move any minute, that ornament, indeed![page]"
  },
  {
   "id": "e233:0014",
   "at": 1174,
   "jp": "意味がない[page]",
-  "en": ""
+  "en": "There's no point.[page]"
  },
  {
   "id": "e233:0015",
   "at": 1188,
   "jp": "ショーケースの中に　ネジが置いてある[n][pause:32]オルゴールのネジ・・・[pause:16]と書いてある[page]",
-  "en": ""
+  "en": "There is a key in the showcase.[n][pause:32]\"Music box Winding Key,\"[pause:16] says the label.[page]"
  },
  {
   "id": "e233:0016",
@@ -108,25 +108,25 @@
   "id": "e233:0017",
   "at": 1282,
   "jp": "あんたも　お目が高いナリねぇ[n]それに目を付けるとはねぇ[page]",
-  "en": ""
+  "en": "You've got a sharp eye, picking that one out, indeed.[page]"
  },
  {
   "id": "e233:0018",
   "at": 1340,
   "jp": "このジャックの工具はねぇ[pause:16]・[pause:16]・[pause:16]・[pause:16]2　3日前に　[n]黒いシルクハットの男が　やって来て[page]",
-  "en": ""
+  "en": "These here, Jack's Tools[pause:16].[pause:16].[pause:16].[pause:16] Two or three days back, in came that man in the silk hat, a black one.[page]"
  },
  {
   "id": "e233:0019",
   "at": 1432,
   "jp": "「このジャックの工具と　店の黄金の皿を　[n]交換してくれないか」と言うから[n]仕方なく　交換してやったナリよ[page]",
-  "en": ""
+  "en": "\"Won't you trade me your shop's golden plate for Jack's Tools?\" he says. So I had no choice but to trade, indeed.[page]"
  },
  {
   "id": "e233:0020",
   "at": 1540,
   "jp": "けっこう　あたいもこのジャックの工具が[n]気に入ってねぇ人にはあげたくないナリなー[page]",
-  "en": ""
+  "en": "I've taken quite a shine to Jack's Tools myself, you see. I don't much want to give them up, indeed.[page]"
  },
  {
   "id": "e233:0021",
@@ -153,19 +153,19 @@
   "id": "e233:0024",
   "at": 1636,
   "jp": "むっ!　引き分け![page]",
-  "en": ""
+  "en": "Hmph! It's a draw![page]"
  },
  {
   "id": "e233:0025",
   "at": 1658,
   "jp": "やっぱり　あたいの勝ちだねぇ[page]",
-  "en": ""
+  "en": "There, I win after all, don't I?[page]"
  },
  {
   "id": "e233:0026",
   "at": 1690,
   "jp": "なかなかやるねぇ[n]次　勝てば[pause:32]　あんたの勝ちナリよ![n]さあ!いくナリ![page]",
-  "en": ""
+  "en": "You're not bad at all. Win the next one[pause:32] and the match is yours, indeed![n]Right! Here goes![page]"
  },
  {
   "id": "e233:0027",
@@ -206,79 +206,79 @@
   "id": "e233:0032",
   "at": 1784,
   "jp": "君に貸してあげた人形を[n]早く返してナリ[page]",
-  "en": ""
+  "en": "Hurry up and give back that doll I lent you, indeed.[page]"
  },
  {
   "id": "e233:0033",
   "at": 1826,
   "jp": "何の事ですか?[n]自分じゃない[n]知りません",
-  "en": ""
+  "en": "What do you mean?[n]It wasn't me[n]I don't know"
  },
  {
   "id": "e233:0034",
   "at": 1868,
   "jp": "とにかく　[pause:16]人形を　返してくれるまでは[n]話したくないナリ![page]",
-  "en": ""
+  "en": "Anyway,[pause:16] I'm not talking to you till you give me back my doll, indeed![page]"
  },
  {
   "id": "e233:0035",
   "at": 1930,
   "jp": "誰か　[pause:16]そこにいるんですか?[page]",
-  "en": ""
+  "en": "Is someone[pause:16] there?[page]"
  },
  {
   "id": "e233:0036",
   "at": 1962,
   "jp": "ガサ　[pause:16]ゴソ　[pause:16]ガサガサ!![pause:16][page]",
-  "en": ""
+  "en": "*Rustle...[pause:16] scuffle...[pause:16] rustle, rustle!!*[pause:16][page]"
  },
  {
   "id": "e233:0037",
   "at": 1996,
   "jp": "ン[pause:16]・[pause:16]・[pause:16]お[pause:16]ぉ[pause:8]・[pause:8]・[pause:8]・[pause:8]ぃ[page]",
-  "en": ""
+  "en": "Mm[pause:16].[pause:16].[pause:16]he[pause:16]l[pause:8].[pause:8].[pause:8].[pause:8]lo[page]"
  },
  {
   "id": "e233:0038",
   "at": 2034,
   "jp": "・[pause:8]・[pause:8]・[pause:8]ぉ[pause:8]ー[pause:8]ぃ[pause:8][page]",
-  "en": ""
+  "en": ".[pause:8].[pause:8].[pause:8]hel[pause:8]lo[pause:8]o[pause:8][page]"
  },
  {
   "id": "e233:0039",
   "at": 2062,
   "jp": "ショーケースに閉じ込められている[n]店員を　助ける[page]",
-  "en": ""
+  "en": "You free the shop clerk who was locked in the showcase.[page]"
  },
  {
   "id": "e233:0040",
   "at": 2114,
   "jp": "助けてくれて　ありがとうございます[n]お店の人が　知らずにカギをかけてしまって　[n]出られなかったのです[page]",
-  "en": ""
+  "en": "Thank you for rescuing me. The shopkeeper locked it without knowing I was inside, and I could not get out.[page]"
  },
  {
   "id": "e233:0041",
   "at": 2218,
   "jp": "自己紹介を　したいのですが[n]自分の名前すら　思い出せません[page]",
-  "en": ""
+  "en": "I would like to introduce myself, but I cannot even remember my own name.[page]"
  },
  {
   "id": "e233:0042",
   "at": 2280,
   "jp": "もし　どこかで私のことについて[n]わかったら　教えて下さい[page]",
-  "en": ""
+  "en": "If you should learn anything about me somewhere, please tell me.[page]"
  },
  {
   "id": "e233:0043",
   "at": 2340,
   "jp": "ここのカギを　開けてもらえませんか?[n]お店の人が　カギをかけてしまったのです[n]きっと　カギはこの部屋にあると思います[page]",
-  "en": ""
+  "en": "Would you please unlock this? The shopkeeper has locked me in. I am sure the key is somewhere in this room.[page]"
  },
  {
   "id": "e233:0044",
   "at": 2460,
   "jp": "・[pause:16]・[pause:16]・[pause:16][n]誰もいないのですか[pause:16]?[pause:32][n]助けて下さーい![page]",
-  "en": ""
+  "en": ".[pause:16].[pause:16].[pause:16][n]Is no one there[pause:16]?[pause:32][n]Please help meee![page]"
  },
  {
   "id": "e233:0045",
@@ -305,31 +305,31 @@
   "id": "e233:0048",
   "at": 2532,
   "jp": "人形の話を聞ける[page]",
-  "en": ""
+  "en": "You can hear about the doll.[page]"
  },
  {
   "id": "e233:0049",
   "at": 2552,
   "jp": "シクシク[page]",
-  "en": ""
+  "en": "*Sniffle, sniffle*[page]"
  },
  {
   "id": "e233:0050",
   "at": 2564,
   "jp": "青い壺の中に　何かのカギが入っている[page]",
-  "en": ""
+  "en": "There is some sort of key inside the Blue Jar.[page]"
  },
  {
   "id": "e233:0051",
   "at": 2604,
   "jp": "ようやく　返す気になったナリか!?[page]",
-  "en": ""
+  "en": "So you're finally ready to give it back, indeed!?[page]"
  },
  {
   "id": "e233:0052",
   "at": 2642,
   "jp": "あそこに　置いてある　青い壺は[n]全然　売れないからこまってるナリ[page]",
-  "en": ""
+  "en": "That Blue Jar sitting over there just won't sell. It's a real headache, indeed.[page]"
  },
  {
   "id": "e233:0053",
@@ -342,91 +342,91 @@
   "id": "e233:0054",
   "at": 2714,
   "jp": "それいいナリねぇ[page]",
-  "en": ""
+  "en": "Ooh, I like that, indeed.[page]"
  },
  {
   "id": "e233:0055",
   "at": 2734,
   "jp": "そんなこと言って　返すつもりないナリね!![n]あんたのことを信じたあたいが　[n]バカだったナリよ![page]",
-  "en": ""
+  "en": "You say that, but you've no intention of giving it back!! More fool me for trusting you, indeed![page]"
  },
  {
   "id": "e233:0056",
   "at": 2832,
   "jp": "知らないとは　何ナリよ[pause:32]![n]あれだけ頼むから　貸したのに![pause:32][page]",
-  "en": ""
+  "en": "What do you mean, you don't know, indeed[pause:32]!? I only lent it because you begged me so hard![pause:32][page]"
  },
  {
   "id": "e233:0057",
   "at": 2896,
   "jp": "それをあんたは[pause:8]・[pause:8]・[pause:8]・[pause:32]![pause:32][n]ひどいナリよ![page]",
-  "en": ""
+  "en": "And then you go and.[pause:8].[pause:8].[pause:8].[pause:32]![pause:32][n]That's cruel, indeed![page]"
  },
  {
   "id": "e233:0058",
   "at": 2948,
   "jp": "大事なオークションなのに[pause:8]・[pause:8]・[pause:8]・[pause:8][page]",
-  "en": ""
+  "en": "And with such an important auction coming up.[pause:8].[pause:8].[pause:8].[pause:8][page]"
  },
  {
   "id": "e233:0059",
   "at": 2990,
   "jp": "何の事?[pause:16]　あんたが　どうしてもこの人形を[n]貸してくれと言ってたじゃないナリか![page]",
-  "en": ""
+  "en": "What do I mean?[pause:16] You're the one who said you just had to borrow this doll, indeed![page]"
  },
  {
   "id": "e233:0060",
   "at": 3074,
   "jp": "あの人形は　オークションに出すための[n]大事な品だから[pause:16]　貸す事は出来ない[n]と　言ったのを[page]",
-  "en": ""
+  "en": "I told you that doll was a precious piece meant for the auction,[pause:16] so I couldn't lend it out.[page]"
  },
  {
   "id": "e233:0061",
   "at": 3166,
   "jp": "理由は聞かずに貸して下さい![n]信じて下さい![pause:16]　きっと返しますから![n]と　言ってたじゃないナリか!![page]",
-  "en": ""
+  "en": "\"Please lend it to me and don't ask why! Please trust me![pause:16] I promise I'll give it back!\" Isn't that what you said, indeed!![page]"
  },
  {
   "id": "e233:0062",
   "at": 3270,
   "jp": "それで　あんたの目にウソはないと[n]思ったから　貸したのに!![page]",
-  "en": ""
+  "en": "And I saw no lie in your eyes, so I lent it to you!![page]"
  },
  {
   "id": "e233:0063",
   "at": 3334,
   "jp": "もう　[pause:16]あんたの事は信じないよ![page]",
-  "en": ""
+  "en": "Well,[pause:16] I'll never trust you again![page]"
  },
  {
   "id": "e233:0064",
   "at": 3370,
   "jp": "とんだ　ペテン師ナリね!!![page]",
-  "en": ""
+  "en": "What a swindler you turned out to be, indeed!!![page]"
  },
  {
   "id": "e233:0065",
   "at": 3402,
   "jp": "口が閉じていて　カギは出せないようだ[page]",
-  "en": ""
+  "en": "Its mouth is shut, so it seems you can't get the key out.[page]"
  },
  {
   "id": "e233:0066",
   "at": 3442,
   "jp": "おいらに　まかせて![page]",
-  "en": ""
+  "en": "Leave it to me, no sweat![page]"
  },
  {
   "id": "e233:0067",
   "at": 3466,
   "jp": "壺の口が開き[n]小さなカギが　飛び出した![page]",
-  "en": ""
+  "en": "The jar's mouth opened, and a small key popped out![page]"
  },
  {
   "id": "e233:0068",
   "at": 3510,
   "jp": "どんなもんだい!![page]",
-  "en": ""
+  "en": "Heh! How d'ya like that!![page]"
  },
  {
   "id": "e233:0069",
@@ -439,121 +439,121 @@
   "id": "e233:0070",
   "at": 3536,
   "jp": "小さなカギを　手に入れた!",
-  "en": ""
+  "en": "Got the Small Key!"
  },
  {
   "id": "e233:0071",
   "at": 3564,
   "jp": "ショーケースのカギ穴に　[n]ピッタリはまった![page]",
-  "en": ""
+  "en": "It fit the keyhole of the showcase perfectly![page]"
  },
  {
   "id": "e233:0072",
   "at": 3612,
   "jp": "人形は　持ってきたのかい!?[n]早く　あたいに返すことだね!![page]",
-  "en": ""
+  "en": "Did you bring my doll!? You'd better hurry up and give it back to me!![page]"
  },
  {
   "id": "e233:0073",
   "at": 3676,
   "jp": "交換する[n]交換しない",
-  "en": ""
+  "en": "Trade[n]Don't trade"
  },
  {
   "id": "e233:0074",
   "at": 3698,
   "jp": "ショーケースがある[page]",
-  "en": ""
+  "en": "There is a showcase.[page]"
  },
  {
   "id": "e233:0075",
   "at": 3720,
   "jp": "あたいの人形だ![n]・・・そうかい　あんたじゃなかったの・・・[n]悪いことしちゃったねぇ[page]",
-  "en": ""
+  "en": "My doll![n]...I see. So it wasn't you... I've done you wrong, haven't I?[page]"
  },
  {
   "id": "e233:0076",
   "at": 3808,
   "jp": "ピーカンのごかいをといた!",
-  "en": ""
+  "en": "Cleared up Pikan's misunderstanding!"
  },
  {
   "id": "e233:0077",
   "at": 3836,
   "jp": "この人形は　たしか[pause:8]・[pause:8]・[pause:8]・[pause:8][n]んー　[pause:8]記憶にないナリなー[page]",
-  "en": ""
+  "en": "Now, this doll, if I'm not mistaken.[pause:8].[pause:8].[pause:8].[pause:8][n]Hmm,[pause:8] I've no memory of it, indeed.[page]"
  },
  {
   "id": "e233:0078",
   "at": 3900,
   "jp": "青い壺を　手に入れた!",
-  "en": ""
+  "en": "Got the Blue Jar!"
  },
  {
   "id": "e233:0079",
   "at": 3924,
   "jp": "言っとくけど　青いツボは　[n]たいして　こうかじゃないナリよ[page]",
-  "en": ""
+  "en": "Mind you, that Blue Jar isn't worth all that much, indeed.[page]"
  },
  {
   "id": "e233:0080",
   "at": 3986,
   "jp": "そこのきみ!　ぼくの話を聞いてくれ![page]",
-  "en": ""
+  "en": "Hey, you there! Please, listen to my story![page]"
  },
  {
   "id": "e233:0081",
   "at": 4026,
   "jp": "聞いてくれる[pause:16]?[n]ぼくはさぁー　[pause:16][n]もともと　ツボじゃないんだよ![page]だから　ツボなんかやめて[n]自由に[pause:8]・[pause:8]・[pause:8]・[pause:16][page]",
-  "en": ""
+  "en": "Will you listen[pause:16]?[n]You see,[pause:16] I wasn't always a jar![page]So I want to quit being a jar and be free.[pause:8].[pause:8].[pause:8].[pause:16][page]"
  },
  {
   "id": "e233:0082",
   "at": 4144,
   "jp": "自由に　なりたいんだよ![pause:16][n]それが　[pause:32][pause:32]それが　ぼくの夢なのさ![page]",
-  "en": ""
+  "en": "I want to be free, you see![pause:16][n]That's...[pause:32][pause:32] that's my dream![page]"
  },
  {
   "id": "e233:0083",
   "at": 4212,
   "jp": "ボクだって[pause:16]　きっとチャンスあるよね![page]",
-  "en": ""
+  "en": "Even I[pause:16] must have a chance, right?[page]"
  },
  {
   "id": "e233:0084",
   "at": 4254,
   "jp": "夢って　かなうんだよね!?[page]",
-  "en": ""
+  "en": "Dreams do come true, don't they!?[page]"
  },
  {
   "id": "e233:0085",
   "at": 4284,
   "jp": "青い壺?[n]そこのスミに　置いてあるのが　そうだけど[page]",
-  "en": ""
+  "en": "The Blue Jar?[n]That's it, sitting in the corner there.[page]"
  },
  {
   "id": "e233:0086",
   "at": 4338,
   "jp": "今から　壺に知恵を宿します[n]見ていてください![page]",
-  "en": ""
+  "en": "I shall now place wisdom in the jar. Please observe![page]"
  },
  {
   "id": "e233:0087",
   "at": 4388,
   "jp": "フー　[pause:32]いっきに話したけど・・・[pause:32][n]ボクの話しを　聞いてくれたお礼に[pause:16][n]この夢のカードを　あげるよ![page]夢が　かなうかと思って[n]ずっと　持っていたんだ[page]",
-  "en": ""
+  "en": "Phew,[pause:32] I said all that in one go...[pause:32][n]Thanks for hearing me out.[pause:16][n]You can have this Dream Card![page]I'd held on to it all this time,[n]hoping my dream would come true.[page]"
  },
  {
   "id": "e233:0088",
   "at": 4540,
   "jp": "この夢のカード[pause:16][n]6って　書いてあるよ[n]とりあえず　君に渡しておくね![page]",
-  "en": ""
+  "en": "This Dream Card[pause:16] has a 6 written on it, you know. Anyway, I'll leave it with you![page]"
  },
  {
   "id": "e233:0089",
   "at": 4614,
   "jp": "夢のカードが　1枚　手に入った!",
-  "en": ""
+  "en": "Got 1 Dream Card!"
  },
  {
   "id": "e233:0090",
@@ -599,85 +599,85 @@
   "id": "e233:0096",
   "at": 4668,
   "jp": "おいらに　この中を調べろって?[pause:16][n]しかたない　[pause:16][n]おまえには　さからえないからなー[page]・[pause:16]・[pause:16]・[pause:16]何も無いみたいだぞ![page]",
-  "en": ""
+  "en": "You want ME to look inside this thing?[pause:16] Fine.[pause:16] Can't say no to you, can I?[page].[pause:16].[pause:16].[pause:16]Looks like there's nothing in here![page]"
  },
  {
   "id": "e233:0097",
   "at": 4788,
   "jp": "おいらに　この中を調べろって?[pause:16][n]しかたない　[pause:16][n]おまえには　さからえないからなー[page]・[pause:16]・[pause:16]・[pause:16]何かカギみたいな・・・[page]",
-  "en": ""
+  "en": "You want ME to look inside this thing?[pause:16] Fine.[pause:16] Can't say no to you, can I?[page].[pause:16].[pause:16].[pause:16]There's something like a key...[page]"
  },
  {
   "id": "e233:0098",
   "at": 4910,
   "jp": "やっぱ　カギだよ![n]小さなカギを手に入れた!![page]",
-  "en": ""
+  "en": "Told ya, it IS a key![n]I got the Small Key!![page]"
  },
  {
   "id": "e233:0099",
   "at": 4960,
   "jp": "もう　なんにも　ないんじゃないの?[page]",
-  "en": ""
+  "en": "There's nothing left in there, is there?[page]"
  },
  {
   "id": "e233:0100",
   "at": 4998,
   "jp": "中にはなにも入ってない[page]",
-  "en": ""
+  "en": "There is nothing inside.[page]"
  },
  {
   "id": "e233:0101",
   "at": 5024,
   "jp": "青い壺がある[page]",
-  "en": ""
+  "en": "There is a Blue Jar.[page]"
  },
  {
   "id": "e233:0102",
   "at": 5040,
   "jp": "そうだ!　助けてくれたお礼に　[n]このカードを　渡しておきます[page]",
-  "en": ""
+  "en": "Oh, yes! To thank you for rescuing me, I shall give you this card.[page]"
  },
  {
   "id": "e233:0103",
   "at": 5104,
   "jp": "この思い出のカードを　使えば　[n]ボクを　呼び出せます[n]ボクが宿れば　思い出がよみがえるでしょう[page]",
-  "en": ""
+  "en": "With this Memory Card, you can call me. Wherever I dwell, memories will surely come back to life.[page]"
  },
  {
   "id": "e233:0104",
   "at": 5202,
   "jp": "手に入れる時は　苦労したナリ[n]欲をいえば　コインなんかと　交換したいナリねぇ[n]珍しいやつとね[page]",
-  "en": ""
+  "en": "I had a hard time getting it, indeed. If I could be choosy, I'd trade it for a coin or some such. A rare one, mind.[page]"
  },
  {
   "id": "e233:0105",
   "at": 5298,
   "jp": "ピーカンが　記憶を取り戻した!",
-  "en": ""
+  "en": "Pikan's memory has returned!"
  },
  {
   "id": "e233:0106",
   "at": 5330,
   "jp": "石像に　精霊が現れた![page]",
-  "en": ""
+  "en": "A spirit appeared in the stone statue![page]"
  },
  {
   "id": "e233:0107",
   "at": 5356,
   "jp": "なんだキサマは!　オレに[n][pause:16]カードゲームを　もうし込んでいるのか![n]それなら　相手になるぜ![page]",
-  "en": ""
+  "en": "What's with you, punk!?[pause:16] Are you challenging ME to a card game? Then you're on![page]"
  },
  {
   "id": "e233:0108",
   "at": 5452,
   "jp": "となりの[奴$0352]も　カードにはうるさいぞ![page]",
-  "en": ""
+  "en": "The guy next to me is a real stickler about cards, too![page]"
  },
  {
   "id": "e233:0109",
   "at": 5492,
   "jp": "足りないじゃないか![pause:32][n]しかたない　この知恵のカードをやる!![page]",
-  "en": ""
+  "en": "You don't have enough![pause:32][n]Fine, take this Wisdom Card!![page]"
  },
  {
   "id": "e233:0110",
@@ -690,19 +690,19 @@
   "id": "e233:0111",
   "at": 5562,
   "jp": "ワシはカードが　好きでのう[n]ひと勝負やってくれんかのう?[page]",
-  "en": ""
+  "en": "I'm very fond of cards, you know. Won't you play a round with me, eh?[page]"
  },
  {
   "id": "e233:0112",
   "at": 5622,
   "jp": "また　来るんじゃぞ[n]いつでもカードそろえて待っとるぞ[page]",
-  "en": ""
+  "en": "Do come again, youngster. I'll be waiting any time, with my cards all ready.[page]"
  },
  {
   "id": "e233:0113",
   "at": 5678,
   "jp": "おや?　カードが足らんようじゃな[n]この勇気のカードを　持って行きなされ[page]",
-  "en": ""
+  "en": "Oh? It seems you don't have enough cards. Take this Courage Card with you, youngster.[page]"
  },
  {
   "id": "e233:0114",
@@ -715,43 +715,43 @@
   "id": "e233:0115",
   "at": 5756,
   "jp": "よし　またオレが相手をしてやる[page]",
-  "en": ""
+  "en": "All right, I'll take you on again![page]"
  },
  {
   "id": "e233:0116",
   "at": 5790,
   "jp": "また　ワシの相手を　してくれるんじゃな[page]",
-  "en": ""
+  "en": "So you'll play with me again, eh?[page]"
  },
  {
   "id": "e233:0117",
   "at": 5832,
   "jp": "ちくしょう!　君の勝ちか![n]しかたない　どのカードが　ほしいのだ![page]",
-  "en": ""
+  "en": "Damn it! You win![n]Fine, which card do you want!?[page]"
  },
  {
   "id": "e233:0118",
   "at": 5902,
   "jp": "おまえの勝ちじゃな・・・[n]カードを　持って行きなされ[page]",
-  "en": ""
+  "en": "The win is yours, eh...[n]Take a card with you, youngster.[page]"
  },
  {
   "id": "e233:0119",
   "at": 5958,
   "jp": "あたいは　なんでここにいるの?[n]名前は?・・・?・・・わからない・・・[page]",
-  "en": ""
+  "en": "Why am I here?[n]My name...? ...? ...I don't know...[page]"
  },
  {
   "id": "e233:0120",
   "at": 6032,
   "jp": "あたいの記憶が　戻ったナリよ[page]",
-  "en": ""
+  "en": "My memory has returned, indeed.[page]"
  },
  {
   "id": "e233:0121",
   "at": 6064,
   "jp": "思い出のカードを　5枚　手に入れた[page]",
-  "en": ""
+  "en": "Got 5 Memory Cards![page]"
  },
  {
   "id": "e233:0122",
@@ -764,19 +764,19 @@
   "id": "e233:0123",
   "at": 6106,
   "jp": "もちろん　ジャックの工具と交換するわ![n]はい!たしかに交換ね![page]",
-  "en": ""
+  "en": "Of course I'll trade it for Jack's Tools![n]There! A fair trade, done![page]"
  },
  {
   "id": "e233:0124",
   "at": 6172,
   "jp": "ジャックの工具を手に入れた!",
-  "en": ""
+  "en": "Got Jack's Tools!"
  },
  {
   "id": "e233:0125",
   "at": 6202,
   "jp": "精霊とカードゲームしますか?[page]",
-  "en": ""
+  "en": "Play a card game with the spirit?[page]"
  },
  {
   "id": "e233:0126",
@@ -838,7 +838,7 @@
   "id": "e233:0135",
   "at": 6266,
   "jp": "とりあえず・・・",
-  "en": ""
+  "en": "For now..."
  },
  {
   "id": "e233:0136",
@@ -851,25 +851,25 @@
   "id": "e233:0137",
   "at": 6312,
   "jp": "じゃ　この勇気のカードを持っていけ![page]",
-  "en": ""
+  "en": "Then take this Courage Card![page]"
  },
  {
   "id": "e233:0138",
   "at": 6352,
   "jp": "じゃ　この知恵のカードを持っていけ![page]",
-  "en": ""
+  "en": "Then take this Wisdom Card![page]"
  },
  {
   "id": "e233:0139",
   "at": 6392,
   "jp": "じゃ　この夢のカードを持っていけ![page]",
-  "en": ""
+  "en": "Then take this Dream Card![page]"
  },
  {
   "id": "e233:0140",
   "at": 6430,
   "jp": "じゃ　この思い出のカードを持っていけ![page]",
-  "en": ""
+  "en": "Then take this Memory Card![page]"
  },
  {
   "id": "e233:0141",
@@ -889,7 +889,7 @@
   "id": "e233:0143",
   "at": 6554,
   "jp": "もう　ジャックの工具は　ないナリよ[page]",
-  "en": ""
+  "en": "I don't have Jack's Tools any more, indeed.[page]"
  },
  {
   "id": "e233:0144",
@@ -902,127 +902,127 @@
   "id": "e233:0145",
   "at": 6596,
   "jp": "だめナリか?[n]気が変わったら教えてナリ[page]",
-  "en": ""
+  "en": "No good, indeed?[n]Let me know if you change your mind.[page]"
  },
  {
   "id": "e233:0146",
   "at": 6638,
   "jp": "よし　じゃあ交換ナリ[n]青い壺は　勝手に持って行ってくれナリ[page]",
-  "en": ""
+  "en": "Right, it's a trade, then! Go ahead and help yourself to the Blue Jar, indeed.[page]"
  },
  {
   "id": "e233:0147",
   "at": 6700,
   "jp": "入り口でケンカされちゃー[n]商売にならないナリよー[page]",
-  "en": ""
+  "en": "How am I meant to do business with those two brawling in my doorway, indeed?[page]"
  },
  {
   "id": "e233:0148",
   "at": 6752,
   "jp": "なんだ!おまえは![page]",
-  "en": ""
+  "en": "Who the hell are ya!?[page]"
  },
  {
   "id": "e233:0149",
   "at": 6774,
   "jp": "見てんじゃねーよ[page]",
-  "en": ""
+  "en": "Whatcha lookin' at?[page]"
  },
  {
   "id": "e233:0150",
   "at": 6794,
   "jp": "コラ!まねすんじゃねー[page]",
-  "en": ""
+  "en": "Hey! Quit copyin' me![page]"
  },
  {
   "id": "e233:0151",
   "at": 6820,
   "jp": "そりゃ　こっちのセリフだっつーの[page]",
-  "en": ""
+  "en": "That's MY line, ya jerk![page]"
  },
  {
   "id": "e233:0152",
   "at": 6856,
   "jp": "なんだコラ[page]",
-  "en": ""
+  "en": "Ya wanna say somethin'?[page]"
  },
  {
   "id": "e233:0153",
   "at": 6870,
   "jp": "やんのかコラ",
-  "en": ""
+  "en": "Ya wanna go, huh?"
  },
  {
   "id": "e233:0154",
   "at": 6884,
   "jp": "むしされている[page]",
-  "en": ""
+  "en": "They're ignoring you.[page]"
  },
  {
   "id": "e233:0155",
   "at": 6902,
   "jp": "なんだ・・・この感じ[page]",
-  "en": ""
+  "en": "What's... this feeling...?[page]"
  },
  {
   "id": "e233:0156",
   "at": 6926,
   "jp": "ハッ!?オレが悪かったナリ[page]",
-  "en": ""
+  "en": "Huh!? I was the one in the wrong, indeed.[page]"
  },
  {
   "id": "e233:0157",
   "at": 6956,
   "jp": "!?オレこそ　こんな事で　怒るなんて[n]すまなかったナリ[page]",
-  "en": ""
+  "en": "!? No, I'm the one who's sorry, gettin' mad over a thing like this, indeed.[page]"
  },
  {
   "id": "e233:0158",
   "at": 7014,
   "jp": "ショーケースの中に　[n]オルゴールのネジが　置いてある[page]",
-  "en": ""
+  "en": "There is a music box Winding Key in the showcase.[page]"
  },
  {
   "id": "e233:0159",
   "at": 7070,
   "jp": "食べ物を　ごちそうする[n]何か　しゅうりを　手伝う[n]マッサージをする",
-  "en": ""
+  "en": "Treat her to some food[n]Help with some repairs[n]Give her a massage"
  },
  {
   "id": "e233:0160",
   "at": 7138,
   "jp": "料理なんか出来ないだろ?[page]",
-  "en": ""
+  "en": "You can't cook, can you?[page]"
  },
  {
   "id": "e233:0161",
   "at": 7166,
   "jp": "道具もないのに　どうやって[n]しゅうり　するんだ?[page]",
-  "en": ""
+  "en": "How are you going to repair anything without any tools?[page]"
  },
  {
   "id": "e233:0162",
   "at": 7218,
   "jp": "子どもだからといって　[n]それだけで　ゆずるわけに　いかないナリ[page]",
-  "en": ""
+  "en": "You may be a child, but I can't just hand it over for that alone, indeed.[page]"
  },
  {
   "id": "e233:0163",
   "at": 7284,
   "jp": "オルゴールのネジを　手に入れた!",
-  "en": ""
+  "en": "Got the Winding Key!"
  },
  {
   "id": "e233:0164",
   "at": 7318,
   "jp": "青い壺[n]ガチョウの置物",
-  "en": ""
+  "en": "Blue Jar[n]Goose Ornament"
  },
  {
   "id": "e233:0165",
   "at": 7342,
   "jp": "時計があるが　壊れているようだ[page]",
-  "en": ""
+  "en": "There is a clock, but it seems to be broken.[page]"
  },
  {
   "id": "e233:0166",
@@ -1035,97 +1035,97 @@
   "id": "e233:0167",
   "at": 7390,
   "jp": "ドライバーで　しゅうりを　はじめた[page]",
-  "en": ""
+  "en": "You started the repairs with the screwdriver.[page]"
  },
  {
   "id": "e233:0168",
   "at": 7428,
   "jp": "時計が　動きはじめた![page]",
-  "en": ""
+  "en": "The clock started ticking![page]"
  },
  {
   "id": "e233:0169",
   "at": 7454,
   "jp": "時計は　ちゃんと動いている[page]",
-  "en": ""
+  "en": "The clock is running properly.[page]"
  },
  {
   "id": "e233:0170",
   "at": 7484,
   "jp": "それじゃー　そこに置いてある時計を[n]しゅうり　してほしいナリ[page]",
-  "en": ""
+  "en": "Well then, I'd like you to repair that clock over there, indeed.[page]"
  },
  {
   "id": "e233:0171",
   "at": 7548,
   "jp": "作ってくれるの?[pause:16]それじゃー[pause:16][n]なにか　ウマイ物を食べたいナリなぁ[page]",
-  "en": ""
+  "en": "You'll cook for me?[pause:16] Well then,[pause:16] I fancy something tasty, indeed.[page]"
  },
  {
   "id": "e233:0172",
   "at": 7618,
   "jp": "そこのテーブルにある時計ナリ[page]",
-  "en": ""
+  "en": "It's the clock on that table there, indeed.[page]"
  },
  {
   "id": "e233:0173",
   "at": 7650,
   "jp": "どんな料理か　楽しみナリ[page]",
-  "en": ""
+  "en": "I can't wait to see what you'll cook up, indeed.[page]"
  },
  {
   "id": "e233:0174",
   "at": 7678,
   "jp": "ホントに　なおしてくれるなんて[n]さすが　男の子だね[page]",
-  "en": ""
+  "en": "You really went and fixed it for me! That's a boy for you![page]"
  },
  {
   "id": "e233:0175",
   "at": 7732,
   "jp": "じゃ　これ[page]",
-  "en": ""
+  "en": "Here, this is yours.[page]"
  },
  {
   "id": "e233:0176",
   "at": 7746,
   "jp": "わあ　おいしそうなピータンね![n]たしか　ネジが　ほしかったんだよね[page]",
-  "en": ""
+  "en": "Oh, what a delicious-looking century egg! You wanted the winding key, didn't you?[page]"
  },
  {
   "id": "e233:0177",
   "at": 7816,
   "jp": "じゃあこれ!はい![page]",
-  "en": ""
+  "en": "Then here you go! Take it![page]"
  },
  {
   "id": "e233:0178",
   "at": 7838,
   "jp": "ほんとに　マッサージしてくれるのかい?[n]わかったわかった　いいよ[n]おばさんが　いいすぎたナリよ[page]",
-  "en": ""
+  "en": "You'll really give me a massage? All right, all right, I give in. This old auntie went too far, indeed.[page]"
  },
  {
   "id": "e233:0179",
   "at": 7936,
   "jp": "ネジはあげるよ　[pause:16][n]ハイ　なくさないようにね![page]",
-  "en": ""
+  "en": "You can have the winding key.[pause:16][n]Here. Don't lose it, now![page]"
  },
  {
   "id": "e233:0180",
   "at": 7986,
   "jp": "さっきから　話を聞いてると[n]どうやら　友達みたいだねぇ[n]でも　店の入り口で　やることはないナリよ[page]",
-  "en": ""
+  "en": "I've been listening to them a while now, and it seems they're friends. But they needn't do it in my doorway, indeed.[page]"
  },
  {
   "id": "e233:0181",
   "at": 8086,
   "jp": "ガチョウの置物がある[page]",
-  "en": ""
+  "en": "There is a Goose Ornament.[page]"
  },
  {
   "id": "e233:0182",
   "at": 8110,
   "jp": "そのガチョウの置物を　借りたい?[n]劇で使う?[page]",
-  "en": ""
+  "en": "You want to borrow that Goose Ornament?[n]To use in a play?[page]"
  },
  {
   "id": "e233:0183",
@@ -1138,49 +1138,49 @@
   "id": "e233:0184",
   "at": 8182,
   "jp": "まあ　世話になったし　貸してあげるナリ[page]",
-  "en": ""
+  "en": "Oh well, you've been good to me, so I'll lend it to you, indeed.[page]"
  },
  {
   "id": "e233:0185",
   "at": 8224,
   "jp": "ガチョウの置物が手に入った",
-  "en": ""
+  "en": "Got the Goose Ornament!"
  },
  {
   "id": "e233:0186",
   "at": 8252,
   "jp": "ネジは　役に立った?[page]",
-  "en": ""
+  "en": "Was the winding key any use to you?[page]"
  },
  {
   "id": "e233:0187",
   "at": 8276,
   "jp": "シルクハットの男が　そのジャックの工具を[n]置いていったんだけど[n]いらないから君にあげるよ[page]",
-  "en": ""
+  "en": "The man in the silk hat left those Jack's Tools here. I don't need them, so you can have them.[page]"
  },
  {
   "id": "e233:0188",
   "at": 8368,
   "jp": "魔よけの玉を手に入れた!",
-  "en": ""
+  "en": "Got the Warding Orb!"
  },
  {
   "id": "e233:0189",
   "at": 8394,
   "jp": "魔よけの玉?[n]・・・これのことナリ?[n]ほしいのなら　あげるよ[page]",
-  "en": ""
+  "en": "A Warding Orb?[n]...You mean this thing, indeed?[n]If you want it, it's yours.[page]"
  },
  {
   "id": "e233:0190",
   "at": 8458,
   "jp": "?[pause:16]カードが　落ちている[page]",
-  "en": ""
+  "en": "?[pause:16] A card is lying here.[page]"
  },
  {
   "id": "e233:0191",
   "at": 8486,
   "jp": "まあ　他にも色々あるから[n]ショーケースの中とかも　のぞいてくれナリ[page]",
-  "en": ""
+  "en": "Well, there's plenty more besides. Have a peek in the showcase too, indeed.[page]"
  },
  {
   "id": "e233:0192",
@@ -1193,31 +1193,31 @@
   "id": "e233:0193",
   "at": 8560,
   "jp": "くだいて土にでも　戻さないと[n]使い物にならないナリよ[page]",
-  "en": ""
+  "en": "It's no use to anyone unless you crush it and turn it back into clay or something, indeed.[page]"
  },
  {
   "id": "e233:0194",
   "at": 8616,
   "jp": "この勇気のカードを　持っていきなされ[page]",
-  "en": ""
+  "en": "Take this Courage Card with you, youngster.[page]"
  },
  {
   "id": "e233:0195",
   "at": 8656,
   "jp": "この知恵のカードを　持っていきなされ[page]",
-  "en": ""
+  "en": "Take this Wisdom Card with you, youngster.[page]"
  },
  {
   "id": "e233:0196",
   "at": 8696,
   "jp": "この夢のカードを　持っていきなされ[page]",
-  "en": ""
+  "en": "Take this Dream Card with you, youngster.[page]"
  },
  {
   "id": "e233:0197",
   "at": 8734,
   "jp": "この思い出のカードを　持っていきなされ[page]",
-  "en": ""
+  "en": "Take this Memory Card with you, youngster.[page]"
  },
  {
   "id": "e233:0198",
@@ -1251,7 +1251,7 @@
   "id": "e233:0202",
   "at": 8912,
   "jp": "私が　彼らの友情を[n]取り戻してあげます[page]",
-  "en": ""
+  "en": "I'll bring their friendship back for them.[page]"
  },
  {
   "id": "e233:0203",
@@ -1264,91 +1264,91 @@
   "id": "e233:0204",
   "at": 8976,
   "jp": "オカリナを　作るために　欲しいの?[page]",
-  "en": ""
+  "en": "You want it to make an ocarina?[page]"
  },
  {
   "id": "e233:0205",
   "at": 9014,
   "jp": "でも　この壺で　どうやって[n]オカリナを　作るんだい?[page]",
-  "en": ""
+  "en": "But how are you going to make an ocarina out of this jar?[page]"
  },
  {
   "id": "e233:0206",
   "at": 9070,
   "jp": "こんな物をくだけるヤツは[n]このあたりには　いないと思うけど・・・[pause:16][n]まっ[pause:16]そこまでいうなら　持っておいき[page]",
-  "en": ""
+  "en": "I doubt there's anybody round here who could crush a thing like this...[pause:16] Oh well,[pause:16] if you want it that much, take it.[page]"
  },
  {
   "id": "e233:0207",
   "at": 9178,
   "jp": "あたいの記憶が　戻ったよ!ありがとう![page]",
-  "en": ""
+  "en": "My memory has returned! Thank you![page]"
  },
  {
   "id": "e233:0208",
   "at": 9220,
   "jp": "勇気のカードと　知恵のカードが[n]1枚ずつ　手に入った!",
-  "en": ""
+  "en": "Got 1 Courage Card and 1 Wisdom Card!"
  },
  {
   "id": "e233:0209",
   "at": 9276,
   "jp": "鉄の剣を　くれるの?　悪いね[n]ただ　もらうのもなんだし[n]このカードをあげるナリよ[page]",
-  "en": ""
+  "en": "You're giving me the Iron Sword? Too kind. I can't just take it for nothing, so here, have this card, indeed.[page]"
  },
  {
   "id": "e233:0210",
   "at": 9360,
   "jp": "リンゴを　くれるの?　悪いね[n]ただ　もらうのもなんだし[n]このカードをあげるナリよ[page]",
-  "en": ""
+  "en": "You're giving me an apple? Too kind. I can't just take it for nothing, so here, have this card, indeed.[page]"
  },
  {
   "id": "e233:0211",
   "at": 9444,
   "jp": "タマゴを　くれるの?　悪いね[n]ただ　もらうのもなんだし[n]このカードをあげるナリよ[page]",
-  "en": ""
+  "en": "You're giving me an egg? Too kind. I can't just take it for nothing, so here, have this card, indeed.[page]"
  },
  {
   "id": "e233:0212",
   "at": 9528,
   "jp": "なかなか　切れ味のありそうな　剣だねぇ[page]",
-  "en": ""
+  "en": "That sword looks like it'd have quite an edge on it.[page]"
  },
  {
   "id": "e233:0213",
   "at": 9570,
   "jp": "どれ　見せてごらん![n]ほうぉー　これはいい剣ナリ・・・[n]あたいに　ゆずってほしいナリ[page]",
-  "en": ""
+  "en": "Come on, let me see it! Ohhh, now this is a fine sword... I'd like you to let me have it, indeed.[page]"
  },
  {
   "id": "e233:0214",
   "at": 9658,
   "jp": "いや　ただとはいわないナリ![page]",
-  "en": ""
+  "en": "Oh, I don't mean for free, indeed![page]"
  },
  {
   "id": "e233:0215",
   "at": 9736,
   "jp": "そうナリか・・・[n]気が向いたら　教えてナリ[page]",
-  "en": ""
+  "en": "Is that so...?[n]Let me know if you feel like it, indeed.[page]"
  },
  {
   "id": "e233:0216",
   "at": 9782,
   "jp": "<夢のカード6>　<思い出のカード6>[n]<力のカード6>を　1枚ずつ[n]ピーカンは　差し出しています[page]",
-  "en": ""
+  "en": "Pikan is offering you one each of <Dream Card 6>, <Memory Card 6> and <Strength Card 6>.[page]"
  },
  {
   "id": "e233:0217",
   "at": 9884,
   "jp": "このカード3枚と　剣を交換しますか?[page]",
-  "en": ""
+  "en": "Trade the sword for these 3 cards?[page]"
  },
  {
   "id": "e233:0218",
   "at": 9924,
   "jp": "ホントに?　ただでもらうのは　なんだから[n]この3枚のカードと　交換するナリ![page]",
-  "en": ""
+  "en": "Really? I can't just take it for nothing, so I'll trade you these 3 cards for it, indeed![page]"
  },
  {
   "id": "e233:0219",
@@ -1361,19 +1361,19 @@
   "id": "e233:0220",
   "at": 10018,
   "jp": "あんたじゃ　なかったんだね[n]悪かったね[page]",
-  "en": ""
+  "en": "So it wasn't you, after all.[n]Sorry about that.[page]"
  },
  {
   "id": "e233:0221",
   "at": 10060,
   "jp": "おれの勝ちだから　カードはあげないよ[n]出なおして来な![page]",
-  "en": ""
+  "en": "I win, so no card for you![n]Come back when you're better![page]"
  },
  {
   "id": "e233:0222",
   "at": 10118,
   "jp": "おしい　引き分けだったな![page]",
-  "en": ""
+  "en": "So close! It's a draw![page]"
  },
  {
   "id": "e233:0223",
@@ -1386,13 +1386,13 @@
   "id": "e233:0224",
   "at": 10152,
   "jp": "わしの勝ちのようじゃな・・・[n]さらばじゃ・・・[page]",
-  "en": ""
+  "en": "It seems the win is mine, eh...[n]Farewell...[page]"
  },
  {
   "id": "e233:0225",
   "at": 10202,
   "jp": "引き分けのようじゃな・・・[n]さらばじゃ・・・[page]",
-  "en": ""
+  "en": "It seems to be a draw, eh...[n]Farewell...[page]"
  },
  {
   "id": "e233:0226",

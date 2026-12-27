@@ -3,25 +3,25 @@
   "id": "e195:0000",
   "at": 208,
   "jp": "月の形をした　像がある",
-  "en": ""
+  "en": "There is a statue in the shape of a moon."
  },
  {
   "id": "e195:0001",
   "at": 232,
   "jp": "・・・!?[n]像が　話しかけてきた!",
-  "en": ""
+  "en": "...!?[n]The statue spoke to you!"
  },
  {
   "id": "e195:0002",
   "at": 268,
   "jp": "私の出す問題を　見事解くことができたら[n]そこにいるとびらに　入口を開けるよう[n]頼んでやろう",
-  "en": ""
+  "en": "If you can solve the problem I set you, I shall ask the door over there to open the way for you."
  },
  {
   "id": "e195:0003",
   "at": 360,
   "jp": "どうだね　うけて立つかね?",
-  "en": ""
+  "en": "Well? Will you take up the challenge?"
  },
  {
   "id": "e195:0004",
@@ -34,13 +34,13 @@
   "id": "e195:0005",
   "at": 402,
   "jp": "もう一度　言うぞ",
-  "en": ""
+  "en": "I'll say it one more time."
  },
  {
   "id": "e195:0006",
   "at": 420,
   "jp": "オ![pause:16]　レ![pause:16]　に![pause:16][n]は![pause:16]　な![pause:16]　し![pause:16]　か![pause:16]　け![pause:16]　る![pause:16]　な![pause:16][n]わかったか!",
-  "en": ""
+  "en": "DON'T![pause:16][pause:16] YOU![pause:16][pause:16][n]TALK![pause:16][pause:16] TO![pause:16][pause:16] ME![pause:16][pause:16][n]Got that!?"
  },
  {
   "id": "e195:0007",
@@ -60,145 +60,145 @@
   "id": "e195:0009",
   "at": 550,
   "jp": "そうか・・・[n]では　またいつでも来るがよい",
-  "en": ""
+  "en": "I see...[n]Then come again whenever you wish."
  },
  {
   "id": "e195:0010",
   "at": 594,
   "jp": "ゴンドラの[n]操作パネルがある",
-  "en": ""
+  "en": "There is a control panel for the gondola."
  },
  {
   "id": "e195:0011",
   "at": 624,
   "jp": "レバーがある[n]レバーを動かせば[n]下の階に　行けるようだ",
-  "en": ""
+  "en": "There is a lever. It seems that moving it will take you to the floor below."
  },
  {
   "id": "e195:0012",
   "at": 680,
   "jp": "シカの像が　飾ってある",
-  "en": ""
+  "en": "A deer statue is on display."
  },
  {
   "id": "e195:0013",
   "at": 704,
   "jp": "・・・ん?[n]オレに　何か用か?",
-  "en": ""
+  "en": "...Huh?[n]You want somethin' from me?"
  },
  {
   "id": "e195:0014",
   "at": 736,
   "jp": "ダメだ!　ダメだ!",
-  "en": ""
+  "en": "No way! No way!"
  },
  {
   "id": "e195:0015",
   "at": 756,
   "jp": "ここは　モンストロルム博士に[n]通すなと　言われているんだ!",
-  "en": ""
+  "en": "Dr. Monstrorum told me not to let anybody through here!"
  },
  {
   "id": "e195:0016",
   "at": 816,
   "jp": "あっちいけ!　シッシッ!",
-  "en": ""
+  "en": "Get lost! Shoo, shoo!"
  },
  {
   "id": "e195:0017",
   "at": 842,
   "jp": "・・・また　お前か!",
-  "en": ""
+  "en": "...You again!"
  },
  {
   "id": "e195:0018",
   "at": 864,
   "jp": "・・・おい![n]いいかげんに　しろよ",
-  "en": ""
+  "en": "...Hey![n]Give it a rest, will ya?"
  },
  {
   "id": "e195:0019",
   "at": 900,
   "jp": "・・・しつこいな　お前も[n]何回言ったら　気がすむんだ",
-  "en": ""
+  "en": "...You just don't quit, do ya? How many times do I gotta tell ya?"
  },
  {
   "id": "e195:0020",
   "at": 954,
   "jp": "ああぁぁぁぁぁぁっ![n]うるさい!　イライラするぜ![n]腹へったぁー!",
-  "en": ""
+  "en": "Aaaaaaaargh![n]Shut up! You're gettin' on my nerves![n]I'm starviiin'!"
  },
  {
   "id": "e195:0021",
   "at": 1022,
   "jp": "オレに話しかけるな!",
-  "en": ""
+  "en": "Don't talk to me!"
  },
  {
   "id": "e195:0022",
   "at": 1044,
   "jp": "とびらがある",
-  "en": ""
+  "en": "There is a door."
  },
  {
   "id": "e195:0023",
   "at": 1058,
   "jp": "いいかげんにしろぉぉぉぉぉぉぉぉ!",
-  "en": ""
+  "en": "Give it a reeeeeeeeeeest!"
  },
  {
   "id": "e195:0024",
   "at": 1094,
   "jp": "・・・!?[n]とびらが　口をきいた!",
-  "en": ""
+  "en": "...!?[n]The door spoke!"
  },
  {
   "id": "e195:0025",
   "at": 1130,
   "jp": "・・・何?　これを食えって?",
-  "en": ""
+  "en": "...What? You want me to eat this?"
  },
  {
   "id": "e195:0026",
   "at": 1160,
   "jp": "ここを　通してほしい[n]べつに　用はないよ",
-  "en": ""
+  "en": "I'd like to get through here[n]Oh, it's nothing"
  },
  {
   "id": "e195:0027",
   "at": 1202,
   "jp": "そんなの　食えるかっつーの!",
-  "en": ""
+  "en": "Like heck I can eat that!"
  },
  {
   "id": "e195:0028",
   "at": 1232,
   "jp": "えーい![n]こうしてやる!",
-  "en": ""
+  "en": "Grrr![n]Take this!"
  },
  {
   "id": "e195:0029",
   "at": 1258,
   "jp": "言っとくけど　博士には[n]絶対に　ナイショだぞ!",
-  "en": ""
+  "en": "But listen, this stays a secret from the doctor, got it!?"
  },
  {
   "id": "e195:0030",
   "at": 1306,
   "jp": "・・・そうか[n]じゃあまた　通りたければ[n]いつでも言ってくれ",
-  "en": ""
+  "en": "...That so?[n]Well, if ya wanna get through, just say the word."
  },
  {
   "id": "e195:0031",
   "at": 1366,
   "jp": "・・・うーん[n]博士に　誰も通すなと[n]キツく　言われているしなあ・・・",
-  "en": ""
+  "en": "...Hmmm.[n]The doctor gave me strict orders not to let anybody through..."
  },
  {
   "id": "e195:0032",
   "at": 1436,
   "jp": "通りたいか?",
-  "en": ""
+  "en": "Ya wanna get through?"
  },
  {
   "id": "e195:0033",
@@ -211,43 +211,43 @@
   "id": "e195:0034",
   "at": 1482,
   "jp": "モグモグモグ[pause:16]・[pause:16]・[pause:16]・[pause:16]",
-  "en": ""
+  "en": "Munch munch munch[pause:16].[pause:16].[pause:16].[pause:16]"
  },
  {
   "id": "e195:0035",
   "at": 1510,
   "jp": "・・・じゃあ[n]ちょうど　腹へってるから[n]おことばに甘えて　いただくとするか",
-  "en": ""
+  "en": "...Well, I AM starvin' right now. Don't mind if I do."
  },
  {
   "id": "e195:0036",
   "at": 1586,
   "jp": "腹がへっていたから[n]よけいに　うまいぜ!",
-  "en": ""
+  "en": "Tastes even better on an empty stomach!"
  },
  {
   "id": "e195:0037",
   "at": 1628,
   "jp": "そういえば[n]ここを通してほしいと言ってたな",
-  "en": ""
+  "en": "Come to think of it, ya said ya wanted to get through here."
  },
  {
   "id": "e195:0038",
   "at": 1672,
   "jp": "・・・まあ[n]カエルを　食わせてもらったし[n]通してやってもいいぞ!",
-  "en": ""
+  "en": "...Well, ya did feed me a frog.[n]Guess I could let ya through!"
  },
  {
   "id": "e195:0039",
   "at": 1738,
   "jp": "うっ[pause:16]・[pause:16]・[pause:16]・[pause:16]",
-  "en": ""
+  "en": "Ngh[pause:16].[pause:16].[pause:16].[pause:16]"
  },
  {
   "id": "e195:0040",
   "at": 1758,
   "jp": "これは　うまい![n]うまいじゃねーか",
-  "en": ""
+  "en": "This is good![n]Hey, this is real good!"
  },
  {
   "id": "e195:0041",
@@ -265,7 +265,7 @@
   "id": "e195:0043",
   "at": 1798,
   "jp": "・・・!?[n]シカの像が　話しかけてきた",
-  "en": ""
+  "en": "...!?[n]The deer statue spoke to you."
  },
  {
   "id": "e195:0044",
@@ -277,7 +277,7 @@
   "id": "e195:0045",
   "at": 1840,
   "jp": "・・・しかし、開かない",
-  "en": ""
+  "en": "...But it won't open."
  },
  {
   "id": "e195:0046",
@@ -290,133 +290,133 @@
   "id": "e195:0047",
   "at": 1880,
   "jp": "チキショー　うかつにも[n]お前を　通してやったおかげで[n]博士に　しかられたじゃねーか",
-  "en": ""
+  "en": "Dang it! I was dumb enough to let ya through, and now the doctor's gone and chewed me out!"
  },
  {
   "id": "e195:0048",
   "at": 1964,
   "jp": "今　博士は中にいるんだ![n]もう　絶対に[n]通してやらないからな",
-  "en": ""
+  "en": "The doctor's in there right now! No way am I ever lettin' ya through again."
  },
  {
   "id": "e195:0049",
   "at": 2026,
   "jp": "何?　これでも飲んで[n]暖まれって?",
-  "en": ""
+  "en": "What? Drink this and warm up, ya say?"
  },
  {
   "id": "e195:0050",
   "at": 2062,
   "jp": "ウィー　ヒック",
-  "en": ""
+  "en": "Wheee... *Hic!*"
  },
  {
   "id": "e195:0051",
   "at": 2078,
   "jp": "・・・らい丈夫ぅ![n]ほら　このとーり![n]らい丈夫だよーん!　ヒック!",
-  "en": ""
+  "en": "...I'm fiiine![n]Shee? Jusht look at me![n]I'm fiiiiine! *Hic!*"
  },
  {
   "id": "e195:0052",
   "at": 2148,
   "jp": "ここを　通りたいのか?",
-  "en": ""
+  "en": "Ya wanna get through here?"
  },
  {
   "id": "e195:0053",
   "at": 2172,
   "jp": "・・・通すわけには　いかん",
-  "en": ""
+  "en": "...I can't let ya through."
  },
  {
   "id": "e195:0054",
   "at": 2200,
   "jp": "月の像の出す問題を　解いたようだな[n]・・・いいだろう　通るがよい",
-  "en": ""
+  "en": "Looks like ya solved the moon statue's problem.[n]...All right. You may pass."
  },
  {
   "id": "e195:0055",
   "at": 2266,
   "jp": "・・・ヒックション!",
-  "en": ""
+  "en": "...Ah-CHOO!"
  },
  {
   "id": "e195:0056",
   "at": 2288,
   "jp": "・・・ううーっ[n]今日も　冷えるなー[n]さみー",
-  "en": ""
+  "en": "...Brrrr...[n]Freezin' again today...[n]So cooold..."
  },
  {
   "id": "e195:0057",
   "at": 2332,
   "jp": "こういうときは[n]1ぱい　グイッと飲んで[n]暖まりてぇなあ",
-  "en": ""
+  "en": "Times like this, I just wanna knock back a drink and get warm..."
  },
  {
   "id": "e195:0058",
   "at": 2388,
   "jp": "通りたぁい?　ヒック!",
-  "en": ""
+  "en": "Wanna get throoough? *Hic!*"
  },
  {
   "id": "e195:0059",
   "at": 2412,
   "jp": "そう　じゃあねー[n]ヒック!",
-  "en": ""
+  "en": "Awright, shee ya![n]*Hic!*"
  },
  {
   "id": "e195:0060",
   "at": 2440,
   "jp": "どうぞぉー　ヒック!",
-  "en": ""
+  "en": "Go right aheaaad! *Hic!*"
  },
  {
   "id": "e195:0061",
   "at": 2462,
   "jp": "おっ!　ワインじゃねーか[n]ありがとうよ[n]さっそく　いただくとするか",
-  "en": ""
+  "en": "Whoa! If it ain't wine![n]Thanks, pal.[n]I'll get right down to it."
  },
  {
   "id": "e195:0062",
   "at": 2530,
   "jp": "グビ　グビ　グビ・・・",
-  "en": ""
+  "en": "Glug, glug, glug..."
  },
  {
   "id": "e195:0063",
   "at": 2554,
   "jp": "ヒーッ![n]あったまった　あったまった",
-  "en": ""
+  "en": "Whew![n]That warmed me up! Warmed me right up!"
  },
  {
   "id": "e195:0064",
   "at": 2592,
   "jp": "・・・ヤバい[n]これ以上飲むと[n]よっぱらってしまうぜ",
-  "en": ""
+  "en": "...Uh-oh.[n]Any more than this and I'll be drunk."
  },
  {
   "id": "e195:0065",
   "at": 2644,
   "jp": "そうなると[n]とびら番の役目が[n]果たせなくなるな・・・",
-  "en": ""
+  "en": "And then I couldn't do my job as door guard..."
  },
  {
   "id": "e195:0066",
   "at": 2698,
   "jp": "何?　まだくれるのか?[n]・・・うーん[n]これ以上飲んで　大丈夫かな?",
-  "en": ""
+  "en": "What? You're givin' me more?[n]...Hmmm.[n]Can I really handle another one?"
  },
  {
   "id": "e195:0067",
   "at": 2766,
   "jp": "・・・まあいいや![n]大丈夫だろう",
-  "en": ""
+  "en": "...Ah, what the heck![n]I'll be fine."
  },
  {
   "id": "e195:0068",
   "at": 2800,
   "jp": "ぜんぜーん[n]よっぱらってねーよぉーだ![n]ヒック!",
-  "en": ""
+  "en": "I'm not drunk at aaaaall![n]*Hic!*"
  },
  {
   "id": "e195:0069",
@@ -428,175 +428,175 @@
   "id": "e195:0070",
   "at": 2852,
   "jp": "そこにある　とびらは[n]博士が　何かの生き物と　とびらを[n]かけ合わせて作った　しゃべるとびらだ",
-  "en": ""
+  "en": "That door over there is a talking door. The doctor made it by crossing a door with some creature or other."
  },
  {
   "id": "e195:0071",
   "at": 2946,
   "jp": "だけど　どうも[n]とびら番としての[n]自覚が　ないようだね",
-  "en": ""
+  "en": "But he doesn't seem to take his job as door guard very seriously, you know."
  },
  {
   "id": "e195:0072",
   "at": 3002,
   "jp": "えっ?　とびら番を[n]怒らせてしまったって?[n]そりゃあ　大変だ!",
-  "en": ""
+  "en": "Huh? You made the door guard angry?[n]Oh my, that's bad!"
  },
  {
   "id": "e195:0073",
   "at": 3066,
   "jp": "うーん・・・",
-  "en": ""
+  "en": "Hmmm..."
  },
  {
   "id": "e195:0074",
   "at": 3080,
   "jp": "とりあえず　好きな物で[n]ご機嫌をとるのが[n]一番だと思うよ",
-  "en": ""
+  "en": "For now, I'd say your best bet is to sweeten him up with something he likes."
  },
  {
   "id": "e195:0075",
   "at": 3138,
   "jp": "前に確か[n]ピッケが　カエルを[n]とびらに　食べさせていたなぁ・・・",
-  "en": ""
+  "en": "If I remember right, Pikke once fed that door a frog..."
  },
  {
   "id": "e195:0076",
   "at": 3204,
   "jp": "たぶん　下水のところあたりで[n]つかまえたんじゃないか?",
-  "en": ""
+  "en": "I bet he caught it somewhere around the sewer, don't you think?"
  },
  {
   "id": "e195:0077",
   "at": 3260,
   "jp": "とくに　ワインを飲ませたら[n]ベロベロに　よってしまうんだ",
-  "en": ""
+  "en": "And wine, most of all! Give that door some wine and he gets rolling drunk."
  },
  {
   "id": "e195:0078",
   "at": 3318,
   "jp": "それで　よく失敗していたなぁ[n]あいつ・・・",
-  "en": ""
+  "en": "He was always messing up because of it, that fellow..."
  },
  {
   "id": "e195:0079",
   "at": 3362,
   "jp": "上げる[n]上げない",
-  "en": ""
+  "en": "Give it[n]Don't give it"
  },
  {
   "id": "e195:0080",
   "at": 3380,
   "jp": "・・・と　言いたいところだが[n]おぬしには　まだ　これを[n]解けるだけの　知恵がないようだな",
-  "en": ""
+  "en": "...Or so I would like to say, but it seems you do not yet have the wisdom to solve this."
  },
  {
   "id": "e195:0081",
   "at": 3470,
   "jp": "出なおしてくるがよい",
-  "en": ""
+  "en": "Come back another time."
  },
  {
   "id": "e195:0082",
   "at": 3492,
   "jp": "わたくしが　ついています",
-  "en": ""
+  "en": "I am here at your side."
  },
  {
   "id": "e195:0083",
   "at": 3518,
   "jp": "あとは　あなたしだいです[n]がんばって下さい",
-  "en": ""
+  "en": "The rest is up to you.[n]Please do your best."
  },
  {
   "id": "e195:0084",
   "at": 3562,
   "jp": "うむ　よくぞ[n]私の問題を解いた",
-  "en": ""
+  "en": "Yes. Well done. You have solved my problem."
  },
  {
   "id": "e195:0085",
   "at": 3594,
   "jp": "・・・と　言いたいところだが[n]おぬしは　月の石を[n]まだ　持っていないようだな",
-  "en": ""
+  "en": "...Or so I would like to say, but it seems you do not yet have the Moon Stone."
  },
  {
   "id": "e195:0086",
   "at": 3672,
   "jp": "月の石は[n]しれんを　うけることのできる[n]証となるのだ",
-  "en": ""
+  "en": "The Moon Stone is the proof that you may undertake the trial."
  },
  {
   "id": "e195:0087",
   "at": 3726,
   "jp": "見つけたら　私の目の前で[n]使うがよい",
-  "en": ""
+  "en": "When you find it, use it before my eyes."
  },
  {
   "id": "e195:0088",
   "at": 3764,
   "jp": "・・・!?[n]月の石から　強い光を発した",
-  "en": ""
+  "en": "...!?[n]A strong light shone from the Moon Stone."
  },
  {
   "id": "e195:0089",
   "at": 3804,
   "jp": "あっ　こ　これは　これは[n]おじょうさん[n]わ　わたくしに何かご用で?",
-  "en": ""
+  "en": "Oh! W-well, well, well, young miss![n]H-how may I be of service to you?"
  },
  {
   "id": "e195:0090",
   "at": 3872,
   "jp": "あっ　と　通りたいと・・・[n]は　はい　わかりました[n]どうぞ　どうぞ",
-  "en": ""
+  "en": "Oh! Y-you wish to pass...[n]Y-yes, certainly.[n]After you! After you!"
  },
  {
   "id": "e195:0091",
   "at": 3940,
   "jp": "えっ?　博士のとびら番?[n]それが　どうかしましたか?[n]それより　ささっどうぞ!　どうぞ!",
-  "en": ""
+  "en": "Pardon? The doctor's door guard?[n]Whatever about it? Never mind that.[n]This way, please! Do go in!"
  },
  {
   "id": "e195:0092",
   "at": 4030,
   "jp": "そ　そうですか　そうですか[n]では　またご用のときは[n]いつでもどうぞです　ハイ",
-  "en": ""
+  "en": "I-is that so? I see, I see. Then please do call on me whenever you need me. Yes, miss."
  },
  {
   "id": "e195:0093",
   "at": 4108,
   "jp": "人がいない時[n]羊は野菜を食らい　狼は羊を食らう[n]何も失う事なく　全てを渡すのだ",
-  "en": ""
+  "en": "With no one there, the sheep eats the greens, and the wolf eats the sheep. Bring them all across, and lose nothing."
  },
  {
   "id": "e195:0094",
   "at": 4188,
   "jp": "君には　解けないようだな",
-  "en": ""
+  "en": "It seems that you cannot solve it."
  },
  {
   "id": "e195:0095",
   "at": 4214,
   "jp": "月の石を使った",
-  "en": ""
+  "en": "You used the Moon Stone."
  },
  {
   "id": "e195:0096",
   "at": 4230,
   "jp": "おおっと　おじょうさん[n]今は通せないぜ",
-  "en": ""
+  "en": "Whoa there, young miss.[n]Can't let ya through right now."
  },
  {
   "id": "e195:0097",
   "at": 4270,
   "jp": "今　博士は[n]中にいるからな・・・",
-  "en": ""
+  "en": "The doctor's in there at the moment..."
  },
  {
   "id": "e195:0098",
   "at": 4304,
   "jp": "カエルは　もう　いらねえよー[n]・・・ヒック",
-  "en": ""
+  "en": "I don't want any more froooogs...[n]*Hic!*"
  },
  {
   "id": "e195:0099",

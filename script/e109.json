@@ -3,97 +3,97 @@
   "id": "e109:0000",
   "at": 246,
   "jp": "おっ[pause:32]　おい[pause:32]",
-  "en": ""
+  "en": "H-[pause:32]hey![pause:32]"
  },
  {
   "id": "e109:0001",
   "at": 262,
   "jp": "むしすることないだろ",
-  "en": ""
+  "en": "You don't have to ignore me!"
  },
  {
   "id": "e109:0002",
   "at": 284,
   "jp": "どーしよー",
-  "en": ""
+  "en": "What do I dooo?"
  },
  {
   "id": "e109:0003",
   "at": 296,
   "jp": "こまったぞ",
-  "en": ""
+  "en": "This is bad!"
  },
  {
   "id": "e109:0004",
   "at": 308,
   "jp": "でれないよー",
-  "en": ""
+  "en": "I can't get out!"
  },
  {
   "id": "e109:0005",
   "at": 322,
   "jp": "どこにでもある　ふつうの壺だ",
-  "en": ""
+  "en": "It's an ordinary jar, the kind you'd find anywhere."
  },
  {
   "id": "e109:0006",
   "at": 354,
   "jp": "・・・!![n]体が光につつまれる",
-  "en": ""
+  "en": "...![n]Light wraps around your body."
  },
  {
   "id": "e109:0007",
   "at": 386,
   "jp": "たっけてー",
-  "en": ""
+  "en": "Heeewp!"
  },
  {
   "id": "e109:0008",
   "at": 398,
   "jp": "おどかしてゴメン　ボクは勇気の妖精なんだ[n]別に　壺のオバケじゃないよ",
-  "en": ""
+  "en": "Sorry I scared you! I'm the Courage Fairy. I'm not some jar ghost or anything!"
  },
  {
   "id": "e109:0009",
   "at": 468,
   "jp": "ボクら妖精は　いろんな世界を[n]飛び回れるんだけど　お腹がすいて　壺の[n]中に入ったら　出られなくなっちゃったんだ",
-  "en": ""
+  "en": "We fairies can fly around all kinds of worlds, but I got hungry and climbed into this jar, and now I'm stuck!"
  },
  {
   "id": "e109:0010",
   "at": 580,
   "jp": "この世界に来た　本当の目的は[n]ヴィルデ・フラウに会う事なんだ　彼女なら[n]ボクら妖精をアークにしてくれるって聞いてね",
-  "en": ""
+  "en": "I really came to this world to meet Wilde Frau. I heard she can turn us fairies into Arks!"
  },
  {
   "id": "e109:0011",
   "at": 696,
   "jp": "でも[pause:32]　今はここから出る事さえできない・[pause:32]・[pause:32]・[pause:32]",
-  "en": ""
+  "en": "But[pause:32] right now I can't even get out of here.[pause:32].[pause:32].[pause:32]"
  },
  {
   "id": "e109:0012",
   "at": 748,
   "jp": "そこで　キミに　お願いがある",
-  "en": ""
+  "en": "So I've got a favor to ask you!"
  },
  {
   "id": "e109:0013",
   "at": 778,
   "jp": "ボクをここから　出して欲しいんだ",
-  "en": ""
+  "en": "I want you to get me out of here!"
  },
  {
   "id": "e109:0014",
   "at": 812,
   "jp": "何か　壺を洗う物が　あればいいんだけど",
-  "en": ""
+  "en": "If only there was something to wash the jar with..."
  },
  {
   "id": "e109:0015",
   "at": 852,
   "jp": "この太陽の石を　持って行ってくれ[n]レッディから　もらったんだけど[n]壺に入ってちゃ　使えないからね",
-  "en": ""
+  "en": "Take this Sun Stone with you! Reddy gave it to me, but I can't use it while I'm stuck in a jar."
  },
  {
   "id": "e109:0016",
@@ -106,13 +106,13 @@
   "id": "e109:0017",
   "at": 972,
   "jp": "ピクシーの塩を　ふりかけた",
-  "en": ""
+  "en": "You sprinkled the Pixie Salt."
  },
  {
   "id": "e109:0018",
   "at": 1000,
   "jp": "黒犬だー",
-  "en": ""
+  "en": "It's the black dog!"
  },
  {
   "id": "e109:0019",
@@ -146,67 +146,67 @@
   "id": "e109:0023",
   "at": 1086,
   "jp": "頼んだよ",
-  "en": ""
+  "en": "I'm counting on you!"
  },
  {
   "id": "e109:0024",
   "at": 1096,
   "jp": "キミならできる",
-  "en": ""
+  "en": "You can do it!"
  },
  {
   "id": "e109:0025",
   "at": 1112,
   "jp": "ピクシー達なら　わかるかも",
-  "en": ""
+  "en": "Maybe the pixies know!"
  },
  {
   "id": "e109:0026",
   "at": 1140,
   "jp": "ふぅ　[pause:32]助かったー[n]一時は　どうなるかと思ったよ",
-  "en": ""
+  "en": "Phew! [pause:32]I'm saved! I thought I was a goner there for a while."
  },
  {
   "id": "e109:0027",
   "at": 1190,
   "jp": "お礼に　ボクの力が宿っている[n]勇気のカードをあげるよ",
-  "en": ""
+  "en": "To say thanks, I'll give you some Courage Cards! My power dwells in them."
  },
  {
   "id": "e109:0028",
   "at": 1244,
   "jp": "そのカードを使えば　ボクが呼び出せるよ",
-  "en": ""
+  "en": "Use one of those cards, and you can call me out!"
  },
  {
   "id": "e109:0029",
   "at": 1284,
   "jp": "カードが　たりなくなったら[n]精霊に　もらうといい",
-  "en": ""
+  "en": "If you run short of cards, just get some from the spirits."
  },
  {
   "id": "e109:0030",
   "at": 1334,
   "jp": "いろんな物に　宿っている精霊達は[n]気前がいいからね",
-  "en": ""
+  "en": "There are spirits dwelling in all kinds of things, and they're pretty generous!"
  },
  {
   "id": "e109:0031",
   "at": 1386,
   "jp": "でも　タダでは　くれない[奴$0352]もいるかも・[pause:16]・[pause:16]・[pause:16]",
-  "en": ""
+  "en": "But maybe some of them won't just give you cards for free.[pause:16].[pause:16].[pause:16]"
  },
  {
   "id": "e109:0032",
   "at": 1436,
   "jp": "まっ　[pause:32]そのうち　わかるさ",
-  "en": ""
+  "en": "Well, [pause:32]you'll see soon enough!"
  },
  {
   "id": "e109:0033",
   "at": 1464,
   "jp": "何かあったらカードを使って呼んでよ",
-  "en": ""
+  "en": "If anything happens, use a card and call me!"
  },
  {
   "id": "e109:0034",
@@ -219,301 +219,301 @@
   "id": "e109:0035",
   "at": 1512,
   "jp": "勇気のカードを　3枚　手に入れた",
-  "en": ""
+  "en": "Got 3 Courage Cards!"
  },
  {
   "id": "e109:0036",
   "at": 1546,
   "jp": "今だ!　[name][pause:16][n]銀の笛を　吹くんだー[pause:16][pause:16]",
-  "en": ""
+  "en": "Now, [name]![pause:16][n]Play the Silver Flute![pause:16][pause:16]"
  },
  {
   "id": "e109:0037",
   "at": 1586,
   "jp": "銀の笛を　ふいた",
-  "en": ""
+  "en": "You played the Silver Flute."
  },
  {
   "id": "e109:0038",
   "at": 1604,
   "jp": "黒犬獣が　みるみる小さくなっていく",
-  "en": ""
+  "en": "The Black Dog Beast shrinks before your eyes."
  },
  {
   "id": "e109:0039",
   "at": 1640,
   "jp": "ん?[pause:32]こっ　[pause:32]これは[pause:32]・[pause:32]・[pause:32]・",
-  "en": ""
+  "en": "Huh?[pause:32] Wh-[pause:32]what's this[pause:32].[pause:32].[pause:32]."
  },
  {
   "id": "e109:0040",
   "at": 1674,
   "jp": "やっ[pause:16]たー　[pause:32]勇気のアークになれたんだ[n]キミのおかげだよ　ありがとう",
-  "en": ""
+  "en": "Hoo[pause:16]ray! [pause:32]I'm the Courage Ark now! It's all thanks to you. Thank you!"
  },
  {
   "id": "e109:0041",
   "at": 1744,
   "jp": "長かった　妖精時代[pause:16]・[pause:16]・[pause:16]・",
-  "en": ""
+  "en": "My fairy days sure were long[pause:16].[pause:16].[pause:16]."
  },
  {
   "id": "e109:0042",
   "at": 1776,
   "jp": "しかし　[pause:16][n]これでボクも　一人前のアークなんだ",
-  "en": ""
+  "en": "But now,[pause:16][n]I'm a real, full-fledged Ark!"
  },
  {
   "id": "e109:0043",
   "at": 1824,
   "jp": "アークになったから　火を使えるんだ[n]だから　火を使いたい時はカードで[n]呼んでくれよ",
-  "en": ""
+  "en": "Now that I'm an Ark, I can use fire! So when you want some fire, call me with a card!"
  },
  {
   "id": "e109:0044",
   "at": 1908,
   "jp": "それと勇気を出したい時もね",
-  "en": ""
+  "en": "And when you want some courage, too!"
  },
  {
   "id": "e109:0045",
   "at": 1936,
   "jp": "黒犬獣が何かを　落としていった",
-  "en": ""
+  "en": "The Black Dog Beast dropped something."
  },
  {
   "id": "e109:0046",
   "at": 1968,
   "jp": "ダイヤを手に入れた",
-  "en": ""
+  "en": "Got the Diamond!"
  },
  {
   "id": "e109:0047",
   "at": 1988,
   "jp": "そう言えば　ジャックが　あわてて[n]帰って行ったよ",
-  "en": ""
+  "en": "Come to think of it, Jack went home in a big hurry."
  },
  {
   "id": "e109:0048",
   "at": 2038,
   "jp": "トレントに　会いに行ったけど　眠っているし[n]クモには　追いかけられるし　ボクも[n]大変だったよ",
-  "en": ""
+  "en": "I went to see Trent, but he's asleep, and then spiders chased me! I've had a rough time, too!"
  },
  {
   "id": "e109:0049",
   "at": 2132,
   "jp": "そうだ　[pause:16]トレントの　起こし方を[n]知っていたら　教えてくれよ",
-  "en": ""
+  "en": "Hey, [pause:16]if you know how to wake Trent up, tell me!"
  },
  {
   "id": "e109:0050",
   "at": 2194,
   "jp": "教える[n]教えない",
-  "en": ""
+  "en": "Tell him[n]Don't tell him"
  },
  {
   "id": "e109:0051",
   "at": 2212,
   "jp": "そ　[pause:16]そんなぁ[pause:32][n]いじわるしないで　教えてくれよー",
-  "en": ""
+  "en": "A-[pause:16]aww![pause:32][n]Don't be mean! C'mon, tell me!"
  },
  {
   "id": "e109:0052",
   "at": 2264,
   "jp": "知らない",
-  "en": ""
+  "en": "I don't know"
  },
  {
   "id": "e109:0053",
   "at": 2274,
   "jp": "・[pause:16]・[pause:16]・[pause:16][n]ジャックなら　何か知っているかも",
-  "en": ""
+  "en": ".[pause:16].[pause:16].[pause:16][n]Maybe Jack knows something!"
  },
  {
   "id": "e109:0054",
   "at": 2322,
   "jp": "ボクは　レッディ達に　聞いてみるから[n]ジャックの方は　頼んだよ",
-  "en": ""
+  "en": "I'll go ask Reddy and the others. You take care of Jack!"
  },
  {
   "id": "e109:0055",
   "at": 2386,
   "jp": "森のたいこがあれば　起こせるんだね?[n]それじゃあ　ボクも探してみるよ",
-  "en": ""
+  "en": "So the Forest Drum will wake him up? Okay, I'll look for it, too!"
  },
  {
   "id": "e109:0056",
   "at": 2456,
   "jp": "聞いてよ　[pause:32]トレントに　会ったけど[n]眠っていて　ぜんぜん　起きないんだ",
-  "en": ""
+  "en": "Hey, listen! [pause:32]I met Trent, but he's asleep, and he won't wake up at all!"
  },
  {
   "id": "e109:0057",
   "at": 2528,
   "jp": "く　[pause:16]く　[pause:16]く　[pause:16]黒犬だー",
-  "en": ""
+  "en": "B-[pause:16]b-[pause:16]b-[pause:16]black dog!"
  },
  {
   "id": "e109:0058",
   "at": 2556,
   "jp": "にげろー",
-  "en": ""
+  "en": "Run for it!"
  },
  {
   "id": "e109:0059",
   "at": 2566,
   "jp": "イエットが　なきそうな顔で　泉の方へ[n]逃げて行ったけど　何かあったの?",
-  "en": ""
+  "en": "Yetty ran off toward the spring, and he looked like he was gonna cry. Did something happen?"
  },
  {
   "id": "e109:0060",
   "at": 2638,
   "jp": "黒犬に　おいかけられた[n]知らない",
-  "en": ""
+  "en": "The black dog chased him[n]I don't know"
  },
  {
   "id": "e109:0061",
   "at": 2672,
   "jp": "そうか・[pause:16]・[pause:16]・[pause:16]",
-  "en": ""
+  "en": "Oh.[pause:16].[pause:16].[pause:16]"
  },
  {
   "id": "e109:0062",
   "at": 2692,
   "jp": "デバッグモードに入る[n]キャンセル",
-  "en": ""
+  "en": "Enter debug mode[n]Cancel"
  },
  {
   "id": "e109:0063",
   "at": 2726,
   "jp": "トレントに　会いに行ったけど　眠っているし[n]クモには　追いかけられるし　大変だったよ",
-  "en": ""
+  "en": "I went to see Trent, but he's asleep, and then spiders chased me! It was rough!"
  },
  {
   "id": "e109:0064",
   "at": 2812,
   "jp": "そのカードを使えば　ボクが呼び出せるんだ",
-  "en": ""
+  "en": "If you use one of those cards, you can call me out!"
  },
  {
   "id": "e109:0065",
   "at": 2854,
   "jp": "カードを使って　ボクを呼び出したら[n]人に　ボクを宿らせてみて!",
-  "en": ""
+  "en": "Once you've called me out with a card, try having me dwell in somebody!"
  },
  {
   "id": "e109:0066",
   "at": 2918,
   "jp": "そうすると・[pause:32]・[pause:32]・[pause:32][pause:32]",
-  "en": ""
+  "en": "And then.[pause:32].[pause:32].[pause:32][pause:32]"
  },
  {
   "id": "e109:0067",
   "at": 2944,
   "jp": "ん?　勇気が出たぞ![pause:32][pause:32][pause:32][pause:32][pause:32]ってなるんだ",
-  "en": ""
+  "en": "\"Huh? I suddenly feel braver!\"[pause:32][pause:32][pause:32][pause:32][pause:32] That's what they'll say!"
  },
  {
   "id": "e109:0068",
   "at": 2988,
   "jp": "これで　どんな　おくびょう者でも[n]大丈夫!",
-  "en": ""
+  "en": "With this, even the biggest coward will be just fine!"
  },
  {
   "id": "e109:0069",
   "at": 3032,
   "jp": "ボクの方が　役に立つよ",
-  "en": ""
+  "en": "I'm more useful!"
  },
  {
   "id": "e109:0070",
   "at": 3056,
   "jp": "いや　おいらの方が　役に立つって!",
-  "en": ""
+  "en": "Nah, I'm way more useful!"
  },
  {
   "id": "e109:0071",
   "at": 3092,
   "jp": "聞いてよ　[pause:32][n]夢のアークが　火より水の力が[n]役に立つなんて言うんだ",
-  "en": ""
+  "en": "Listen to this! [pause:32]The Dream Ark says the power of water is more useful than fire!"
  },
  {
   "id": "e109:0072",
   "at": 3160,
   "jp": "ふん!　あたりまえじゃないか[n]どう考えても　水の方が役に立つね",
-  "en": ""
+  "en": "Hmph! Well, sure! Any way you look at it, water's more useful!"
  },
  {
   "id": "e109:0073",
   "at": 3224,
   "jp": "火だって　役に立つよね!",
-  "en": ""
+  "en": "Fire's useful too, right!?"
  },
  {
   "id": "e109:0074",
   "at": 3250,
   "jp": "水だよな!",
-  "en": ""
+  "en": "It's water, yeah!?"
  },
  {
   "id": "e109:0075",
   "at": 3262,
   "jp": "火の方が役に立つ[n]水の方が役に立つ[n]同じぐらい役に立つ",
-  "en": ""
+  "en": "Fire is more useful[n]Water is more useful[n]They're equally useful"
  },
  {
   "id": "e109:0076",
   "at": 3318,
   "jp": "ほらぁ　火だって役に立つんだ[n]どんどん　ボクの力を使ってね",
-  "en": ""
+  "en": "See? Fire's useful too! Go on, use my power all you want!"
  },
  {
   "id": "e109:0077",
   "at": 3378,
   "jp": "そんなぁ　おいらより　勇気の方が[n]役に立つと思われていたなんて・・・",
-  "en": ""
+  "en": "No way... You thought Courage was more useful than me..."
  },
  {
   "id": "e109:0078",
   "at": 3448,
   "jp": "へへーん　だから言ったろー[n]おいらの方が　役に立つって[page]だから　おいらのカードをあげるよ",
-  "en": ""
+  "en": "Heh! Told ya so! I'm the more useful one![page]So here, I'll give you one of my cards."
  },
  {
   "id": "e109:0079",
   "at": 3538,
   "jp": "やっぱり　火じゃ　ダメなのかなぁ",
-  "en": ""
+  "en": "Maybe fire's no good after all..."
  },
  {
   "id": "e109:0080",
   "at": 3572,
   "jp": "おいらが　勇気と同じなんて[n]ありえないよ",
-  "en": ""
+  "en": "Me, the same as Courage? No way, no how!"
  },
  {
   "id": "e109:0081",
   "at": 3614,
   "jp": "そんな言い方することないだろー",
-  "en": ""
+  "en": "You don't have to say it like that!"
  },
  {
   "id": "e109:0082",
   "at": 3646,
   "jp": "なだめる[n]あきらめる[n]友情の妖精に頼む",
-  "en": ""
+  "en": "Calm them down[n]Give up[n]Ask the Friendship Fairy"
  },
  {
   "id": "e109:0083",
   "at": 3686,
   "jp": "・・・おいらが　悪かったよ",
-  "en": ""
+  "en": "...Okay, my bad."
  },
  {
   "id": "e109:0084",
   "at": 3714,
   "jp": "ボクも　あやまるよ",
-  "en": ""
+  "en": "I'm sorry, too!"
  },
  {
   "id": "e109:0085",
@@ -526,55 +526,55 @@
   "id": "e109:0086",
   "at": 3756,
   "jp": "黄金の鳥がないから　仲が悪くなっているのね[n]私の力で　なんとかしてみるわ",
-  "en": ""
+  "en": "They're not getting along because the golden bird is missing. Let me see what I can do with my power."
  },
  {
   "id": "e109:0087",
   "at": 3830,
   "jp": "おいら　どうかしてたよ",
-  "en": ""
+  "en": "Dunno what got into me."
  },
  {
   "id": "e109:0088",
   "at": 3854,
   "jp": "ボクも　なぜか[n]ムカムカしていたみたい",
-  "en": ""
+  "en": "I was all cranky too, and I don't even know why."
  },
  {
   "id": "e109:0089",
   "at": 3894,
   "jp": "水の力が必要な時は[n]このカードで呼び出して",
-  "en": ""
+  "en": "When you need the power of water, call me out with this card."
  },
  {
   "id": "e109:0090",
   "at": 3938,
   "jp": "火の力が必要な時は[n]このカードだよ",
-  "en": ""
+  "en": "And when you need the power of fire, it's this card!"
  },
  {
   "id": "e109:0091",
   "at": 3974,
   "jp": "べーだ!",
-  "en": ""
+  "en": "Nyaaah!"
  },
  {
   "id": "e109:0092",
   "at": 3984,
   "jp": "夢なんて知らない!",
-  "en": ""
+  "en": "I don't care about you anymore, Dream!"
  },
  {
   "id": "e109:0093",
   "at": 4004,
   "jp": "壺の中から精霊が現れた",
-  "en": ""
+  "en": "A spirit appeared from inside the jar."
  },
  {
   "id": "e109:0094",
   "at": 4028,
   "jp": "オレは壺の精霊[n]勇気の妖精が入ってた時は[n]本当に　きゅうくつだったぜ",
-  "en": ""
+  "en": "I'm the jar spirit. Man, it was a tight squeeze while the Courage Fairy was in here!"
  },
  {
   "id": "e109:0095",
@@ -587,37 +587,37 @@
   "id": "e109:0096",
   "at": 4124,
   "jp": "精霊と妖精のちがいが　わからないって?",
-  "en": ""
+  "en": "You don't know the difference between a spirit and a fairy?"
  },
  {
   "id": "e109:0097",
   "at": 4164,
   "jp": "わからない[n]わかっている",
-  "en": ""
+  "en": "I don't know[n]I know"
  },
  {
   "id": "e109:0098",
   "at": 4190,
   "jp": "オレたち　精霊はカードゲームが　好きだから[n]いつでも　カードで勝負したいと思っている",
-  "en": ""
+  "en": "Us spirits love card games, so we're always itching for a match."
  },
  {
   "id": "e109:0099",
   "at": 4276,
   "jp": "だから　勝負すれば　良い事があるかもな",
-  "en": ""
+  "en": "So if you play us, something good just might happen."
  },
  {
   "id": "e109:0100",
   "at": 4316,
   "jp": "へぇー[pause:32][n]すごいじゃないか",
-  "en": ""
+  "en": "Whoa,[pause:32] that's pretty impressive!"
  },
  {
   "id": "e109:0101",
   "at": 4344,
   "jp": "勝負するかい?",
-  "en": ""
+  "en": "Up for a match?"
  },
  {
   "id": "e109:0102",
@@ -630,31 +630,31 @@
   "id": "e109:0103",
   "at": 4382,
   "jp": "よー　また会ったな!",
-  "en": ""
+  "en": "Yo, we meet again!"
  },
  {
   "id": "e109:0104",
   "at": 4404,
   "jp": "オレ達　精霊の中で　特別な力を[n]持った者だけが　妖精になる事ができる[page]そして　妖精は　さらなる進化を求め[n]それぞれの力を探すのさ",
-  "en": ""
+  "en": "Among us spirits, only the ones with a special power can become fairies.[page]And fairies want to evolve even further, so each one goes looking for a power of their own."
  },
  {
   "id": "e109:0105",
   "at": 4534,
   "jp": "それと　カードの持ちすぎは　良くないぞ[n]良いカードが　もらえる時になって[n]持てなかったら　大変だからね",
-  "en": ""
+  "en": "And don't carry too many cards. If you got the chance at a good one and couldn't hold it, that'd be a real pain."
  },
  {
   "id": "e109:0106",
   "at": 4638,
   "jp": "あー　楽しかった[n]また今度　勝負しような",
-  "en": ""
+  "en": "Ahh, that was fun! Let's play again sometime."
  },
  {
   "id": "e109:0107",
   "at": 4680,
   "jp": "おっと　カードが　たりないみたいだな[n]このカードをあげよう",
-  "en": ""
+  "en": "Whoops, looks like you don't have enough cards. I'll give you this one."
  },
  {
   "id": "e109:0108",
@@ -667,19 +667,19 @@
   "id": "e109:0109",
   "at": 4774,
   "jp": "また今度[n]カードゲームが　やりたくなったら[n]声をかけてくれよ",
-  "en": ""
+  "en": "Some other time, then. If you ever feel like a card game, just give me a shout!"
  },
  {
   "id": "e109:0110",
   "at": 4836,
   "jp": "よし　ボクに　まかせてくれ!",
-  "en": ""
+  "en": "All right, leave it to me!"
  },
  {
   "id": "e109:0111",
   "at": 4866,
   "jp": "ジャックが　銀の笛を吹いた",
-  "en": ""
+  "en": "Jack played the Silver Flute."
  },
  {
   "id": "e109:0112",
@@ -699,7 +699,7 @@
   "id": "e109:0114",
   "at": 4944,
   "jp": "そこのキミ![n]泉に行くなら　汚すんじゃないぞ[page]さっき　シルクハットの男が[n]泉に　何か投げ込んで行ったんだよ[page]まったく　悪い[奴$0352]もいたもんだ・[pause:16]・[pause:16]・[pause:16]",
-  "en": ""
+  "en": "Hey, you there! If you're headed for the spring, don't go making a mess of it![page]Just now, the man in the silk hat threw something in there.[page]Some people are just no good, I tell ya.[pause:16].[pause:16].[pause:16]"
  },
  {
   "id": "e109:0115",
@@ -712,7 +712,7 @@
   "id": "e109:0116",
   "at": 5126,
   "jp": "夢のカードを　2枚　手に入れた",
-  "en": ""
+  "en": "Got 2 Dream Cards!"
  },
  {
   "id": "e109:0117",
@@ -725,30 +725,30 @@
   "id": "e109:0118",
   "at": 5192,
   "jp": "勇気のカードを　2枚　手に入れた",
-  "en": ""
+  "en": "Got 2 Courage Cards!"
  },
  {
   "id": "e109:0119",
   "at": 5226,
   "jp": "今回の勝負は　キミの勝ちだ![n]だから　カードをあげるね",
-  "en": ""
+  "en": "You win this one! So I'll give you a card."
  },
  {
   "id": "e109:0120",
   "at": 5282,
   "jp": "まぁ　今回は　オレの勝ちだったけど",
-  "en": ""
+  "en": "Well, I won this time, though."
  },
  {
   "id": "e109:0121",
   "at": 5318,
   "jp": "次は　オレが勝つからな",
-  "en": ""
+  "en": "Next time, I'm gonna win!"
  },
  {
   "id": "e109:0122",
   "at": 5342,
   "jp": "よーし[pause:16][pause:16][n]ボクが　ヤツの注意を　引きつける![pause:16][pause:16]",
-  "en": ""
+  "en": "All right![pause:16][pause:16][n]I'll draw his attention![pause:16][pause:16]"
  }
 ]

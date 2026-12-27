@@ -3,7 +3,7 @@
   "id": "e209:0000",
   "at": 44,
   "jp": "れいとうほぞんそうちの[n]そうさパネルがある",
-  "en": ""
+  "en": "There is a control panel for the freezer unit."
  },
  {
   "id": "e209:0001",
@@ -23,103 +23,103 @@
   "id": "e209:0003",
   "at": 128,
   "jp": "れいとうほぞんそうちが[n]かいじょされたようだ",
-  "en": ""
+  "en": "The freezer unit seems to have been shut off."
  },
  {
   "id": "e209:0004",
   "at": 174,
   "jp": "すでに　そうちは[n]かいじょされている",
-  "en": ""
+  "en": "The unit has already been shut off."
  },
  {
   "id": "e209:0005",
   "at": 212,
   "jp": "れいとうほぞんそうちがある",
-  "en": ""
+  "en": "There is a freezer unit."
  },
  {
   "id": "e209:0006",
   "at": 240,
   "jp": "しかし[n]そうちの　そうさ方法が[n]わからない",
-  "en": ""
+  "en": "But you don't know how to operate the unit."
  },
  {
   "id": "e209:0007",
   "at": 284,
   "jp": "こんなとき[n]ピッケがいれば・・・",
-  "en": ""
+  "en": "If only Pikke were here..."
  },
  {
   "id": "e209:0008",
   "at": 318,
   "jp": "さあ[n]れいとうほぞんそうちを[n]かいじょするよ",
-  "en": ""
+  "en": "Now, let's shut off thish freezer unit!"
  },
  {
   "id": "e209:0009",
   "at": 364,
   "jp": "えーっと　まず[n]そこにある　そうさパネルで[n]そうちを　かいじょしなきゃ",
-  "en": ""
+  "en": "Um, first we have to shut off the unit with thish control panel here."
  },
  {
   "id": "e209:0010",
   "at": 436,
   "jp": "かいじょの　やり方は・・・",
-  "en": ""
+  "en": "And the way to shut it off is..."
  },
  {
   "id": "e209:0011",
   "at": 464,
   "jp": "いけない![n]わすれちゃった・・・",
-  "en": ""
+  "en": "Oh no![n]I forgot..."
  },
  {
   "id": "e209:0012",
   "at": 498,
   "jp": "ま・・・まあ　てきとうに[n]ボタンをおせば[n]かいじょされるよ・・・たぶん",
-  "en": ""
+  "en": "W-well, if we jusht press some buttons, it'll shut off... probably."
  },
  {
   "id": "e209:0013",
   "at": 570,
   "jp": "やったぁ![n]かいじょされたみたいだね",
-  "en": ""
+  "en": "Yay![n]Yesh, it looks like it's shut off!"
  },
  {
   "id": "e209:0014",
   "at": 608,
   "jp": "じゃあ　ボクは[n]この体を　博しぇのところまで[n]もっていくよ",
-  "en": ""
+  "en": "Then I'll take thish body to the Doctor."
  },
  {
   "id": "e209:0015",
   "at": 668,
   "jp": "・・・ん?[n]そのたいまつは　もしかして[n]ママ・キャスの　ものじゃない?",
-  "en": ""
+  "en": "...Hm? That torch...[n]Could it be Mama Cass's?"
  },
  {
   "id": "e209:0016",
   "at": 740,
   "jp": "だったら[n]返しに行った方が[n]いいんじゃない?",
-  "en": ""
+  "en": "If it is, sho... maybe you should go and give it back?"
  },
  {
   "id": "e209:0017",
   "at": 786,
   "jp": "その間に　ボクは[n]この体を　博しぇのところまで[n]もっていくよ",
-  "en": ""
+  "en": "While you do that, I'll take thish body to the Doctor."
  },
  {
   "id": "e209:0018",
   "at": 848,
   "jp": "もう　ファーガスンの体は[n]ピッケが　モンストロルムの[n]ところに持って行ったようだ",
-  "en": ""
+  "en": "It seems Pikke has already taken Ferguson's body to Monstrorum."
  },
  {
   "id": "e209:0019",
   "at": 930,
   "jp": "こうかがないようだ",
-  "en": ""
+  "en": "It has no effect."
  },
  {
   "id": "e209:0020",

@@ -10,19 +10,19 @@
   "id": "e203:0001",
   "at": 54,
   "jp": "魔よけの玉を[n]コンドルの像に　はめ込んだ",
-  "en": ""
+  "en": "You set the Warding Orb into the condor statue."
  },
  {
   "id": "e203:0002",
   "at": 96,
   "jp": "・・・!?[n]光に当たった　カマキリの怪物が[n]苦しんでいる",
-  "en": ""
+  "en": "...!?[n]The light struck the mantis monster, and it's writhing in pain."
  },
  {
   "id": "e203:0003",
   "at": 154,
   "jp": "今は　あいつを[n]何とかすることが　先決だ",
-  "en": ""
+  "en": "Dealing with that monster comes first."
  },
  {
   "id": "e203:0004",
@@ -35,19 +35,19 @@
   "id": "e203:0005",
   "at": 208,
   "jp": "こ　この像に[n]宿ればいいんですね",
-  "en": ""
+  "en": "I-I am to dwell in this statue, correct?"
  },
  {
   "id": "e203:0006",
   "at": 242,
   "jp": "それでは・・・",
-  "en": ""
+  "en": "Very well, then..."
  },
  {
   "id": "e203:0007",
   "at": 258,
   "jp": "知恵のアークを[n]コンドルの像に宿した",
-  "en": ""
+  "en": "Placed the Wisdom Ark in the condor statue."
  },
  {
   "id": "e203:0008",
@@ -74,36 +74,36 @@
   "id": "e203:0011",
   "at": 348,
   "jp": "竜の封印を　手に入れた",
-  "en": ""
+  "en": "Got the Dragon Seal!"
  },
  {
   "id": "e203:0012",
   "at": 372,
   "jp": "・・・!?[n]コンドルの像が　口をきいた",
-  "en": ""
+  "en": "...!?[n]The condor statue spoke!"
  },
  {
   "id": "e203:0013",
   "at": 412,
   "jp": "魔よけの玉を持ってたら[n]オレにあずけな![n]あいつを　簡単に倒すことができるぜ!",
-  "en": ""
+  "en": "If you've got the Warding Orb, leave it to me! I'll take that thing down, easy!"
  },
  {
   "id": "e203:0014",
   "at": 492,
   "jp": "魔よけの玉は[n]光を出して　くだけた",
-  "en": ""
+  "en": "The Warding Orb gave off light and shattered."
  },
  {
   "id": "e203:0015",
   "at": 528,
   "jp": "カマキリの怪物を倒した",
-  "en": ""
+  "en": "You defeated the mantis monster."
  },
  {
   "id": "e203:0016",
   "at": 552,
   "jp": "・・・!?[n]コンドルが[n]何か　話しかけたそうだ",
-  "en": ""
+  "en": "...!?[n]The condor seems to want to tell you something."
  }
 ]

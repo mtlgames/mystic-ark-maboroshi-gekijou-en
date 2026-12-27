@@ -3,25 +3,25 @@
   "id": "e129:0000",
   "at": 142,
   "jp": "石が　はずれて　とびらが閉まった",
-  "en": ""
+  "en": "The stones came out, and the door closed."
  },
  {
   "id": "e129:0001",
   "at": 176,
   "jp": "山の石が　はめ込まれた[pause:32]",
-  "en": ""
+  "en": "The Mountain Stone was set in place.[pause:32]"
  },
  {
   "id": "e129:0002",
   "at": 202,
   "jp": "星の石が　はめ込まれた[pause:32]",
-  "en": ""
+  "en": "The Star Stone was set in place.[pause:32]"
  },
  {
   "id": "e129:0003",
   "at": 228,
   "jp": "太陽の石が　はめ込まれた[pause:32]",
-  "en": ""
+  "en": "The Sun Stone was set in place.[pause:32]"
  },
  {
   "id": "e129:0004",
@@ -41,19 +41,19 @@
   "id": "e129:0006",
   "at": 306,
   "jp": "月の石が　はずれた",
-  "en": ""
+  "en": "The Moon Stone came out."
  },
  {
   "id": "e129:0007",
   "at": 326,
   "jp": "月の石が　はずれかけている",
-  "en": ""
+  "en": "The Moon Stone is coming loose."
  },
  {
   "id": "e129:0008",
   "at": 354,
   "jp": "石板に　石が　はめ込まれている",
-  "en": ""
+  "en": "Stones are set in the stone tablet."
  },
  {
   "id": "e129:0009",
@@ -66,25 +66,25 @@
   "id": "e129:0010",
   "at": 406,
   "jp": "カードゲームで勝負してやろう",
-  "en": ""
+  "en": "Fine, I'll take you on at the card game."
  },
  {
   "id": "e129:0011",
   "at": 436,
   "jp": "ゲーム　[pause:32]スタート",
-  "en": ""
+  "en": "Game[pause:32] start!"
  },
  {
   "id": "e129:0012",
   "at": 456,
   "jp": "はっはっは　まあまあだな[n]このカードを　強くしたらどうだ?",
-  "en": ""
+  "en": "Ha ha ha! Not too shabby. Why don't you make this card stronger?"
  },
  {
   "id": "e129:0013",
   "at": 516,
   "jp": "[pause:32]って　カードが　たりないんじゃ[n]しょうがないな",
-  "en": ""
+  "en": "[pause:32]Wait, you don't even have enough cards! Oh, whatever."
  },
  {
   "id": "e129:0014",
@@ -151,61 +151,61 @@
   "id": "e129:0023",
   "at": 754,
   "jp": "月の石が　取り外せそうだ",
-  "en": ""
+  "en": "It seems the Moon Stone can be taken out."
  },
  {
   "id": "e129:0024",
   "at": 780,
   "jp": "取り外す[n]やめておく",
-  "en": ""
+  "en": "Take it out[n]Leave it alone"
  },
  {
   "id": "e129:0025",
   "at": 802,
   "jp": "月の石を手に入れた",
-  "en": ""
+  "en": "Got the Moon Stone!"
  },
  {
   "id": "e129:0026",
   "at": 822,
   "jp": "石板から　月の石が　取り外されている",
-  "en": ""
+  "en": "The Moon Stone has been taken out of the stone tablet."
  },
  {
   "id": "e129:0027",
   "at": 860,
   "jp": "右に星の石をはめる[n]下に太陽の石をはめる[n]左に山の石をはめる",
-  "en": ""
+  "en": "Star Stone on the right[n]Sun Stone at the bottom[n]Mountain Stone on the left"
  },
  {
   "id": "e129:0028",
   "at": 922,
   "jp": "下に太陽の石をはめる[n]左に山の石をはめる",
-  "en": ""
+  "en": "Sun Stone at the bottom[n]Mountain Stone on the left"
  },
  {
   "id": "e129:0029",
   "at": 964,
   "jp": "右に星の石をはめる[n]左に山の石をはめる",
-  "en": ""
+  "en": "Star Stone on the right[n]Mountain Stone on the left"
  },
  {
   "id": "e129:0030",
   "at": 1004,
   "jp": "右に星の石をはめる[n]下に太陽の石をはめる",
-  "en": ""
+  "en": "Star Stone on the right[n]Sun Stone at the bottom"
  },
  {
   "id": "e129:0031",
   "at": 1046,
   "jp": "右に星の石をはめる",
-  "en": ""
+  "en": "Star Stone on the right"
  },
  {
   "id": "e129:0032",
   "at": 1066,
   "jp": "下に太陽の石をはめる",
-  "en": ""
+  "en": "Sun Stone at the bottom"
  },
  {
   "id": "e129:0033",
@@ -277,19 +277,19 @@
   "id": "e129:0043",
   "at": 1300,
   "jp": "そうか![n]こんな考えだから　勝てないのかもな",
-  "en": ""
+  "en": "Oh, I get it! Maybe thinking like this is why I can't win."
  },
  {
   "id": "e129:0044",
   "at": 1346,
   "jp": "ズルをするという事は[n]心が　弱いという事だよな",
-  "en": ""
+  "en": "Cheating means your heart is weak, doesn't it?"
  },
  {
   "id": "e129:0045",
   "at": 1394,
   "jp": "最後は自分との戦いか[pause:16]・[pause:16]・[pause:16]・",
-  "en": ""
+  "en": "So in the end you fight yourself, huh[pause:16].[pause:16].[pause:16]."
  },
  {
   "id": "e129:0046",
@@ -335,13 +335,13 @@
   "id": "e129:0052",
   "at": 1658,
   "jp": "あぁ　トレントってのは　この森の奥にいる[n]しゃべる木だよ",
-  "en": ""
+  "en": "Oh, Trent? He's a talking tree, deep in this forest."
  },
  {
   "id": "e129:0053",
   "at": 1716,
   "jp": "信じられないと思うけど　長生きすれば[n]どんな物でも　心を持つようになるんだ",
-  "en": ""
+  "en": "You might not believe it, but anything grows a heart if it lives long enough."
  },
  {
   "id": "e129:0054",
@@ -382,7 +382,7 @@
   "id": "e129:0059",
   "at": 2008,
   "jp": "はぁ　[pause:16]なんとなくで　起こさないでくれよ",
-  "en": ""
+  "en": "Haah...[pause:16] Don't go waking me up for no real reason."
  },
  {
   "id": "e129:0060",
@@ -444,7 +444,7 @@
   "id": "e129:0068",
   "at": 2328,
   "jp": "ズルなんか良くないわ[n]私の力で　仲良くなってもらわなきゃ",
-  "en": ""
+  "en": "Cheating isn't nice at all. I'll have to use my power to make them get along."
  },
  {
   "id": "e129:0069",

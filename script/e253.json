@@ -131,13 +131,13 @@
   "id": "e253:0020",
   "at": 646,
   "jp": "ホウリン!![page]",
-  "en": ""
+  "en": "Houlin!![page]"
  },
  {
   "id": "e253:0021",
   "at": 662,
   "jp": "[name]!![n]ホウリンが![n]ホウリンが　助かったよ!![page]",
-  "en": ""
+  "en": "[name]!![n]Houlin's...[n]Houlin's been saved!![page]"
  },
  {
   "id": "e253:0022",
@@ -371,7 +371,7 @@
   "id": "e253:0060",
   "at": 790,
   "jp": "これで　もうホウリンは　あんしんだ[n]これからは　君の力になれるように[n]見まもっていくよ[page]これからも　よろしくね![page]",
-  "en": ""
+  "en": "Now Houlin's safe and sound. From here on, I'll watch over you, so I can be your strength.[page]Here's to you and me, okay?[page]"
  },
  {
   "id": "e253:0061",
@@ -532,7 +532,7 @@
   "id": "e253:0086",
   "at": 964,
   "jp": "[name]が[n]助けてくれたのさ![page]",
-  "en": ""
+  "en": "[name]'s the one who saved you![page]"
  },
  {
   "id": "e253:0087",
@@ -558,7 +558,7 @@
   "id": "e253:0090",
   "at": 1002,
   "jp": "竜の頭の形の石像がある[page]",
-  "en": ""
+  "en": "There is a stone statue of a dragon's head.[page]"
  },
  {
   "id": "e253:0091",
@@ -585,19 +585,19 @@
   "id": "e253:0094",
   "at": 1040,
   "jp": "口の中に　まるいくぼみがある[page]",
-  "en": ""
+  "en": "There is a round hollow in its mouth.[page]"
  },
  {
   "id": "e253:0095",
   "at": 1072,
   "jp": "くぼみに　はめこんだ![page]",
-  "en": ""
+  "en": "You set it in the hollow![page]"
  },
  {
   "id": "e253:0096",
   "at": 1098,
   "jp": "少し　大きさが　ちがうようだ[page]",
-  "en": ""
+  "en": "It seems to be slightly the wrong size.[page]"
  },
  {
   "id": "e253:0097",
@@ -617,19 +617,19 @@
   "id": "e253:0099",
   "at": 1138,
   "jp": "石像には使えません[page]",
-  "en": ""
+  "en": "It can't be used on the stone statue.[page]"
  },
  {
   "id": "e253:0100",
   "at": 1160,
   "jp": "すでに　くぼみには　玉がはめこんである[page]",
-  "en": ""
+  "en": "A symbol is already set in the hollow.[page]"
  },
  {
   "id": "e253:0101",
   "at": 1202,
   "jp": "竜の石像の目が　光っている[page]",
-  "en": ""
+  "en": "The dragon statue's eyes are glowing.[page]"
  },
  {
   "id": "e253:0102",
@@ -649,25 +649,25 @@
   "id": "e253:0104",
   "at": 1240,
   "jp": "やった!![page]竜の力が消えたから[n]おいらのアークの力が[n]戻ったみたいだ![page]これでまた　物を擬人化させたり[n]水の力を　使うことが出来るよ[n]ありがとう　[name][page]くやしいけれど[n]君には　かなわないよ[page]おいらは　夢のアークでありながら[n]大好きな　ホウリンに・・・[page]夢を　取り戻させてあげる事が[n]出来なかったのに[page]君は　かんたんに[n]やってのけてしまった[page]",
-  "en": ""
+  "en": "We did it!![page]The dragon's power is gone, so it looks like my Ark power's back![page]Now I can personify things and use the power of water again![n]Thanks, [name]![page]It galls me, but I'm no match for you.[page]Here I am, the Dream Ark, and my beloved Houlin...[page]I couldn't even give her back her dream.[page]And then you went and did it like it was nothing.[page]"
  },
  {
   "id": "e253:0105",
   "at": 1580,
   "jp": "だから　おいらは　くやしくて[n]君に　はんこうして　見せたんだ[n]ゴメンよ[page]",
-  "en": ""
+  "en": "It stung, so I acted up on you. I'm sorry.[page]"
  },
  {
   "id": "e253:0106",
   "at": 1654,
   "jp": "すごいよ[page]",
-  "en": ""
+  "en": "That's amazing![page]"
  },
  {
   "id": "e253:0107",
   "at": 1666,
   "jp": "私・・・[n]どうしてたのかしら・・・[page]",
-  "en": ""
+  "en": "I... What happened to me, I wonder...?[page]"
  },
  {
   "id": "e253:0108",
@@ -687,7 +687,7 @@
   "id": "e253:0110",
   "at": 1712,
   "jp": "そうだったの[pause:16]![n]ありがとう![pause:16][name][page]",
-  "en": ""
+  "en": "So that's what happened![pause:16] Thank you, [pause:16][name]![page]"
  },
  {
   "id": "e253:0111",
@@ -700,7 +700,7 @@
   "id": "e253:0112",
   "at": 1754,
   "jp": "[name]・・・[n]ありがとう・・・[page]",
-  "en": ""
+  "en": "[name]...[n]Thank you...[page]"
  },
  {
   "id": "e253:0113",
@@ -733,7 +733,7 @@
   "id": "e253:0117",
   "at": 1804,
   "jp": "妖精の記憶を見つけた",
-  "en": ""
+  "en": "Found the fairy's memory."
  },
  {
   "id": "e253:0118",
@@ -745,7 +745,7 @@
   "id": "e253:0119",
   "at": 1828,
   "jp": "夢のカードを　1枚　手に入れた[page]",
-  "en": ""
+  "en": "Got 1 Dream Card![page]"
  },
  {
   "id": "e253:0120",
@@ -776,25 +776,25 @@
   "id": "e253:0124",
   "at": 1904,
   "jp": "石像の目が　光った[page]",
-  "en": ""
+  "en": "The stone statue's eyes lit up.[page]"
  },
  {
   "id": "e253:0125",
   "at": 1926,
   "jp": "石像にアークは　宿せません[page]",
-  "en": ""
+  "en": "An Ark can't be placed in the stone statue.[page]"
  },
  {
   "id": "e253:0126",
   "at": 1956,
   "jp": "この石像は　竜の頭の形をしてるね[page]",
-  "en": ""
+  "en": "This statue's shaped like a dragon's head, huh.[page]"
  },
  {
   "id": "e253:0127",
   "at": 1992,
   "jp": "これに竜のシンボルを　はめるんだ![page]",
-  "en": ""
+  "en": "The Dragon Symbol goes in this one![page]"
  },
  {
   "id": "e253:0128",
@@ -812,13 +812,13 @@
   "id": "e253:0130",
   "at": 2034,
   "jp": "たぶんこのくぼみに[n]皇帝にもらったシンボルを　はめるんだよ![page]",
-  "en": ""
+  "en": "I bet the symbol you got from the Emperor goes in this hollow![page]"
  },
  {
   "id": "e253:0131",
   "at": 2098,
   "jp": "竜のシンボルをはめる",
-  "en": ""
+  "en": "Set the Dragon Symbol"
  },
  {
   "id": "e253:0132",
@@ -831,43 +831,43 @@
   "id": "e253:0133",
   "at": 2124,
   "jp": "ホウリンに　ペンダントを渡した[page]",
-  "en": ""
+  "en": "You gave the pendant to Houlin.[page]"
  },
  {
   "id": "e253:0134",
   "at": 2158,
   "jp": "これは　私のペンダント![n]どこかで　落としてしまったのね[n]ありがとう[page]",
-  "en": ""
+  "en": "Why, this is my pendant! I must have dropped it somewhere. Thank you.[page]"
  },
  {
   "id": "e253:0135",
   "at": 2230,
   "jp": "虎のシンボルを　はめる[n]竜のシンボルを　はめる",
-  "en": ""
+  "en": "Set the Tiger Symbol[n]Set the Dragon Symbol"
  },
  {
   "id": "e253:0136",
   "at": 2278,
   "jp": "蛇のシンボルを　はめる[n]竜のシンボルを　はめる",
-  "en": ""
+  "en": "Set the Snake Symbol[n]Set the Dragon Symbol"
  },
  {
   "id": "e253:0137",
   "at": 2326,
   "jp": "竜のシンボルを　はめこんだ![n]しかし　[pause:32]はずれてしまう![page]",
-  "en": ""
+  "en": "You set the Dragon Symbol in place![n]But [pause:32]it falls out![page]"
  },
  {
   "id": "e253:0138",
   "at": 2386,
   "jp": "[name]![n]もしかしたら　シンボルを　はめ込むのに[n]順番が　あるんじゃないかな?[page]",
-  "en": ""
+  "en": "[name]! D'you think maybe there's an order for setting the symbols?[page]"
  },
  {
   "id": "e253:0139",
   "at": 2464,
   "jp": "虎のシンボルをはめる[n]蛇のシンボルをはめる[n]竜のシンボルをはめる",
-  "en": ""
+  "en": "Set the Tiger Symbol[n]Set the Snake Symbol[n]Set the Dragon Symbol"
  },
  {
   "id": "e253:0140",

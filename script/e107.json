@@ -3,7 +3,7 @@
   "id": "e107:0000",
   "at": 138,
   "jp": "ここは　ボク達　ピクシーの家だよ",
-  "en": ""
+  "en": "This is our house, the pixies' house."
  },
  {
   "id": "e107:0001",
@@ -43,43 +43,43 @@
   "id": "e107:0006",
   "at": 424,
   "jp": "そうだな・・・うたがっていても[n]しょうがないよね",
-  "en": ""
+  "en": "Yeah, you're right... There's no point in going around doubting people."
  },
  {
   "id": "e107:0007",
   "at": 474,
   "jp": "今度　ジャックに　あやまらなきゃな",
-  "en": ""
+  "en": "I've gotta say sorry to Jack next time I see him."
  },
  {
   "id": "e107:0008",
   "at": 510,
   "jp": "なんで　助けてくれなかったんだよ[n]おりるの　大変だったんだぞ",
-  "en": ""
+  "en": "Why didn't you help me!? It was really hard getting down, you know!"
  },
  {
   "id": "e107:0009",
   "at": 572,
   "jp": "イタタタタ・・・[n]木から落ちたときに[n]こしを　うったみたいなんだ",
-  "en": ""
+  "en": "Ow, ow, ow... I think I hurt my back when I fell out of that tree."
  },
  {
   "id": "e107:0010",
   "at": 638,
   "jp": "よく来たね[n]まあ　ゆっくりしていってよ[n]ここは　ボク達　ピクシーの家なんだ",
-  "en": ""
+  "en": "Hey, you made it! C'mon, make yourself at home. This is our house, the pixies' house."
  },
  {
   "id": "e107:0011",
   "at": 714,
   "jp": "妖精郷には　たくさんの精霊がいるんだ[n]石や草の中に住んでいるから[n]探してみるといいよ",
-  "en": ""
+  "en": "There are tons of spirits in Fairyland. They live in the stones and the grass, so try looking for them!"
  },
  {
   "id": "e107:0012",
   "at": 800,
   "jp": "ジャックも　木の家なんかに住まないで[n]ここに住めばいいのにな",
-  "en": ""
+  "en": "Jack oughta quit living in some tree house and come live here with us."
  },
  {
   "id": "e107:0013",
@@ -106,19 +106,19 @@
   "id": "e107:0016",
   "at": 964,
   "jp": "木の根から　やさしい光が[n]はなたれている",
-  "en": ""
+  "en": "A gentle light shines from the tree root."
  },
  {
   "id": "e107:0017",
   "at": 1006,
   "jp": "ここで　休めば[n]つかれが　とれそうだ",
-  "en": ""
+  "en": "It looks like resting here would ease your weariness."
  },
  {
   "id": "e107:0018",
   "at": 1044,
   "jp": "休む[n]休まない",
-  "en": ""
+  "en": "Rest[n]Don't rest"
  },
  {
   "id": "e107:0019",
@@ -144,115 +144,115 @@
   "id": "e107:0022",
   "at": 1096,
   "jp": "ボクが宿れば大丈夫!",
-  "en": ""
+  "en": "Once I dwell in him, he'll be just fine!"
  },
  {
   "id": "e107:0023",
   "at": 1118,
   "jp": "勇気の妖精が宿った",
-  "en": ""
+  "en": "The Courage Fairy now dwells within."
  },
  {
   "id": "e107:0024",
   "at": 1138,
   "jp": "ボクの宝物はパチンコなんだ[n]パチンコを使って　木の実を落としたり[n]クモを　やっつけたりするのさ",
-  "en": ""
+  "en": "My treasure's a slingshot! I use it to knock down nuts and beat up spiders and stuff."
  },
  {
   "id": "e107:0025",
   "at": 1234,
   "jp": "勇気をくれて　ありがとう[n]キミには　感謝してるよ",
-  "en": ""
+  "en": "Thanks for giving me courage. I really owe you one!"
  },
  {
   "id": "e107:0026",
   "at": 1284,
   "jp": "劇場の時計も　動いていないのだろうか?",
-  "en": ""
+  "en": "Could the clock in the theatre have stopped, too?"
  },
  {
   "id": "e107:0027",
   "at": 1324,
   "jp": "・・・!![n]時計が動いていない",
-  "en": ""
+  "en": "...![n]The clock isn't moving."
  },
  {
   "id": "e107:0028",
   "at": 1356,
   "jp": "ボクの大事な宝物を　木の上に忘れたんだ[n]でも　黒犬が　恐いから　取りに行けないよ",
-  "en": ""
+  "en": "I left my precious treasure up in the tree. But I'm scared of the black dog, so I can't go get it!"
  },
  {
   "id": "e107:0029",
   "at": 1438,
   "jp": "レッディに勇気の妖精を宿した",
-  "en": ""
+  "en": "Placed the Courage Fairy in Reddy."
  },
  {
   "id": "e107:0030",
   "at": 1468,
   "jp": "キミも　いっしょに　来てくれるかい?",
-  "en": ""
+  "en": "Will you come with me?"
  },
  {
   "id": "e107:0031",
   "at": 1506,
   "jp": "いっしょに行く[n]ここで待っている",
-  "en": ""
+  "en": "Go with him[n]Wait here"
  },
  {
   "id": "e107:0032",
   "at": 1540,
   "jp": "そんな・・・[pause:32]ひどいや",
-  "en": ""
+  "en": "Aw, no...[pause:32] That's so mean!"
  },
  {
   "id": "e107:0033",
   "at": 1564,
   "jp": "それなら取りに行くよ[n]木に　ひっかかった時に　忘れたんだ",
-  "en": ""
+  "en": "Okay, then I'll go get it. I forgot it up there when I got stuck in the tree."
  },
  {
   "id": "e107:0034",
   "at": 1622,
   "jp": "まあ　ゆっくりしていってよ",
-  "en": ""
+  "en": "C'mon, make yourself at home."
  },
  {
   "id": "e107:0035",
   "at": 1650,
   "jp": "ジャックが　だれも　家に入れてくれないんだ[n]きっと　ニセの黄金を　作っているんだ",
-  "en": ""
+  "en": "Jack won't let anybody into his house. I bet he's making fake gold in there!"
  },
  {
   "id": "e107:0036",
   "at": 1732,
   "jp": "かわいらしい時計がある",
-  "en": ""
+  "en": "There is a cute little clock."
  },
  {
   "id": "e107:0037",
   "at": 1756,
   "jp": "よく見ると動いていない",
-  "en": ""
+  "en": "A closer look shows it isn't moving."
  },
  {
   "id": "e107:0038",
   "at": 1780,
   "jp": "タマゴが時計のハリを　止めているようだ",
-  "en": ""
+  "en": "An egg seems to be stopping the clock's hands."
  },
  {
   "id": "e107:0039",
   "at": 1820,
   "jp": "タマゴを取る[n]そっとしておく",
-  "en": ""
+  "en": "Take the egg[n]Leave it alone"
  },
  {
   "id": "e107:0040",
   "at": 1850,
   "jp": "タマゴを手に入れた",
-  "en": ""
+  "en": "Got the Egg!"
  },
  {
   "id": "e107:0041",
@@ -279,7 +279,7 @@
   "id": "e107:0044",
   "at": 1922,
   "jp": "イエットも　黄金を　盗まれたからって[n]入り口を　閉めることないよなぁ",
-  "en": ""
+  "en": "So Yetty got his gold stolen. That's no reason to go and shut the entrance!"
  },
  {
   "id": "e107:0045",
@@ -318,7 +318,7 @@
   "id": "e107:0050",
   "at": 2136,
   "jp": "そうか・・・[n]せっかく　とびきりのが　できたのに[n]まあ　無理には　すすめないよ",
-  "en": ""
+  "en": "Oh... And after it came out so perfect, too. Well, I won't force you."
  },
  {
   "id": "e107:0051",
@@ -331,13 +331,13 @@
   "id": "e107:0052",
   "at": 2268,
   "jp": "おきろー!",
-  "en": ""
+  "en": "WAKE UP!"
  },
  {
   "id": "e107:0053",
   "at": 2280,
   "jp": "土の精霊の声で　目が覚めてしまった",
-  "en": ""
+  "en": "The earth spirit's voice woke you up."
  },
  {
   "id": "e107:0054",
@@ -357,25 +357,25 @@
   "id": "e107:0056",
   "at": 2386,
   "jp": "時計から　精霊が現れた",
-  "en": ""
+  "en": "A spirit appeared from the clock."
  },
  {
   "id": "e107:0057",
   "at": 2410,
   "jp": "私は　風の精霊[n]普通の人には　見えないけど[n]あなたには　私が　見えるみたいね",
-  "en": ""
+  "en": "I'm a wind spirit. Ordinary people can't see me, but it looks like you can."
  },
  {
   "id": "e107:0058",
   "at": 2488,
   "jp": "精霊の中には　見えにくいヤツもいるから[n]よーく　探してみてね",
-  "en": ""
+  "en": "Some spirits are hard to spot, so be sure to look very, very carefully."
  },
  {
   "id": "e107:0059",
   "at": 2550,
   "jp": "ひとりで　あの家に　住んでいるって事は[n]何か　あやしい事をしているに　ちがいない",
-  "en": ""
+  "en": "If he's living in that house all alone, he's gotta be up to something fishy."
  },
  {
   "id": "e107:0060",

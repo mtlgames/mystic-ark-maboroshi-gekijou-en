@@ -3,25 +3,25 @@
   "id": "e105:0000",
   "at": 164,
   "jp": "だんろの火が　今にも　消えそうだ",
-  "en": ""
+  "en": "The fire in the fireplace looks ready to go out at any moment."
  },
  {
   "id": "e105:0001",
   "at": 198,
   "jp": "森の奥にある　木の家には[n]おくびょう者のジャックが住んでいるよ",
-  "en": ""
+  "en": "That coward Jack lives in the tree house deep in the forest."
  },
  {
   "id": "e105:0002",
   "at": 262,
   "jp": "とびきりのハニーティーが　できたけど[n]レッディの元気がないみたい・・・",
-  "en": ""
+  "en": "I've made some perfect honey tea, but Reddy doesn't seem too cheerful..."
  },
  {
   "id": "e105:0003",
   "at": 334,
   "jp": "イエットの黄金を　だれかが　盗んだらしい[pause:32][n]まったく　ひどい[奴$0352]が　いるもんだな",
-  "en": ""
+  "en": "Sounds like somebody stole Yetty's gold.[pause:32][n]There are some real rotters around, huh?"
  },
  {
   "id": "e105:0004",
@@ -34,19 +34,19 @@
   "id": "e105:0005",
   "at": 434,
   "jp": "人を　うたがうのは　良くないな[n]これからは　気をつけるよ",
-  "en": ""
+  "en": "It's not right to doubt people. I'll be careful from now on."
  },
  {
   "id": "e105:0006",
   "at": 492,
   "jp": "うたがって　ばかりじゃ　何もできないよね",
-  "en": ""
+  "en": "You can't get anything done if all you do is doubt, right?"
  },
  {
   "id": "e105:0007",
   "at": 534,
   "jp": "まきを拾う[n]のぞきこむ[n]はいをほる",
-  "en": ""
+  "en": "Pick up firewood[n]Peer inside[n]Dig in the ashes"
  },
  {
   "id": "e105:0008",
@@ -58,25 +58,25 @@
   "id": "e105:0009",
   "at": 572,
   "jp": "イエットなら泉へ行ったよ",
-  "en": ""
+  "en": "If you want Yetty, he went to the spring."
  },
  {
   "id": "e105:0010",
   "at": 598,
   "jp": "ボク達　ピクシーは　みつが大好きなんだ[n]だから　壺に　ためておくのさ",
-  "en": ""
+  "en": "We pixies just love honey. That's why we store it up in jars."
  },
  {
   "id": "e105:0011",
   "at": 668,
   "jp": "壺を　洗うのは　めんどうだから[n]イエットに　まかせておくか・・・",
-  "en": ""
+  "en": "Washing jars is such a bother, though. Guess I'll leave that to Yetty..."
  },
  {
   "id": "e105:0012",
   "at": 734,
   "jp": "そう言えば　ジャックが　あわてて[n]家に帰って行ったなー",
-  "en": ""
+  "en": "Come to think of it, Jack went running home in a big hurry."
  },
  {
   "id": "e105:0013",
@@ -96,25 +96,25 @@
   "id": "e105:0015",
   "at": 838,
   "jp": "勇気のアークが　火を宿した",
-  "en": ""
+  "en": "The Courage Ark lent its fire."
  },
  {
   "id": "e105:0016",
   "at": 866,
   "jp": "あつっ　[pause:32]",
-  "en": ""
+  "en": "Ow, hot! [pause:32]"
  },
  {
   "id": "e105:0017",
   "at": 878,
   "jp": "なにか　気配を感じる",
-  "en": ""
+  "en": "You sense some kind of presence."
  },
  {
   "id": "e105:0018",
   "at": 900,
   "jp": "まきの中から　炎の精霊が現れた",
-  "en": ""
+  "en": "A flame spirit appeared from the firewood."
  },
  {
   "id": "e105:0019",
@@ -148,121 +148,121 @@
   "id": "e105:0023",
   "at": 1002,
   "jp": "耳をかたむける[n]まきを動かす[n]声をかける",
-  "en": ""
+  "en": "Listen closely[n]Move the firewood[n]Call out"
  },
  {
   "id": "e105:0024",
   "at": 1044,
   "jp": "いつでも　相手になるぞ",
-  "en": ""
+  "en": "I will take you on any time."
  },
  {
   "id": "e105:0025",
   "at": 1068,
   "jp": "勝負するか?",
-  "en": ""
+  "en": "Shall we have a match?"
  },
  {
   "id": "e105:0026",
   "at": 1082,
   "jp": "まきを動かす[n]いきを　ふきかける[n]ことわる",
-  "en": ""
+  "en": "Move the firewood[n]Blow on it[n]Refuse"
  },
  {
   "id": "e105:0027",
   "at": 1126,
   "jp": "まきが　くずれて　火が消えてしまった",
-  "en": ""
+  "en": "The firewood collapsed, and the fire went out."
  },
  {
   "id": "e105:0028",
   "at": 1164,
   "jp": "小さな火だねが大きくなった",
-  "en": ""
+  "en": "The small ember grew bigger."
  },
  {
   "id": "e105:0029",
   "at": 1192,
   "jp": "ありがとう　力が出たよ[n]力が出たところでカードゲームをしないか?",
-  "en": ""
+  "en": "My thanks. My strength is back! And now that it is, how about a card game?"
  },
  {
   "id": "e105:0030",
   "at": 1258,
   "jp": "勝負する[n]ことわる",
-  "en": ""
+  "en": "Play[n]Refuse"
  },
  {
   "id": "e105:0031",
   "at": 1278,
   "jp": "宝石をひろう[n]あきらめる",
-  "en": ""
+  "en": "Pick up the gem[n]Give up"
  },
  {
   "id": "e105:0032",
   "at": 1304,
   "jp": "だんろの中に　小さな火だねが見える",
-  "en": ""
+  "en": "You can see a small ember in the fireplace."
  },
  {
   "id": "e105:0033",
   "at": 1340,
   "jp": "だんろに　おなべが　かけられている",
-  "en": ""
+  "en": "A pot hangs over the fireplace."
  },
  {
   "id": "e105:0034",
   "at": 1376,
   "jp": "よしっ　力も出たことだし　強気に行くぞ",
-  "en": ""
+  "en": "Right! My strength is back, so I shall play boldly!"
  },
  {
   "id": "e105:0035",
   "at": 1416,
   "jp": "いいゲームだったな",
-  "en": ""
+  "en": "That was a fine game."
  },
  {
   "id": "e105:0036",
   "at": 1436,
   "jp": "そうか　残念だな",
-  "en": ""
+  "en": "I see. A pity."
  },
  {
   "id": "e105:0037",
   "at": 1454,
   "jp": "炎の精霊はいなくなった",
-  "en": ""
+  "en": "The flame spirit is gone."
  },
  {
   "id": "e105:0038",
   "at": 1478,
   "jp": "宝石を手に入れた",
-  "en": ""
+  "en": "Got the Gem!"
  },
  {
   "id": "e105:0039",
   "at": 1496,
   "jp": "炎の精霊が　逃げだした",
-  "en": ""
+  "en": "The flame spirit ran away."
  },
  {
   "id": "e105:0040",
   "at": 1520,
   "jp": "私は　炎の精霊[n]火力が　たりなくて力が出ないようだ[n]火を強くしてくれないか?",
-  "en": ""
+  "en": "I am a flame spirit. My fire is too weak, and it leaves me no strength. Will you not build it up for me?"
  },
  {
   "id": "e105:0041",
   "at": 1598,
   "jp": "そうか　[pause:32]もう　おぬしには　頼まんよ",
-  "en": ""
+  "en": "I see. [pause:32]Then I shall ask nothing more of you."
  },
  {
   "id": "e105:0042",
   "at": 1636,
   "jp": "おぬしはカードを4枚持っていないな?[n]いつか　会うことがあったら　勝負しよう",
-  "en": ""
+  "en": "You do not have four cards, do you? If we ever meet again, let us have a match."
  },
  {
   "id": "e105:0043",
@@ -289,133 +289,133 @@
   "id": "e105:0046",
   "at": 1944,
   "jp": "よーし　ボクの力の見せどころだ",
-  "en": ""
+  "en": "All right! Time to show what I can do!"
  },
  {
   "id": "e105:0047",
   "at": 1976,
   "jp": "私の力で　不信感を消してみるわ",
-  "en": ""
+  "en": "Let me try to clear away the distrust with my power."
  },
  {
   "id": "e105:0048",
   "at": 2008,
   "jp": "とびきりのハニーティーができたんだ[n]キミも　飲んでいくかい?",
-  "en": ""
+  "en": "I've just made some perfect honey tea. Want to stay for a cup?"
  },
  {
   "id": "e105:0049",
   "at": 2070,
   "jp": "飲む[n]飲まない",
-  "en": ""
+  "en": "Drink it[n]Don't drink it"
  },
  {
   "id": "e105:0050",
   "at": 2086,
   "jp": "そうか[n]せっかく　とびきりのが　できたのに[n]まあ　無理には　すすめないよ",
-  "en": ""
+  "en": "Oh. And after it came out so perfect, too. Well, I won't force you."
  },
  {
   "id": "e105:0051",
   "at": 2160,
   "jp": "・・・!![n]ハニーティーは　とびきり　おいしかった",
-  "en": ""
+  "en": "...![n]The honey tea was perfectly delicious."
  },
  {
   "id": "e105:0052",
   "at": 2212,
   "jp": "はいっ[n]これが　とびきりのハニーティーだよ",
-  "en": ""
+  "en": "Here you go![n]This is my perfect honey tea!"
  },
  {
   "id": "e105:0053",
   "at": 2256,
   "jp": "大事な物を　なくしたって言ってたけど",
-  "en": ""
+  "en": "He did say he'd lost something important, though..."
  },
  {
   "id": "e105:0054",
   "at": 2324,
   "jp": "ザルに　おいしそうな　リンゴが　置いてある",
-  "en": ""
+  "en": "There is a tasty-looking apple in a basket."
  },
  {
   "id": "e105:0055",
   "at": 2368,
   "jp": "・・・!![n]リンゴから精霊が現れた",
-  "en": ""
+  "en": "...![n]A spirit appeared from the apple."
  },
  {
   "id": "e105:0056",
   "at": 2404,
   "jp": "あら?　ここらでは　見ない顔ね[n]ひょっとして　他の世界から　来たの?",
-  "en": ""
+  "en": "Oh? I haven't seen your face around here before. You wouldn't be from another world, would you?"
  },
  {
   "id": "e105:0057",
   "at": 2474,
   "jp": "他の世界から来た[n]ずっと　この世界に　住んでいた",
-  "en": ""
+  "en": "I came from another world[n]I've always lived in this world"
  },
  {
   "id": "e105:0058",
   "at": 2524,
   "jp": "それなら　良い事を　教えてあげるわ",
-  "en": ""
+  "en": "In that case, I'll tell you something good."
  },
  {
   "id": "e105:0059",
   "at": 2560,
   "jp": "この世界のどこかに　黄金の宝が[n]眠っているの",
-  "en": ""
+  "en": "Somewhere in this world, a golden treasure lies sleeping."
  },
  {
   "id": "e105:0060",
   "at": 2606,
   "jp": "まぁ　ずいぶんと　むかしの話だから[n]本当か　どうか　わからないけどね",
-  "en": ""
+  "en": "Well, it's an awfully old story, so who knows if it's true or not."
  },
  {
   "id": "e105:0061",
   "at": 2676,
   "jp": "ふーん　[pause:32]まあ　[pause:16]いいわ[n]それじゃ　私は　忙しいから",
-  "en": ""
+  "en": "Hmm. [pause:32]Oh, [pause:16]fine. Anyway, I'm a busy girl, so if you'll excuse me!"
  },
  {
   "id": "e105:0062",
   "at": 2730,
   "jp": "果実の精霊は消えてしまった",
-  "en": ""
+  "en": "The fruit spirit vanished."
  },
  {
   "id": "e105:0063",
   "at": 2758,
   "jp": "リンゴが　欲しいのかい?[n]ひとつなら　持って行ってもいいよ[page]そのリンゴは　ふつうのリンゴだけど[n]森の　どこかに　とびきりのリンゴが[n]あるらしいんだ",
-  "en": ""
+  "en": "You want an apple? You can take one, if you like.[page]That one's just an ordinary apple, but they say there's a Perfect Apple somewhere in the forest."
  },
  {
   "id": "e105:0064",
   "at": 2906,
   "jp": "リンゴを手に入れた",
-  "en": ""
+  "en": "Got the Apple!"
  },
  {
   "id": "e105:0065",
   "at": 2926,
   "jp": "それじゃ　私は　急いでいるから[pause:32][n]またねっ",
-  "en": ""
+  "en": "Well, I'm in a hurry.[pause:32][n]See you!"
  },
  {
   "id": "e105:0066",
   "at": 2970,
   "jp": "よく見ると　宝石が　落ちている",
-  "en": ""
+  "en": "A closer look shows a gem lying there."
  },
  {
   "id": "e105:0067",
   "at": 3002,
   "jp": "もしかして　レッディが・[pause:16]・[pause:16]・[pause:16]?",
-  "en": ""
+  "en": "You don't suppose Reddy.[pause:16].[pause:16].[pause:16]?"
  },
  {
   "id": "e105:0068",
@@ -442,7 +442,7 @@
   "id": "e105:0071",
   "at": 3132,
   "jp": "リンゴが　欲しいのかい?[n]ひとつなら　持って行ってもいいよ",
-  "en": ""
+  "en": "You want an apple? You can take one, if you like."
  },
  {
   "id": "e105:0072",
@@ -455,31 +455,31 @@
   "id": "e105:0073",
   "at": 3232,
   "jp": "今は　おなかが　いっぱいだから　いらないよ",
-  "en": ""
+  "en": "I'm stuffed right now, so I don't need it."
  },
  {
   "id": "e105:0074",
   "at": 3276,
   "jp": "ちょうど　食べたかったんだ[n]そのトマトを　ボクに　くれないかい?",
-  "en": ""
+  "en": "I was just in the mood for one of those! Won't you give me that tomato?"
  },
  {
   "id": "e105:0075",
   "at": 3342,
   "jp": "あげる[n]あげない",
-  "en": ""
+  "en": "Give it to him[n]Don't give it to him"
  },
  {
   "id": "e105:0076",
   "at": 3360,
   "jp": "そうか・・・",
-  "en": ""
+  "en": "I see..."
  },
  {
   "id": "e105:0077",
   "at": 3374,
   "jp": "ありがとう![n]お礼に　このカードをあげるね",
-  "en": ""
+  "en": "Thanks![n]I'll give you this card in return."
  },
  {
   "id": "e105:0078",

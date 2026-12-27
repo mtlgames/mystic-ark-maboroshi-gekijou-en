@@ -3,115 +3,115 @@
   "id": "e123:0000",
   "at": 224,
   "jp": "がー[pause:32]ごー[pause:32]がー[pause:32]ご[pause:16]ごー[pause:32]",
-  "en": ""
+  "en": "Hrrr...[pause:32]zzz...[pause:32]hrrr...[pause:32]z[pause:16]zzz...[pause:32]"
  },
  {
   "id": "e123:0001",
   "at": 254,
   "jp": "眠っているようだ",
-  "en": ""
+  "en": "It seems he is asleep."
  },
  {
   "id": "e123:0002",
   "at": 272,
   "jp": "・[pause:16]・[pause:16]・[pause:16]何も起こらない",
-  "en": ""
+  "en": ".[pause:16].[pause:16].[pause:16] Nothing happens."
  },
  {
   "id": "e123:0003",
   "at": 300,
   "jp": "[pause:32]なぜ　わしを起こした・[pause:32]・[pause:32]・[pause:32]",
-  "en": ""
+  "en": "[pause:32]Why did you wake me.[pause:32].[pause:32].[pause:32]"
  },
  {
   "id": "e123:0004",
   "at": 336,
   "jp": "最近どうも　泉の水が　とどきにくい[pause:32][pause:32][n]だから、元気が出ないのじゃ",
-  "en": ""
+  "en": "The spring water hardly reaches me these days.[pause:32][pause:32] That's why I've no pep in me."
  },
  {
   "id": "e123:0005",
   "at": 404,
   "jp": "ヴィルデ・フラウに　会う方法じゃな?[n]泉の水を　かけてくれたら　教えてもよいぞ",
-  "en": ""
+  "en": "A way to meet Wilde Frau, is it? Pour some spring water on me, and I might just tell you."
  },
  {
   "id": "e123:0006",
   "at": 484,
   "jp": "水を持ってくる方法[n]ヴィルデ・フラウに会う方法[n]聞かない",
-  "en": ""
+  "en": "How to bring some water[n]How to meet Wilde Frau[n]Don't ask"
  },
  {
   "id": "e123:0007",
   "at": 542,
   "jp": "ヴィルデ・フラウには　会えたかね?",
-  "en": ""
+  "en": "Did you get to meet Wilde Frau, eh?"
  },
  {
   "id": "e123:0008",
   "at": 578,
   "jp": "たまに　泉の水をもらえると　助かるんじゃが",
-  "en": ""
+  "en": "A drop of spring water now and then would do me a world of good, you know."
  },
  {
   "id": "e123:0009",
   "at": 622,
   "jp": "トレントの根に水をかけた",
-  "en": ""
+  "en": "You poured water on Trent's roots."
  },
  {
   "id": "e123:0010",
   "at": 648,
   "jp": "ふー[pause:32]生き返る気分じゃ",
-  "en": ""
+  "en": "Ahh...[pause:32] I feel like I've come back to life."
  },
  {
   "id": "e123:0011",
   "at": 672,
   "jp": "ほれ[pause:32]　これが約束していた　泉のコインじゃ",
-  "en": ""
+  "en": "Here you are.[pause:32] This is the Spring Coin I promised you."
  },
  {
   "id": "e123:0012",
   "at": 716,
   "jp": "泉のコインを手に入れた",
-  "en": ""
+  "en": "Got the Spring Coin!"
  },
  {
   "id": "e123:0013",
   "at": 740,
   "jp": "やはり　泉の水が一番じゃのぉ[n]生き返るとは　まさに　このことじゃ",
-  "en": ""
+  "en": "My, my, there's nothing like spring water after all. This is just what they mean by coming back to life."
  },
  {
   "id": "e123:0014",
   "at": 806,
   "jp": "あたりに　たいこの音が　ひびきわたった",
-  "en": ""
+  "en": "The sound of the drum echoed all around."
  },
  {
   "id": "e123:0015",
   "at": 846,
   "jp": "勇気を込めて　たたく[n]希望を込めて　たたく[n]夢を込めて　たたく",
-  "en": ""
+  "en": "Beat it with courage[n]Beat it with hope[n]Beat it with dreams"
  },
  {
   "id": "e123:0016",
   "at": 910,
   "jp": "ト　[pause:16]トン　[pause:32]トン　[pause:16]ト　[pause:16]トン　[pause:32]",
-  "en": ""
+  "en": "*Ta* [pause:16]*tum* [pause:32]*tum* [pause:16]*ta* [pause:16]*tum* [pause:32]"
  },
  {
   "id": "e123:0017",
   "at": 948,
   "jp": "トン　[pause:16]トン　[pause:32]ト　[pause:16]ト　[pause:16]トン　[pause:32]",
-  "en": ""
+  "en": "*Tum* [pause:16]*tum* [pause:32]*ta* [pause:16]*ta* [pause:16]*tum* [pause:32]"
  },
  {
   "id": "e123:0018",
   "at": 986,
   "jp": "ト　[pause:16]ト　[pause:16]ト　[pause:16]トン　[pause:32]",
-  "en": ""
+  "en": "*Ta* [pause:16]*ta* [pause:16]*ta* [pause:16]*tum* [pause:32]"
  },
  {
   "id": "e123:0019",
@@ -145,235 +145,235 @@
   "id": "e123:0023",
   "at": 1084,
   "jp": "水を入れる物が　必要なんじゃが[n]この世界には　ないかもしれんのぉ",
-  "en": ""
+  "en": "You'll need something to hold the water, but there may be no such thing in this world, hmm."
  },
  {
   "id": "e123:0024",
   "at": 1150,
   "jp": "ジャックなら　何か知っているかもしれん",
-  "en": ""
+  "en": "Jack just might know something about it."
  },
  {
   "id": "e123:0025",
   "at": 1190,
   "jp": "1度　劇場に　戻ってみたらどうじゃ?",
-  "en": ""
+  "en": "Why don't you go back to the theatre for a bit, youngster?"
  },
  {
   "id": "e123:0026",
   "at": 1228,
   "jp": "ゴホッ　[pause:32]ゴファ　[pause:32]ゲホッ[pause:32]",
-  "en": ""
+  "en": "*Cough!* [pause:32]*Koff!* [pause:32]*Hack!*[pause:32]"
  },
  {
   "id": "e123:0027",
   "at": 1258,
   "jp": "また会ったわね　[pause:32][n]私も黄金の事を　聞きに来たんだけど[n]カゼで話が　できないみたいなの",
-  "en": ""
+  "en": "So we meet again.[pause:32] I came to ask about the gold too, but it seems he has a cold and can't talk."
  },
  {
   "id": "e123:0028",
   "at": 1346,
   "jp": "カゼに効く薬か　食べ物があれば[n]なおせると思うの",
-  "en": ""
+  "en": "If we had some medicine or food that's good for colds, I think we could cure him."
  },
  {
   "id": "e123:0029",
   "at": 1396,
   "jp": "お年よりなら　作り方を知っているかも[pause:16]・[pause:16]・[pause:16]・[n]私も　探してみるわ",
-  "en": ""
+  "en": "Someone elderly might know how to make it.[pause:16].[pause:16].[pause:16]. I'll go and look for it, too."
  },
  {
   "id": "e123:0030",
   "at": 1466,
   "jp": "トレントに　トカゲを渡した",
-  "en": ""
+  "en": "You gave Trent the Lizard."
  },
  {
   "id": "e123:0031",
   "at": 1494,
   "jp": "むむむ・[pause:32]・[pause:32]・[pause:32]まずい・・・",
-  "en": ""
+  "en": "Mmmgh.[pause:32].[pause:32].[pause:32] That's foul..."
  },
  {
   "id": "e123:0032",
   "at": 1526,
   "jp": "おおっ　なおったようじゃ[n]また助けられたようじゃな",
-  "en": ""
+  "en": "Ohh! It seems I'm cured! And it seems you've helped me once again."
  },
  {
   "id": "e123:0033",
   "at": 1578,
   "jp": "知りたい事があったら　何でも聞くといい",
-  "en": ""
+  "en": "If there's anything you want to know, just ask me."
  },
  {
   "id": "e123:0034",
   "at": 1618,
   "jp": "黄金の事[n]カゼをひいた理由[n]聞かない",
-  "en": ""
+  "en": "About the gold[n]Why he caught a cold[n]Don't ask"
  },
  {
   "id": "e123:0035",
   "at": 1656,
   "jp": "最近　太陽の光が　届かないんじゃ",
-  "en": ""
+  "en": "The sunlight hasn't been reaching me lately, you see."
  },
  {
   "id": "e123:0036",
   "at": 1690,
   "jp": "ふだんは鳥の形をした黄金で[n]夜になると鳥になって　大空を飛び回るんじゃ",
-  "en": ""
+  "en": "Most times it's gold in the shape of a bird, but come nightfall it turns into a real bird and flies all about the sky."
  },
  {
   "id": "e123:0037",
   "at": 1762,
   "jp": "しかし　だれかが　黄金の鳥を見つけたらしく[n]その事で　ピクシー達が　いがみあっている",
-  "en": ""
+  "en": "But it seems someone found the golden bird, and now the pixies are at each other's throats over it."
  },
  {
   "id": "e123:0038",
   "at": 1848,
   "jp": "そんなピクシー達を見たヴィルデ・フラウは[n]悲しんで　水の世界に　閉じこもったようじゃ[page]ヴィルデ・フラウなら　黄金の鳥を[n]見つけ出せるかもしれん[n]渦から　水の世界へ行き　彼女に会ってくれ[page]黄金の鳥がないと　この世界の人々は[n]だれも信じられなくなってしまうじゃろう",
-  "en": ""
+  "en": "It seems Wilde Frau was so sad to see the pixies like that, she shut herself away in the Water World.[page]Wilde Frau just might be able to find the golden bird. Go through the whirlpool to the Water World and meet her.[page]Without the golden bird, the people of this world will end up unable to believe in anyone."
  },
  {
   "id": "e123:0039",
   "at": 1934,
   "jp": "ヴィルデ・フラウなら　黄金の鳥を[n]見つけ出せるかもしれん[n]渦から　水の世界へ行き　彼女に会ってくれ[page]黄金の鳥がないと　この世界の人々は[n]だれも信じられなくなってしまうじゃろう",
-  "en": ""
+  "en": "Wilde Frau just might be able to find the golden bird. Go through the whirlpool to the Water World and meet her.[page]Without the golden bird, the people of this world will end up unable to believe in anyone."
  },
  {
   "id": "e123:0040",
   "at": 2110,
   "jp": "ありがとう　あなたのおかげで[n]少しだけど　黄金の事が　わかったわ[n]お礼に友情のカードをあげるわね",
-  "en": ""
+  "en": "Thank you. Because of you, I've learned a little about the gold. I'll give you some Friendship Cards as thanks."
  },
  {
   "id": "e123:0041",
   "at": 2208,
   "jp": "これを使えば　私が呼び出せるの[pause:32][n]私が　宿れば　仲良くなれるわ",
-  "en": ""
+  "en": "Use one of these, and you can call me.[pause:32] If I dwell in someone, you'll be able to get along."
  },
  {
   "id": "e123:0042",
   "at": 2272,
   "jp": "友情のカードを　3枚　手に入れた",
-  "en": ""
+  "en": "Got 3 Friendship Cards!"
  },
  {
   "id": "e123:0043",
   "at": 2306,
   "jp": "それじゃあ　私は黄金の玉を探しに行くわ",
-  "en": ""
+  "en": "Well then, I'm off to look for the Golden Orb."
  },
  {
   "id": "e123:0044",
   "at": 2346,
   "jp": "わしの頭の上に　何かが[n]住みついておるようじゃ",
-  "en": ""
+  "en": "Something seems to have made its home on top of my head."
  },
  {
   "id": "e123:0045",
   "at": 2394,
   "jp": "何とかしとくれ",
-  "en": ""
+  "en": "Do something about it, would you?"
  },
  {
   "id": "e123:0046",
   "at": 2410,
   "jp": "おぬしには　助けられてばかりじゃな[n]わしに　できる事が　あったら　力を貸すぞ",
-  "en": ""
+  "en": "My, my, you're forever helping me out. If there's anything I can do, I'll lend you my strength."
  },
  {
   "id": "e123:0047",
   "at": 2488,
   "jp": "頭の上がすっきりしたわい　礼を言うぞ",
-  "en": ""
+  "en": "The top of my head feels so nice and clear now. You have my thanks."
  },
  {
   "id": "e123:0048",
   "at": 2526,
   "jp": "友情の妖精が　黄金の玉に　すいこまれる",
-  "en": ""
+  "en": "The Friendship Fairy is drawn into the Golden Orb."
  },
  {
   "id": "e123:0049",
   "at": 2566,
   "jp": "黄金の玉の力で　アークになれたのね[n]これも　あなたの　おかげよ",
-  "en": ""
+  "en": "The Golden Orb's power has made me an Ark! And I have you to thank for it."
  },
  {
   "id": "e123:0050",
   "at": 2630,
   "jp": "アークになるって　すばらしいわ[n]心が　あらわれるようだもの",
-  "en": ""
+  "en": "It's so wonderful, becoming an Ark. I feel as if my heart's been washed clean."
  },
  {
   "id": "e123:0051",
   "at": 2690,
   "jp": "そうそう　クモが　あばれた　しょうげきで[n]上から　黄金の玉が　落ちてきたぞ[n]おそらく　黄金の鳥が　生んでいったものじゃ",
-  "en": ""
+  "en": "Ah, yes. When that spider ran wild, it shook a Golden Orb down from above. The golden bird must have laid it there."
  },
  {
   "id": "e123:0052",
   "at": 2810,
   "jp": "ところで　おぬしは　知りたいことがあって[n]わしのところに　来たんじゃろ?[n]何が知りたいんじゃ?",
-  "en": ""
+  "en": "By the way, you came to me because there's something you want to know, didn't you? What is it you want to know?"
  },
  {
   "id": "e123:0053",
   "at": 2906,
   "jp": "そうだ　アークになったから[n]風が使えるようになったの",
-  "en": ""
+  "en": "Oh, that's right! Now that I'm an Ark, I can use the wind."
  },
  {
   "id": "e123:0054",
   "at": 2960,
   "jp": "だから　風の力を使いたい時と[n]仲良くなりたい時は[n]カードで呼んでね",
-  "en": ""
+  "en": "So when you want the wind's power, or want to get along with someone, call me with a card, won't you?"
  },
  {
   "id": "e123:0055",
   "at": 3028,
   "jp": "トレントの口に　青い壺を　なげこんだ",
-  "en": ""
+  "en": "You threw the Blue Jar into Trent's mouth."
  },
  {
   "id": "e123:0056",
   "at": 3066,
   "jp": "バリ　[pause:32]ガリ　[pause:32]ボリ[pause:32]・[pause:32]・[pause:32]・[pause:32]",
-  "en": ""
+  "en": "*Crunch!* [pause:32]*Crack!* [pause:32]*Munch!*[pause:32].[pause:32].[pause:32].[pause:32]"
  },
  {
   "id": "e123:0057",
   "at": 3102,
   "jp": "[pause:32]ベッ",
-  "en": ""
+  "en": "[pause:32]*Ptooey!*"
  },
  {
   "id": "e123:0058",
   "at": 3110,
   "jp": "青い土を手に入れた",
-  "en": ""
+  "en": "Got the Blue Clay!"
  },
  {
   "id": "e123:0059",
   "at": 3130,
   "jp": "泉で　このコインをかざせば　呼び出せるじゃろう",
-  "en": ""
+  "en": "Hold this coin up at the spring, and you should be able to call her."
  },
  {
   "id": "e123:0060",
   "at": 3178,
   "jp": "こらこら　勝手に　のぼらんどくれ",
-  "en": ""
+  "en": "Now, now, no climbing on me without my say-so."
  },
  {
   "id": "e123:0061",
   "at": 3212,
   "jp": "カードが　たりなくなったら[n]ここに来てね[n]私のカードをあげるわ",
-  "en": ""
+  "en": "If you run short of cards, come here. I'll give you one of mine."
  },
  {
   "id": "e123:0062",
@@ -400,7 +400,7 @@
   "id": "e123:0065",
   "at": 3378,
   "jp": "あら?　[pause:32]もう　カードが持てないようね[pause:16][n]それなら　手持ちのカードが　へった時に[n]もう一度　ここに来て",
-  "en": ""
+  "en": "Oh?[pause:32] It seems you can't hold any more cards.[pause:16] Then come back here once you have fewer on hand."
  },
  {
   "id": "e123:0066",
@@ -413,13 +413,13 @@
   "id": "e123:0067",
   "at": 3514,
   "jp": "前に　食べたとき　まずかったから[n]2度と　食べたくないんじゃ",
-  "en": ""
+  "en": "It tasted awful when I ate one before, so I never want to eat one again."
  },
  {
   "id": "e123:0068",
   "at": 3576,
   "jp": "うーむ　[pause:32]そうじゃ![n]わしの頭の上を　何とかしてくれたら[n]壺を　かみくだいても　良いぞ",
-  "en": ""
+  "en": "Hmm...[pause:32] I have it! If you do something about the top of my head, I don't mind chewing up that jar for you."
  },
  {
   "id": "e123:0069",
@@ -432,43 +432,43 @@
   "id": "e123:0070",
   "at": 3686,
   "jp": "生きている事は　感じ取れるが[n]動く気配がない・[pause:16]・[pause:16]・[pause:16]",
-  "en": ""
+  "en": "You can sense that it's alive, but it shows no sign of moving.[pause:16].[pause:16].[pause:16]"
  },
  {
   "id": "e123:0071",
   "at": 3744,
   "jp": "と　[pause:32]言いたいところじゃが・[pause:16]・[pause:16]・[pause:16][n]おぬしでは　無理かもしれんのぉ",
-  "en": ""
+  "en": "Or so[pause:32] I'd like to say.[pause:16].[pause:16].[pause:16] But it may be too much for you, youngster."
  },
  {
   "id": "e123:0072",
   "at": 3816,
   "jp": "防虫剤のような物があれば　良いのだが・・・",
-  "en": ""
+  "en": "If only there were something like a bug repellent..."
  },
  {
   "id": "e123:0073",
   "at": 3860,
   "jp": "だめじゃ　だめじゃ[n]そのような物では　歯がたたん",
-  "en": ""
+  "en": "No good, no good at all. A thing like that won't make a dent in it."
  },
  {
   "id": "e123:0074",
   "at": 3910,
   "jp": "トレントに　防虫剤を渡した",
-  "en": ""
+  "en": "You gave Trent the Bug Repellent."
  },
  {
   "id": "e123:0075",
   "at": 3938,
   "jp": "・[pause:16]・[pause:16]・[pause:16]　おっ　[pause:16]意外に　うまいのぉ",
-  "en": ""
+  "en": ".[pause:16].[pause:16].[pause:16] Oh?[pause:16] It's tastier than I expected, hmm."
  },
  {
   "id": "e123:0076",
   "at": 3980,
   "jp": "それでは　上の様子を見てきとくれ",
-  "en": ""
+  "en": "Now then, go up and see how things look on top, would you?"
  },
  {
   "id": "e123:0077",
@@ -480,43 +480,43 @@
   "id": "e123:0078",
   "at": 4016,
   "jp": "わしは　長生きしているから[n]他の世界の事も　知っておるんじゃ",
-  "en": ""
+  "en": "I've lived a long time, so I know about the other worlds as well."
  },
  {
   "id": "e123:0079",
   "at": 4078,
   "jp": "モンストロルムの事を聞く[n]キャセイの事を聞く[n]聞かない",
-  "en": ""
+  "en": "Ask about Monstrorum[n]Ask about Cathay[n]Don't ask"
  },
  {
   "id": "e123:0080",
   "at": 4134,
   "jp": "モンストロルムが　小さいころ[n]ママキャスの家と花だんの間に[n]何かを　かくしておったなぁ",
-  "en": ""
+  "en": "When Monstrorum was little, he hid something between Mama Cass's house and the flower bed, he did."
  },
  {
   "id": "e123:0081",
   "at": 4222,
   "jp": "ホウリンちゃんは　どうしてるかのぉ[n]元気にやってるじゃろか?",
-  "en": ""
+  "en": "I wonder how Houlin-chan is doing? Is she keeping well, eh?"
  },
  {
   "id": "e123:0082",
   "at": 4284,
   "jp": "イタタタタ[n]らんぼうな少年じゃな・[pause:16]・[pause:16]・[pause:16][n]もっと　やさしく起こせんのか",
-  "en": ""
+  "en": "Ow, ow, ow, ow! What a rough boy you are.[pause:16].[pause:16].[pause:16] Can't you wake me more gently?"
  },
  {
   "id": "e123:0083",
   "at": 4360,
   "jp": "話しかける[n]木を　ゆらす[n]話しかけない",
-  "en": ""
+  "en": "Talk to him[n]Shake the tree[n]Don't talk to him"
  },
  {
   "id": "e123:0084",
   "at": 4400,
   "jp": "話しかける[n]話しかけない",
-  "en": ""
+  "en": "Talk to him[n]Don't talk to him"
  },
  {
   "id": "e123:0085",
@@ -536,61 +536,61 @@
   "id": "e123:0087",
   "at": 4466,
   "jp": "話しかける[n]木を　ゆらす",
-  "en": ""
+  "en": "Talk to him[n]Shake the tree"
  },
  {
   "id": "e123:0088",
   "at": 4492,
   "jp": "いたっ![n]わしは　もう　起きとるぞ",
-  "en": ""
+  "en": "Ouch! I'm already awake!"
  },
  {
   "id": "e123:0089",
   "at": 4528,
   "jp": "こらこら[n]としよりは　いたわるものじゃぞ",
-  "en": ""
+  "en": "Now, now. You're supposed to be kind to your elders."
  },
  {
   "id": "e123:0090",
   "at": 4570,
   "jp": "ぬぉ!?[pause:16][n]いーかげんにせんか!",
-  "en": ""
+  "en": "Whoa!?[pause:16][n]That's quite enough of that!"
  },
  {
   "id": "e123:0091",
   "at": 4604,
   "jp": "いーかげんにせんと　食べてしまうぞ!",
-  "en": ""
+  "en": "If you don't stop that this minute, I'll eat you up!"
  },
  {
   "id": "e123:0092",
   "at": 4642,
   "jp": "いくらやっても　なにも出んぞ",
-  "en": ""
+  "en": "Keep at it all you like, nothing's going to fall out."
  },
  {
   "id": "e123:0093",
   "at": 4672,
   "jp": "わかった[pause:16]わかった[n]おぬしの　しつこさに　負けたわい",
-  "en": ""
+  "en": "All right,[pause:16] all right. You're so stubborn, I give up."
  },
  {
   "id": "e123:0094",
   "at": 4726,
   "jp": "ほれ[n]このコインを泉で　かざせば[n]ヴィルデ・フラウを　呼びだせるぞ",
-  "en": ""
+  "en": "Here. Hold this coin up at the spring, and you can call Wilde Frau."
  },
  {
   "id": "e123:0095",
   "at": 4794,
   "jp": "もう　らんぼうは　するんじゃないぞ",
-  "en": ""
+  "en": "And no more rough stuff, you hear?"
  },
  {
   "id": "e123:0096",
   "at": 4830,
   "jp": "カードが欲しいの?",
-  "en": ""
+  "en": "Would you like a card?"
  },
  {
   "id": "e123:0097",
@@ -603,19 +603,19 @@
   "id": "e123:0098",
   "at": 4868,
   "jp": "ん?　[pause:16]なんじゃ[pause:16][n]またコインが欲しいのか?[pause:16]",
-  "en": ""
+  "en": "Hm?[pause:16] What's this?[pause:16] You want another coin?[pause:16]"
  },
  {
   "id": "e123:0099",
   "at": 4916,
   "jp": "しょうがないのぉー[pause:16][n]おぬしには　いろいろと　世話になったから",
-  "en": ""
+  "en": "Hmph, I suppose it can't be helped.[pause:16] You've done me all sorts of good turns, after all."
  },
  {
   "id": "e123:0100",
   "at": 4980,
   "jp": "これが　最後じゃぞ",
-  "en": ""
+  "en": "This is the last one, mind."
  },
  {
   "id": "e123:0101",

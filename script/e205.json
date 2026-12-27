@@ -3,37 +3,37 @@
   "id": "e205:0000",
   "at": 394,
   "jp": "とびらには[n]カギが　かかっているようだ",
-  "en": ""
+  "en": "It seems the door is locked."
  },
  {
   "id": "e205:0001",
   "at": 434,
   "jp": "おい!　何をしとる[n]さっさと　こいつの体を[n]冷凍保存室から　持って来い!",
-  "en": ""
+  "en": "Hey! What are you dawdling for?[n]Get this one's body out of the freezer room, and be quick about it!"
  },
  {
   "id": "e205:0002",
   "at": 508,
   "jp": "は　早く　あいつを・・・",
-  "en": ""
+  "en": "H-hurry... You have to... get him..."
  },
  {
   "id": "e205:0003",
   "at": 534,
   "jp": "何?　どうやって[n]冷凍保存室に行くかじゃと?",
-  "en": ""
+  "en": "What? How do you get to the freezer room, you ask?"
  },
  {
   "id": "e205:0004",
   "at": 580,
   "jp": "そこの[n]シャレコウベをだな・・・[n]あー　うるさい　あっち行け!",
-  "en": ""
+  "en": "You take that skull over there, and...[n]Bah, what a nuisance! Go away!"
  },
  {
   "id": "e205:0005",
   "at": 644,
   "jp": "ピッケなら　もう[n]準備を終えて[n]冷凍保存室に行ったぞ",
-  "en": ""
+  "en": "Pikke's already finished getting ready and gone off to the freezer room!"
  },
  {
   "id": "e205:0006",
@@ -46,7 +46,7 @@
   "id": "e205:0007",
   "at": 730,
   "jp": "そして[n]死んだ本人・・・おふくろの[n]かみのけを1本・・・以上だ",
-  "en": ""
+  "en": "And one hair from the dead person herself... my mother. ...That is all!"
  },
  {
   "id": "e205:0008",
@@ -80,37 +80,37 @@
   "id": "e205:0012",
   "at": 858,
   "jp": "何?　蘇生の秘薬を作るのに[n]必要な物を　忘れたのか?[n]・・・もう一度　言うぞ!",
-  "en": ""
+  "en": "What? You forgot what we need to make the Revival Elixir?[n]...I'll say it one more time!"
  },
  {
   "id": "e205:0013",
   "at": 938,
   "jp": "・・・オレの名は　ファーガスン",
-  "en": ""
+  "en": "...My name is... Ferguson."
  },
  {
   "id": "e205:0014",
   "at": 970,
   "jp": "・・・オレは[n]なぜ　ここにいるのだろう?[n]思い出せない・・・",
-  "en": ""
+  "en": "...Why am I... here?[n]I can't remember..."
  },
  {
   "id": "e205:0015",
   "at": 1032,
   "jp": "モンストロルムは[n][name]を見るなり[n]どこかに　行ってしまった・・・",
-  "en": ""
+  "en": "The moment Monstrorum saw [name], he went off somewhere..."
  },
  {
   "id": "e205:0016",
   "at": 1096,
   "jp": "古そうな　機械がある",
-  "en": ""
+  "en": "There is an old-looking machine."
  },
  {
   "id": "e205:0017",
   "at": 1118,
   "jp": "今は　蘇生の秘薬を使いに[n]ママ・キャスのところに行くことが[n]先決だ",
-  "en": ""
+  "en": "Going to Mama Cass to use the Revival Elixir comes first."
  },
  {
   "id": "e205:0018",
@@ -123,103 +123,103 @@
   "id": "e205:0019",
   "at": 1198,
   "jp": "見はり用に　ワシの作った[n]怪物どもが　うろついているから[n]気をつけるんじゃぞ",
-  "en": ""
+  "en": "The monsters I made are prowling about as guards, so watch your step!"
  },
  {
   "id": "e205:0020",
   "at": 1276,
   "jp": "・・・[n]オ　オレは・・・[n]一体・・・",
-  "en": ""
+  "en": "...[n]I... I'm...[n]What in the world..."
  },
  {
   "id": "e205:0021",
   "at": 1314,
   "jp": "記念すべき[n]ワシの　初めての[n]心を持った　モンスターじゃ",
-  "en": ""
+  "en": "A moment to remember! My very first monster with a heart!"
  },
  {
   "id": "e205:0022",
   "at": 1372,
   "jp": "いいか　お前は[n]ワシの　6番めのモンスター[n]コード　Mー06じゃ!",
-  "en": ""
+  "en": "Now listen! You are my sixth monster. Code M-06!"
  },
  {
   "id": "e205:0023",
   "at": 1440,
   "jp": "オレには　ファーガスンという[n]名前があるんだ",
-  "en": ""
+  "en": "I've got a name. It's Ferguson."
  },
  {
   "id": "e205:0024",
   "at": 1486,
   "jp": "・・・ん?[n]何か　様子がおかしいぞ?",
-  "en": ""
+  "en": "...Hm?[n]Something's not right here..."
  },
  {
   "id": "e205:0025",
   "at": 1524,
   "jp": "いいか　お前は[n]ワシのモンスター　Mー06なのだ[n]わかったか!",
-  "en": ""
+  "en": "Now listen! You are my monster, M-06![n]Is that clear!?"
  },
  {
   "id": "e205:0026",
   "at": 1588,
   "jp": "モンスターだと?[n]なぜオレが　お前のモンスターに[n]ならねばならんのだ?",
-  "en": ""
+  "en": "Monster?[n]Why should I have to be a monster of yours?"
  },
  {
   "id": "e205:0027",
   "at": 1660,
   "jp": "えーい　うるさい[n]できそこないの　モンスターめ",
-  "en": ""
+  "en": "Bah! Be quiet, you failure of a monster!"
  },
  {
   "id": "e205:0028",
   "at": 1708,
   "jp": "何だと![n]できそこないだと?[n]コノー　許さん!",
-  "en": ""
+  "en": "What!?[n]A failure, am I?[n]Why, you... I won't stand for this!"
  },
  {
   "id": "e205:0029",
   "at": 1756,
   "jp": "ヤバい[n]また　実験ミスか?",
-  "en": ""
+  "en": "Uh-oh.[n]Another botched experiment?"
  },
  {
   "id": "e205:0030",
   "at": 1784,
   "jp": "まてい!",
-  "en": ""
+  "en": "Hold it right there!"
  },
  {
   "id": "e205:0031",
   "at": 1794,
   "jp": "うっ!",
-  "en": ""
+  "en": "Ngh!"
  },
  {
   "id": "e205:0032",
   "at": 1802,
   "jp": "・・・く　くそっ[n]か　体が・・・[n]言うことを効かねぇ・・・",
-  "en": ""
+  "en": "...D-damn it...[n]M-my body...[n]It won't do what I tell it..."
  },
  {
   "id": "e205:0033",
   "at": 1862,
   "jp": "そ　そうだ![n]思い出したぞ!",
-  "en": ""
+  "en": "Th-that's right![n]I remember now!"
  },
  {
   "id": "e205:0034",
   "at": 1892,
   "jp": "オレは　パン屋で[n]働いていたんだが",
-  "en": ""
+  "en": "I used to... I was working at a bakery."
  },
  {
   "id": "e205:0035",
   "at": 1928,
   "jp": "店を閉めようとしていたとき[n]いきなり　大きな真っ黒い犬に[n]おそわれて・・・",
-  "en": ""
+  "en": "I was just closing up the shop when a huge, pitch-black dog came at me out of nowhere..."
  },
  {
   "id": "e205:0036",
@@ -231,55 +231,55 @@
   "id": "e205:0037",
   "at": 2006,
   "jp": "気がついたら[n]ここに　寝かされていたんだ",
-  "en": ""
+  "en": "When I came to, I was laid out here."
  },
  {
   "id": "e205:0038",
   "at": 2048,
   "jp": "オレをおそったのは[n]あいつの作った[n]犬のモンスターだと思う",
-  "en": ""
+  "en": "What attacked me... I think it was a dog monster that fellow made."
  },
  {
   "id": "e205:0039",
   "at": 2108,
   "jp": "以前　町のうわさで[n]自分の飼い犬に　人々をさらわせて",
-  "en": ""
+  "en": "There was a rumor going around town a while back... about a wicked doctor who has his pet dog kidnap people..."
  },
  {
   "id": "e205:0040",
   "at": 2162,
   "jp": "自分の実験に使う[n]悪い博士がいると[n]聞いたことがある・・・",
-  "en": ""
+  "en": "...and uses them in his experiments. That's what I heard..."
  },
  {
   "id": "e205:0041",
   "at": 2222,
   "jp": "・・・それは　恐らく[n]あいつのことだろう・・・",
-  "en": ""
+  "en": "...And that has to be him..."
  },
  {
   "id": "e205:0042",
   "at": 2270,
   "jp": "オ　オレは　今[n]この手であいつを[n]こらしめてやりたい・・・",
-  "en": ""
+  "en": "I... I want to teach him a lesson, right now, with my own two hands..."
  },
  {
   "id": "e205:0043",
   "at": 2330,
   "jp": "・・・だ　だが　今のオレの体では[n]こうやって　立っているだけで[n]精いっぱいだ・・・",
-  "en": ""
+  "en": "...B-but with my body like this, it's all I can do... just to stay on my feet..."
  },
  {
   "id": "e205:0044",
   "at": 2414,
   "jp": "・・・そ　そこのキミ　頼む![n]どうか　オレに代わって[n]あいつを　こらしめてくれ・・・",
-  "en": ""
+  "en": "...Y-you there. Please![n]Teach him that lesson... in my place..."
  },
  {
   "id": "e205:0045",
   "at": 2500,
   "jp": "博しぇ・・・",
-  "en": ""
+  "en": "Doctor..."
  },
  {
   "id": "e205:0046",
@@ -292,13 +292,13 @@
   "id": "e205:0047",
   "at": 2546,
   "jp": "どうやら　モンストロルムが[n]外から　開かないように[n]しているようだ",
-  "en": ""
+  "en": "It seems Monstrorum has fixed the door from the outside so that it won't open."
  },
  {
   "id": "e205:0048",
   "at": 2614,
   "jp": "・・・な　何[n]とびらが　開かないだと?[n]おのれ・・・",
-  "en": ""
+  "en": "...Wh-what?[n]The door won't open?[n]Why, that..."
  },
  {
   "id": "e205:0049",
@@ -311,49 +311,49 @@
   "id": "e205:0050",
   "at": 2700,
   "jp": "・・・わ　わかった[n]オレが何とか　力を振りしぼって[n]とびらを壊してやる",
-  "en": ""
+  "en": "...A-all right. I'll scrape together what strength I can... and break that door down."
  },
  {
   "id": "e205:0051",
   "at": 2772,
   "jp": "・・・な　なあに[n]だ　大丈夫さ・・・[n]そのくらいの力は　残っている・・・",
-  "en": ""
+  "en": "...D-don't you worry. I-I'll be fine...[n]I've still got that much left in me..."
  },
  {
   "id": "e205:0052",
   "at": 2846,
   "jp": "いくぞぉ!",
-  "en": ""
+  "en": "Here goes!"
  },
  {
   "id": "e205:0053",
   "at": 2858,
   "jp": "ガイコツがある[n]・・・頭の部分がない",
-  "en": ""
+  "en": "There is a skeleton.[n]...Its head is missing."
  },
  {
   "id": "e205:0054",
   "at": 2896,
   "jp": "・・・こ　これで[n]開くだろう・・・",
-  "en": ""
+  "en": "...Th-there...[n]It ought to open now..."
  },
  {
   "id": "e205:0055",
   "at": 2932,
   "jp": "今は　モンストロルムを[n]追うのが　先決だ",
-  "en": ""
+  "en": "Going after Monstrorum comes first."
  },
  {
   "id": "e205:0056",
   "at": 2974,
   "jp": "・・・さ　さあ[n]早く　あいつを追ってくれ[n]たのむ・・・",
-  "en": ""
+  "en": "...G-go on. Get after him, quick...[n]I'm counting on you..."
  },
  {
   "id": "e205:0057",
   "at": 3030,
   "jp": "これがあれば[n]黄色い薬を作るのに[n]気化させずにすむはずだ",
-  "en": ""
+  "en": "With this, you should be able to make the Yellow Medicine without it evaporating."
  },
  {
   "id": "e205:0058",
@@ -377,55 +377,55 @@
   "id": "e205:0061",
   "at": 3094,
   "jp": "・・・あっ!",
-  "en": ""
+  "en": "...Ah!"
  },
  {
   "id": "e205:0062",
   "at": 3108,
   "jp": "・・・ん?[n]キミは・・・",
-  "en": ""
+  "en": "...Hm?[n]You're..."
  },
  {
   "id": "e205:0063",
   "at": 3134,
   "jp": "だれかに頼む[n]自分で何とかする[n]何もしない",
-  "en": ""
+  "en": "Ask someone for help[n]Manage it yourself[n]Do nothing"
  },
  {
   "id": "e205:0064",
   "at": 3178,
   "jp": "ピッケに頼む[n]ファーガスンに頼む[n]やめておく",
-  "en": ""
+  "en": "Ask Pikke[n]Ask Ferguson[n]Leave it alone"
  },
  {
   "id": "e205:0065",
   "at": 3224,
   "jp": "・・・ピッケは　おびえていて[n]それどころでは　なさそうだ",
-  "en": ""
+  "en": "...Pikke is frightened. He seems to be in no state to help."
  },
  {
   "id": "e205:0066",
   "at": 3282,
   "jp": "・・・イ[pause:16]テ[pause:16]テ[pause:16]テ[pause:16]テ[pause:16][n]でも　これで[n]とびらが開きそうだ・・・",
-  "en": ""
+  "en": "...O[pause:16]w[pause:16]-ow[pause:16]-ow[pause:16]-ow...[pause:16][n]But that door... looks like it'll open now..."
  },
  {
   "id": "e205:0067",
   "at": 3350,
   "jp": "・・・!?[n]本棚が動いて　入り口が現れた",
-  "en": ""
+  "en": "...!?[n]The bookshelf moved, and an entrance appeared."
  },
  {
   "id": "e205:0068",
   "at": 3392,
   "jp": "・・・!?[n]本棚が閉まった",
-  "en": ""
+  "en": "...!?[n]The bookshelf closed."
  },
  {
   "id": "e205:0069",
   "at": 3420,
   "jp": "棚には[n]実験用の道具が[n]たくさん　ならんでいる",
-  "en": ""
+  "en": "Rows and rows of laboratory tools line the shelves."
  },
  {
   "id": "e205:0070",
@@ -438,121 +438,121 @@
   "id": "e205:0071",
   "at": 3480,
   "jp": "本棚のウラに[n]入り口があったとは・・・",
-  "en": ""
+  "en": "So there was an entrance behind the bookshelf..."
  },
  {
   "id": "e205:0072",
   "at": 3520,
   "jp": "・・・ん?　何だ?[n]今　ワシは　いそがしいんじゃ!",
-  "en": ""
+  "en": "...Hm? What is it?[n]I'm busy right now!"
  },
  {
   "id": "e205:0073",
   "at": 3572,
   "jp": "何?　ママ・キャスじゃと[n]あの　おいぼれが[n]どうかしたのか?",
-  "en": ""
+  "en": "What? Mama Cass?[n]What about that old crone?"
  },
  {
   "id": "e205:0074",
   "at": 3634,
   "jp": "[奴$0352]なら　呪いをかけてやったわ[n]今どき　墓の番人などと[n]言って　うるさいからな",
-  "en": ""
+  "en": "I put a curse on her! Always yammering on about being a graveyard keeper, in this day and age!"
  },
  {
   "id": "e205:0075",
   "at": 3712,
   "jp": "えっ?　呪いをかけた[n]指輪じゃと?",
-  "en": ""
+  "en": "Eh? The ring I used for the curse?"
  },
  {
   "id": "e205:0076",
   "at": 3748,
   "jp": "そんなもの　とっくに[n]地中深くに　すててしまったわい",
-  "en": ""
+  "en": "Bah! I threw that thing away ages ago, deep down in the ground!"
  },
  {
   "id": "e205:0077",
   "at": 3802,
   "jp": "・・・あんなヤツは　どうでもいい[n]それより　さっさと[n]体を　持って来い!",
-  "en": ""
+  "en": "...Who cares about the likes of her?[n]Never mind that. Hurry up and bring me the body!"
  },
  {
   "id": "e205:0078",
   "at": 3876,
   "jp": "おっ　しゃ　しゃべった[n]ピッケ!　やったぞ",
-  "en": ""
+  "en": "Oh! I-it spoke![n]Pikke! We've done it!"
  },
  {
   "id": "e205:0079",
   "at": 3920,
   "jp": "ワシの　長年の夢[n]怪物に　心を入れることが[n]ついに　できたぞ!",
-  "en": ""
+  "en": "My dream of many long years! At last, I've put a heart into a monster!"
  },
  {
   "id": "e205:0080",
   "at": 3984,
   "jp": "Mー06?[n]な　何だ?　それは[n]お　お前は　だれだ?",
-  "en": ""
+  "en": "M-06?[n]Wh-what's that supposed to be?[n]Wh-who are you?"
  },
  {
   "id": "e205:0081",
   "at": 4038,
   "jp": "お　おい　お前達![n]ボケッとしてないで　早くこいつを[n]何とかしろ!",
-  "en": ""
+  "en": "H-hey, you two! Don't just stand there gaping! Do something about him, quick!"
  },
  {
   "id": "e205:0082",
   "at": 4106,
   "jp": "あっ　[name]しゃん[n]博しぇが　どこに行ったか[n]知りましぇんか?",
-  "en": ""
+  "en": "Ah, [name]-shan! Do you know where the Doctor went, pleashe?"
  },
  {
   "id": "e205:0083",
   "at": 4166,
   "jp": "しゃっき　博しぇは[n]「実験室で待ってるから　伝えに来い」と[n]言ってたんでしゅが・・・",
-  "en": ""
+  "en": "Jusht a while ago, the Doctor said, \"I'll be waiting in the lab, so come and tell me,\" but..."
  },
  {
   "id": "e205:0084",
   "at": 4252,
   "jp": "ここに　いないところを見ると[n]博しぇの部屋でしょうか・・・?",
-  "en": ""
+  "en": "He isn't here, sho maybe he's in his room...?"
  },
  {
   "id": "e205:0085",
   "at": 4314,
   "jp": "えっ　博しぇが[n]書き置きを残して[n]どこかに行ったでしゅって?",
-  "en": ""
+  "en": "Huh? The Doctor left a note and jusht went off somewhere?"
  },
  {
   "id": "e205:0086",
   "at": 4376,
   "jp": "ハイ　博しぇ",
-  "en": ""
+  "en": "Yesh, Doctor."
  },
  {
   "id": "e205:0087",
   "at": 4390,
   "jp": "・・・フゥ",
-  "en": ""
+  "en": "...Phew."
  },
  {
   "id": "e205:0088",
   "at": 4402,
   "jp": "どうした　ピッケ[n]今回は　やけに[n]がんばっているじゃないか",
-  "en": ""
+  "en": "What's got into you, Pikke? You're working awfully hard this time."
  },
  {
   "id": "e205:0089",
   "at": 4462,
   "jp": "いつもは[n]すぐに　ねを上げるというのに・・・",
-  "en": ""
+  "en": "You usually start whining in no time..."
  },
  {
   "id": "e205:0090",
   "at": 4508,
   "jp": "よーし　それじゃあ・・・",
-  "en": ""
+  "en": "Right! In that case..."
  },
  {
   "id": "e205:0091",
@@ -565,37 +565,37 @@
   "id": "e205:0092",
   "at": 4546,
   "jp": "がんばっているみたいだね・・・",
-  "en": ""
+  "en": "Looks like they're really going at it..."
  },
  {
   "id": "e205:0093",
   "at": 4578,
   "jp": "よし![n]・・・",
-  "en": ""
+  "en": "All right![n]..."
  },
  {
   "id": "e205:0094",
   "at": 4594,
   "jp": "ハ　ハイ　博しぇ",
-  "en": ""
+  "en": "Y-yesh, Doctor."
  },
  {
   "id": "e205:0095",
   "at": 4612,
   "jp": "つ　ついにできたか・・・",
-  "en": ""
+  "en": "I-it's finished at last..."
  },
  {
   "id": "e205:0096",
   "at": 4638,
   "jp": "ええ!　博しぇ",
-  "en": ""
+  "en": "Yesh, Doctor!"
  },
  {
   "id": "e205:0097",
   "at": 4654,
   "jp": "ピッケも　今回は[n]よくがんばった",
-  "en": ""
+  "en": "You did well this time, Pikke."
  },
  {
   "id": "e205:0098",
@@ -608,103 +608,103 @@
   "id": "e205:0099",
   "at": 4712,
   "jp": "蘇生の秘薬・・・か",
-  "en": ""
+  "en": "The Revival Elixir... eh?"
  },
  {
   "id": "e205:0100",
   "at": 4732,
   "jp": "・・・しかし[n]こともあろうに　ワシの力を[n]こんなことに使うとはな・・・",
-  "en": ""
+  "en": "...Still, to think I'd use my powers for something like this, of all things..."
  },
  {
   "id": "e205:0101",
   "at": 4804,
   "jp": "天才博士　モンストロルムの[n]名おれじゃな・・・",
-  "en": ""
+  "en": "What a blot on the name of the genius Dr. Monstrorum..."
  },
  {
   "id": "e205:0102",
   "at": 4852,
   "jp": "博しぇ・・・[n]・・・と　とにかく　秘薬は[n]できたじゃないでしゅか",
-  "en": ""
+  "en": "Doctor...[n]...A-anyway, the elixir is finished, isn't it?"
  },
  {
   "id": "e205:0103",
   "at": 4918,
   "jp": "これで　ママしゃんは[n]生き返りましゅね",
-  "en": ""
+  "en": "Now Mama-shan will come back to life!"
  },
  {
   "id": "e205:0104",
   "at": 4958,
   "jp": "ピッケ![n]まだ　喜ぶのは早い[n]本人に使ってみないとわからん",
-  "en": ""
+  "en": "Pikke! It's too soon to celebrate! We won't know until we try it on her."
  },
  {
   "id": "e205:0105",
   "at": 5018,
   "jp": "さっそく　これを[n]おふくろのところに持って行って[n]使ってみるのじゃ",
-  "en": ""
+  "en": "Take this to my mother at once and use it on her!"
  },
  {
   "id": "e205:0106",
   "at": 5086,
   "jp": "博しぇは・・・?",
-  "en": ""
+  "en": "What about you, Doctor...?"
  },
  {
   "id": "e205:0107",
   "at": 5104,
   "jp": "ワシは　ここで結果を待っている[n]お前と　[name][n]2人で　行ってこい",
-  "en": ""
+  "en": "I'll wait here for the result. You and [name], off you go, the two of you!"
  },
  {
   "id": "e205:0108",
   "at": 5168,
   "jp": "無事　おふくろが生き返ったら[n]ここへ　伝えに来てくれ",
-  "en": ""
+  "en": "If my mother comes back to life safely, come here and tell me."
  },
  {
   "id": "e205:0109",
   "at": 5222,
   "jp": "は　博しぇ[n]あ　あのぅ・・・",
-  "en": ""
+  "en": "D-Doctor...[n]U-um..."
  },
  {
   "id": "e205:0110",
   "at": 5252,
   "jp": "あ　あんなに博しぇが嫌っていた[n]ママしゃんを　どうして・・・",
-  "en": ""
+  "en": "Y-you disliked Mama-shan sho much...[n]Why would you..."
  },
  {
   "id": "e205:0111",
   "at": 5314,
   "jp": "・・・さっさと[n]秘薬を使ってこい!",
-  "en": ""
+  "en": "...Just go and use the elixir!"
  },
  {
   "id": "e205:0112",
   "at": 5350,
   "jp": "あっ!　[name]しゃん[n]今　できた秘薬を　ママしゃんに[n]使いに行くところでしゅ",
-  "en": ""
+  "en": "Ah! [name]-shan! The elixir is ready, and I'm jusht on my way to use it on Mama-shan."
  },
  {
   "id": "e205:0113",
   "at": 5424,
   "jp": "いっしょに来て下しゃい[n]・・・とりあえず　秘薬を[n]あじゅかってもらえましゅか",
-  "en": ""
+  "en": "Pleashe come with me.[n]...For now, could you hold on to the elixir for me?"
  },
  {
   "id": "e205:0114",
   "at": 5502,
   "jp": "ピッケから[n]蘇生の秘薬を　あずかった",
-  "en": ""
+  "en": "Pikke entrusted the Revival Elixir to you."
  },
  {
   "id": "e205:0115",
   "at": 5540,
   "jp": "しょれでは　ボクは[n]しゃきに　ママしゃんのところに[n]行ってましゅので・・・",
-  "en": ""
+  "en": "Then I'll go on ahead to Mama-shan's, sho..."
  },
  {
   "id": "e205:0116",
@@ -717,115 +717,115 @@
   "id": "e205:0117",
   "at": 5642,
   "jp": "しょ　しょんな・・・[n]しぇっかく　ママしゃんが[n]生き返ったというのに・・・",
-  "en": ""
+  "en": "Oh, n-no...[n]And jusht when Mama-shan has come back to life..."
  },
  {
   "id": "e205:0118",
   "at": 5718,
   "jp": "博しぇも　今回の事で[n]ママしゃんに[n]会わしぇる顔が　ないんでしょう",
-  "en": ""
+  "en": "After all thish, I suppose the Doctor feels he can't face Mama-shan."
  },
  {
   "id": "e205:0119",
   "at": 5786,
   "jp": "・・・で　でも　きっと博しぇは[n]何も　なかったかのように[n]戻ってくるはずでしゅ",
-  "en": ""
+  "en": "...B-but I'm sure the Doctor will come back as if nothing had ever happened."
  },
  {
   "id": "e205:0120",
   "at": 5866,
   "jp": "だって　博しぇは[n]しょういう人でしゅから・・・[n]しょれを信じて　待っていましゅ",
-  "en": ""
+  "en": "That's jusht the kind of person he is, after all...[n]I'll believe in that, and wait for him."
  },
  {
   "id": "e205:0121",
   "at": 5946,
   "jp": "棚には　実験道具や[n]さまざまな薬が　置かれている",
-  "en": ""
+  "en": "Laboratory tools and all sorts of medicines sit on the shelves."
  },
  {
   "id": "e205:0122",
   "at": 5996,
   "jp": "・・・!?[n]何かの　メモ書きがある",
-  "en": ""
+  "en": "...!?[n]There is a memo of some kind."
  },
  {
   "id": "e205:0123",
   "at": 6032,
   "jp": "「3つの薬・・・[n]　どれか2つを　まぜ合わせ・・・[n]　くみ合わせ・・・」",
-  "en": ""
+  "en": "\"Three medicines...[n]Mix any two of them...[n]Combination...\""
  },
  {
   "id": "e205:0124",
   "at": 6106,
   "jp": "・・・メモ書きは[n]とぎれとぎれになっていて[n]意味が　よくわからない",
-  "en": ""
+  "en": "...The memo is broken up in places, and it's hard to tell what it means."
  },
  {
   "id": "e205:0125",
   "at": 6174,
   "jp": "どうやら　ここにある3色の薬を[n]まぜ合わせることによって[n]別の薬が　作り出せるようだ",
-  "en": ""
+  "en": "It seems you can make other medicines by mixing the three colors of medicine here."
  },
  {
   "id": "e205:0126",
   "at": 6260,
   "jp": "青と赤の薬をまぜ合わせる[n]赤と緑の薬をまぜ合わせる[n]青と緑の薬をまぜ合わせる",
-  "en": ""
+  "en": "Mix the blue and red medicines[n]Mix the red and green medicines[n]Mix the blue and green medicines"
  },
  {
   "id": "e205:0127",
   "at": 6338,
   "jp": "黒い色をした薬が[n]できあがった[n]嫌なニオイを発している",
-  "en": ""
+  "en": "You made a black medicine.[n]It gives off a nasty smell."
  },
  {
   "id": "e205:0128",
   "at": 6394,
   "jp": "黄色い色をした薬が[n]できあがった[n]甘いニオイを発している",
-  "en": ""
+  "en": "You made a yellow medicine.[n]It gives off a sweet smell."
  },
  {
   "id": "e205:0129",
   "at": 6452,
   "jp": "・・・!?[n]薬ビンの中から　精霊が現れた",
-  "en": ""
+  "en": "...!?[n]A spirit appeared from the medicine bottle."
  },
  {
   "id": "e205:0130",
   "at": 6494,
   "jp": "ピンク色をした薬が[n]できあがった",
-  "en": ""
+  "en": "You made a pink medicine."
  },
  {
   "id": "e205:0131",
   "at": 6528,
   "jp": "飲んでみる[n]手に入れる[n]すてる",
-  "en": ""
+  "en": "Drink it[n]Take it[n]Throw it away"
  },
  {
   "id": "e205:0132",
   "at": 6560,
   "jp": "・・・!?[n]薬を　手に入れようとしたら[n]すぐに気化して　なくなってしまった",
-  "en": ""
+  "en": "...!?[n]When you tried to take the medicine, it evaporated at once."
  },
  {
   "id": "e205:0133",
   "at": 6636,
   "jp": "黒い薬を　手に入れた",
-  "en": ""
+  "en": "Got the Black Medicine!"
  },
  {
   "id": "e205:0134",
   "at": 6658,
   "jp": "できた薬をすてた",
-  "en": ""
+  "en": "You threw away the medicine you made."
  },
  {
   "id": "e205:0135",
   "at": 6676,
   "jp": "できた薬を飲んでみた",
-  "en": ""
+  "en": "You tried drinking the medicine you made."
  },
  {
   "id": "e205:0136",
@@ -838,13 +838,13 @@
   "id": "e205:0137",
   "at": 6730,
   "jp": "・・・元気になったようだ",
-  "en": ""
+  "en": "...It seems to have made you feel better."
  },
  {
   "id": "e205:0138",
   "at": 6756,
   "jp": "とても　飲めそうにない・・・",
-  "en": ""
+  "en": "You couldn't possibly drink this..."
  },
  {
   "id": "e205:0139",
@@ -857,43 +857,43 @@
   "id": "e205:0140",
   "at": 6808,
   "jp": "・・・ドクだったようだ",
-  "en": ""
+  "en": "...It seems it was poison."
  },
  {
   "id": "e205:0141",
   "at": 6832,
   "jp": "オ　オレは[n]く　薬の　精霊ですわ",
-  "en": ""
+  "en": "I-I'm the s-spirit of the m-medicine, dearie."
  },
  {
   "id": "e205:0142",
   "at": 6866,
   "jp": "へ　変なくみ合わせで出てきたから[n]しゃべり方が　へ　変だけど[n]許してくれですわ",
-  "en": ""
+  "en": "A w-weird mixture brought me out, so I t-talk kinda w-weird. Cut me some slack, dearie."
  },
  {
   "id": "e205:0143",
   "at": 6946,
   "jp": "カ　カードゲームを[n]た　頼もうですわ",
-  "en": ""
+  "en": "I'm ch-challengin' ya to a c-card game, dearie."
  },
  {
   "id": "e205:0144",
   "at": 6984,
   "jp": "・・・と　言いたいが[n]カードが足りねえですわ",
-  "en": ""
+  "en": "...is what I'd like to say, but ya ain't got enough cards, dearie."
  },
  {
   "id": "e205:0145",
   "at": 7030,
   "jp": "オレのを[n]取っときな!　ですわ",
-  "en": ""
+  "en": "Here, take mine![n]...Dearie."
  },
  {
   "id": "e205:0146",
   "at": 7062,
   "jp": "あばよ　・・・ですわ",
-  "en": ""
+  "en": "See ya around... dearie."
  },
  {
   "id": "e205:0147",
@@ -912,25 +912,25 @@
   "id": "e205:0149",
   "at": 7100,
   "jp": "いくぜっ　・・・ですわ",
-  "en": ""
+  "en": "Here I come! ...Dearie."
  },
  {
   "id": "e205:0150",
   "at": 7124,
   "jp": "黄色い薬を　手に入れた",
-  "en": ""
+  "en": "Got the Yellow Medicine!"
  },
  {
   "id": "e205:0151",
   "at": 7148,
   "jp": "早く　あいつの体を[n]冷凍保存室から[n]持って来てくれんか?",
-  "en": ""
+  "en": "Would you hurry and fetch that fellow's body from the freezer room for me?"
  },
  {
   "id": "e205:0152",
   "at": 7206,
   "jp": "言い忘れていたが　冷凍保存室へは[n]隠しとびらを　使わないと[n]行けないからな[page]とびらの開け方は[n]自分で　この部屋を調べて[n]考えてみな[page]子供でも　それくらいのことは[n]できるじゃろ?[n]ヒントは　シャレコウベじゃ",
-  "en": ""
+  "en": "I forgot to mention it, but you can't get to the freezer room without using the hidden door.[page]As for how to open it, have a look around this room and work it out for yourself.[page]Even a child can manage that much, eh?[n]Here's a hint: the skull."
  },
  {
   "id": "e205:0153",
@@ -942,7 +942,7 @@
   "id": "e205:0154",
   "at": 7414,
   "jp": "えっ?　ピッケ?[n]・・・もう　準備を終えて[n]冷凍保存室に行ったはずじゃ",
-  "en": ""
+  "en": "Eh? Pikke?[n]...He should have finished getting ready and gone to the freezer room by now."
  },
  {
   "id": "e205:0155",
@@ -955,37 +955,37 @@
   "id": "e205:0156",
   "at": 7518,
   "jp": "そして[n]死んだ本人・・・キャスリンの[n]かみのけを1本・・・その3つじゃ",
-  "en": ""
+  "en": "And one hair from the dead person herself... Cathleen. ...Those three things."
  },
  {
   "id": "e205:0157",
   "at": 7590,
   "jp": "何?　蘇生の秘薬を作るのに[n]必要な物を　忘れたって?[n]・・・わかった　もう一度言おう",
-  "en": ""
+  "en": "What's that? You've forgotten what we need to make the Revival Elixir?[n]...Very well. I'll tell you once more."
  },
  {
   "id": "e205:0158",
   "at": 7676,
   "jp": "見はり用に　ワシの作った[n]怪物どもが　うろついておるから[n]気をつけるようにな",
-  "en": ""
+  "en": "The monsters I made are prowling about as guards, so do be careful, won't you?"
  },
  {
   "id": "e205:0159",
   "at": 7754,
   "jp": "・・・ん?　どうした?",
-  "en": ""
+  "en": "...Hm? What's the matter?"
  },
  {
   "id": "e205:0160",
   "at": 7778,
   "jp": "何?　ママ・キャスじゃと[n]あやつが　どうかしたのか?",
-  "en": ""
+  "en": "What? Mama Cass?[n]Has something happened to her?"
  },
  {
   "id": "e205:0161",
   "at": 7832,
   "jp": "呪いをかけてやったさ[n]・・・わけは　君に話す[n]必要はなかろう・・・",
-  "en": ""
+  "en": "I put a curse on her, that's what.[n]...I hardly think I need to tell you why..."
  },
  {
   "id": "e205:0162",
@@ -998,61 +998,61 @@
   "id": "e205:0163",
   "at": 7936,
   "jp": "・・・忘れてしまったのう[n]どこか　地中深くに[n]すてたような・・・",
-  "en": ""
+  "en": "...It's slipped my mind. I have a feeling I threw it away somewhere, deep down in the ground..."
  },
  {
   "id": "e205:0164",
   "at": 8002,
   "jp": "・・・まあそれは　どうでもいいから[n]あの体の方を　早くな",
-  "en": ""
+  "en": "...Well, never mind about that. Be quick with that body, now."
  },
  {
   "id": "e205:0165",
   "at": 8060,
   "jp": "・・・早く[n]秘薬を　使ってくるのじゃ",
-  "en": ""
+  "en": "...Run along, now, and use the elixir."
  },
  {
   "id": "e205:0166",
   "at": 8098,
   "jp": "無事　おふくろが生き返ったら[n]ここへ　伝えに来るようにな",
-  "en": ""
+  "en": "If my mother comes back to life safely, be sure to come here and tell me, won't you?"
  },
  {
   "id": "e205:0167",
   "at": 8156,
   "jp": "薬をまぜ合わせる[n]何もしない",
-  "en": ""
+  "en": "Mix the medicines[n]Do nothing"
  },
  {
   "id": "e205:0168",
   "at": 8186,
   "jp": "あっ　[name]しゃん[n]聞いて下しゃい[n]博しぇが　帰って来たんでしゅ",
-  "en": ""
+  "en": "Ah, [name]-shan! Pleashe, listen![n]The Doctor came back!"
  },
  {
   "id": "e205:0169",
   "at": 8248,
   "jp": "でも　黒い服を着た恐い人といっしょで[n]ボクに　口も聞いてくれましぇん[n]何だか　別人のようでしゅ",
-  "en": ""
+  "en": "But he's with a scary man in black clothes, and he won't even talk to me. It's jusht like he's a different person."
  },
  {
   "id": "e205:0170",
   "at": 8344,
   "jp": "・・・まあ　とりあえず[n]帰って来てくれただけでも[n]ボクは　うれしいでしゅ",
-  "en": ""
+  "en": "...Well, anyway, I'm jusht happy that he came back to us."
  },
  {
   "id": "e205:0171",
   "at": 8418,
   "jp": "博しぇが　どうかしましたか?",
-  "en": ""
+  "en": "Is something the matter with the Doctor?"
  },
  {
   "id": "e205:0172",
   "at": 8448,
   "jp": "・・・ピッケには[n]モンストロルムが　死んだことを[n]言わないでおこう",
-  "en": ""
+  "en": "...You decide not to tell Pikke that Monstrorum is dead."
  },
  {
   "id": "e205:0173",
@@ -1064,37 +1064,37 @@
   "id": "e205:0174",
   "at": 8518,
   "jp": "何?[n]冷凍保存装置の止め方が[n]わからないじゃと?",
-  "en": ""
+  "en": "What?[n]You don't know how to stop the freezer unit?"
  },
  {
   "id": "e205:0175",
   "at": 8568,
   "jp": "・・・そういえば[n]操作パネルの　ボタンを押す順番を[n]決めたのは　ワシじゃったな",
-  "en": ""
+  "en": "...Come to think of it, I'm the one who decided the order for pressing the buttons on the control panel."
  },
  {
   "id": "e205:0176",
   "at": 8648,
   "jp": "ボタンを押す順番は[n]メモしておいたはずじゃが・・・",
-  "en": ""
+  "en": "I'm sure I wrote the order down in a memo..."
  },
  {
   "id": "e205:0177",
   "at": 8700,
   "jp": "えーっと　そのメモは[n]確か　ワシの部屋の・・・",
-  "en": ""
+  "en": "Let me see... That memo should be in my room, in the..."
  },
  {
   "id": "e205:0178",
   "at": 8748,
   "jp": "薬棚をよく調べる[n]何もしない",
-  "en": ""
+  "en": "Examine the medicine shelf closely[n]Do nothing"
  },
  {
   "id": "e205:0179",
   "at": 8778,
   "jp": "薬棚をよく調べる[n]しゃがんで　薬棚の下を調べる[n]何もしない",
-  "en": ""
+  "en": "Examine the medicine shelf closely[n]Crouch and look under the shelf[n]Do nothing"
  },
  {
   "id": "e205:0180",
@@ -1107,25 +1107,25 @@
   "id": "e205:0181",
   "at": 8854,
   "jp": "しかし　何もなかった",
-  "en": ""
+  "en": "But there was nothing there."
  },
  {
   "id": "e205:0182",
   "at": 8876,
   "jp": "「オオカミの力は[n]コンドルの像のそばでしか[n]使えない",
-  "en": ""
+  "en": "\"The power of the wolf can only be used near the condor statue."
  },
  {
   "id": "e205:0183",
   "at": 8930,
   "jp": "また　月の石を[n]像に　はめ込めば[n]オオカミの力は　解かれる」",
-  "en": ""
+  "en": "Also, if the Moon Stone is fitted into the statue, the power of the wolf will be broken.\""
  },
  {
   "id": "e205:0184",
   "at": 8992,
   "jp": "・・・オオカミの力?[n]何のことだろうか・・・?",
-  "en": ""
+  "en": "...The power of the wolf?[n]What could that mean...?"
  },
  {
   "id": "e205:0185",
@@ -1159,25 +1159,25 @@
   "id": "e205:0189",
   "at": 9162,
   "jp": "しかし　薬は[n]すぐに気化して　なくなった",
-  "en": ""
+  "en": "But the medicine evaporated at once."
  },
  {
   "id": "e205:0190",
   "at": 9204,
   "jp": "オレの勝ち・・・ですわ",
-  "en": ""
+  "en": "I win... dearie."
  },
  {
   "id": "e205:0191",
   "at": 9228,
   "jp": "や　やるな・・・ですわ",
-  "en": ""
+  "en": "N-not bad... dearie."
  },
  {
   "id": "e205:0192",
   "at": 9252,
   "jp": "えっ　博しぇが",
-  "en": ""
+  "en": "Huh? The Doctor..."
  },
  {
   "id": "e205:0193",

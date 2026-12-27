@@ -3,13 +3,13 @@
   "id": "e187:0000",
   "at": 90,
   "jp": "・・・イ[pause:16]テ[pause:16]テ[pause:16]テ[pause:16]テ[pause:16]",
-  "en": ""
+  "en": "...O[pause:16]w[pause:16]w[pause:16]w[pause:16]w[pause:16]"
  },
  {
   "id": "e187:0001",
   "at": 118,
   "jp": "[name]の力では[n]ふたは　開かない",
-  "en": ""
+  "en": "[name] isn't strong enough to open the lid."
  },
  {
   "id": "e187:0002",
@@ -22,13 +22,13 @@
   "id": "e187:0003",
   "at": 164,
   "jp": "ダクトがある[n]入り口のふたは　はずれている",
-  "en": ""
+  "en": "There is an air vent.[n]The cover over its entrance is off."
  },
  {
   "id": "e187:0004",
   "at": 208,
   "jp": "高くて　とどかない",
-  "en": ""
+  "en": "It's too high up to reach."
  },
  {
   "id": "e187:0005",
@@ -47,7 +47,7 @@
   "id": "e187:0007",
   "at": 248,
   "jp": "墓石が　ジャマで通れない",
-  "en": ""
+  "en": "The gravestone is in the way, and you can't get past."
  },
  {
   "id": "e187:0008",
@@ -88,19 +88,19 @@
   "id": "e187:0013",
   "at": 366,
   "jp": "中に　何かが入っているようだ",
-  "en": ""
+  "en": "There seems to be something inside."
  },
  {
   "id": "e187:0014",
   "at": 396,
   "jp": "棺桶がある",
-  "en": ""
+  "en": "There is a coffin."
  },
  {
   "id": "e187:0015",
   "at": 408,
   "jp": "ダクトの前に[n]ハシゴを置いた",
-  "en": ""
+  "en": "You set the ladder in front of the vent."
  },
  {
   "id": "e187:0016",
@@ -112,7 +112,7 @@
   "id": "e187:0017",
   "at": 440,
   "jp": "今は　ゾンビギルマンを[n]倒すことが　先決だ",
-  "en": ""
+  "en": "Dealing with Zombie Gillman comes first."
  },
  {
   "id": "e187:0018",
@@ -138,13 +138,13 @@
   "id": "e187:0021",
   "at": 526,
   "jp": "ゾンビギルマンを倒した",
-  "en": ""
+  "en": "You defeated Zombie Gillman."
  },
  {
   "id": "e187:0022",
   "at": 550,
   "jp": "・・・!?[n]中に　ワインが[n]入っているのが　見える",
-  "en": ""
+  "en": "...!?[n]You can see some wine inside."
  },
  {
   "id": "e187:0023",
@@ -157,19 +157,19 @@
   "id": "e187:0024",
   "at": 618,
   "jp": "ワインを手に入れた",
-  "en": ""
+  "en": "Got the Wine!"
  },
  {
   "id": "e187:0025",
   "at": 638,
   "jp": "ふたを開けて　中を調べる[n]開けない",
-  "en": ""
+  "en": "Open the lid and look inside[n]Don't open it"
  },
  {
   "id": "e187:0026",
   "at": 674,
   "jp": "・・・!?[n]中に　本が入っているのが見える",
-  "en": ""
+  "en": "...!?[n]You can see a book inside."
  },
  {
   "id": "e187:0027",
@@ -182,7 +182,7 @@
   "id": "e187:0028",
   "at": 742,
   "jp": "棺桶のふたを　少しだけ開けて[n]中をのぞいてみた",
-  "en": ""
+  "en": "You opened the coffin lid just a little and peeked inside."
  },
  {
   "id": "e187:0029",
@@ -200,13 +200,13 @@
   "id": "e187:0031",
   "at": 794,
   "jp": "・・・!?[n]持っていた　魔よけの玉が[n]光を　はなった",
-  "en": ""
+  "en": "...!?[n]The Warding Orb you were carrying gave off a light."
  },
  {
   "id": "e187:0032",
   "at": 848,
   "jp": "光に当たったゾンビギルマンは[n]あとかたもなく　消え去った",
-  "en": ""
+  "en": "Struck by the light, Zombie Gillman vanished without a trace."
  },
  {
   "id": "e187:0033",
@@ -240,19 +240,19 @@
   "id": "e187:0037",
   "at": 1006,
   "jp": "ママ・キャスが　なくなってからというもの[n]墓場もずいぶん[n]ぶっそうになってきておる",
-  "en": ""
+  "en": "Ever since Mama Cass passed away, the graveyard has become quite a dangerous place."
  },
  {
   "id": "e187:0038",
   "at": 1090,
   "jp": "あんぜんのために　魔よけの玉を[n]持っておいた方が　いいと思うぞ",
-  "en": ""
+  "en": "For your own safety, I think you would do well to carry a Warding Orb."
  },
  {
   "id": "e187:0039",
   "at": 1154,
   "jp": "だが　今ではなかなか手に入らないから[n]相当　かちがでているんじゃないかな",
-  "en": ""
+  "en": "They are hard to come by these days, though, so I imagine they have become quite valuable."
  },
  {
   "id": "e187:0040",
@@ -276,12 +276,12 @@
   "id": "e187:0043",
   "at": 1234,
   "jp": "虫めがねを使って[n]墓石を見た",
-  "en": ""
+  "en": "You looked at the gravestone with the magnifying glass."
  },
  {
   "id": "e187:0044",
   "at": 1264,
   "jp": "・・・!?[n]墓石に　精霊がいるのが見える",
-  "en": ""
+  "en": "...!?[n]You can see there is a spirit in the gravestone."
  }
 ]

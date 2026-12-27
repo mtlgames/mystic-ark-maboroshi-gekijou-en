@@ -3,13 +3,13 @@
   "id": "e085:0000",
   "at": 230,
   "jp": "・・・とは　言うものの[n]君は　今　私のカード以外は[n]1枚も　持っていないようだね",
-  "en": ""
+  "en": "...Though I must say, it seems you haven't a single card on you just now, apart from mine."
  },
  {
   "id": "e085:0001",
   "at": 312,
   "jp": "それでは　これをあげよう",
-  "en": ""
+  "en": "Then I shall give you this."
  },
  {
   "id": "e085:0002",
@@ -22,49 +22,49 @@
   "id": "e085:0003",
   "at": 372,
   "jp": "それでは[n]移動の説明に入る",
-  "en": ""
+  "en": "Well then, let me start with how to move around."
  },
  {
   "id": "e085:0004",
   "at": 400,
   "jp": "まず　歩き方だが[n]これは　方向キーの上を押すのだ",
-  "en": ""
+  "en": "First, walking. For this, press up on the directional buttons."
  },
  {
   "id": "e085:0005",
   "at": 450,
   "jp": "×ボタンを押しながら[n]方向キーの上を押すと[n]すばやく　走ることもできる",
-  "en": ""
+  "en": "Hold the × button and press up on the directional buttons, and you can run, nice and fast."
  },
  {
   "id": "e085:0006",
   "at": 522,
   "jp": "方向を変えるときは　方向キーの左右だ[n]右を押せば　右に方向を変え[n]左を押せば　左に方向を変えるのだ",
-  "en": ""
+  "en": "To turn, use left and right on the directional buttons. Right turns you to the right, and left turns you to the left."
  },
  {
   "id": "e085:0007",
   "at": 622,
   "jp": "方向を変える動作は[n]歩いたり　走ったりしている最中でも[n]することができるのだ",
-  "en": ""
+  "en": "You can turn even in the middle of walking or running."
  },
  {
   "id": "e085:0008",
   "at": 700,
   "jp": "方向キーの下を押すと[n]後ずさりすることができる",
-  "en": ""
+  "en": "Press down on the directional buttons, and you can step backward."
  },
  {
   "id": "e085:0009",
   "at": 748,
   "jp": "×ボタンを押しながら[n]方向キーの下を押すと[n]後ろに　振り向く",
-  "en": ""
+  "en": "Hold the × button and press down on the directional buttons, and you turn to face behind you."
  },
  {
   "id": "e085:0010",
   "at": 810,
   "jp": "以上で　移動の説明は終わるが[n]ここで　移動の操作を[n]体験してみるかね?",
-  "en": ""
+  "en": "That is all there is to moving around. Would you care to try it out here?"
  },
  {
   "id": "e085:0011",
@@ -84,612 +84,612 @@
   "id": "e085:0013",
   "at": 918,
   "jp": "次の説明に移る[n]もう一度説明を聞く[n]説明を終わる",
-  "en": ""
+  "en": "Go on to the next explanation[n]Hear that once more[n]End the explanation"
  },
  {
   "id": "e085:0014",
   "at": 968,
   "jp": "では　なれるまで[n]好きなだけ　操作してみたまえ",
-  "en": ""
+  "en": "Then do try it out as much as you like, until you get used to it."
  },
  {
   "id": "e085:0015",
   "at": 1016,
   "jp": "どうやら　私のカード以外は[n]1枚も持っていないようだね",
-  "en": ""
+  "en": "It seems you haven't a single card, apart from mine."
  },
  {
   "id": "e085:0016",
   "at": 1072,
   "jp": "・方向キー上で歩く　下で後ずさりする[n]・方向キー上と×ボタン→走る[n]・方向キー下と×ボタン→振り向く",
-  "en": ""
+  "en": "- Up: walk / Down: step backward[n]- Up and the × button: run[n]- Down and the × button: turn around"
  },
  {
   "id": "e085:0017",
   "at": 1174,
   "jp": "・・・ん?[n]どうしたのかね?",
-  "en": ""
+  "en": "...Hm?[n]Is something the matter?"
  },
  {
   "id": "e085:0018",
   "at": 1204,
   "jp": "操作を続ける[n]操作を終わる[n]説明を確認する",
-  "en": ""
+  "en": "Keep practicing[n]Stop practicing[n]Check the explanation"
  },
  {
   "id": "e085:0019",
   "at": 1248,
   "jp": "では[n]次の　説明に入ろう",
-  "en": ""
+  "en": "Then let us go on to the next explanation."
  },
  {
   "id": "e085:0020",
   "at": 1274,
   "jp": "それでは　もう一度[n]最初から　説明しよう",
-  "en": ""
+  "en": "Well then, I shall explain it once more, from the beginning."
  },
  {
   "id": "e085:0021",
   "at": 1316,
   "jp": "それでは[n]物を持ったり　置いたりする操作の[n]説明に入ろう",
-  "en": ""
+  "en": "Well then, let me explain how to pick things up and put them down."
  },
  {
   "id": "e085:0022",
   "at": 1374,
   "jp": "物を持ちたいときは[n]持ちたい物の近くで[n]○ボタンを押すのだ",
-  "en": ""
+  "en": "When you want to pick something up, stand near it and press the ○ button."
  },
  {
   "id": "e085:0023",
   "at": 1434,
   "jp": "すると　物を持つことができる[n]このとき　物を持ったまま[n]方向キーで　移動することもできるのだ",
-  "en": ""
+  "en": "Then you will be holding it. While you hold it, you can still move around with the directional buttons."
  },
  {
   "id": "e085:0024",
   "at": 1528,
   "jp": "ただし　物を持っているときは[n]階段などの　段差はのぼれないから[n]注意するようにな",
-  "en": ""
+  "en": "Mind you, while you're holding something you can't climb stairs or other steps, so do take care."
  },
  {
   "id": "e085:0025",
   "at": 1610,
   "jp": "次に　持った物を置くときだが[n]物を　置きたい場所の近くで[n]○ボタンを押すのだ",
-  "en": ""
+  "en": "Next, putting it down. Stand near the place where you want to put it and press the ○ button."
  },
  {
   "id": "e085:0026",
   "at": 1688,
   "jp": "すると　物を置くことができる[n]ただし　どこにでも置けるわけでは[n]ないから　注意するようにな",
-  "en": ""
+  "en": "Then you can put it down. Mind you, you can't put things down just anywhere, so do take care."
  },
  {
   "id": "e085:0027",
   "at": 1780,
   "jp": "以上で　物を持つ・置く説明は終わるが[n]ここで　物を持つ・置くの操作を[n]体験してみるかね?",
-  "en": ""
+  "en": "That is all there is to picking up and putting down. Would you care to try it out here?"
  },
  {
   "id": "e085:0028",
   "at": 1870,
   "jp": "・方向キー左右で方向を変える[n]・L1ボタンで左にヨコ歩き[n]・R1ボタンで右にヨコ歩き",
-  "en": ""
+  "en": "- Left and right: turn[n]- L1 button: sidestep to the left[n]- R1 button: sidestep to the right"
  },
  {
   "id": "e085:0029",
   "at": 1956,
   "jp": "・持ちたい物の近くで○ボタンを押すと持つ[n]・置きたい場所の近くで○ボタンを押すと置く[n]・持ったまま方向キーで移動できる",
-  "en": ""
+  "en": "- Press ○ near a thing to pick it up[n]- Press ○ near a place to put it down[n]- Directional buttons: move while holding"
  },
  {
   "id": "e085:0030",
   "at": 2076,
   "jp": "台と　持つ物を用意したから[n]なれるまで[n]好きなだけ　操作してみたまえ",
-  "en": ""
+  "en": "I've set out a stand and something to pick up. Do try it out as much as you like, until you get used to it."
  },
  {
   "id": "e085:0031",
   "at": 2146,
   "jp": "それでは[n]コマンドの説明をしよう",
-  "en": ""
+  "en": "Well then, let me explain the commands."
  },
  {
   "id": "e085:0032",
   "at": 2180,
   "jp": "コマンドは　大きく分けて[n]○ボタンで出るコマンドと[n]△ボタンで出るコマンドとに分かれる",
-  "en": ""
+  "en": "Broadly speaking, there are two kinds: commands you open with the ○ button, and commands you open with the △ button."
  },
  {
   "id": "e085:0033",
   "at": 2268,
   "jp": "まず　○ボタンで出るコマンドは[n]人に話しかけたり　物を調べたり[n]アイテムを使ったりするためのコマンドだ",
-  "en": ""
+  "en": "First, the ○ button commands. These are for talking to people, examining things and using items."
  },
  {
   "id": "e085:0034",
   "at": 2372,
   "jp": "人に話しかけるときは[n]話しかけたい人に近づいて[n]○ボタンを押せば　ウインドウが開く",
-  "en": ""
+  "en": "To talk to someone, go up to them and press the ○ button, and a window opens."
  },
  {
   "id": "e085:0035",
   "at": 2456,
   "jp": "そこで　「話す」の[n]コマンドを選べば[n]人に話しかけることができる",
-  "en": ""
+  "en": "There, choose the \"Talk\" command, and you can talk to them."
  },
  {
   "id": "e085:0036",
   "at": 2522,
   "jp": "ではまず　この私に[n]話しかけてみたまえ",
-  "en": ""
+  "en": "Well then, do try talking to me first."
  },
  {
   "id": "e085:0037",
   "at": 2562,
   "jp": "それでは　ためしに[n]○ボタンのコマンド操作を[n]体験してみるかね",
-  "en": ""
+  "en": "Well then, would you care to try out the ○ button commands?"
  },
  {
   "id": "e085:0038",
   "at": 2626,
   "jp": "やり方が　わからなくなったり[n]操作をやめたい場合は[n]その場で　○ボタンを押すのだ",
-  "en": ""
+  "en": "If you lose track of what to do, or want to stop, press the ○ button right where you are."
  },
  {
   "id": "e085:0039",
   "at": 2708,
   "jp": "そうだ!　よくできた[n]今　やったことを[n]ちゃんと　覚えておくようにな",
-  "en": ""
+  "en": "That's it! Well done![n]Be sure to remember what you just did."
  },
  {
   "id": "e085:0040",
   "at": 2778,
   "jp": "やり方は　もう言うまでもないが[n]調べたい物に近づいて[n]○ボタンを押せば　ウインドウが開く",
-  "en": ""
+  "en": "You hardly need telling how by now. Go up to the thing you want to examine and press the ○ button, and a window opens."
  },
  {
   "id": "e085:0041",
   "at": 2868,
   "jp": "そこで　「調べる」の[n]コマンドを選べば[n]物を調べることができる",
-  "en": ""
+  "en": "There, choose the \"Examine\" command, and you can examine it."
  },
  {
   "id": "e085:0042",
   "at": 2932,
   "jp": "調べる物を　用意したから[n]ためしに　あの像を[n]調べてみたまえ",
-  "en": ""
+  "en": "I've set out something to examine. Do try examining that statue."
  },
  {
   "id": "e085:0043",
   "at": 2994,
   "jp": "・話しかける人に近づく[n]　(ここでは　フィンガーチップスに近づく)[n]・○ボタンを押し「話す」を選ぶ",
-  "en": ""
+  "en": "- Go up to the person you want to talk to[n]  (here, go up to Fingertips)[n]- Press ○ and choose \"Talk\""
  },
  {
   "id": "e085:0044",
   "at": 3094,
   "jp": "・調べる物に近づく[n]　(ここでは　像に近づく)[n]・○ボタンを押し「調べる」を選ぶ",
-  "en": ""
+  "en": "- Go up to the thing you want to examine[n]  (here, go up to the statue)[n]- Press ○ and choose \"Examine\""
  },
  {
   "id": "e085:0045",
   "at": 3176,
   "jp": "やり方は　もう言うまでもないが[n]アイテムを使いたい人や物に近づいて[n]○ボタンを押せば　ウインドウが開く",
-  "en": ""
+  "en": "You hardly need telling how by now. Go up to whoever or whatever you want to use the item on.[page]Press the ○ button, and a window opens."
  },
  {
   "id": "e085:0046",
   "at": 3280,
   "jp": "そこで　「アイテム」の[n]コマンドを選んで　さらに[n]どのアイテムを使うのかを選ぶのだ",
-  "en": ""
+  "en": "There, choose the \"Use Item\" command, and then choose which item to use."
  },
  {
   "id": "e085:0047",
   "at": 3364,
   "jp": "君は　今[n]何か　アイテムを持っているかね?",
-  "en": ""
+  "en": "Do you have any items with you just now?"
  },
  {
   "id": "e085:0048",
   "at": 3408,
   "jp": "では　ためしに[n]何でもいいから　私にアイテムを[n]使ってみたまえ",
-  "en": ""
+  "en": "Then, as a test, do try using an item on me. Any item will do."
  },
  {
   "id": "e085:0049",
   "at": 3472,
   "jp": "・アイテムを使う人や物に近づく[n]　(ここでは　フィンガーチップスに近づく)[n]・「アイテムを使う」→使うアイテムを選ぶ",
-  "en": ""
+  "en": "- Go near the person or thing to use it on[n]  (here, go near Fingertips)[n]- \"Use Item\" -> choose which item to use"
  },
  {
   "id": "e085:0050",
   "at": 3590,
   "jp": "同じようにして[n]「調べる」のコマンドも[n]体験してみたまえ",
-  "en": ""
+  "en": "In the same way, do try out the \"Examine\" command as well."
  },
  {
   "id": "e085:0051",
   "at": 3648,
   "jp": "それに関しては[n]また別のところで　説明しよう",
-  "en": ""
+  "en": "As for that, I shall explain it elsewhere."
  },
  {
   "id": "e085:0052",
   "at": 3694,
   "jp": "同じようにして[n]「アイテムを使う」のコマンドも[n]体験してみたまえ",
-  "en": ""
+  "en": "In the same way, do try out the \"Use Item\" command as well."
  },
  {
   "id": "e085:0053",
   "at": 3760,
   "jp": "以上が　○ボタンで出すコマンドだ[n]この中で　特に大事なのが[n]「調べる」のコマンドだ",
-  "en": ""
+  "en": "Those are the ○ button commands. The most important of them all is the \"Examine\" command."
  },
  {
   "id": "e085:0054",
   "at": 3844,
   "jp": "何か　怪しいものがあれば[n]すぐに　コマンドを出して[n]調べるクセをつけておきたまえ",
-  "en": ""
+  "en": "If anything looks suspicious, make it a habit to open the commands right away and examine it."
  },
  {
   "id": "e085:0055",
   "at": 3926,
   "jp": "さて　△ボタンで出すコマンドについてだが[n]ここでは「アイテムいちらん」のみの[n]説明にとどめておく",
-  "en": ""
+  "en": "Now, as for the △ button commands, I shall explain only the \"Item List\" here."
  },
  {
   "id": "e085:0056",
   "at": 4024,
   "jp": "劇を進めていくにつれて[n]君は　さまざまなアイテムを[n]手に入れることになる",
-  "en": ""
+  "en": "As the play goes on, you will come by all sorts of items."
  },
  {
   "id": "e085:0057",
   "at": 4098,
   "jp": "そのときに　△ボタンを押して[n]「アイテムいちらん」を選ぶと[n]今　持っているアイテムがわかる",
-  "en": ""
+  "en": "When you do, press the △ button and choose \"Item List,\" and you will see which items you have."
  },
  {
   "id": "e085:0058",
   "at": 4190,
   "jp": "下のウインドウには[n]そのアイテムの説明が出るのだ",
-  "en": ""
+  "en": "The window below shows a description of the item."
  },
  {
   "id": "e085:0059",
   "at": 4240,
   "jp": "以上が「アイテムいちらん」の[n]コマンドだ",
-  "en": ""
+  "en": "And that is the \"Item List\" command."
  },
  {
   "id": "e085:0060",
   "at": 4282,
   "jp": "他にも　△ボタンで出すコマンドはあるが[n]それらに関しては[n]他のところで説明しよう",
-  "en": ""
+  "en": "There are other △ button commands too, but I shall explain those elsewhere."
  },
  {
   "id": "e085:0061",
   "at": 4364,
   "jp": "では[n]操作を　続けたまえ",
-  "en": ""
+  "en": "Then do carry on trying it out."
  },
  {
   "id": "e085:0062",
   "at": 4390,
   "jp": "では[n]戦いの説明に入る",
-  "en": ""
+  "en": "Well then, let me explain how to fight."
  },
  {
   "id": "e085:0063",
   "at": 4414,
   "jp": "劇中で[n]何度か　敵がおそってくるときもある[n]そんなときは　戦うのだ",
-  "en": ""
+  "en": "At times during the play, enemies will attack you. When that happens, you must fight."
  },
  {
   "id": "e085:0064",
   "at": 4482,
   "jp": "で　その方法だが[n]まず　□ボタンのみを押すと[n]パンチが出る",
-  "en": ""
+  "en": "And here is how. First, press the □ button by itself, and you throw a punch."
  },
  {
   "id": "e085:0065",
   "at": 4542,
   "jp": "このパンチは　弱いが[n]すばやく出せるのだ",
-  "en": ""
+  "en": "This punch is weak, but it is quick."
  },
  {
   "id": "e085:0066",
   "at": 4584,
   "jp": "方向キーの上を押しながら[n]□ボタンを押すと[n]強いパンチを出すことができる",
-  "en": ""
+  "en": "Press the □ button while pressing up on the directional buttons, and you can throw a strong punch."
  },
  {
   "id": "e085:0067",
   "at": 4658,
   "jp": "このパンチは　強いが[n]その分　スキが大きく[n]すばやく出すことはできない",
-  "en": ""
+  "en": "This punch is strong, but it leaves you wide open, and you can't throw it quickly."
  },
  {
   "id": "e085:0068",
   "at": 4730,
   "jp": "方向キーの下を押しながら[n]□ボタンを押すと[n]ローキックを出すことができる",
-  "en": ""
+  "en": "Press the □ button while pressing down on the directional buttons, and you can do a low kick."
  },
  {
   "id": "e085:0069",
   "at": 4804,
   "jp": "これは[n]パンチが当たらないような[n]低いところにいる敵に使うのだ",
-  "en": ""
+  "en": "Use this on enemies so low to the ground that your punches won't hit them."
  },
  {
   "id": "e085:0070",
   "at": 4868,
   "jp": "以上で　戦いの説明は終わるが[n]ここで　戦いの操作を[n]体験してみるかね?",
-  "en": ""
+  "en": "That is all there is to fighting. Would you care to try it out here?"
  },
  {
   "id": "e085:0071",
   "at": 4940,
   "jp": "・□ボタンのみを押すと弱パンチ[n]・方向キー上と□ボタンで強パンチ[n]・方向キー下と□ボタンでローキック",
-  "en": ""
+  "en": "- The □ button by itself: weak punch[n]- Up and the □ button: strong punch[n]- Down and the □ button: low kick"
  },
  {
   "id": "e085:0072",
   "at": 5042,
   "jp": "もう一度説明を聞く[n]最初の説明に戻る[n]説明を終わる",
-  "en": ""
+  "en": "Hear that once more[n]Go back to the first explanation[n]End the explanation"
  },
  {
   "id": "e085:0073",
   "at": 5094,
   "jp": "では　もう一度[n]最初の　説明に戻ろう",
-  "en": ""
+  "en": "Then let us go back to the first explanation once more."
  },
  {
   "id": "e085:0074",
   "at": 5132,
   "jp": "以上で　戦いの説明は終わるがどうやら君は　あまり[n]力が強くないようだね",
-  "en": ""
+  "en": "That is all there is to fighting. It seems, though, that you're not very strong."
  },
  {
   "id": "e085:0075",
   "at": 5204,
   "jp": "・・・まあ　なるべく君の場合は[n]戦わなくてもすむようにしておくから[n]心配することはないさ",
-  "en": ""
+  "en": "...Well, in your case, I shall see to it that you needn't fight if it can be helped, so there's nothing to worry about."
  },
  {
   "id": "e085:0076",
   "at": 5294,
   "jp": "とりあえず[n]ここで　操作だけでも[n]体験してみるかね?",
-  "en": ""
+  "en": "For now, would you care to at least try out the controls here?"
  },
  {
   "id": "e085:0077",
   "at": 5348,
   "jp": "それでは　これで[n]説明を終わることにする",
-  "en": ""
+  "en": "Well then, that brings my explanation to an end."
  },
  {
   "id": "e085:0078",
   "at": 5390,
   "jp": "それでは[n]妖精や　アークの宿し方の[n]説明に入る",
-  "en": ""
+  "en": "Well then, let me explain how to place fairies and Arks."
  },
  {
   "id": "e085:0079",
   "at": 5438,
   "jp": "まず　宿すには[n]妖精カードで　妖精やアークを[n]呼び出さねばならない",
-  "en": ""
+  "en": "Before you can place a fairy or an Ark, you must call it out with a fairy card."
  },
  {
   "id": "e085:0080",
   "at": 5506,
   "jp": "△ボタンを押して　コマンドを出し[n]「カードを使う」を選ぶのだ",
-  "en": ""
+  "en": "Press the △ button to open the commands, and choose \"Use Card.\""
  },
  {
   "id": "e085:0081",
   "at": 5568,
   "jp": "そして　そこで[n]呼び出したい妖精やアークの[n]カードを使うのだ",
-  "en": ""
+  "en": "There, use the card of the fairy or Ark you want to call out."
  },
  {
   "id": "e085:0082",
   "at": 5630,
   "jp": "たとえば　勇気の妖精を[n]呼び出したいのであれば[n]「勇気のカード」を　使うのだ",
-  "en": ""
+  "en": "For example, if you want to call out the Courage Fairy, use a \"Courage Card.\""
  },
  {
   "id": "e085:0083",
   "at": 5708,
   "jp": "妖精やアークを呼び出したなら[n]宿したい人や物の近くで[n]○ボタンを押して　コマンドを開くのだ",
-  "en": ""
+  "en": "Once the fairy or Ark is out, go near the person or thing you want to place it in.[page]Then press the ○ button to open the commands."
  },
  {
   "id": "e085:0084",
   "at": 5800,
   "jp": "すると　妖精やアークを[n]宿すことができる",
-  "en": ""
+  "en": "Then you can place the fairy or Ark."
  },
  {
   "id": "e085:0085",
   "at": 5842,
   "jp": "ここで　注意しておきたいのが[n]妖精は人にしか[n]宿せないというところだ",
-  "en": ""
+  "en": "One thing to bear in mind here: fairies can be placed only in people."
  },
  {
   "id": "e085:0086",
   "at": 5912,
   "jp": "それぞれの効果を理解して[n]うまく　私の劇を[n]進行していってくれたまえ",
-  "en": ""
+  "en": "Learn what effect each of them has, and do steer my play along skillfully."
  },
  {
   "id": "e085:0087",
   "at": 5982,
   "jp": "それから　妖精やアークには[n]「信頼度」というものがある",
-  "en": ""
+  "en": "And then, fairies and Arks have something called \"Trust.\""
  },
  {
   "id": "e085:0088",
   "at": 6038,
   "jp": "信頼度とは[n]君と　妖精やアークとの[n]信頼をしめす　パラメータだ",
-  "en": ""
+  "en": "Trust is a number that shows how much you and a fairy or an Ark trust each other."
  },
  {
   "id": "e085:0089",
   "at": 6102,
   "jp": "妖精のカードを　3枚以上持っていれば[n]その妖精は　つねに君に[n]ついて来るのだ",
-  "en": ""
+  "en": "If you hold 3 or more of a fairy's cards, that fairy will always follow you."
  },
  {
   "id": "e085:0090",
   "at": 6180,
   "jp": "信頼度は　君が持っている[n]カードの持ち数で決まるのだ",
-  "en": ""
+  "en": "Trust is decided by how many of the cards you hold."
  },
  {
   "id": "e085:0091",
   "at": 6234,
   "jp": "たとえば[n]君が　勇気のカードを[n]3枚　持っていたとしよう",
-  "en": ""
+  "en": "Let us say, for example, that you hold 3 Courage Cards."
  },
  {
   "id": "e085:0092",
   "at": 6292,
   "jp": "それならば[n]信頼度は　3だ",
-  "en": ""
+  "en": "In that case, the trust is 3."
  },
  {
   "id": "e085:0093",
   "at": 6320,
   "jp": "さてと・・・[n]一通り　説明したところで[n]操作を　体験してみるかね?",
-  "en": ""
+  "en": "Well now... That is a full run through it. Would you care to try it out?"
  },
  {
   "id": "e085:0094",
   "at": 6388,
   "jp": "では　ためしに[n]私に　何か妖精を宿してみたまえ",
-  "en": ""
+  "en": "Then, as a test, do try placing a fairy in me. Any fairy will do."
  },
  {
   "id": "e085:0095",
   "at": 6436,
   "jp": "・△ボタン→「カードを使う」で呼び出す[n]・宿す人や物に近づき　○ボタンを押し[n]　「アークを宿す」を選ぶ",
-  "en": ""
+  "en": "- △ -> \"Use Card\" to call one out[n]- Go near the person or thing, press ○[n]  and choose \"Place Ark\""
  },
  {
   "id": "e085:0096",
   "at": 6540,
   "jp": "ちなみに　カードを使って[n]体力を　回復することもできるから[n]覚えておくようにな",
-  "en": ""
+  "en": "Incidentally, you can also use cards to restore your HP, so do remember that."
  },
  {
   "id": "e085:0097",
   "at": 6620,
   "jp": "ん?　それは[n]妖精ではなく　アークだね",
-  "en": ""
+  "en": "Hm?[n]That isn't a fairy. That's an Ark, isn't it?"
  },
  {
   "id": "e085:0098",
   "at": 6660,
   "jp": "アークのときは[n]人だけでなく　物にも宿せるのだ",
-  "en": ""
+  "en": "An Ark can be placed not only in people, but in things as well."
  },
  {
   "id": "e085:0099",
   "at": 6708,
   "jp": "・・・これを　用意してあげよう",
-  "en": ""
+  "en": "...I shall set this out for you."
  },
  {
   "id": "e085:0100",
   "at": 6740,
   "jp": "さあ　像に[n]何か　アークを宿したまえ",
-  "en": ""
+  "en": "There. Now place an Ark in the statue. Any Ark will do."
  },
  {
   "id": "e085:0101",
   "at": 6778,
   "jp": "もう一度説明を聞く[n]説明を終わる",
-  "en": ""
+  "en": "Hear that once more[n]End the explanation"
  },
  {
   "id": "e085:0102",
   "at": 6812,
   "jp": "・△ボタン→「カードを使う」で呼び出す[n]・宿したい人や物に近づき　○ボタンを押し[n]　「アークを宿す」を選ぶ",
-  "en": ""
+  "en": "- △ -> \"Use Card\" to call one out[n]- Go near the person or thing, press ○[n]  and choose \"Place Ark\""
  },
  {
   "id": "e085:0103",
   "at": 6920,
   "jp": "ボクが[n]宿れば　いいんだね",
-  "en": ""
+  "en": "So I've just gotta dwell in there, huh?"
  },
  {
   "id": "e085:0104",
   "at": 6948,
   "jp": "わたくしが[n]宿れば　いいんですね",
-  "en": ""
+  "en": "You wish me to dwell in there, do you not?"
  },
  {
   "id": "e085:0105",
   "at": 6982,
   "jp": "おいらが　宿るよ",
-  "en": ""
+  "en": "I'll go dwell in there, no sweat."
  },
  {
   "id": "e085:0106",
   "at": 7000,
   "jp": "あたいが[n]宿れば　いいんだね",
-  "en": ""
+  "en": "Ya want me dwellin' in there, right?"
  },
  {
   "id": "e085:0107",
   "at": 7030,
   "jp": "私が[n]宿れば　いいのね",
-  "en": ""
+  "en": "You'd like me to dwell in there?"
  },
  {
   "id": "e085:0108",
   "at": 7054,
   "jp": "僕が[n]宿れば　いいんですね",
-  "en": ""
+  "en": "I am to dwell in there, is that right?"
  },
  {
   "id": "e085:0109",
   "at": 7082,
   "jp": "わたしが[n]宿れば　いいのね",
-  "en": ""
+  "en": "You want me to dwell in there, don't you?"
  },
  {
   "id": "e085:0110",
   "at": 7110,
   "jp": "私に　何か[n]妖精を宿してみたまえ",
-  "en": ""
+  "en": "Do try placing a fairy in me. Any fairy will do."
  },
  {
   "id": "e085:0111",
   "at": 7144,
   "jp": "ん?　それは[n]アークではなく　妖精だね",
-  "en": ""
+  "en": "Hm?[n]That isn't an Ark. That's a fairy, isn't it?"
  },
  {
   "id": "e085:0112",
   "at": 7184,
   "jp": "さっきも言ったように[n]妖精は　物には宿せないのだ",
-  "en": ""
+  "en": "As I said just now, fairies can't be placed in things."
  },
  {
   "id": "e085:0113",
   "at": 7234,
   "jp": "また　使ったカードの数字が[n]大きければ　大きいほど[n]長い間　君について来るのだ",
-  "en": ""
+  "en": "Also, the higher the number on the card you used, the longer it will follow you."
  },
  {
   "id": "e085:0114",
   "at": 7314,
   "jp": "L1・R1ボタンで　ヨコ歩きもできる[n]L1ボタンで　左にヨコ歩きをし[n]R1ボタンで　右にヨコ歩きをする",
-  "en": ""
+  "en": "You can also sidestep with the L1 and R1 buttons. L1 sidesteps to the left, and R1 sidesteps to the right."
  }
 ]

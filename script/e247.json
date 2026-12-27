@@ -3,7 +3,7 @@
   "id": "e247:0000",
   "at": 142,
   "jp": "そなたは・・・[n]ホウリンという娘の　知り合いかね?[page]",
-  "en": ""
+  "en": "You there... Are you an acquaintance of the girl named Houlin?[page]"
  },
  {
   "id": "e247:0001",
@@ -16,55 +16,55 @@
   "id": "e247:0002",
   "at": 200,
   "jp": "そうか・・・[n]そなたには　話さねばならぬな[page]実は舞踏大会は　私の娘の[n]身代わり探しのために　開いたのじゃ・・・[page]この国は　古くからの言い伝えがあって[n]200年に一度　その国を治める[n]皇帝の娘である　皇女を竜にさし出さねば[page]国が　ほろびるというのじゃ・・・[n]私は　どうしても　娘を差し出す決心がつかず[n]舞踏大会を開くことを　思い付いたんじゃ[page]そして　娘の身代わりとして　選ばれたのが[n]あの娘　ホウリンだったんじゃ・・・[page]",
-  "en": ""
+  "en": "I see... Then I must tell you everything.[page]In truth, I held the dance contest to find a substitute for my daughter...[page]An old legend has been handed down in this country.[page]Once every 200 years, the imperial princess, daughter of the ruling emperor, must be offered to the dragon.[page]If she is not, the country will fall...[page]I could not bring myself to give up my daughter, and so I thought of holding a dance contest.[page]And the one chosen as my daughter's substitute was that girl, Houlin...[page]"
  },
  {
   "id": "e247:0003",
   "at": 620,
   "jp": "おれの力じゃ　だめだーッ[n]竜のヤツを　迷宮まで[n]追いかけて　行ったんだけど[page]",
-  "en": ""
+  "en": "My power's just not enough! I chased that dragon all the way to the labyrinth, but...[page]"
  },
  {
   "id": "e247:0004",
   "at": 698,
   "jp": "ヤツに　アークの力を　吸い取られて[n]妖精に　戻ってしまった![page]",
-  "en": ""
+  "en": "He sucked out my Ark power, and now I'm back to being a fairy![page]"
  },
  {
   "id": "e247:0005",
   "at": 762,
   "jp": "ちくしょう![page]",
-  "en": ""
+  "en": "Darn it![page]"
  },
  {
   "id": "e247:0006",
   "at": 778,
   "jp": "竜の力を封印するには　竜の迷宮にある[n]3つの石像を　封印しなくては　ならんのじゃ[page]しかし　われわれの力では[n]迷宮に入る事さえ　出来んのじゃ[page]誰か　特別な力を持った者でないと・・・[page]",
-  "en": ""
+  "en": "To seal the dragon's power, the three stone statues in the Dragon's Labyrinth must be sealed.[page]But with our power, we cannot so much as enter the labyrinth.[page]It would take someone with a special power...[page]"
  },
  {
   "id": "e247:0007",
   "at": 960,
   "jp": "なに![n]そなたが　迷宮に行ってくれるというのか[page]確かに　そなたは　何かわれわれとは[n]ちがった力を　持っている様じゃ[page]そなたなら　出来るかもしれん・・・[page]",
-  "en": ""
+  "en": "What!? You would go to the labyrinth for us?[page]It is true that you seem to have some power unlike our own.[page]Perhaps you could do it...[page]"
  },
  {
   "id": "e247:0008",
   "at": 1114,
   "jp": "あと　このペンダントのことなんだけど[n]これは　ホウリンの[n]大事な宝物だったんだ・・・[pause:16][page]でも　[pause:32]おまえに　渡しておくよ![page]",
-  "en": ""
+  "en": "Oh, and about this pendant... It was Houlin's precious treasure...[pause:16][page]But [pause:32]I'm handing it over to you![page]"
  },
  {
   "id": "e247:0009",
   "at": 1238,
   "jp": "くやしいけど　おまえが　特別な力を[n]持ってるのは　気づいていたよ[n]だから　ホウリンを　助けに行ってくれよ![page]",
-  "en": ""
+  "en": "It galls me, but I always knew you had some special power. So go save Houlin, okay!?[page]"
  },
  {
   "id": "e247:0010",
   "at": 1348,
   "jp": "ペンダントを　返してもらった!",
-  "en": ""
+  "en": "Got the pendant back!"
  },
  {
   "id": "e247:0011",
@@ -77,37 +77,37 @@
   "id": "e247:0012",
   "at": 1380,
   "jp": "今の妖精が　竜の迷宮の場所を[n]知ってたんじゃないのか?[page]",
-  "en": ""
+  "en": "Would that fairy just now not have known where the Dragon's Labyrinth is?[page]"
  },
  {
   "id": "e247:0013",
   "at": 1438,
   "jp": "なんか　自分ではない　[n]というような　顔をしてるな![page]",
-  "en": ""
+  "en": "You have a look on your face as if to say it was not you![page]"
  },
  {
   "id": "e247:0014",
   "at": 1494,
   "jp": "ウソをつくな![page]",
-  "en": ""
+  "en": "Do not lie to me![page]"
  },
  {
   "id": "e247:0015",
   "at": 1512,
   "jp": "おまえというやつは![page]",
-  "en": ""
+  "en": "How could you![page]"
  },
  {
   "id": "e247:0016",
   "at": 1536,
   "jp": "どうして　3枚の封印の証を[n]持ち去ったのじゃ[n]あれが　この宮殿になくては[page]3つのシンボルの　効果が消え・・・[n]また　竜の力の封印が　解けるではないか![n]なぜ　そんな事をするのじゃ![page]",
-  "en": ""
+  "en": "Why did you carry off all three pieces of the Proof of the Seal? If they are not in this palace...[page]the three symbols lose their effect, and the seal on the dragon's power will break again! Why would you do such a thing!?[page]"
  },
  {
   "id": "e247:0017",
   "at": 1720,
   "jp": "とにかく　[pause:32]3つの封印の証を[n]私に　返してもらうまでは[n]おまえとは　話す気にならん![page]",
-  "en": ""
+  "en": "In any case, [pause:32]until you return all three pieces of the Proof of the Seal, I have no wish to speak with you![page]"
  },
  {
   "id": "e247:0018",
@@ -120,7 +120,7 @@
   "id": "e247:0019",
   "at": 1850,
   "jp": "たしかに　封印の証を受け取った[n]しかし　なぜこんな事をやったのじゃ?[page]",
-  "en": ""
+  "en": "I have duly received the Proof of the Seal. But why did you do such a thing?[page]"
  },
  {
   "id": "e247:0020",
@@ -133,13 +133,13 @@
   "id": "e247:0021",
   "at": 1926,
   "jp": "おいらも　もう一度　迷宮に向かうから!![page]",
-  "en": ""
+  "en": "I'm heading back to the labyrinth too!![page]"
  },
  {
   "id": "e247:0022",
   "at": 1970,
   "jp": "こんな所まであがって来ちゃダメヨ[page]",
-  "en": ""
+  "en": "You mustn't come all the way up here![page]"
  },
  {
   "id": "e247:0023",
@@ -152,259 +152,259 @@
   "id": "e247:0024",
   "at": 2020,
   "jp": "キャッ!![pause:16]　何してるのっ![pause:16]?[page]",
-  "en": ""
+  "en": "Eek!! [pause:16]What are you doing![pause:16]?[page]"
  },
  {
   "id": "e247:0025",
   "at": 2056,
   "jp": "皇帝が　記憶を取り戻した!",
-  "en": ""
+  "en": "The Emperor's memory has returned!"
  },
  {
   "id": "e247:0026",
   "at": 2084,
   "jp": "おまえは　何者だ?[n]私は　いったいだれなんだ・・・[page]",
-  "en": ""
+  "en": "Who are you? And who in the world am I...?[page]"
  },
  {
   "id": "e247:0027",
   "at": 2138,
   "jp": "わたしったら　どうして[n]ここに?[page]",
-  "en": ""
+  "en": "Goodness me, what am I doing here?[page]"
  },
  {
   "id": "e247:0028",
   "at": 2174,
   "jp": "記憶が戻った[page]",
-  "en": ""
+  "en": "My memory has returned.[page]"
  },
  {
   "id": "e247:0029",
   "at": 2190,
   "jp": "それがどうかしたのか?[page]",
-  "en": ""
+  "en": "And what of it?[page]"
  },
  {
   "id": "e247:0030",
   "at": 2216,
   "jp": "そなたに　この3つのシンボルを授けよう![n]竜の迷宮を探し出し[n]魔力を封印してくれ・・・[page]",
-  "en": ""
+  "en": "I entrust these three symbols to you! Find the Dragon's Labyrinth and seal away the magic...[page]"
  },
  {
   "id": "e247:0031",
   "at": 2306,
   "jp": "封印してみせます![n]あきらめましょう",
-  "en": ""
+  "en": "I'll seal it, you'll see![n]Let's give up"
  },
  {
   "id": "e247:0032",
   "at": 2344,
   "jp": "そうじゃな・・・[n]確かに　どうすることも　出来ぬな・・・[page]",
-  "en": ""
+  "en": "You are right... There is truly nothing that can be done...[page]"
  },
  {
   "id": "e247:0033",
   "at": 2404,
   "jp": "3つのシンボルを手に入れた",
-  "en": ""
+  "en": "Got the three symbols!"
  },
  {
   "id": "e247:0034",
   "at": 2432,
   "jp": "1しゅうめが終わった[page]",
-  "en": ""
+  "en": "The first round is over.[page]"
  },
  {
   "id": "e247:0035",
   "at": 2456,
   "jp": "まあ　幼いそなたにこの国の問題を話しても[n]意味のないことじゃな・・・[page]",
-  "en": ""
+  "en": "Ah, but there is no point in telling a small child like you of this country's troubles...[page]"
  },
  {
   "id": "e247:0036",
   "at": 2528,
   "jp": "本当にそなたが[n]あの宝石を　探し出してくれたのか・・・[page]",
-  "en": ""
+  "en": "So it truly was you who found those gems...[page]"
  },
  {
   "id": "e247:0037",
   "at": 2586,
   "jp": "もしかして　そなたなら　[n]竜の力を封印できるかもしれん[page]",
-  "en": ""
+  "en": "Perhaps you are the one who could seal the dragon's power.[page]"
  },
  {
   "id": "e247:0038",
   "at": 2644,
   "jp": "これは　さらわれた女の子が[n]大切にしていた　ペンダントじゃ[page]",
-  "en": ""
+  "en": "This is the pendant that the abducted girl treasured.[page]"
  },
  {
   "id": "e247:0039",
   "at": 2706,
   "jp": "あの子を　救い出せたら[n]返してやっておくれ[page]",
-  "en": ""
+  "en": "If you are able to rescue her, please give it back to her.[page]"
  },
  {
   "id": "e247:0040",
   "at": 2752,
   "jp": "ペンダントを手に入れた!",
-  "en": ""
+  "en": "Got the pendant!"
  },
  {
   "id": "e247:0041",
   "at": 2778,
   "jp": "竜の力を　封印するには・・・[page]この3つのシンボルを　それぞれ[n]虎の石像には　虎のシンボルを[n]蛇の石像には　蛇のシンボルを[page]そして最後に　竜の石像に[n]竜のシンボルをはめ込むのじゃ[page]",
-  "en": ""
+  "en": "To seal the dragon's power...[page]Set the three symbols in place: the Tiger Symbol in the tiger statue, the Snake Symbol in the snake statue...[page]and finally, the Dragon Symbol in the dragon statue.[page]"
  },
  {
   "id": "e247:0042",
   "at": 2958,
   "jp": "虎のシンボルは　虎の石像に[n]蛇のシンボルは　蛇の石像に[n]竜のシンボルは　竜の石像に　はめ込むのじゃ[page]",
-  "en": ""
+  "en": "The Tiger Symbol goes in the tiger statue, the Snake Symbol in the snake statue, and the Dragon Symbol in the dragon statue.[page]"
  },
  {
   "id": "e247:0043",
   "at": 3060,
   "jp": "頼む　[pause:16]わたしは自分の娘ばかりを思い[n]大変なことを　してしまった[pause:16]・[pause:16]・[pause:16]・[pause:16][n]私は皇帝　[pause:32][pause:32]いや[pause:32]人間失格じゃ・・・[page]",
-  "en": ""
+  "en": "I beg you. [pause:16]I thought only of my own daughter, and did a terrible thing[pause:16].[pause:16].[pause:16].[pause:16][page]I am unfit to be emperor... [pause:32][pause:32]no, [pause:32]unfit to be a man...[page]"
  },
  {
   "id": "e247:0044",
   "at": 3182,
   "jp": "竜の力を　封印するには・・・[page]この3つのシンボルを　それぞれ[n]虎の石像には　虎のシンボルを[n]蛇の石像には　蛇のシンボルを[page]そして最後に　竜の石像に[n]竜のシンボルをはめ込むのじゃ[page]だが　あの迷宮には　竜の力により[n]人を迷わす　しかけが　されているから[n]まどわされない様に　気をつけるのじゃぞ[page]それでは　この3つのシンボルを[n]そなたに　たくそう[page]どうか　この　おろかな私のあやまちを[n]解決してきてくれ[n]頼む・・・[page]",
-  "en": ""
+  "en": "To seal the dragon's power...[page]Set the three symbols in place: the Tiger Symbol in the tiger statue, the Snake Symbol in the snake statue...[page]and finally, the Dragon Symbol in the dragon statue.[page]But the dragon's power has filled that labyrinth with tricks to lead people astray. Take care not to be deceived.[page]Now then, I entrust these three symbols to you.[page]Please, go and set right the mistake that I, in my foolishness, have made. I beg you...[page]"
  },
  {
   "id": "e247:0045",
   "at": 3594,
   "jp": "町の者も　記憶を無くしているようじゃ[n]彼らの記憶も　戻してやってくれぬか[page]",
-  "en": ""
+  "en": "It seems the townspeople have lost their memories as well. Would you bring theirs back, too?[page]"
  },
  {
   "id": "e247:0046",
   "at": 3670,
   "jp": "よくぞ　われらの記憶を　戻してくれた[n]礼を言うぞ[page]",
-  "en": ""
+  "en": "You have done well to bring back our memories. You have my thanks.[page]"
  },
  {
   "id": "e247:0047",
   "at": 3722,
   "jp": "この国に　オカリナがあると聞いて[n]やってきたのですが[n]オカリナについて　知りませんか?[page]",
-  "en": ""
+  "en": "I came because I heard that there is an ocarina in this country. Would you know anything about ocarinas?[page]"
  },
  {
   "id": "e247:0048",
   "at": 3812,
   "jp": "とおい昔は　オカリナも作られていたようだ　[n]だから　同じゲン料で作られた　[n]こっとうひんなら　あるらしいが[page]",
-  "en": ""
+  "en": "In the distant past, it seems, ocarinas were made here. So there is said to be an antique made of the same material, but...[page]"
  },
  {
   "id": "e247:0049",
   "at": 3922,
   "jp": "しかも今では　[n]この国に　しょく人がいなくなったので[n]ふたたび同じ物を　作ることも出来ない[page]",
-  "en": ""
+  "en": "What is more, there are no craftsmen left in this country now, so the same thing cannot be made again.[page]"
  },
  {
   "id": "e247:0050",
   "at": 4016,
   "jp": "どこかに　うでの良い　しょく人でもいれば[n]作れるかもしれんな[page]",
-  "en": ""
+  "en": "If there were a skilled craftsman somewhere, perhaps one could be made.[page]"
  },
  {
   "id": "e247:0051",
   "at": 4080,
   "jp": "たしかに　竜の封印を　受け取った[page]",
-  "en": ""
+  "en": "I have duly received the Dragon Seal.[page]"
  },
  {
   "id": "e247:0052",
   "at": 4116,
   "jp": "たしかに　虎の封印を　受け取った[page]",
-  "en": ""
+  "en": "I have duly received the Tiger Seal.[page]"
  },
  {
   "id": "e247:0053",
   "at": 4152,
   "jp": "たしかに　蛇の封印を　受け取った[page]",
-  "en": ""
+  "en": "I have duly received the Snake Seal.[page]"
  },
  {
   "id": "e247:0054",
   "at": 4188,
   "jp": "ふむ　これで　3枚の封印が　そろったな[n]竜の魔力も　消えたことだろう[page]",
-  "en": ""
+  "en": "Hm. With this, all three seals are together. The dragon's magic must surely have vanished.[page]"
  },
  {
   "id": "e247:0055",
   "at": 4260,
   "jp": "3枚の封印が　私の手元にあることが[n]必要なのじゃ[page]",
-  "en": ""
+  "en": "It is essential that the three seals remain in my keeping.[page]"
  },
  {
   "id": "e247:0056",
   "at": 4312,
   "jp": "きっと　魔力もとけ　ホウリンとやらも[n]助かるはずじゃ[page]",
-  "en": ""
+  "en": "Surely the magic will be undone, and this Houlin will be saved as well.[page]"
  },
  {
   "id": "e247:0057",
   "at": 4368,
   "jp": "そなたは　特別な力を　[n]秘めておるのかもしれんな[page]",
-  "en": ""
+  "en": "It may be that you hold some special power within you.[page]"
  },
  {
   "id": "e247:0058",
   "at": 4420,
   "jp": "そうだ　このカードを渡しておくよ[n]きっと迷宮で　役に立つと思うから[page]",
-  "en": ""
+  "en": "Oh yeah, take these cards with you. Bet they'll come in handy in the labyrinth.[page]"
  },
  {
   "id": "e247:0059",
   "at": 4490,
   "jp": "夢のカードを　3枚　手に入れた!",
-  "en": ""
+  "en": "Got 3 Dream Cards!"
  },
  {
   "id": "e247:0060",
   "at": 4524,
   "jp": "私の記憶を戻してくれたんじゃな![n]さすがは[name]じゃ![page]",
-  "en": ""
+  "en": "You have brought back my memory! I would expect no less of [name]![page]"
  },
  {
   "id": "e247:0061",
   "at": 4578,
   "jp": "記憶が戻ったわ![page]",
-  "en": ""
+  "en": "My memory has returned![page]"
  },
  {
   "id": "e247:0062",
   "at": 4598,
   "jp": "どうやら　オカリナを[n]手に入れたようじゃな![page]",
-  "en": ""
+  "en": "It seems you have obtained an ocarina![page]"
  },
  {
   "id": "e247:0063",
   "at": 4646,
   "jp": "オカリナは　見たことがないな[page]",
-  "en": ""
+  "en": "An ocarina? I have never seen one.[page]"
  },
  {
   "id": "e247:0064",
   "at": 4678,
   "jp": "3つの封印を　持って来なくば[n]子どもとはいえ　とらえることになるぞ![page]",
-  "en": ""
+  "en": "Bring me the three seals, or I shall have you seized, child though you are![page]"
  },
  {
   "id": "e247:0065",
   "at": 4750,
   "jp": "いけない子ね![page]",
-  "en": ""
+  "en": "You naughty child![page]"
  },
  {
   "id": "e247:0066",
   "at": 4768,
   "jp": "ウソに聞こえるかもしれないけど[n]あなたじゃないって　思ってたわ![page]",
-  "en": ""
+  "en": "This may sound like a lie, but I never thought it was you![page]"
  },
  {
   "id": "e247:0067",

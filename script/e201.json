@@ -3,7 +3,7 @@
   "id": "e201:0000",
   "at": 56,
   "jp": "知恵の書を手に入れた",
-  "en": ""
+  "en": "Got a Book of Wisdom!"
  },
  {
   "id": "e201:0001",
@@ -16,19 +16,19 @@
   "id": "e201:0002",
   "at": 98,
   "jp": "棚の上に[n]知恵の書が置いてある",
-  "en": ""
+  "en": "There is a Book of Wisdom on the shelf."
  },
  {
   "id": "e201:0003",
   "at": 130,
   "jp": "棚の上に[n]ワインのビンが置いてある",
-  "en": ""
+  "en": "There is a bottle of wine on the shelf."
  },
  {
   "id": "e201:0004",
   "at": 166,
   "jp": "しかし[n]高いところにあるので[n]届かない",
-  "en": ""
+  "en": "But it's up high, and you can't reach it."
  },
  {
   "id": "e201:0005",
@@ -41,13 +41,13 @@
   "id": "e201:0006",
   "at": 222,
   "jp": "・・・!?[n]こんなところに　本が置いてある",
-  "en": ""
+  "en": "...!?[n]There is a book here, of all places."
  },
  {
   "id": "e201:0007",
   "at": 266,
   "jp": "棚をゆらす[n]何もしない",
-  "en": ""
+  "en": "Shake the shelf[n]Do nothing"
  },
  {
   "id": "e201:0008",
@@ -74,13 +74,13 @@
   "id": "e201:0011",
   "at": 342,
   "jp": "ギリギリで　届かない[n]もう少しで　届きそうだが・・・",
-  "en": ""
+  "en": "It's just barely out of reach.[n]Only a little more and you'd have it..."
  },
  {
   "id": "e201:0012",
   "at": 396,
   "jp": "・・・!?[n]ビンを　落として[n]わってしまった",
-  "en": ""
+  "en": "...!?[n]You knocked the bottle down and broke it."
  },
  {
   "id": "e201:0013",
@@ -93,25 +93,25 @@
   "id": "e201:0014",
   "at": 454,
   "jp": "・・・!?[n]タルの中から　精霊が現れた",
-  "en": ""
+  "en": "...!?[n]A spirit appeared from inside the barrel."
  },
  {
   "id": "e201:0015",
   "at": 494,
   "jp": "ん?[n]ワインが　欲しいのかね?",
-  "en": ""
+  "en": "Hm?[n]Is it wine you're after?"
  },
  {
   "id": "e201:0016",
   "at": 526,
   "jp": "・・・仕方がない[n]私と　カードゲームをしてくれたら[n]タルの中のワインをあげよう",
-  "en": ""
+  "en": "...Oh, very well. If you'll play a card game with me, I shall give you the wine in the barrel."
  },
  {
   "id": "e201:0017",
   "at": 606,
   "jp": "どうかね?",
-  "en": ""
+  "en": "How about it?"
  },
  {
   "id": "e201:0018",
@@ -124,25 +124,25 @@
   "id": "e201:0019",
   "at": 636,
   "jp": "ん?　どうやら[n]ワインのビンを取るのに[n]届かないようだね",
-  "en": ""
+  "en": "Hm? It seems you can't quite reach that bottle of wine."
  },
  {
   "id": "e201:0020",
   "at": 694,
   "jp": "・・・とは　言うものの[n]君は　カードが[n]足りないようだね",
-  "en": ""
+  "en": "...Having said that, it seems you don't have enough cards."
  },
  {
   "id": "e201:0021",
   "at": 752,
   "jp": "では　取りあえず[n]これを　受け取りなさい",
-  "en": ""
+  "en": "Then, for the time being, please accept this."
  },
  {
   "id": "e201:0022",
   "at": 794,
   "jp": "力のカードを　手に入れた",
-  "en": ""
+  "en": "Got a Strength Card!"
  },
  {
   "id": "e201:0023",
@@ -155,7 +155,7 @@
   "id": "e201:0024",
   "at": 834,
   "jp": "ん?　いらないのか・・・",
-  "en": ""
+  "en": "Hm? You don't want any? I see..."
  },
  {
   "id": "e201:0025",

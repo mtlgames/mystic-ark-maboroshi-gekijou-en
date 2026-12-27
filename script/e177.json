@@ -3,19 +3,19 @@
   "id": "e177:0000",
   "at": 126,
   "jp": "とびらは　凍りついていて[n]開きそうにない",
-  "en": ""
+  "en": "The door is frozen over, and it doesn't look like it will open."
  },
  {
   "id": "e177:0001",
   "at": 168,
   "jp": "たいまつに　火がついていない",
-  "en": ""
+  "en": "The torch is not lit."
  },
  {
   "id": "e177:0002",
   "at": 198,
   "jp": "勇気のアークを[n]たいまつに宿した",
-  "en": ""
+  "en": "Placed the Courage Ark in the torch."
  },
  {
   "id": "e177:0003",
@@ -28,13 +28,13 @@
   "id": "e177:0004",
   "at": 266,
   "jp": "たいまつの火で[n]とびらの氷が　とけはじめた",
-  "en": ""
+  "en": "The torch's flame began to melt the ice on the door."
  },
  {
   "id": "e177:0005",
   "at": 310,
   "jp": "たいまつに　火がついた",
-  "en": ""
+  "en": "The torch is now lit."
  },
  {
   "id": "e177:0006",
@@ -46,7 +46,7 @@
   "id": "e177:0007",
   "at": 336,
   "jp": "じゃあ　私のカードを[n]少し　分けてあげよう",
-  "en": ""
+  "en": "Then I'll share a few of my cards with you."
  },
  {
   "id": "e177:0008",
@@ -66,7 +66,7 @@
   "id": "e177:0010",
   "at": 430,
   "jp": "勇気のアークを[n]とびらに宿した",
-  "en": ""
+  "en": "Placed the Courage Ark in the door."
  },
  {
   "id": "e177:0011",
@@ -86,7 +86,7 @@
   "id": "e177:0013",
   "at": 522,
   "jp": "触れてみる[n]やめておく",
-  "en": ""
+  "en": "Touch it[n]Leave it alone"
  },
  {
   "id": "e177:0014",
@@ -105,49 +105,49 @@
   "id": "e177:0016",
   "at": 584,
   "jp": "これなら[n]ボクの　火の力で[n]氷を　とかせるかも?",
-  "en": ""
+  "en": "Hey, maybe I can melt this ice with my fire power?"
  },
  {
   "id": "e177:0017",
   "at": 634,
   "jp": "とにかく　やってみるよ",
-  "en": ""
+  "en": "Anyway, lemme try!"
  },
  {
   "id": "e177:0018",
   "at": 658,
   "jp": "・・・ダメだ[n]ボクの　火の力は[n]出し続けられないんだ",
-  "en": ""
+  "en": "...It's no good![n]I can't keep my fire power going for long."
  },
  {
   "id": "e177:0019",
   "at": 712,
   "jp": "もっと　じっくり[n]ねつを与えないと[n]氷は　とけないよ",
-  "en": ""
+  "en": "The ice won't melt unless we heat it up nice and slow."
  },
  {
   "id": "e177:0020",
   "at": 766,
   "jp": "何か[n]火を　燃やし続けられる物があると[n]いいんだけどな・・・",
-  "en": ""
+  "en": "If only we had something that'd keep on burning..."
  },
  {
   "id": "e177:0021",
   "at": 828,
   "jp": "そのたいまつに　ボクが火をつければ[n]とびらについた氷を[n]とかすことができるね",
-  "en": ""
+  "en": "If I light that torch, we can melt the ice on the door!"
  },
  {
   "id": "e177:0022",
   "at": 906,
   "jp": "これなら[n]うまく　いきそうかも?[n]よし　やってみよう",
-  "en": ""
+  "en": "Hey, this just might work![n]Okay, lemme try!"
  },
  {
   "id": "e177:0023",
   "at": 960,
   "jp": "しかし[n]とびらについた氷は[n]まるで　とけない・・・",
-  "en": ""
+  "en": "But the ice on the door isn't melting at all..."
  },
  {
   "id": "e177:0024",
@@ -174,7 +174,7 @@
   "id": "e177:0027",
   "at": 1064,
   "jp": "たいまつに　火をつけたよ[n]これで　じっくり[n]とびらの氷を　とかせるよ",
-  "en": ""
+  "en": "I lit the torch! Now we can melt the ice on the door nice and slow."
  },
  {
   "id": "e177:0028",
@@ -187,25 +187,25 @@
   "id": "e177:0029",
   "at": 1172,
   "jp": "・・・!?[n]ランプから　火の精霊が現れた",
-  "en": ""
+  "en": "...!?[n]A fire spirit appeared from the lamp."
  },
  {
   "id": "e177:0030",
   "at": 1214,
   "jp": "ねえ[n]少し　カードゲームで[n]私に力をくれない?",
-  "en": ""
+  "en": "Say, won't you give me a little strength with a card game?"
  },
  {
   "id": "e177:0031",
   "at": 1262,
   "jp": "長い間[n]明かりを　ともし続けていると[n]つかれちゃってさ",
-  "en": ""
+  "en": "Keep a light burning as long as I have, and you get so very tired, you know."
  },
  {
   "id": "e177:0032",
   "at": 1318,
   "jp": "お願いします",
-  "en": ""
+  "en": "Please, if you would."
  },
  {
   "id": "e177:0033",
@@ -218,73 +218,73 @@
   "id": "e177:0034",
   "at": 1346,
   "jp": "おや[n]カードが足りないみたいよ",
-  "en": ""
+  "en": "Oh my. It looks like you don't have enough cards."
  },
  {
   "id": "e177:0035",
   "at": 1378,
   "jp": "じゃあまた　お願いね",
-  "en": ""
+  "en": "Well, play with me some other time, won't you?"
  },
  {
   "id": "e177:0036",
   "at": 1400,
   "jp": "ありがとう[n]少し　元気が出てきたわ",
-  "en": ""
+  "en": "Thank you. I feel a little livelier now."
  },
  {
   "id": "e177:0037",
   "at": 1436,
   "jp": "お手やわらかに　おねがいね",
-  "en": ""
+  "en": "Do go easy on me, won't you?"
  },
  {
   "id": "e177:0038",
   "at": 1464,
   "jp": "しょこが　冷凍保じょん室でしゅ[n]しゃっき　博しぇの言ってた体が[n]保じょんしゃれているところでしゅ",
-  "en": ""
+  "en": "That's the freezer room. The body the Doctor jusht told us about is being kept in there."
  },
  {
   "id": "e177:0039",
   "at": 1562,
   "jp": "しかし　とびらが[n]凍りついていて[n]ビクともしましぇん",
-  "en": ""
+  "en": "But the door is frozen sho hard, it won't budge."
  },
  {
   "id": "e177:0040",
   "at": 1616,
   "jp": "おかしいでしゅね・・・",
-  "en": ""
+  "en": "Thish is strange..."
  },
  {
   "id": "e177:0041",
   "at": 1640,
   "jp": "とびらについた氷を[n]火で　とかしぇば[n]開けられしょうでしゅが・・・",
-  "en": ""
+  "en": "If we could jusht melt the ice on the door with fire, I think we could open it..."
  },
  {
   "id": "e177:0042",
   "at": 1708,
   "jp": "確か　ママしゃんが[n]たいまつを　持っていたような・・・",
-  "en": ""
+  "en": "I think Mama-shan had a torch, yesh..."
  },
  {
   "id": "e177:0043",
   "at": 1764,
   "jp": "やった![n]これで　とびらが開きましゅね[n]ありがとうございましゅ",
-  "en": ""
+  "en": "Yay! Now the door will open! Thank you sho much!"
  },
  {
   "id": "e177:0044",
   "at": 1828,
   "jp": "では　おしゃきにでしゅ・・・",
-  "en": ""
+  "en": "Well then, pleashe excuse me for going in first..."
  },
  {
   "id": "e177:0045",
   "at": 1858,
   "jp": "んしょ!　んしょ![n]やっぱり　開かないや・・・",
-  "en": ""
+  "en": "Hnngh! Hnngh![n]It jusht won't open after all..."
  },
  {
   "id": "e177:0046",
@@ -304,7 +304,7 @@
   "id": "e177:0048",
   "at": 1970,
   "jp": "お礼に　カードをあげるわ",
-  "en": ""
+  "en": "I'll give you a card as thanks."
  },
  {
   "id": "e177:0049",
@@ -317,37 +317,37 @@
   "id": "e177:0050",
   "at": 2028,
   "jp": "んしょ!　んしょ![n]フーッ　とりあえず[n]ここに　置いておくか・・・",
-  "en": ""
+  "en": "Hnngh! Hnngh![n]Phew... I'll jusht leave it here for now..."
  },
  {
   "id": "e177:0051",
   "at": 2096,
   "jp": "あっ!　[name]しゃん・・・",
-  "en": ""
+  "en": "Oh! [name]-shan..."
  },
  {
   "id": "e177:0052",
   "at": 2120,
   "jp": "えっ?　この箱が[n]何かでしゅって?",
-  "en": ""
+  "en": "Huh? You want to know what thish crate is?"
  },
  {
   "id": "e177:0053",
   "at": 2156,
   "jp": "この箱には　実験室でいらなくなった[n]ガラクタが　入っているんでしゅ",
-  "en": ""
+  "en": "Thish crate is full of junk we don't need in the laboratory anymore."
  },
  {
   "id": "e177:0054",
   "at": 2224,
   "jp": "博しぇに　しょうこに運ぶように[n]言われたのでしゅが[n]多くて　こまっていたんでしゅ",
-  "en": ""
+  "en": "The Doctor told me to take it all to the storeroom, but there's sho much of it, I didn't know what to do."
  },
  {
   "id": "e177:0055",
   "at": 2306,
   "jp": "これ以上　ムリなので[n]いっしょのこと　下しゅいに・・・",
-  "en": ""
+  "en": "I can't carry any more, sho maybe I'll jusht dump it in the sew..."
  },
  {
   "id": "e177:0056",
@@ -360,7 +360,7 @@
   "id": "e177:0057",
   "at": 2388,
   "jp": "あっ!　何でもないでしゅ[n]今　言ったことは[n]聞かなかったことにして下しゃい",
-  "en": ""
+  "en": "Oh! It's nothing! Pleashe pretend you didn't hear what I said jusht now!"
  },
  {
   "id": "e177:0058",
@@ -373,24 +373,24 @@
   "id": "e177:0059",
   "at": 2484,
   "jp": "R209木箱[n]何もしない",
-  "en": ""
+  "en": "R209 crate[n]Do nothing"
  },
  {
   "id": "e177:0060",
   "at": 2510,
   "jp": "フラグオン",
-  "en": ""
+  "en": "Flag on."
  },
  {
   "id": "e177:0061",
   "at": 2522,
   "jp": "へへーん　私の勝ちだよ[n]じゃあね",
-  "en": ""
+  "en": "Heh heh! I win![n]See you!"
  },
  {
   "id": "e177:0062",
   "at": 2556,
   "jp": "すごいね[n]私と　ごかくに勝負できるなんて",
-  "en": ""
+  "en": "My, that's impressive. You played me to a draw!"
  }
 ]

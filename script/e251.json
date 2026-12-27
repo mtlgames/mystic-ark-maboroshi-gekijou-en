@@ -539,19 +539,19 @@
   "id": "e251:0088",
   "at": 758,
   "jp": "へびのあたまの　せきぞうがある",
-  "en": ""
+  "en": "There is a stone statue of a snake's head."
  },
  {
   "id": "e251:0089",
   "at": 790,
   "jp": "へびのかたちをしている[n]たまを　ひろった",
-  "en": ""
+  "en": "Picked up a ball shaped like a snake."
  },
  {
   "id": "e251:0090",
   "at": 832,
   "jp": "竜のあたまの　せきぞうがある",
-  "en": ""
+  "en": "There is a stone statue of a dragon's head."
  },
  {
   "id": "e251:0091",
@@ -564,7 +564,7 @@
   "id": "e251:0092",
   "at": 902,
   "jp": "虎のあたまの　せきぞうがある",
-  "en": ""
+  "en": "There is a stone statue of a tiger's head."
  },
  {
   "id": "e251:0093",
@@ -577,25 +577,25 @@
   "id": "e251:0094",
   "at": 972,
   "jp": "アンテクの記憶へ[n]ホウリンの記憶へ[n]次のページ",
-  "en": ""
+  "en": "To the antique shop memory[n]To Houlin's memory[n]Next page"
  },
  {
   "id": "e251:0095",
   "at": 1020,
   "jp": "コウライの記憶へ[n]チョニンの記憶へ[n]次のページ",
-  "en": ""
+  "en": "To Koulai's memory[n]To the townsfolk's memory[n]Next page"
  },
  {
   "id": "e251:0096",
   "at": 1068,
   "jp": "皇帝の記憶へ[n]妖精の記憶へ[n]次のページ",
-  "en": ""
+  "en": "To the Emperor's memory[n]To the fairy's memory[n]Next page"
  },
  {
   "id": "e251:0097",
   "at": 1108,
   "jp": "金色のコケへ[n]記憶を全部取ったことにする",
-  "en": ""
+  "en": "To the Golden Moss[n]Count all memories as found"
  },
  {
   "id": "e251:0098",

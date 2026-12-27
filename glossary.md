@@ -133,7 +133,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | アークブレード | Arkblade | 16 | | Ark Blade |
 | 鉄の剣 | Iron Sword | 16 | | |
 | 木の皿 | Wooden Dish | 16 | | |
-| ビン | bottle | 16 | | |
+| ビン | bottle / vase | 16 | 花ビン = vase | |
 | 壊れたランプ | Broken Lamp | 16 | | |
 | チラシ | flyer | 16 | | leaflet |
 | レコード | record | 16 | | |

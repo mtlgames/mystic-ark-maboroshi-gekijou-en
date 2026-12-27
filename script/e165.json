@@ -3,25 +3,25 @@
   "id": "e165:0000",
   "at": 32,
   "jp": "コンドルの像がある",
-  "en": ""
+  "en": "There is a condor statue."
  },
  {
   "id": "e165:0001",
   "at": 52,
   "jp": "月の石を[n]コンドルの像に　はめ込んだ",
-  "en": ""
+  "en": "You fitted the Moon Stone into the condor statue."
  },
  {
   "id": "e165:0002",
   "at": 90,
   "jp": "モンストロルムが変身した[n]オオカミ男を倒した",
-  "en": ""
+  "en": "You defeated the wolfman that Monstrorum had turned into."
  },
  {
   "id": "e165:0003",
   "at": 136,
   "jp": "今は　あのオオカミ男[n]何とかすることが　先決だ",
-  "en": ""
+  "en": "Dealing with that wolfman comes first."
  },
  {
   "id": "e165:0004",

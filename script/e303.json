@@ -3,43 +3,43 @@
   "id": "e303:0000",
   "at": 36,
   "jp": "今からでも　おそくない[n]こっちの世界に来るんだ　[name]![pause:16][pause:16][page]",
-  "en": ""
+  "en": "It's still not too late.[n]Come over to my side, [name]![pause:16][pause:16][page]"
  },
  {
   "id": "e303:0001",
   "at": 96,
   "jp": "フッ[pause:16][n]あくまで　希望をすてないと言うのか・[pause:16]・[pause:16]・[pause:16][page]",
-  "en": ""
+  "en": "Heh.[pause:16] So you refuse to abandon hope, whatever happens[pause:16].[pause:16].[pause:16].[page]"
  },
  {
   "id": "e303:0002",
   "at": 154,
   "jp": "それなら　私も　全力で[n]相手をしなければ　失礼だな[page]",
-  "en": ""
+  "en": "In that case, it would be rude of me not to face you with everything I have.[page]"
  },
  {
   "id": "e303:0003",
   "at": 208,
   "jp": "ほほぉ[n]君もカードを　持っているのか[pause:16][pause:16][n]しかし　[pause:16]私のカードに通用するかな?[page]",
-  "en": ""
+  "en": "Oho. So you have cards too, do you?[pause:16][pause:16][n]But[pause:16] will they be any use against mine?[page]"
  },
  {
   "id": "e303:0004",
   "at": 290,
   "jp": "まずは　このカードで勝負だ!",
-  "en": ""
+  "en": "Let us begin with this card!"
  },
  {
   "id": "e303:0005",
   "at": 320,
   "jp": "ハッハッハ!![n]こいつの冷気で　こごえてしまえ![page]",
-  "en": ""
+  "en": "Ha ha ha!![n]Freeze in its icy blast![page]"
  },
  {
   "id": "e303:0006",
   "at": 372,
   "jp": "ボクに　まかせて![n]この冷気を　止めてみせるよ![page]",
-  "en": ""
+  "en": "Leave it to me![n]I'll stop this cold, you'll see![page]"
  },
  {
   "id": "e303:0007",
@@ -69,7 +69,7 @@
   "id": "e303:0011",
   "at": 432,
   "jp": "7つの力を　手に入れてしまうとは・[pause:16]・[pause:16]・[pause:16][page]",
-  "en": ""
+  "en": "To think you've gained all seven powers[pause:16].[pause:16].[pause:16].[page]"
  },
  {
   "id": "e303:0012",

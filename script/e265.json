@@ -10,13 +10,13 @@
   "id": "e265:0001",
   "at": 214,
   "jp": "ぶっそうだから　[n]怪しい[奴$0352]を通すわけにはいかんのだ![page]",
-  "en": ""
+  "en": "It's not safe these days, so I can't let anybody suspicious through![page]"
  },
  {
   "id": "e265:0002",
   "at": 270,
   "jp": "関係の無い者を通すわけにはいかん[page]",
-  "en": ""
+  "en": "I can't let anybody through who's got no business here.[page]"
  },
  {
   "id": "e265:0003",
@@ -29,7 +29,7 @@
   "id": "e265:0004",
   "at": 336,
   "jp": "像が炎につつまれている[page]",
-  "en": ""
+  "en": "The statue is engulfed in flames.[page]"
  },
  {
   "id": "e265:0005",
@@ -77,13 +77,13 @@
   "id": "e265:0011",
   "at": 506,
   "jp": "こうかがない[page]",
-  "en": ""
+  "en": "It has no effect.[page]"
  },
  {
   "id": "e265:0012",
   "at": 522,
   "jp": "いみがない[page]",
-  "en": ""
+  "en": "There's no point.[page]"
  },
  {
   "id": "e265:0013",
@@ -96,31 +96,31 @@
   "id": "e265:0014",
   "at": 550,
   "jp": "木で出来た像がある　右ゆびの所に[n]何かでけずり取られたようなアトがある[page]",
-  "en": ""
+  "en": "There is a wooden statue. A finger on its right hand has a mark, as if something was scraped off.[page]"
  },
  {
   "id": "e265:0015",
   "at": 624,
   "jp": "木で出来た像がある　カブトの所に[n]何かむしり取られたようなアトがある[page]",
-  "en": ""
+  "en": "There is a wooden statue. Its helmet has a mark, as if something was torn off.[page]"
  },
  {
   "id": "e265:0016",
   "at": 696,
   "jp": "カブトにダイヤを戻した",
-  "en": ""
+  "en": "You put the diamond back in the helmet."
  },
  {
   "id": "e265:0017",
   "at": 720,
   "jp": "指にルビーのユビワを戻した",
-  "en": ""
+  "en": "You put the Ruby Ring back on the finger."
  },
  {
   "id": "e265:0018",
   "at": 748,
   "jp": "だめだめ!![n]ここを通すわけにはいかないナリよ![page]",
-  "en": ""
+  "en": "No, no!! I can't let you through here, indeed![page]"
  },
  {
   "id": "e265:0019",
@@ -147,37 +147,37 @@
   "id": "e265:0022",
   "at": 934,
   "jp": "ずいぶんと私の仕事の邪魔を[n]してくれているようだね[page]",
-  "en": ""
+  "en": "It seems you have been getting in the way of my work a great deal.[page]"
  },
  {
   "id": "e265:0023",
   "at": 988,
   "jp": "フハハハハハハ[page]",
-  "en": ""
+  "en": "Fwa ha ha ha ha ha ha![page]"
  },
  {
   "id": "e265:0024",
   "at": 1006,
   "jp": "君のことをうたがってるワケじゃないんだ[n]まあ　気を悪くしないでくれ[page]",
-  "en": ""
+  "en": "It's not like I suspect you or anything. So, y'know, no hard feelings.[page]"
  },
  {
   "id": "e265:0025",
   "at": 1076,
   "jp": "その装飾品は行方不明になっていたんだ　[n]よく見つけ出してくれたね　[n]皇帝もおどろかれることだろう[page]",
-  "en": ""
+  "en": "Those ornaments had gone missing. Nice work tracking them down! The Emperor's going to be amazed.[page]"
  },
  {
   "id": "e265:0026",
   "at": 1176,
   "jp": "でも　だれのしわざだったんだろうな・・・[page]",
-  "en": ""
+  "en": "I wonder who did it, though...[page]"
  },
  {
   "id": "e265:0027",
   "at": 1220,
   "jp": "だれがやったか　[pause:16]左の像も　[pause:8]右の像も　[pause:16][n]付いてた宝石を取られたんだ![pause:16][n]けしからんだろう?[page]",
-  "en": ""
+  "en": "I don't know who it was,[pause:16] but the left statue[pause:8] and the right statue[pause:16] both had their jewels stolen![pause:16] Disgraceful, isn't it?[page]"
  },
  {
   "id": "e265:0028",
@@ -190,19 +190,19 @@
   "id": "e265:0029",
   "at": 1362,
   "jp": "そっちの負けだから　[n]皇帝には取り合わないよ![page]",
-  "en": ""
+  "en": "You lost, so no word to the Emperor for you![page]"
  },
  {
   "id": "e265:0030",
   "at": 1412,
   "jp": "まあ　盗まれた物を取り戻してきてくれよ[n]そうすれば　皇帝も取り合ってくれるよ[n]たぶん・・・[page]",
-  "en": ""
+  "en": "Well, go and get the stolen goods back. Then the Emperor will hear you out. Probably...[page]"
  },
  {
   "id": "e265:0031",
   "at": 1506,
   "jp": "負けてしまった・・・[n]しかたない　皇帝に話して来よう[page]",
-  "en": ""
+  "en": "I lost...[n]Oh, well. I'll go and talk to the Emperor.[page]"
  },
  {
   "id": "e265:0032",
@@ -243,13 +243,13 @@
   "id": "e265:0037",
   "at": 1840,
   "jp": "勇気のカードを　1枚　手に入れた[page]",
-  "en": ""
+  "en": "Got 1 Courage Card![page]"
  },
  {
   "id": "e265:0038",
   "at": 1876,
   "jp": "知恵のカードを　1枚　手に入れた[page]",
-  "en": ""
+  "en": "Got 1 Wisdom Card![page]"
  },
  {
   "id": "e265:0039",
@@ -304,7 +304,7 @@
   "id": "e265:0046",
   "at": 2172,
   "jp": "おう君か![n]どうだ　盗まれた宝石は探してみた?[page]",
-  "en": ""
+  "en": "Oh, it's you![n]So, had a look for those stolen jewels?[page]"
  },
  {
   "id": "e265:0047",
@@ -317,13 +317,13 @@
   "id": "e265:0048",
   "at": 2282,
   "jp": "オレに勝ってもダメだってことは[n]バレちゃったけど[n]気ばらしにまた　カードで勝負するか?[page]",
-  "en": ""
+  "en": "You've figured out that beating me won't get you anywhere. But how about another card game, just for a change of pace?[page]"
  },
  {
   "id": "e265:0049",
   "at": 2372,
   "jp": "なんか　だましちゃたみたいで[n]気がひけるなー[page]",
-  "en": ""
+  "en": "I feel kind of bad, like I tricked you or something.[page]"
  },
  {
   "id": "e265:0050",
@@ -350,7 +350,7 @@
   "id": "e265:0053",
   "at": 2590,
   "jp": "何を　君はやったんだよ![pause:8]?[pause:16][n]カードで勝負したなかじゃないか!![pause:16][page]",
-  "en": ""
+  "en": "What did you go and do![pause:8]?[pause:16][n]I thought we were card buddies!![pause:16][page]"
  },
  {
   "id": "e265:0054",
@@ -363,13 +363,13 @@
   "id": "e265:0055",
   "at": 2704,
   "jp": "?・・・[n]オレはだれなんだ?[page]",
-  "en": ""
+  "en": "?...[n]Who am I?[page]"
  },
  {
   "id": "e265:0056",
   "at": 2736,
   "jp": "どこなんだここは?[page]",
-  "en": ""
+  "en": "Where is this place?[page]"
  },
  {
   "id": "e265:0057",
@@ -424,7 +424,7 @@
   "id": "e265:0064",
   "at": 2964,
   "jp": "これには皇帝も頭をなやましてるんだ[page]",
-  "en": ""
+  "en": "Even the Emperor's racking his brains over this one.[page]"
  },
  {
   "id": "e265:0065",
@@ -563,7 +563,7 @@
   "id": "e265:0084",
   "at": 3172,
   "jp": "残りの2まいだよ　どっちにする?",
-  "en": ""
+  "en": "Two cards left. Which'll it be?"
  },
  {
   "id": "e265:0085",

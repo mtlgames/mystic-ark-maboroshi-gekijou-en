@@ -3,85 +3,85 @@
   "id": "e101:0000",
   "at": 142,
   "jp": "「月が12　星が3　太陽が6[n]　　そして山が9　数字は時をきざむ」[n]　と石板に書かれている",
-  "en": ""
+  "en": "\"The Moon at 12, the Star at 3,[n]the Sun at 6, and the Mountain at 9.[n]The numbers mark the hours.\"[page]So reads the stone tablet."
  },
  {
   "id": "e101:0001",
   "at": 234,
   "jp": "山の石が　はめこまれた[pause:32]",
-  "en": ""
+  "en": "The Mountain Stone fits into place.[pause:32]"
  },
  {
   "id": "e101:0002",
   "at": 260,
   "jp": "星の石が　はめこまれた[pause:32]",
-  "en": ""
+  "en": "The Star Stone fits into place.[pause:32]"
  },
  {
   "id": "e101:0003",
   "at": 286,
   "jp": "太陽の石が　はめこまれた[pause:32]",
-  "en": ""
+  "en": "The Sun Stone fits into place.[pause:32]"
  },
  {
   "id": "e101:0004",
   "at": 314,
   "jp": "家の　とびらが開いた[pause:32]",
-  "en": ""
+  "en": "The door of the house opened.[pause:32]"
  },
  {
   "id": "e101:0005",
   "at": 338,
   "jp": "石の数が　たりないようだ",
-  "en": ""
+  "en": "It seems there aren't enough stones."
  },
  {
   "id": "e101:0006",
   "at": 364,
   "jp": "カギが　かかっている",
-  "en": ""
+  "en": "It's locked."
  },
  {
   "id": "e101:0007",
   "at": 386,
   "jp": "「ピクシーの家」[n]と書かれている",
-  "en": ""
+  "en": "It says,[n]\"The Pixies' House.\""
  },
  {
   "id": "e101:0008",
   "at": 420,
   "jp": "よく見ると[n]「石板に　石をはめれば開く」[n]と書かれている",
-  "en": ""
+  "en": "A closer look shows the words[n]\"Set the stones in the tablet to open.\""
  },
  {
   "id": "e101:0009",
   "at": 478,
   "jp": "右の石板に　石をはめれば　開くようだ",
-  "en": ""
+  "en": "It seems the door will open if you set stones in the tablet on the right."
  },
  {
   "id": "e101:0010",
   "at": 516,
   "jp": "オレは　石の精霊だ",
-  "en": ""
+  "en": "I'm a stone spirit."
  },
  {
   "id": "e101:0011",
   "at": 536,
   "jp": "とびらから　木の精霊が現れた",
-  "en": ""
+  "en": "A wood spirit appeared from the door."
  },
  {
   "id": "e101:0012",
   "at": 566,
   "jp": "ほほぉ　おじょうちゃん[n]わたしが　見えるのだね?",
-  "en": ""
+  "en": "Oho! So you can see me, can you, young lady?"
  },
  {
   "id": "e101:0013",
   "at": 616,
   "jp": "ふつうの人間が　この中に　入るには[n]太陽と　星と　山の石が必要なんだ",
-  "en": ""
+  "en": "For an ordinary human to go inside, the Sun, the Star and the Mountain Stone are needed, you see."
  },
  {
   "id": "e101:0014",
@@ -93,7 +93,7 @@
   "id": "e101:0015",
   "at": 688,
   "jp": "[pause:32]って　もうカードが　持てないみたいだな[n]今あるカードを　強くしたらどうだ?",
-  "en": ""
+  "en": "[pause:32]Wait, looks like you can't hold any more cards! Why not make the ones you've got stronger?"
  },
  {
   "id": "e101:0016",
@@ -119,7 +119,7 @@
   "id": "e101:0019",
   "at": 804,
   "jp": "カードを手に入れた",
-  "en": ""
+  "en": "Got a card!"
  },
  {
   "id": "e101:0020",
@@ -146,49 +146,49 @@
   "id": "e101:0023",
   "at": 874,
   "jp": "右に星の石をはめる[n]右に山の石をはめる[n]右に太陽の石をはめる",
-  "en": ""
+  "en": "Star Stone on the right[n]Mountain Stone on the right[n]Sun Stone on the right"
  },
  {
   "id": "e101:0024",
   "at": 936,
   "jp": "下に山の石をはめる[n]下に太陽の石をはめる",
-  "en": ""
+  "en": "Mountain Stone at the bottom[n]Sun Stone at the bottom"
  },
  {
   "id": "e101:0025",
   "at": 978,
   "jp": "下に星の石をはめる[n]下に太陽の石をはめる",
-  "en": ""
+  "en": "Star Stone at the bottom[n]Sun Stone at the bottom"
  },
  {
   "id": "e101:0026",
   "at": 1020,
   "jp": "下に星の石をはめる[n]下に山の石をはめる",
-  "en": ""
+  "en": "Star Stone at the bottom[n]Mountain Stone at the bottom"
  },
  {
   "id": "e101:0027",
   "at": 1060,
   "jp": "左に星の石をはめる",
-  "en": ""
+  "en": "Star Stone on the left"
  },
  {
   "id": "e101:0028",
   "at": 1080,
   "jp": "左に山の石をはめる",
-  "en": ""
+  "en": "Mountain Stone on the left"
  },
  {
   "id": "e101:0029",
   "at": 1100,
   "jp": "左に太陽の石をはめる",
-  "en": ""
+  "en": "Sun Stone on the left"
  },
  {
   "id": "e101:0030",
   "at": 1122,
   "jp": "・[pause:32]・[pause:32]・[pause:32]とびらは開かない",
-  "en": ""
+  "en": ".[pause:32].[pause:32].[pause:32]The door won't open."
  },
  {
   "id": "e101:0031",
@@ -249,19 +249,19 @@
   "id": "e101:0040",
   "at": 1190,
   "jp": "となりの　石に住んでいる　精霊と[n]勝負しているんだが　なかなか勝てないんだ",
-  "en": ""
+  "en": "I keep playing the spirit who lives in the stone next door, but I can hardly ever win."
  },
  {
   "id": "e101:0041",
   "at": 1266,
   "jp": "きっと　ズルをしているに　ちがいない",
-  "en": ""
+  "en": "He's cheating. He's just gotta be!"
  },
  {
   "id": "e101:0042",
   "at": 1304,
   "jp": "何かズルを考えているようだ",
-  "en": ""
+  "en": "The spirit seems to be thinking up some way to cheat."
  },
  {
   "id": "e101:0043",
@@ -297,91 +297,91 @@
   "id": "e101:0048",
   "at": 1342,
   "jp": "石の下に精霊の気配を感じる",
-  "en": ""
+  "en": "You sense a spirit under the stone."
  },
  {
   "id": "e101:0049",
   "at": 1370,
   "jp": "石を動かす[n]耳をかたむける[n]さわらない",
-  "en": ""
+  "en": "Move the stone[n]Listen closely[n]Don't touch it"
  },
  {
   "id": "e101:0050",
   "at": 1410,
   "jp": "・[pause:16]・[pause:16]・[pause:16]んぁ[pause:32][n]せっかく　気持ち良く　寝ていたのに[n]なんてことするんだ!",
-  "en": ""
+  "en": ".[pause:16].[pause:16].[pause:16]Mwuh?[pause:32][n]I was having such a nice sleep! What'd you have to go and do that for!?"
  },
  {
   "id": "e101:0051",
   "at": 1488,
   "jp": "オレは土の精霊[n]トレントみたいに　ねぼすけじゃないから[n]すぐに　目がさめるんだ",
-  "en": ""
+  "en": "I'm an earth spirit. I'm no sleepyhead like Trent, so I wake up right away."
  },
  {
   "id": "e101:0052",
   "at": 1568,
   "jp": "ん?　[pause:32]あぁ　[pause:16]トレントってのは[n]この森の奥にいる　しゃべる木だよ",
-  "en": ""
+  "en": "Hm? [pause:32]Oh, [pause:16]Trent? He's a talking tree, deep in this forest."
  },
  {
   "id": "e101:0053",
   "at": 1636,
   "jp": "信じられないと思うけど　長生きすれば[n]どんな物でも　心を持つようになるのさ",
-  "en": ""
+  "en": "You might not believe it, but anything grows a heart if it lives long enough."
  },
  {
   "id": "e101:0054",
   "at": 1712,
   "jp": "ところで　なんで　オレを起こしたんだ?",
-  "en": ""
+  "en": "So anyway, why'd you wake me up?"
  },
  {
   "id": "e101:0055",
   "at": 1752,
   "jp": "眠っているとは知らなかった[n]いじわるしようと思った[n]なんとなく",
-  "en": ""
+  "en": "I didn't know you were asleep[n]I wanted to be mean[n]No real reason"
  },
  {
   "id": "e101:0056",
   "at": 1816,
   "jp": "そうか　[pause:16]次からは　気をつけてくれよ",
-  "en": ""
+  "en": "Oh. [pause:16]Well, be careful next time."
  },
  {
   "id": "e101:0057",
   "at": 1854,
   "jp": "どうだかな",
-  "en": ""
+  "en": "Yeah, I wonder about that."
  },
  {
   "id": "e101:0058",
   "at": 1866,
   "jp": "なんだって?[pause:16][n]くっ[pause:16]そー　おぼえてろよ[n]次は　お前の番だ!",
-  "en": ""
+  "en": "What was that!?[pause:16][n]Grrr, [pause:16]I won't forget this![n]Next time it's your turn!"
  },
  {
   "id": "e101:0059",
   "at": 1928,
   "jp": "はぁ　[pause:32]なんとなくで　起こさないでくれよ",
-  "en": ""
+  "en": "Haah... [pause:32]Don't go waking people up for no real reason."
  },
  {
   "id": "e101:0060",
   "at": 1970,
   "jp": "じゃあな",
-  "en": ""
+  "en": "See ya."
  },
  {
   "id": "e101:0061",
   "at": 1980,
   "jp": "精霊は消えてしまった",
-  "en": ""
+  "en": "The spirit vanished."
  },
  {
   "id": "e101:0062",
   "at": 2002,
   "jp": "精霊のイビキが聞こえる",
-  "en": ""
+  "en": "You can hear the spirit snoring."
  },
  {
   "id": "e101:0063",
@@ -394,31 +394,31 @@
   "id": "e101:0064",
   "at": 2044,
   "jp": "今度　となりの石に住んでいる　精霊と[n]勝負するんだ",
-  "en": ""
+  "en": "I've got a match coming up with the spirit who lives in the stone next door."
  },
  {
   "id": "e101:0065",
   "at": 2096,
   "jp": "ん?　[pause:16]何の勝負かって?[pause:16][n]カードゲームに決まってるじゃないか",
-  "en": ""
+  "en": "Hm? [pause:16]What kind of match?[pause:16][n]A card game, what else!"
  },
  {
   "id": "e101:0066",
   "at": 2160,
   "jp": "それじゃ　[pause:16]オレは　忙しいから[n]また今度な!",
-  "en": ""
+  "en": "Anyway, [pause:16]I'm busy. Some other time, okay?"
  },
  {
   "id": "e101:0067",
   "at": 2206,
   "jp": "精霊は　カードゲームの戦法を　考えている",
-  "en": ""
+  "en": "The spirit is thinking up card game tactics."
  },
  {
   "id": "e101:0068",
   "at": 2248,
   "jp": "となりの精霊と　勝負する前に[n]お前で　うでならしだ!",
-  "en": ""
+  "en": "Before I take on the spirit next door, I'm gonna warm up on you!"
  },
  {
   "id": "e101:0069",

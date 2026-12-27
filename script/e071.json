@@ -3,7 +3,7 @@
   "id": "e071:0000",
   "at": 22,
   "jp": "・・・!?[n]とびらが　操かない",
-  "en": ""
+  "en": "...!?[n]The door won't open."
  },
  {
   "id": "e071:0001",
@@ -16,25 +16,25 @@
   "id": "e071:0002",
   "at": 98,
   "jp": "ノブをしめる[n]心もしない",
-  "en": ""
+  "en": "Tighten the knob[n]Do nothing"
  },
  {
   "id": "e071:0003",
   "at": 124,
   "jp": "ノブをしめた[n]これで[n]とびらが　操くはずだ",
-  "en": ""
+  "en": "You tightened the knob.[n]It looks like the door will open now."
  },
  {
   "id": "e071:0004",
   "at": 168,
   "jp": "操ける[n]操けない",
-  "en": ""
+  "en": "Open it[n]Don't open it"
  },
  {
   "id": "e071:0005",
   "at": 186,
   "jp": "ランプがある[n]中かりが　ともっている",
-  "en": ""
+  "en": "There is a lamp.[n]It is lit."
  },
  {
   "id": "e071:0006",
@@ -52,18 +52,18 @@
   "id": "e071:0008",
   "at": 228,
   "jp": "[$014E][$014F]がないようだ",
-  "en": ""
+  "en": "It has no effect."
  },
  {
   "id": "e071:0009",
   "at": 246,
   "jp": "分男がないようだ",
-  "en": ""
+  "en": "There's no point."
  },
  {
   "id": "e071:0010",
   "at": 264,
   "jp": "王えないようだ",
-  "en": ""
+  "en": "It can't be used here."
  }
 ]

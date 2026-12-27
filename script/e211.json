@@ -38,19 +38,19 @@
   "id": "e211:0005",
   "at": 424,
   "jp": "蘇生の書を手に入れた",
-  "en": ""
+  "en": "Got the Book of Revival!"
  },
  {
   "id": "e211:0006",
   "at": 446,
   "jp": "本棚の上に[n]何かの本が　置いてある",
-  "en": ""
+  "en": "There is a book of some kind on top of the bookshelf."
  },
  {
   "id": "e211:0007",
   "at": 482,
   "jp": "しかし　手が届かない",
-  "en": ""
+  "en": "But you can't reach it."
  },
  {
   "id": "e211:0008",
@@ -84,19 +84,19 @@
   "id": "e211:0012",
   "at": 572,
   "jp": "蘇生の書を取るのをやめた",
-  "en": ""
+  "en": "You decided not to take the Book of Revival."
  },
  {
   "id": "e211:0013",
   "at": 598,
   "jp": "博しぇは　今[n]実験の　準備の最中でしゅ[n]誰も中に入れるなと　言われていましゅ",
-  "en": ""
+  "en": "The Doctor is getting ready for an experiment jusht now. He told me not to let anyone in."
  },
  {
   "id": "e211:0014",
   "at": 676,
   "jp": "えっ　でも[n]足りないみたいでしゅよ・・・",
-  "en": ""
+  "en": "Huh? But it looks like you don't have enough..."
  },
  {
   "id": "e211:0015",
@@ -109,7 +109,7 @@
   "id": "e211:0016",
   "at": 732,
   "jp": "しょうでしゅか・・・",
-  "en": ""
+  "en": "Is that sho..."
  },
  {
   "id": "e211:0017",
@@ -121,19 +121,19 @@
   "id": "e211:0018",
   "at": 756,
   "jp": "ところで[n]博しぇに隠しゃれた　知恵の書は[n]5しゃつ　見つかったんでしゅか?",
-  "en": ""
+  "en": "Sho, did you find all five of the Books of Wisdom the Doctor hid?"
  },
  {
   "id": "e211:0019",
   "at": 832,
   "jp": "・・・えーと[n]ちゃんと　5しゃつありましゅね[page]残りの1しゃつは　博しぇが持っているので[n]これで　6しゃつ[n]じぇん部　しょろったことになりましゅね",
-  "en": ""
+  "en": "...Let me see...[n]Yesh, all five of them are here.[page]The Doctor has the last one, sho that makes six. Now you have the whole set!"
  },
  {
   "id": "e211:0020",
   "at": 978,
   "jp": "博しぇ![n][name]しゃんが[n]知恵の書を　全部見つけたそうでしゅ",
-  "en": ""
+  "en": "Doctor![n][name]-shan has found all the Books of Wisdom!"
  },
  {
   "id": "e211:0021",
@@ -151,13 +151,13 @@
   "id": "e211:0023",
   "at": 1040,
   "jp": "何!　うぬぬぬぬ・・・[n]さすが　ワシの黒犬獣を[n]台無しにしただけのことはある",
-  "en": ""
+  "en": "What!? Grrrrr...[n]I'd expect no less from the one who ruined my Black Dog Beast!"
  },
  {
   "id": "e211:0024",
   "at": 1118,
   "jp": "本棚の上には　何もない",
-  "en": ""
+  "en": "There's nothing on top of the bookshelf."
  },
  {
   "id": "e211:0025",
@@ -175,7 +175,7 @@
   "id": "e211:0027",
   "at": 1146,
   "jp": "難しい本が[n]たくさん　ならんでいる",
-  "en": ""
+  "en": "Rows and rows of difficult books are lined up here."
  },
  {
   "id": "e211:0028",
@@ -187,13 +187,13 @@
   "id": "e211:0029",
   "at": 1184,
   "jp": "実は　[name]しゃん[n]ボクからは[n]言いにくいのでしゅが・・・[page]博しぇに　その本を返して欲しいと[n]言われているのでしゅが・・・[n]どうしても　この実験に必要とかで・・・",
-  "en": ""
+  "en": "Um, [name]-shan... Thish is hard for me to say, but...[page]The Doctor told me to ask you to give those books back. He says he really needs them for the experiment..."
  },
  {
   "id": "e211:0030",
   "at": 1344,
   "jp": "ちょっと　待って下さい!",
-  "en": ""
+  "en": "Please wait a moment!"
  },
  {
   "id": "e211:0031",
@@ -206,49 +206,49 @@
   "id": "e211:0032",
   "at": 1382,
   "jp": "ピッケさん![n]博士は　知恵の書を[n]何に使うつもりなのですか?",
-  "en": ""
+  "en": "Pikke-san! What does the doctor intend to use the Books of Wisdom for?"
  },
  {
   "id": "e211:0033",
   "at": 1444,
   "jp": "しょ　しょれは・・・",
-  "en": ""
+  "en": "Th-that's..."
  },
  {
   "id": "e211:0034",
   "at": 1466,
   "jp": "恐ろしい怪物を生み出す[n]魔の実験に[n]使うためじゃないのですか?",
-  "en": ""
+  "en": "Is it not for a fiendish experiment, to create some dreadful monster?"
  },
  {
   "id": "e211:0035",
   "at": 1530,
   "jp": "・[pause:16]・[pause:16]・[pause:16]・[pause:16]・[pause:16]・",
-  "en": ""
+  "en": ".[pause:16].[pause:16].[pause:16].[pause:16].[pause:16]."
  },
  {
   "id": "e211:0036",
   "at": 1554,
   "jp": "その　恐ろしい実験の[n]ぎせい者を　まだ[n]ふやすつもりですか",
-  "en": ""
+  "en": "Do you intend to add still more victims to that dreadful experiment?"
  },
  {
   "id": "e211:0037",
   "at": 1614,
   "jp": "そのぎせいは[n]動物だけに　とどまらず[n]生身の人間にまで・・・",
-  "en": ""
+  "en": "And those victims are not only animals. Even living human beings..."
  },
  {
   "id": "e211:0038",
   "at": 1676,
   "jp": "博しぇには　博しぇの考えがあって・・・[n]とにかく　ボクは博しぇを信じていましゅ[n]この本は　博しぇに渡しましゅ",
-  "en": ""
+  "en": "The Doctor has his own reasons... Anyway, I believe in the Doctor, sho I'm going to give him these books."
  },
  {
   "id": "e211:0039",
   "at": 1786,
   "jp": "は　博しぇ・・・",
-  "en": ""
+  "en": "D-Doctor..."
  },
  {
   "id": "e211:0040",
@@ -260,55 +260,55 @@
   "id": "e211:0041",
   "at": 1806,
   "jp": "わたくしは　確かに[n]博士と　約束したのですから",
-  "en": ""
+  "en": "The doctor and I most certainly had an agreement, after all."
  },
  {
   "id": "e211:0042",
   "at": 1854,
   "jp": "力の妖精は[n][name]から[n]これまでのいきさつを聞いた",
-  "en": ""
+  "en": "The Strength Fairy heard from [name] about everything that has happened so far."
  },
  {
   "id": "e211:0043",
   "at": 1902,
   "jp": "・・・あ　あれ?[n]蘇生の秘薬は　もうできたの?",
-  "en": ""
+  "en": "...H-huh?[n]Is the Revival Elixir done already?"
  },
  {
   "id": "e211:0044",
   "at": 1950,
   "jp": "さあ[n]ピッケさん　早く・・・",
-  "en": ""
+  "en": "Now, Pikke-san, quickly..."
  },
  {
   "id": "e211:0045",
   "at": 1980,
   "jp": "・・・ごめんなしゃいでしゅー",
-  "en": ""
+  "en": "...I'm shorryyy!"
  },
  {
   "id": "e211:0046",
   "at": 2010,
   "jp": "あっ!",
-  "en": ""
+  "en": "Oh!"
  },
  {
   "id": "e211:0047",
   "at": 2018,
   "jp": "ピッケが[n]知恵の書を　5さつとも[n]持って行ってしまった・・・",
-  "en": ""
+  "en": "Pikke ran off with all five Books of Wisdom..."
  },
  {
   "id": "e211:0048",
   "at": 2080,
   "jp": "え　えっ　あっ[n]ち　知恵の書が・・・5さつとも[n]と　取られてしまいました",
-  "en": ""
+  "en": "Wh-what? Oh![n]Th-the Books of Wisdom... All five of them... H-he has taken them!"
  },
  {
   "id": "e211:0049",
   "at": 2154,
   "jp": "た　大変です[n]博士が　また　魔の実験を[n]ど　どうしましょう",
-  "en": ""
+  "en": "Th-this is terrible! The doctor will perform another fiendish experiment![n]Wh-whatever shall we do?"
  },
  {
   "id": "e211:0050",
@@ -320,169 +320,169 @@
   "id": "e211:0051",
   "at": 2216,
   "jp": "きっと　使ったら返してくれるよ[n]何としてでも　取り返そう[n]アークになるのは　あきらめよう",
-  "en": ""
+  "en": "He'll surely return them after use[n]Get them back, whatever it takes[n]Give up on becoming an Ark"
  },
  {
   "id": "e211:0052",
   "at": 2306,
   "jp": "そんな・・・[n]もう　だめですわ・・・きっと",
-  "en": ""
+  "en": "Oh, no...[n]It is all over... I am certain of it."
  },
  {
   "id": "e211:0053",
   "at": 2350,
   "jp": "そうですね・・・[n]何としてでも[n]知恵の書を　取り返さなければ・・・",
-  "en": ""
+  "en": "You are right...[n]We must get the Books of Wisdom back, whatever it takes..."
  },
  {
   "id": "e211:0054",
   "at": 2418,
   "jp": "そんな・・・[n]もう　アークになれないなんて・・・",
-  "en": ""
+  "en": "Oh, no...[n]To think that I can never become an Ark..."
  },
  {
   "id": "e211:0055",
   "at": 2468,
   "jp": "とめなきゃ・・・[n]実験を　とめなきゃ!",
-  "en": ""
+  "en": "Must stop it...[n]Must stop the experiment!"
  },
  {
   "id": "e211:0056",
   "at": 2508,
   "jp": "開きます?　とびら・・・",
-  "en": ""
+  "en": "Will it open? The door..."
  },
  {
   "id": "e211:0057",
   "at": 2534,
   "jp": "・・・じ　実験が[n]実験が　はじまります[n]魔の実験が・・・",
-  "en": ""
+  "en": "...Th-the experiment...[n]The experiment is starting...[n]The fiendish experiment..."
  },
  {
   "id": "e211:0058",
   "at": 2592,
   "jp": "とびらを　開けようとしたが[n]かたくて　開かない・・・",
-  "en": ""
+  "en": "You tried to open the door, but it's stuck fast and won't open..."
  },
  {
   "id": "e211:0059",
   "at": 2646,
   "jp": "ッケ",
-  "en": ""
+  "en": "...kke"
  },
  {
   "id": "e211:0060",
   "at": 2652,
   "jp": "しぇ",
-  "en": ""
+  "en": "...tor"
  },
  {
   "id": "e211:0061",
   "at": 2658,
   "jp": "験",
-  "en": ""
+  "en": "...periment"
  },
  {
   "id": "e211:0062",
   "at": 2662,
   "jp": "知恵",
-  "en": ""
+  "en": "Wisdom"
  },
  {
   "id": "e211:0063",
   "at": 2668,
   "jp": "心",
-  "en": ""
+  "en": "heart"
  },
  {
   "id": "e211:0064",
   "at": 2672,
   "jp": "・・・",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "e211:0065",
   "at": 2680,
   "jp": "早く",
-  "en": ""
+  "en": "Hurry"
  },
  {
   "id": "e211:0066",
   "at": 2686,
   "jp": "ハイ",
-  "en": ""
+  "en": "Yesh"
  },
  {
   "id": "e211:0067",
   "at": 2692,
   "jp": "それ",
-  "en": ""
+  "en": "that"
  },
  {
   "id": "e211:0068",
   "at": 2698,
   "jp": "どうした　ピッケ![n]何を　グズグズしておる[n]早く　やっちまうんじゃ",
-  "en": ""
+  "en": "What's the matter, Pikke!?[n]Quit your dawdling and get on with it!"
  },
  {
   "id": "e211:0069",
   "at": 2766,
   "jp": "・・・ハ　ハイ![n]博しぇ",
-  "en": ""
+  "en": "...Y-yesh![n]Doctor!"
  },
  {
   "id": "e211:0070",
   "at": 2792,
   "jp": "・・・!?[n]機械の音が　止まった",
-  "en": ""
+  "en": "...!?[n]The sound of the machine stopped."
  },
  {
   "id": "e211:0071",
   "at": 2826,
   "jp": "・・・どうやら[n]じ　実験が[n]終わったようですね",
-  "en": ""
+  "en": "...It would appear that th-the experiment is over."
  },
  {
   "id": "e211:0072",
   "at": 2874,
   "jp": "・・・!?[n]とびらが　開いた",
-  "en": ""
+  "en": "...!?[n]The door opened."
  },
  {
   "id": "e211:0073",
   "at": 2904,
   "jp": "と　とにかく[n]入りましょう・・・",
-  "en": ""
+  "en": "A-at any rate, let us go inside..."
  },
  {
   "id": "e211:0074",
   "at": 2938,
   "jp": "・・・て　手後れ!?[n]そ　そんな・・・",
-  "en": ""
+  "en": "...A-are we too late!?[n]Oh, n-no..."
  },
  {
   "id": "e211:0075",
   "at": 2978,
   "jp": "[name]しゃん![n]待ってましたよ",
-  "en": ""
+  "en": "[name]-shan![n]I was waiting for you!"
  },
  {
   "id": "e211:0076",
   "at": 3006,
   "jp": "しょしぇいの秘薬の話は[n]ボクも　博しぇから聞きました",
-  "en": ""
+  "en": "The Doctor told me all about the Revival Elixir too."
  },
  {
   "id": "e211:0077",
   "at": 3060,
   "jp": "博しぇのほうは[n]もう　準備OKとのことでしゅ",
-  "en": ""
+  "en": "He says he's all ready to start."
  },
  {
   "id": "e211:0078",
   "at": 3106,
   "jp": "で　[name]しゃん[n]博しぇに頼まれた物を[n]全部　持って来ましたね",
-  "en": ""
+  "en": "Sho, [name]-shan, did you bring everything the Doctor asked for?"
  },
  {
   "id": "e211:0079",
@@ -507,67 +507,67 @@
   "id": "e211:0082",
   "at": 3176,
   "jp": "しょしぇいが　おくれると[n]ママしゃんが[n]しょしぇいできなくなるので",
-  "en": ""
+  "en": "If the revival comes too late, we won't be able to revive Mama-shan, sho..."
  },
  {
   "id": "e211:0083",
   "at": 3244,
   "jp": "では　博しぇとボクは[n]しゅぐに　しょしぇいの秘薬作りに[n]取りかかりましゅ",
-  "en": ""
+  "en": "Then the Doctor and I will start making the Revival Elixir right away."
  },
  {
   "id": "e211:0084",
   "at": 3318,
   "jp": "博しぇに頼まれた物は[n]ここで　あずかりましゅ",
-  "en": ""
+  "en": "Pleashe let me take the things the Doctor asked for."
  },
  {
   "id": "e211:0085",
   "at": 3364,
   "jp": "モンストロルムに頼まれた物を[n]ピッケに渡した",
-  "en": ""
+  "en": "You handed Pikke the things Monstrorum asked for."
  },
  {
   "id": "e211:0086",
   "at": 3410,
   "jp": "秘薬が　できるまで[n]しゅこし　時間がかかりましゅ",
-  "en": ""
+  "en": "It will take jusht a little while until the elixir is ready."
  },
  {
   "id": "e211:0087",
   "at": 3460,
   "jp": "もうしわけないでしゅが[n]ここで　待っていて下しゃい",
-  "en": ""
+  "en": "I'm shorry, but pleashe wait here."
  },
  {
   "id": "e211:0088",
   "at": 3512,
   "jp": "終わったら[n]お呼びしましゅんで[n]しょれでは・・・",
-  "en": ""
+  "en": "I'll call you when we're done.[n]Sho, until then..."
  },
  {
   "id": "e211:0089",
   "at": 3562,
   "jp": "[name]しゃん[n]しょしぇいの秘薬が　できました[n]入ってもいいでしゅよ",
-  "en": ""
+  "en": "[name]-shan, the Revival Elixir is ready. You can come in now."
  },
  {
   "id": "e211:0090",
   "at": 3626,
   "jp": "ねえ!　[name][n]あたいの　力の帽子はどうするつもり?",
-  "en": ""
+  "en": "Hey! [name]! What are ya gonna do about my Strength Hat?"
  },
  {
   "id": "e211:0091",
   "at": 3676,
   "jp": "いっしょに[n]探してくれるんじゃないのかい?",
-  "en": ""
+  "en": "Weren't ya gonna help me look for it?"
  },
  {
   "id": "e211:0092",
   "at": 3720,
   "jp": "蘇生か何か　知らないけど[n]あたいが　ここに来る前に[n]一体　何があったんだい?",
-  "en": ""
+  "en": "I dunno about this revival stuff or whatever, but what the heck happened before I got here?"
  },
  {
   "id": "e211:0093",
@@ -580,109 +580,109 @@
   "id": "e211:0094",
   "at": 3830,
   "jp": "えっ　そっ　そんなことが?[n]・・・そう　だから[n]蘇生　蘇生と言ってたのね",
-  "en": ""
+  "en": "Huh? Th-that's what happened?[n]...I see. So that's why ya kept going on about revival this, revival that."
  },
  {
   "id": "e211:0095",
   "at": 3904,
   "jp": "そんなことも知らずに[n]あたいは　あたいは・・・",
-  "en": ""
+  "en": "And there I was, without a clue, just... just..."
  },
  {
   "id": "e211:0096",
   "at": 3952,
   "jp": "ゴメン・・・[n]あたい　ちょっと[n]力の帽子探しに　夢中になりすぎた・・・",
-  "en": ""
+  "en": "Sorry...[n]Guess I got a bit too wrapped up in looking for my Strength Hat..."
  },
  {
   "id": "e211:0097",
   "at": 4024,
   "jp": "・・・しばらく　帽子のことは[n]口に出さないことにするよ[n]ゴメン・・・",
-  "en": ""
+  "en": "...I won't bring up the hat again for a while.[n]Sorry..."
  },
  {
   "id": "e211:0098",
   "at": 4094,
   "jp": "ホラ!　あの[n]ピッケという　博士の助手が[n]言ってたでしょ?",
-  "en": ""
+  "en": "Hey, remember what the doctor's assistant said? That Pikke kid?"
  },
  {
   "id": "e211:0099",
   "at": 4154,
   "jp": "あの博士は[n]本当は　いい人だって",
-  "en": ""
+  "en": "That the doctor's really a good person."
  },
  {
   "id": "e211:0100",
   "at": 4188,
   "jp": "それって　まんざら[n]ウソじゃないかもね",
-  "en": ""
+  "en": "Y'know, maybe that wasn't such a lie after all."
  },
  {
   "id": "e211:0101",
   "at": 4228,
   "jp": "あたいは　あの博士に[n]ひどい目にあわされたけど",
-  "en": ""
+  "en": "Sure, that doctor was rotten to me..."
  },
  {
   "id": "e211:0102",
   "at": 4276,
   "jp": "・・・いいじゃない[n]こうなったら　蘇生とやらに[n]とことん　付き合ってやろうじゃないの",
-  "en": ""
+  "en": "...but who cares! If that's how it is, I'll stick with this revival thing right to the end!"
  },
  {
   "id": "e211:0103",
   "at": 4362,
   "jp": "帽子は　2の次[n]そのうち　見つかるさ",
-  "en": ""
+  "en": "The hat can wait.[n]It'll turn up sooner or later."
  },
  {
   "id": "e211:0104",
   "at": 4400,
   "jp": "・・・!?[n]実験室の中で　モンストロルムと[n]ピッケのやりとりが聞こえ始めた",
-  "en": ""
+  "en": "...!?[n]You begin to hear Monstrorum and Pikke talking inside the laboratory."
  },
  {
   "id": "e211:0105",
   "at": 4476,
   "jp": "・・・ッケ",
-  "en": ""
+  "en": "...kke"
  },
  {
   "id": "e211:0106",
   "at": 4488,
   "jp": "・・・しぇ",
-  "en": ""
+  "en": "...tor"
  },
  {
   "id": "e211:0107",
   "at": 4500,
   "jp": "・・・験",
-  "en": ""
+  "en": "...periment"
  },
  {
   "id": "e211:0108",
   "at": 4510,
   "jp": "・・・キャシュ",
-  "en": ""
+  "en": "...Cash"
  },
  {
   "id": "e211:0109",
   "at": 4526,
   "jp": "早く・・・",
-  "en": ""
+  "en": "Hurry..."
  },
  {
   "id": "e211:0110",
   "at": 4538,
   "jp": "・・・ハイ",
-  "en": ""
+  "en": "...Yesh"
  },
  {
   "id": "e211:0111",
   "at": 4550,
   "jp": "しょれ・・・",
-  "en": ""
+  "en": "Thish..."
  },
  {
   "id": "e211:0112",
@@ -694,13 +694,13 @@
   "id": "e211:0113",
   "at": 4566,
   "jp": "・・・秘薬が　できたのかい?",
-  "en": ""
+  "en": "...Is the elixir done?"
  },
  {
   "id": "e211:0114",
   "at": 4596,
   "jp": "あの2人　がんばってたよ[n]もうすぐ　機械がまた[n]動き始めるはずだよ",
-  "en": ""
+  "en": "Those two were working their tails off. That machine oughta start up again any time now."
  },
  {
   "id": "e211:0115",
@@ -712,7 +712,7 @@
   "id": "e211:0116",
   "at": 4666,
   "jp": "・・・何かあったのかな[n]どうしたんだろ?",
-  "en": ""
+  "en": "...Did something happen?[n]What's going on in there?"
  },
  {
   "id": "e211:0117",
@@ -725,7 +725,7 @@
   "id": "e211:0118",
   "at": 4714,
   "jp": "あたい　ちょっと[n]中の様子を[n]見に行ってくるよ",
-  "en": ""
+  "en": "I'm gonna go take a quick peek inside."
  },
  {
   "id": "e211:0119",
@@ -737,19 +737,19 @@
   "id": "e211:0120",
   "at": 4764,
   "jp": "えっ?　何をしたかって?[n]・・・まあ　見てなよ[n]そのうち　始まるさ",
-  "en": ""
+  "en": "Huh? What'd I do?[n]...Ah, just watch. It'll start up soon enough."
  },
  {
   "id": "e211:0121",
   "at": 4832,
   "jp": "ほーらきた",
-  "en": ""
+  "en": "Heeere it comes!"
  },
  {
   "id": "e211:0122",
   "at": 4844,
   "jp": "どうやら　今度こそ[n]ちゃんと　動いたみたいだね[n]・・・入ってみよう",
-  "en": ""
+  "en": "Looks like it's running right this time.[n]...Let's head in."
  },
  {
   "id": "e211:0123",
@@ -761,91 +761,91 @@
   "id": "e211:0124",
   "at": 4914,
   "jp": "緑色の本が　3さつある",
-  "en": ""
+  "en": "There are three green books."
  },
  {
   "id": "e211:0125",
   "at": 4938,
   "jp": "とりあえず　本を取る[n]何もしない",
-  "en": ""
+  "en": "Take a book for now[n]Do nothing"
  },
  {
   "id": "e211:0126",
   "at": 4972,
   "jp": "一番左の本を取る[n]左から2さつめの本を取る[n]左から5さつめの本を取る",
-  "en": ""
+  "en": "Take the leftmost book[n]Take the second book from the left[n]Take the fifth book from the left"
  },
  {
   "id": "e211:0127",
   "at": 5042,
   "jp": "とりあえず[n]蘇生の書を手に入れた",
-  "en": ""
+  "en": "For now, you got the Book of Revival!"
  },
  {
   "id": "e211:0128",
   "at": 5076,
   "jp": "蘇生の書を[n]本棚の　元のところに戻した",
-  "en": ""
+  "en": "You put the Book of Revival back in its place on the bookshelf."
  },
  {
   "id": "e211:0129",
   "at": 5116,
   "jp": "・・・!?[n]本棚から　本の精霊が現れた",
-  "en": ""
+  "en": "...!?[n]A Book Spirit appeared from the bookshelf."
  },
  {
   "id": "e211:0130",
   "at": 5156,
   "jp": "知ってるぞ[n]博士に　知恵の書を[n]隠されたんだろ?",
-  "en": ""
+  "en": "I know all about it! The doctor hid the Books of Wisdom from you, didn't he?"
  },
  {
   "id": "e211:0131",
   "at": 5206,
   "jp": "ここにあるから　持ってきな[n]けれど　博士には[n]ナイショだぜ!",
-  "en": ""
+  "en": "There's one right here, so take it. But keep it secret from the doctor!"
  },
  {
   "id": "e211:0132",
   "at": 5268,
   "jp": "ボクも　今から[n]博しぇの手伝いに　取りかかりましゅ",
-  "en": ""
+  "en": "I'm going to start helping the Doctor now too."
  },
  {
   "id": "e211:0133",
   "at": 5320,
   "jp": "しょこで[n][name]しゃんに[n]頼みがあるんでしゅが・・・",
-  "en": ""
+  "en": "Sho, [name]-shan, I have a favor to ask you..."
  },
  {
   "id": "e211:0134",
   "at": 5370,
   "jp": "どうか　ボクに[n]バリケードを壊したときみたいに[n]力をくれましぇんか?",
-  "en": ""
+  "en": "Pleashe, won't you give me strength, like when I broke down the barricade?"
  },
  {
   "id": "e211:0135",
   "at": 5440,
   "jp": "今度ばかりは[n]失敗は　じぇったいに[n]許しゃれない実験でしゅので・・・",
-  "en": ""
+  "en": "Thish is one experiment where we absolutely can't afford to fail..."
  },
  {
   "id": "e211:0136",
   "at": 5510,
   "jp": "とちゅうで　力つきて[n]博しぇの　足手まといになったら[n]ダメでしゅから　おねがいしましゅ",
-  "en": ""
+  "en": "If I run out of strength partway, I'll only get in the Doctor's way. Sho pleashe, help me."
  },
  {
   "id": "e211:0137",
   "at": 5598,
   "jp": "この子に宿るのかい?",
-  "en": ""
+  "en": "You want me to dwell in this kid?"
  },
  {
   "id": "e211:0138",
   "at": 5620,
   "jp": "ありがとうごじゃいましゅ[n]力が　みなぎりました",
-  "en": ""
+  "en": "Thank you sho much.[n]I'm bursting with strength now!"
  },
  {
   "id": "e211:0139",

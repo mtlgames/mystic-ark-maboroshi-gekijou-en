@@ -9,7 +9,7 @@
   "id": "e305:0001",
   "at": 38,
   "jp": "ほう[pause:32][n]少しは　勇気があるようだな[page]だが　そんなものは[n]すぐに　消えてしまう事を　教えてやろう[page]",
-  "en": ""
+  "en": "Oho.[pause:32] It seems you do have a little courage.[page]But let me teach you how quickly that sort of thing fades away.[page]"
  },
  {
   "id": "e305:0002",
@@ -33,13 +33,13 @@
   "id": "e305:0005",
   "at": 142,
   "jp": "もっと　かしこい子供だと　思ったが[n]どうやら　私の見込みちがいだったようだな[page]",
-  "en": ""
+  "en": "I took you for a cleverer child than this, but it seems I misjudged you.[page]"
  },
  {
   "id": "e305:0006",
   "at": 222,
   "jp": "私に　まかせてください[page]",
-  "en": ""
+  "en": "Please leave it to me.[page]"
  },
  {
   "id": "e305:0007",

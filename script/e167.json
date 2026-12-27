@@ -17,37 +17,37 @@
   "id": "e167:0002",
   "at": 214,
   "jp": "ランプがある[n]明かりは　ともっていない",
-  "en": ""
+  "en": "There is a lamp.[n]It is not lit."
  },
  {
   "id": "e167:0003",
   "at": 254,
   "jp": "力の妖精を[n]ピッケに宿した",
-  "en": ""
+  "en": "Placed the Strength Fairy in Pikke."
  },
  {
   "id": "e167:0004",
   "at": 282,
   "jp": "・・・!?[n]バリケードが[n]また　ふさがっている",
-  "en": ""
+  "en": "...!?[n]The barricade is blocking the way again."
  },
  {
   "id": "e167:0005",
   "at": 330,
   "jp": "勇気のアークを[n]ランプに宿した",
-  "en": ""
+  "en": "Placed the Courage Ark in the lamp."
  },
  {
   "id": "e167:0006",
   "at": 362,
   "jp": "ランプに[n]明かりが　ともった",
-  "en": ""
+  "en": "The lamp is now lit."
  },
  {
   "id": "e167:0007",
   "at": 392,
   "jp": "入り口をふさいでいた[n]バリケードに　燃え移った",
-  "en": ""
+  "en": "The fire spread to the barricade blocking the entrance."
  },
  {
   "id": "e167:0008",
@@ -59,7 +59,7 @@
   "id": "e167:0009",
   "at": 442,
   "jp": "換気用のダクトがある[n]ふたが　はずされている",
-  "en": ""
+  "en": "There is an air vent.[n]Its cover has been taken off."
  },
  {
   "id": "e167:0010",
@@ -105,13 +105,13 @@
   "id": "e167:0016",
   "at": 550,
   "jp": "入り口に[n]バリケードがある",
-  "en": ""
+  "en": "There is a barricade at the entrance."
  },
  {
   "id": "e167:0017",
   "at": 578,
   "jp": "バリケードには[n]張り紙が　はってある",
-  "en": ""
+  "en": "A notice is stuck to the barricade."
  },
  {
   "id": "e167:0018",
@@ -130,127 +130,127 @@
   "id": "e167:0020",
   "at": 634,
   "jp": "「ワシの　許しなくして[n]　ここに入るな!」[n]　　　　　　　　　　　　モンストロルム",
-  "en": ""
+  "en": "\"No one enters here without my permission!\"[n]-- Monstrorum"
  },
  {
   "id": "e167:0021",
   "at": 718,
   "jp": "「だれだ?　バリケードを破った[奴$0352]は[n]　ピッケか?　[name]か?」[n]　　　　　　　　　　　　モンストロルム",
-  "en": ""
+  "en": "\"Who broke through my barricade?[n]Was it Pikke? Or [name]?\"[n]-- Monstrorum"
  },
  {
   "id": "e167:0022",
   "at": 818,
   "jp": "この　ランプに[n]宿れば　いいんだね?",
-  "en": ""
+  "en": "You want me to dwell in this lamp, right?"
  },
  {
   "id": "e167:0023",
   "at": 856,
   "jp": "あちゃー[n]また　やっちゃったよ・・・",
-  "en": ""
+  "en": "Uh-oh![n]I went and did it again..."
  },
  {
   "id": "e167:0024",
   "at": 894,
   "jp": "・・・ん?[n]ここから　中に[n]入れるかもしれないよ!",
-  "en": ""
+  "en": "...Huh?[n]Hey, maybe we can get inside through here!"
  },
  {
   "id": "e167:0025",
   "at": 946,
   "jp": "んしょ　んしょ[n]・・・うう　ダメでしゅ[n]ボクの力では　はじゅれましぇん",
-  "en": ""
+  "en": "Hnngh... Hnngh...[n]...Ohh, it's no good. I'm jusht not strong enough to get it off."
  },
  {
   "id": "e167:0026",
   "at": 1018,
   "jp": "・・・!?[n][name]しゃん[n]何だか　力が出てきました",
-  "en": ""
+  "en": "...!?[n][name]-shan, I feel strong all of a sudden!"
  },
  {
   "id": "e167:0027",
   "at": 1066,
   "jp": "あたいが[n]この子に宿って　力を与えるよ",
-  "en": ""
+  "en": "I'll dwell in this kid and lend him some muscle."
  },
  {
   "id": "e167:0028",
   "at": 1106,
   "jp": "んしょ　んしょ[n]えーい!",
-  "en": ""
+  "en": "Hnngh... Hnngh...[n]Hi-yah!"
  },
  {
   "id": "e167:0029",
   "at": 1132,
   "jp": "やった!　やった![n]バリケードが　はじゅれた!",
-  "en": ""
+  "en": "Yesh! I did it! The barricade came off!"
  },
  {
   "id": "e167:0030",
   "at": 1180,
   "jp": "これで　通れましゅ[n]しゃあ　博しぇのところに[n]話を　聞きに行って下しゃい",
-  "en": ""
+  "en": "Now you can get through. Sho pleashe go and hear what the Doctor has to say."
  },
  {
   "id": "e167:0031",
   "at": 1254,
   "jp": "・・・あっと[n]バリケードを　はじゅしたことは[n]博しぇには　だまっておいて下しゃいね",
-  "en": ""
+  "en": "...Oh! And pleashe don't tell the Doctor that I took the barricade off."
  },
  {
   "id": "e167:0032",
   "at": 1338,
   "jp": "しょれでは　ボクは[n]失礼しましゅ",
-  "en": ""
+  "en": "Well, I'll be going now. Pleashe excuse me."
  },
  {
   "id": "e167:0033",
   "at": 1372,
   "jp": "[name]しゃん[n]しゃしゅがに　この大きしゃでは[n]ドライバーでは　ムリでしょう",
-  "en": ""
+  "en": "[name]-shan, when it's thish big, I don't think even a screwdriver will do."
  },
  {
   "id": "e167:0034",
   "at": 1444,
   "jp": "しょうだ[n]いちおう　言っとかなきゃ・・・",
-  "en": ""
+  "en": "Oh, yesh! I'd better tell you, jusht in case..."
  },
  {
   "id": "e167:0035",
   "at": 1486,
   "jp": "ママしゃんが　なくなったおかげで[n]墓場が　また　ぶっしょうに[n]なっているんでしゅ",
-  "en": ""
+  "en": "Now that Mama-shan has passed away, the graveyard has gotten dangerous again."
  },
  {
   "id": "e167:0036",
   "at": 1568,
   "jp": "墓もりが　いなくなったから[n]当たり前でしゅが・・・",
-  "en": ""
+  "en": "There's no graveyard keeper anymore, sho of course it has..."
  },
  {
   "id": "e167:0037",
   "at": 1620,
   "jp": "まあ　[name]しゃんは[n]何かあっても　大丈夫だと思いましゅが[n]いちおう　言っておかねばってことで・・・",
-  "en": ""
+  "en": "Well, I think you'll be all right whatever happens, [name]-shan. I jusht thought I should tell you..."
  },
  {
   "id": "e167:0038",
   "at": 1718,
   "jp": "前に　墓場が　ぶっしょうになったときは[n]博しぇにかりた　魔よけの玉を[n]持っていたんでしゅ",
-  "en": ""
+  "en": "The last time the graveyard got dangerous, I had a Warding Orb with me. I borrowed it from the Doctor."
  },
  {
   "id": "e167:0039",
   "at": 1808,
   "jp": "でも　魔よけの玉は[n]博しぇが「もう必要ない」って[n]言ってたので　なくしてしまいました",
-  "en": ""
+  "en": "But the Doctor said, \"We don't need it anymore,\" sho I went and lost the Warding Orb."
  },
  {
   "id": "e167:0040",
   "at": 1894,
   "jp": "でも今では　こっとう品としては[n]しょれなりの物らしいので[n]くやしいでしゅ・・・",
-  "en": ""
+  "en": "But they say it's worth quite a bit now, as an antique. I'm sho upset about it..."
  },
  {
   "id": "e167:0041",
@@ -262,7 +262,7 @@
   "id": "e167:0042",
   "at": 1976,
   "jp": "しかし　高いところにあるので[n]届かない",
-  "en": ""
+  "en": "But it's too high up to reach."
  },
  {
   "id": "e167:0043",
@@ -316,19 +316,19 @@
   "id": "e167:0051",
   "at": 2032,
   "jp": "バリケードがある",
-  "en": ""
+  "en": "There is a barricade."
  },
  {
   "id": "e167:0052",
   "at": 2050,
   "jp": "下水が流れている[n]汚く　よどんでいる",
-  "en": ""
+  "en": "Sewage is flowing here.[n]It is filthy and murky."
  },
  {
   "id": "e167:0053",
   "at": 2088,
   "jp": "黄色い薬を　下水に流した",
-  "en": ""
+  "en": "You poured the Yellow Medicine into the sewage."
  },
  {
   "id": "e167:0054",
@@ -341,7 +341,7 @@
   "id": "e167:0055",
   "at": 2126,
   "jp": "木箱の上には[n]取っ手がついていて[n]開けられるようだ",
-  "en": ""
+  "en": "There is a handle on top of the crate. It looks like it can be opened."
  },
  {
   "id": "e167:0056",
@@ -354,109 +354,109 @@
   "id": "e167:0057",
   "at": 2196,
   "jp": "・・・しかし[n]中には　何もなかった",
-  "en": ""
+  "en": "...But there was nothing inside."
  },
  {
   "id": "e167:0058",
   "at": 2232,
   "jp": "・・・!?[n]木箱の中から　声がする",
-  "en": ""
+  "en": "...!?[n]A voice is coming from inside the crate."
  },
  {
   "id": "e167:0059",
   "at": 2268,
   "jp": "ちょっと　そこの人[n]あたいを　助けてくれないかい?",
-  "en": ""
+  "en": "Hey, you there! Think ya could help me out?"
  },
  {
   "id": "e167:0060",
   "at": 2320,
   "jp": "この箱[n]中からは　開かないように[n]なっているみたいなんだよ",
-  "en": ""
+  "en": "Looks like this crate's made so it won't open from the inside."
  },
  {
   "id": "e167:0061",
   "at": 2380,
   "jp": "フーッ・・・[n]やっと出られたよ[n]ありがとう!",
-  "en": ""
+  "en": "Phew... Finally out![n]Thanks!"
  },
  {
   "id": "e167:0062",
   "at": 2426,
   "jp": "あたいは　力の妖精だよ",
-  "en": ""
+  "en": "I'm the Strength Fairy."
  },
  {
   "id": "e167:0063",
   "at": 2450,
   "jp": "前は　力のアークだったんだけど[n]あの変な博士に　力の帽子を取られて[n]妖精に戻っちゃったんだ",
-  "en": ""
+  "en": "I used to be the Strength Ark, but that weirdo doctor took my Strength Hat, and I turned back into a fairy."
  },
  {
   "id": "e167:0064",
   "at": 2542,
   "jp": "力の帽子は[n]あたいの　アークの力の[n]みなもとなんだ",
-  "en": ""
+  "en": "The Strength Hat's where my Ark power comes from."
  },
  {
   "id": "e167:0065",
   "at": 2594,
   "jp": "それで[n]博士から　力の帽子を取り返すために[n]ここに来たのは　よかったんだけど・・・",
-  "en": ""
+  "en": "So I came here to get my Strength Hat back from the doctor. That part went fine, but..."
  },
  {
   "id": "e167:0066",
   "at": 2678,
   "jp": "博士に　つかまえられて[n]・・・このありさまってわけさ",
-  "en": ""
+  "en": "The doctor nabbed me, and...[n]well, ya see the state I'm in."
  },
  {
   "id": "e167:0067",
   "at": 2732,
   "jp": "ねえ　あの博士から[n]力の帽子を　取り戻すのを[n]手伝ってくれない?",
-  "en": ""
+  "en": "Hey, how about ya help me get the Strength Hat back from that doctor?"
  },
  {
   "id": "e167:0068",
   "at": 2798,
   "jp": "・・・イヤと言っても[n]あたいは　ムリヤリ[n]ついていくよ",
-  "en": ""
+  "en": "...Say no if ya want. I'm tagging along whether ya like it or not."
  },
  {
   "id": "e167:0069",
   "at": 2854,
   "jp": "あたいは[n]人に　力が与えられるんだ",
-  "en": ""
+  "en": "I can give people strength."
  },
  {
   "id": "e167:0070",
   "at": 2890,
   "jp": "あたいの力が　使いたいときは[n]このカードで　呼んでよ",
-  "en": ""
+  "en": "When ya wanna use my strength, call me with these cards."
  },
  {
   "id": "e167:0071",
   "at": 2944,
   "jp": "それじゃあ・・・",
-  "en": ""
+  "en": "Well, see ya..."
  },
  {
   "id": "e167:0072",
   "at": 2962,
   "jp": "力のカードを　3枚　手に入れた",
-  "en": ""
+  "en": "Got 3 Strength Cards!"
  },
  {
   "id": "e167:0073",
   "at": 2994,
   "jp": "箱の中には　何もない",
-  "en": ""
+  "en": "There is nothing in the crate."
  },
  {
   "id": "e167:0074",
   "at": 3016,
   "jp": "ありがとう[n]ああ　これで[n]アークに　戻れるかも・・・",
-  "en": ""
+  "en": "Thanks![n]Ahh, with this, I just might get to be an Ark again..."
  },
  {
   "id": "e167:0075",

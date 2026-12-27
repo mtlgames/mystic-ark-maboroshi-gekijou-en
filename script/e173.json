@@ -3,25 +3,25 @@
   "id": "e173:0000",
   "at": 138,
   "jp": "んしょ!　んしょ![n]あー[n]いしょがしい　いしょがしい",
-  "en": ""
+  "en": "Hnngh! Hnngh![n]Ohh, I'm sho busy, sho busy!"
  },
  {
   "id": "e173:0001",
   "at": 192,
   "jp": "・・・!?[n]木箱の中に[n]知恵の書があった",
-  "en": ""
+  "en": "...!?[n]There was a Book of Wisdom in the crate."
  },
  {
   "id": "e173:0002",
   "at": 234,
   "jp": "あっ!　[name]しゃん[n]ちょうど　いいところで[n]会いました",
-  "en": ""
+  "en": "Oh! [name]-shan! You came along at jusht the right time."
  },
  {
   "id": "e173:0003",
   "at": 288,
   "jp": "今にも　下水に落ちそうな[n]ところに　置いてある",
-  "en": ""
+  "en": "It has been left where it could fall into the sewage at any moment."
  },
  {
   "id": "e173:0004",
@@ -34,13 +34,13 @@
   "id": "e173:0005",
   "at": 348,
   "jp": "よく調べる[n]やめておく",
-  "en": ""
+  "en": "Examine it closely[n]Leave it alone"
  },
  {
   "id": "e173:0006",
   "at": 372,
   "jp": "・・・!?[n]木箱を　下水に落とした",
-  "en": ""
+  "en": "...!?[n]You knocked the crate into the sewage."
  },
  {
   "id": "e173:0007",
@@ -53,43 +53,43 @@
   "id": "e173:0008",
   "at": 432,
   "jp": "木箱の中には　何もない",
-  "en": ""
+  "en": "There is nothing in the crate."
  },
  {
   "id": "e173:0009",
   "at": 456,
   "jp": "少し触れただけで　落ちそうだ[n]やめておこう",
-  "en": ""
+  "en": "It looks like the slightest touch would make it fall. Better leave it alone."
  },
  {
   "id": "e173:0010",
   "at": 500,
   "jp": "あっ　しょうだ[n]これも　言っておかないと・・・",
-  "en": ""
+  "en": "Oh, yesh! I have to tell you thish, too..."
  },
  {
   "id": "e173:0011",
   "at": 548,
   "jp": "木箱のカギを手に入れた",
-  "en": ""
+  "en": "Got the Crate Key!"
  },
  {
   "id": "e173:0012",
   "at": 572,
   "jp": "木箱のカギを使った[n]これで　木箱が開きそうだ",
-  "en": ""
+  "en": "You used the Crate Key.[n]Now it looks like the crate will open."
  },
  {
   "id": "e173:0013",
   "at": 618,
   "jp": "このしゃきに　オリから逃げ出した[n]怪物がいるんでしゅ",
-  "en": ""
+  "en": "There's a monster up ahead that jusht got out of its cage."
  },
  {
   "id": "e173:0014",
   "at": 672,
   "jp": "しょいつは　ギルマンといって[n]博しぇが作り出した　怪物なのでしゅが[n]大変きょうぼうなんで　気をつけて下しゃいね",
-  "en": ""
+  "en": "It's called Gillman. The Doctor made it, and it's terribly vicious, sho pleashe be careful."
  },
  {
   "id": "e173:0015",
@@ -101,19 +101,19 @@
   "id": "e173:0016",
   "at": 786,
   "jp": "[name]しゃんが[n]おそわれたら[n]ひとたまりもないでしゅ",
-  "en": ""
+  "en": "If it attacked you, [name]-shan, you wouldn't last a second."
  },
  {
   "id": "e173:0017",
   "at": 836,
   "jp": "確か　博しぇの部屋に[n]何か　ギルマンを弱らせる方法を[n]メモした紙が　あったような・・・",
-  "en": ""
+  "en": "I think there was a memo in the Doctor's room, about some way to weaken Gillman..."
  },
  {
   "id": "e173:0018",
   "at": 924,
   "jp": "しょれじゃあ[n]ボクは　いそがしいので[n]失礼しましゅ",
-  "en": ""
+  "en": "Well then, I'm busy, sho pleashe excuse me."
  },
  {
   "id": "e173:0019",
@@ -126,13 +126,13 @@
   "id": "e173:0020",
   "at": 1014,
   "jp": "パイプに[n]クモの巣がある",
-  "en": ""
+  "en": "There is a spider web on the pipe."
  },
  {
   "id": "e173:0021",
   "at": 1040,
   "jp": "・・・!?[n]何か　クモの巣に[n]引っかかっている",
-  "en": ""
+  "en": "...!?[n]Something is caught in the spider web."
  },
  {
   "id": "e173:0022",
@@ -145,7 +145,7 @@
   "id": "e173:0023",
   "at": 1104,
   "jp": "木箱のカギを　手に入れた",
-  "en": ""
+  "en": "Got the Crate Key!"
  },
  {
   "id": "e173:0024",
@@ -172,37 +172,37 @@
   "id": "e173:0027",
   "at": 1182,
   "jp": "博しぇに　本棚のしぇいりを[n]頼まれているんでしゅよ",
-  "en": ""
+  "en": "You see, the Doctor asked me to pleashe tidy up the bookshelves."
  },
  {
   "id": "e173:0028",
   "at": 1234,
   "jp": "ホラ　実験室の階段を上って[n]とびらを開けて　出たところに[n]本棚が　たくしゃんあるでしょ?",
-  "en": ""
+  "en": "You know, when you go up the stairs in the laboratory and out the door, there are lots of bookshelves, yesh?"
  },
  {
   "id": "e173:0029",
   "at": 1324,
   "jp": "あしょこの本棚なんでしゅが[n]いくらボクが　きちんとしぇいりしても[n]博しぇは　気に入らないみたいなんでしゅ",
-  "en": ""
+  "en": "It's those bookshelves. I tidy them up sho neatly, but the Doctor never seems to like it."
  },
  {
   "id": "e173:0030",
   "at": 1430,
   "jp": "なじぇでしょうか?[n]とりあえず　[name]しゃん[n]ボクの代わりに　お願いできましゅか?",
-  "en": ""
+  "en": "I wonder why? Anyway, [name]-shan, could you pleashe do it for me?"
  },
  {
   "id": "e173:0031",
   "at": 1510,
   "jp": "えっ?　もうしぇいりしたでしゅって?[n][name]しゃんは[n]気が効く人でしゅね",
-  "en": ""
+  "en": "Huh? You've tidied them already? You're sho thoughtful, [name]-shan!"
  },
  {
   "id": "e173:0032",
   "at": 1580,
   "jp": "ありがとうございましゅ",
-  "en": ""
+  "en": "Thank you sho much!"
  },
  {
   "id": "e173:0033",
@@ -418,7 +418,7 @@
   "id": "e173:0066",
   "at": 1880,
   "jp": "見ておいた方が[n]いいと思いましゅよ",
-  "en": ""
+  "en": "I think you'd better have a look at it, yesh."
  },
  {
   "id": "e173:0067",
@@ -430,6 +430,6 @@
   "id": "e173:0068",
   "at": 1918,
   "jp": "クモのいとを　手に入れた",
-  "en": ""
+  "en": "Got the Spider Silk!"
  }
 ]

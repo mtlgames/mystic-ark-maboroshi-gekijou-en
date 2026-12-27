@@ -3,7 +3,7 @@
   "id": "e091:0000",
   "at": 102,
   "jp": "階段をこらしめ　ピクシー[$0162]を　機ければ[n]アークになれるでしょう",
-  "en": "",
+  "en": "Subdue the black dog, save the pixies, and you shall become an Ark.",
   "same": "e089:0000"
  },
  {
@@ -17,7 +17,7 @@
   "id": "e091:0002",
   "at": 198,
   "jp": "この　三の[$0155]を　作って舞きなさい",
-  "en": "",
+  "en": "Take this Silver Axe.",
   "same": "e089:0002"
  },
  {
@@ -31,7 +31,7 @@
   "id": "e091:0004",
   "at": 254,
   "jp": "それでは　[$0153]回を　[$0154]っています",
-  "en": "",
+  "en": "I wish you good fortune.",
   "same": "e089:0004"
  },
  {
@@ -45,7 +45,7 @@
   "id": "e091:0006",
   "at": 302,
   "jp": "コインを　おとしてしまった",
-  "en": "",
+  "en": "You dropped the coin.",
   "same": "e089:0006"
  },
  {
@@ -59,7 +59,7 @@
   "id": "e091:0008",
   "at": 360,
   "jp": "あなたが　おとしたコインの絵は玉?　[pause:32]三?[pause:32][n]それとも　調のコインですか?",
-  "en": "",
+  "en": "What color was your coin? Gold?[pause:32] Silver?[pause:32] Or a wooden coin?",
   "same": "e089:0008"
  },
  {
@@ -87,21 +87,21 @@
   "id": "e091:0012",
   "at": 514,
   "jp": "このコインは[n]あなたの注では　ないようですね",
-  "en": "",
+  "en": "This coin is not yours.",
   "same": "e089:0012"
  },
  {
   "id": "e091:0013",
   "at": 560,
   "jp": "そうですか　これは　あなたのコインですね?",
-  "en": "",
+  "en": "Then this is your coin?",
   "same": "e089:0013"
  },
  {
   "id": "e091:0014",
   "at": 604,
   "jp": "上からは　倒を考けてください",
-  "en": "",
+  "en": "Please be careful.",
   "same": "e089:0014"
  },
  {
@@ -115,21 +115,21 @@
   "id": "e091:0016",
   "at": 658,
   "jp": "すみきった　[$0156]だ",
-  "en": "",
+  "en": "The spring is clear.",
   "same": "e089:0016"
  },
  {
   "id": "e091:0017",
   "at": 676,
   "jp": "[$0156]のそこが　芝える",
-  "en": "",
+  "en": "You can see the bottom.",
   "same": "e089:0017"
  },
  {
   "id": "e091:0018",
   "at": 696,
   "jp": "ビンがあれば　炎を　くめそうだ",
-  "en": "",
+  "en": "With a bottle, you could draw water.",
   "same": "e089:0018"
  },
  {
@@ -171,7 +171,7 @@
   "id": "e091:0024",
   "at": 832,
   "jp": "アークにしてもらえると見いて城たんです",
-  "en": "",
+  "en": "You can turn me into an Ark, right?",
   "same": "e089:0024"
  },
  {
@@ -185,14 +185,14 @@
   "id": "e091:0026",
   "at": 906,
   "jp": "そうか[pause:32]・[pause:32]・[pause:32]・[pause:32]ボクだけじゃむりだな・・・",
-  "en": "",
+  "en": "Oh.[pause:32].[pause:32].[pause:32][pause:32] I can't do that by myself.",
   "same": "e089:0026"
  },
  {
   "id": "e091:0027",
   "at": 954,
   "jp": "[pause:32][pause:32]そうだ[pause:32][n]ボクの竜を王えるキミが文機けしてくれれば",
-  "en": "",
+  "en": "[pause:32][pause:32]I know![pause:32] Use my power, and lend me a hand...",
   "same": "e089:0027"
  },
  {
@@ -227,28 +227,28 @@
   "id": "e091:0032",
   "at": 1086,
   "jp": "それなら　このコインを[n]三の[$0155]に起えてあげましょう",
-  "en": "",
+  "en": "I shall turn this coin into a Silver Axe for you.",
   "same": "e089:0032"
  },
  {
   "id": "e091:0033",
   "at": 1138,
   "jp": "コインは[$018F]につつまれると　三の[$0155]に起わった",
-  "en": "",
+  "en": "The coin turned into the Silver Axe.",
   "same": "e089:0033"
  },
  {
   "id": "e091:0034",
   "at": 1182,
   "jp": "この三の[$0155]を　作って舞きなさい[n]きっと　心かのやくに　たつでしょう",
-  "en": "",
+  "en": "Take this Silver Axe with you. It will be of use.",
   "same": "e089:0034"
  },
  {
   "id": "e091:0035",
   "at": 1250,
   "jp": "ボクに　できる酒があったら[n]いつでも[$0158]んでくれ",
-  "en": "",
+  "en": "If you need me, just call!",
   "same": "e089:0035"
  },
  {
@@ -283,35 +283,35 @@
   "id": "e091:0040",
   "at": 1388,
   "jp": "ビンで　炎を　くんでいるんだ",
-  "en": "",
+  "en": "Filling my bottle.",
   "same": "e089:0040"
  },
  {
   "id": "e091:0041",
   "at": 1418,
   "jp": "この[$0156]の炎は　とても　おいしいんだ",
-  "en": "",
+  "en": "This water is really tasty.",
   "same": "e089:0041"
  },
  {
   "id": "e091:0042",
   "at": 1454,
   "jp": "テラなら　ジャックの[$0168]に舞ったよ",
-  "en": "",
+  "en": "Terra went to Jack's house.",
   "same": "e089:0042"
  },
  {
   "id": "e091:0043",
   "at": 1488,
   "jp": "ボクは　[$0168]に入ったら　つぼを　あらうから[n]あまり　キミの[$0163]文が　できないけど[n]よかったら　ボク[$0162]の[$0168]に　[$0169]びに城てよ",
-  "en": "",
+  "en": "I've got jars to wash at home, but come and visit us if you like.",
   "same": "e089:0043"
  },
  {
   "id": "e091:0044",
   "at": 1606,
   "jp": "そうそう　[$0168]に切るのに　[$0187][$0188]な[n][$016A][$016B]の[$0167]を　わたしておくよ",
-  "en": "",
+  "en": "Here, I'll give you the Star Stone. You need it to get in.",
   "same": "e089:0044"
  },
  {

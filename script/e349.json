@@ -3,102 +3,102 @@
   "id": "e349:0000",
   "at": 34,
   "jp": "テスト00123456789あいうえお[n]かきくけこさしすせそたちつてとなにぬねの[n]はひふへほまみむめもやゆよわをん",
-  "en": ""
+  "en": "Test 0 0123456789[n]ABCDEFGHIJKLMNOPQRSTUVWXYZ[n]abcdefghijklmnopqrstuvwxyz"
  },
  {
   "id": "e349:0001",
   "at": 150,
   "jp": "テスト10123456789アイウエオ0123[n]カキクケコサシスセソタチツテトナニヌネノ[n]ハヒフヘホマミムメモヤユヨワヲン",
-  "en": ""
+  "en": "Test 1 0123456789[n]ABCDEFGHIJKLMNOPQRSTUVWXYZ[n]abcdefghijklmnopqrstuvwxyz"
  },
  {
   "id": "e349:0002",
   "at": 274,
   "jp": "[wide]うおーもじがでかいー!",
-  "en": ""
+  "en": "[wide]Whoa, big letters!"
  },
  {
   "id": "e349:0003",
   "at": 300,
   "jp": "Q1:いだいなるおおさまはだれ?",
-  "en": ""
+  "en": "Q1: Who is the great king?"
  },
  {
   "id": "e349:0004",
   "at": 334,
   "jp": "ピンポーン。せいかいです!",
-  "en": ""
+  "en": "Ding-dong! Correct!"
  },
  {
   "id": "e349:0005",
   "at": 362,
   "jp": "ブッブー。はずれです!",
-  "en": ""
+  "en": "Bzzzt! Wrong!"
  },
  {
   "id": "e349:0006",
   "at": 386,
   "jp": "　　　　　このめんでまけたばあい,りょうほう[n]　　　　　きえます。[n]　　　　　をあきらめますか?",
-  "en": ""
+  "en": "     If you lose this round,[n]     both will vanish.[n]     : give it up?"
  },
  {
   "id": "e349:0007",
   "at": 484,
   "jp": "キャラせんたく",
-  "en": ""
+  "en": "Character Select"
  },
  {
   "id": "e349:0008",
   "at": 500,
   "jp": "ダルシム[n]アナカリス[n]ラスプーチン",
-  "en": ""
+  "en": "Dhalsim[n]Anakaris[n]Rasputin"
  },
  {
   "id": "e349:0009",
   "at": 536,
   "jp": "ルーレットごうけい",
-  "en": ""
+  "en": "Roulette total"
  },
  {
   "id": "e349:0010",
   "at": 556,
   "jp": "をあきらめますか?",
-  "en": ""
+  "en": ": give it up?"
  },
  {
   "id": "e349:0011",
   "at": 576,
   "jp": "をすてて",
-  "en": ""
+  "en": ": discard it and"
  },
  {
   "id": "e349:0012",
   "at": 586,
   "jp": "をとります。",
-  "en": ""
+  "en": ": take it."
  },
  {
   "id": "e349:0013",
   "at": 600,
   "jp": "このめんでまけたばあい,りょうほうきえます。",
-  "en": ""
+  "en": "If you lose this round, both will vanish."
  },
  {
   "id": "e349:0014",
   "at": 646,
   "jp": "キャラをえらんでください",
-  "en": ""
+  "en": "Choose a character."
  },
  {
   "id": "e349:0015",
   "at": 672,
   "jp": "しばらくおまちください",
-  "en": ""
+  "en": "Please wait a moment."
  },
  {
   "id": "e349:0016",
   "at": 696,
   "jp": "データをえらんでください",
-  "en": ""
+  "en": "Choose your data."
  }
 ]

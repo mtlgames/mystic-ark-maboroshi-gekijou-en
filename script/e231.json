@@ -3,97 +3,97 @@
   "id": "e231:0000",
   "at": 340,
   "jp": "TSE21、ウィンドオープン[page]",
-  "en": ""
+  "en": "TSE21, window open[page]"
  },
  {
   "id": "e231:0001",
   "at": 372,
   "jp": "TSE22、ウィンドクローズ[page]",
-  "en": ""
+  "en": "TSE22, window close[page]"
  },
  {
   "id": "e231:0002",
   "at": 404,
   "jp": "TSE23、カーソル移動[page]",
-  "en": ""
+  "en": "TSE23, cursor move[page]"
  },
  {
   "id": "e231:0003",
   "at": 432,
   "jp": "TSE24、コマンドけってい[page]",
-  "en": ""
+  "en": "TSE24, command confirm[page]"
  },
  {
   "id": "e231:0004",
   "at": 464,
   "jp": "TSE25、コマンドキャンセル[page]",
-  "en": ""
+  "en": "TSE25, command cancel[page]"
  },
  {
   "id": "e231:0005",
   "at": 498,
   "jp": "TSE26、アーク出現[page]",
-  "en": ""
+  "en": "TSE26, Ark appears[page]"
  },
  {
   "id": "e231:0006",
   "at": 524,
   "jp": "TSE27、しりもちをつく[page]",
-  "en": ""
+  "en": "TSE27, falling on backside[page]"
  },
  {
   "id": "e231:0007",
   "at": 554,
   "jp": "TSE28、ドアオープン(木のとびら)[page]",
-  "en": ""
+  "en": "TSE28, door open (wooden door)[page]"
  },
  {
   "id": "e231:0008",
   "at": 596,
   "jp": "TSE29、ドアオープン(鉄のとびら)[page]",
-  "en": ""
+  "en": "TSE29, door open (iron door)[page]"
  },
  {
   "id": "e231:0009",
   "at": 638,
   "jp": "TSE30、パンチ[page]",
-  "en": ""
+  "en": "TSE30, punch[page]"
  },
  {
   "id": "e231:0010",
   "at": 660,
   "jp": "TSE31、剣をふる[page]",
-  "en": ""
+  "en": "TSE31, sword swing[page]"
  },
  {
   "id": "e231:0011",
   "at": 684,
   "jp": "TSE32、ちゃくち[page]",
-  "en": ""
+  "en": "TSE32, landing[page]"
  },
  {
   "id": "e231:0012",
   "at": 708,
   "jp": "TSE33、メッセージひょうじ音[page]",
-  "en": ""
+  "en": "TSE33, message display[page]"
  },
  {
   "id": "e231:0013",
   "at": 744,
   "jp": "TSE34、足音(木の上)[page]",
-  "en": ""
+  "en": "TSE34, footsteps (on wood)[page]"
  },
  {
   "id": "e231:0014",
   "at": 774,
   "jp": "TSE35、足音(土の上)[page]",
-  "en": ""
+  "en": "TSE35, footsteps (on dirt)[page]"
  },
  {
   "id": "e231:0015",
   "at": 804,
   "jp": "TSE36、足音(石の上)[page]",
-  "en": ""
+  "en": "TSE36, footsteps (on stone)[page]"
  },
  {
   "id": "e231:0016",
@@ -111,337 +111,337 @@
   "id": "e231:0018",
   "at": 862,
   "jp": "TSE39、スイッチ音[page]",
-  "en": ""
+  "en": "TSE39, switch[page]"
  },
  {
   "id": "e231:0019",
   "at": 888,
   "jp": "TSE40、物を置く[page]",
-  "en": ""
+  "en": "TSE40, putting an object down[page]"
  },
  {
   "id": "e231:0020",
   "at": 912,
   "jp": "TSE41、箱を押す[page]",
-  "en": ""
+  "en": "TSE41, pushing a box[page]"
  },
  {
   "id": "e231:0021",
   "at": 936,
   "jp": "TSE42、ゲームスタート音[page]",
-  "en": ""
+  "en": "TSE42, game start[page]"
  },
  {
   "id": "e231:0022",
   "at": 968,
   "jp": "TSE43、カードを出す[page]",
-  "en": ""
+  "en": "TSE43, playing a card[page]"
  },
  {
   "id": "e231:0023",
   "at": 996,
   "jp": "TSE44、カードの効果エフェクト[page]",
-  "en": ""
+  "en": "TSE44, card effect[page]"
  },
  {
   "id": "e231:0024",
   "at": 1034,
   "jp": "TSE45、カードならべる[page]",
-  "en": ""
+  "en": "TSE45, laying out cards[page]"
  },
  {
   "id": "e231:0025",
   "at": 1064,
   "jp": "TSE46、かみをめくる[page]",
-  "en": ""
+  "en": "TSE46, turning over paper[page]"
  },
  {
   "id": "e231:0026",
   "at": 1092,
   "jp": "TSE47、おとしあな[page]",
-  "en": ""
+  "en": "TSE47, pitfall[page]"
  },
  {
   "id": "e231:0027",
   "at": 1118,
   "jp": "TSE48、ボスがきられる[page]",
-  "en": ""
+  "en": "TSE48, boss is slashed[page]"
  },
  {
   "id": "e231:0028",
   "at": 1148,
   "jp": "TSE49、ボスがなぐられる[page]",
-  "en": ""
+  "en": "TSE49, boss is punched[page]"
  },
  {
   "id": "e231:0029",
   "at": 1180,
   "jp": "TSE50、アークが宿る[page]",
-  "en": ""
+  "en": "TSE50, Ark dwells in something[page]"
  },
  {
   "id": "e231:0030",
   "at": 1208,
   "jp": "SE101、しゃめいロゴひょうじ音[page]",
-  "en": ""
+  "en": "SE101, company logo appears[page]"
  },
  {
   "id": "e231:0031",
   "at": 1246,
   "jp": "SE201、劇場でマイクがはんきょうする[page]",
-  "en": ""
+  "en": "SE201, microphone echoes in theatre[page]"
  },
  {
   "id": "e231:0032",
   "at": 1290,
   "jp": "SE301、小人のひめい1[page]",
-  "en": ""
+  "en": "SE301, little person's scream 1[page]"
  },
  {
   "id": "e231:0033",
   "at": 1320,
   "jp": "SE302、小人のひめい2[page]",
-  "en": ""
+  "en": "SE302, little person's scream 2[page]"
  },
  {
   "id": "e231:0034",
   "at": 1350,
   "jp": "SE303、木の上でかさかさ[page]",
-  "en": ""
+  "en": "SE303, rustling up in a tree[page]"
  },
  {
   "id": "e231:0035",
   "at": 1382,
   "jp": "SE304、たいこ(ひくい)[page]",
-  "en": ""
+  "en": "SE304, drum (low)[page]"
  },
  {
   "id": "e231:0036",
   "at": 1414,
   "jp": "SE305、たいこ(高)[page]",
-  "en": ""
+  "en": "SE305, drum (high)[page]"
  },
  {
   "id": "e231:0037",
   "at": 1442,
   "jp": "SE306、トレントの声[page]",
-  "en": ""
+  "en": "SE306, Trent's voice[page]"
  },
  {
   "id": "e231:0038",
   "at": 1470,
   "jp": "SE401、エレベーターとびらオープン[page]",
-  "en": ""
+  "en": "SE401, elevator door open[page]"
  },
  {
   "id": "e231:0039",
   "at": 1512,
   "jp": "SE402、きかいが動く音[page]",
-  "en": ""
+  "en": "SE402, machine running[page]"
  },
  {
   "id": "e231:0040",
   "at": 1542,
   "jp": "SE403、ハンドルを回す音[page]",
-  "en": ""
+  "en": "SE403, turning a handle[page]"
  },
  {
   "id": "e231:0041",
   "at": 1574,
   "jp": "SE404、ゴンドラ動く[page]",
-  "en": ""
+  "en": "SE404, gondola moves[page]"
  },
  {
   "id": "e231:0042",
   "at": 1602,
   "jp": "SE501、火を付ける[page]",
-  "en": ""
+  "en": "SE501, lighting a fire[page]"
  },
  {
   "id": "e231:0043",
   "at": 1628,
   "jp": "SE502、たるがころがる[page]",
-  "en": ""
+  "en": "SE502, barrel rolls[page]"
  },
  {
   "id": "e231:0044",
   "at": 1658,
   "jp": "SE503、たるがカベにぶつかる[page]",
-  "en": ""
+  "en": "SE503, barrel hits a wall[page]"
  },
  {
   "id": "e231:0045",
   "at": 1694,
   "jp": "SE504、すいてきの音[page]",
-  "en": ""
+  "en": "SE504, water drops[page]"
  },
  {
   "id": "e231:0046",
   "at": 1722,
   "jp": "SE505、いすにのぼる音[page]",
-  "en": ""
+  "en": "SE505, climbing on a chair[page]"
  },
  {
   "id": "e231:0047",
   "at": 1752,
   "jp": "SE601、しりもちを付く[page]",
-  "en": ""
+  "en": "SE601, falling on backside[page]"
  },
  {
   "id": "e231:0048",
   "at": 1782,
   "jp": "SE602、物を置く[page]",
-  "en": ""
+  "en": "SE602, putting an object down[page]"
  },
  {
   "id": "e231:0049",
   "at": 1806,
   "jp": "SE603、箱を押す[page]",
-  "en": ""
+  "en": "SE603, pushing a box[page]"
  },
  {
   "id": "e231:0050",
   "at": 1830,
   "jp": "SE604、おとしあな[page]",
-  "en": ""
+  "en": "SE604, pitfall[page]"
  },
  {
   "id": "e231:0051",
   "at": 1856,
   "jp": "SE701、スイッチ[page]",
-  "en": ""
+  "en": "SE701, switch[page]"
  },
  {
   "id": "e231:0052",
   "at": 1880,
   "jp": "SE702、コインころがす[page]",
-  "en": ""
+  "en": "SE702, rolling a coin[page]"
  },
  {
   "id": "e231:0053",
   "at": 1910,
   "jp": "SE703、かみめくる[page]",
-  "en": ""
+  "en": "SE703, turning over paper[page]"
  },
  {
   "id": "e231:0054",
   "at": 1936,
   "jp": "SE704、カギがかかってい[page]",
-  "en": ""
+  "en": "SE704, locked[page]"
  },
  {
   "id": "e231:0055",
   "at": 1968,
   "jp": "SE705、カギをあける[page]",
-  "en": ""
+  "en": "SE705, unlocking[page]"
  },
  {
   "id": "e231:0056",
   "at": 1996,
   "jp": "SE706、たからばこあける[page]",
-  "en": ""
+  "en": "SE706, opening a treasure chest[page]"
  },
  {
   "id": "e231:0057",
   "at": 2028,
   "jp": "SE801、じてんしゃとまる[page]",
-  "en": ""
+  "en": "SE801, bicycle stops[page]"
  },
  {
   "id": "e231:0058",
   "at": 2060,
   "jp": "SE802、トリのなき声[page]",
-  "en": ""
+  "en": "SE802, bird call[page]"
  },
  {
   "id": "e231:0059",
   "at": 2088,
   "jp": "SE803、チョークの音[page]",
-  "en": ""
+  "en": "SE803, chalk[page]"
  },
  {
   "id": "e231:0060",
   "at": 2116,
   "jp": "SE901、目が光る[page]",
-  "en": ""
+  "en": "SE901, eyes glow[page]"
  },
  {
   "id": "e231:0061",
   "at": 2140,
   "jp": "SE902、ナベをたたく[page]",
-  "en": ""
+  "en": "SE902, banging a pot[page]"
  },
  {
   "id": "e231:0062",
   "at": 2168,
   "jp": "SE903、ちょうちんゆれる[page]",
-  "en": ""
+  "en": "SE903, lantern sways[page]"
  },
  {
   "id": "e231:0063",
   "at": 2200,
   "jp": "SE904、ちゅうかなべふゆう[page]",
-  "en": ""
+  "en": "SE904, wok floats[page]"
  },
  {
   "id": "e231:0064",
   "at": 2234,
   "jp": "VSE01、ダメージ[page]",
-  "en": ""
+  "en": "VSE01, damage[page]"
  },
  {
   "id": "e231:0065",
   "at": 2258,
   "jp": "VSE02、かけ声[page]",
-  "en": ""
+  "en": "VSE02, battle cry[page]"
  },
  {
   "id": "e231:0066",
   "at": 2280,
   "jp": "VSE03、おどろきの声1[page]",
-  "en": ""
+  "en": "VSE03, cry of surprise 1[page]"
  },
  {
   "id": "e231:0067",
   "at": 2310,
   "jp": "VSE04、くつうの声2[page]",
-  "en": ""
+  "en": "VSE04, cry of pain 2[page]"
  },
  {
   "id": "e231:0068",
   "at": 2338,
   "jp": "SBGM08しょうげき[page]",
-  "en": ""
+  "en": "SBGM08 Shock[page]"
  },
  {
   "id": "e231:0069",
   "at": 2364,
   "jp": "SBGM09かんどう[page]",
-  "en": ""
+  "en": "SBGM09 Moving[page]"
  },
  {
   "id": "e231:0070",
   "at": 2388,
   "jp": "SBGM10はっけん[page]",
-  "en": ""
+  "en": "SBGM10 Discovery[page]"
  },
  {
   "id": "e231:0071",
   "at": 2412,
   "jp": "SBGM11しゅとく[page]",
-  "en": ""
+  "en": "SBGM11 Item Get[page]"
  },
  {
   "id": "e231:0072",
   "at": 2436,
   "jp": "SBGM12しぼう[page]",
-  "en": ""
+  "en": "SBGM12 Death[page]"
  },
  {
   "id": "e231:0073",
   "at": 2458,
   "jp": "SBGM13げーむおーばー[page]",
-  "en": ""
+  "en": "SBGM13 Game Over[page]"
  },
  {
   "id": "e231:0074",
@@ -459,85 +459,85 @@
   "id": "e231:0076",
   "at": 2520,
   "jp": "NSE01NSE02NSE03NSE04NSE05NSE06NSE07ASE00ASE01ESE01TSE[n]LSE[n]次へ",
-  "en": ""
+  "en": "NSE01-07, ASE00-01, ESE01, TSE[n]LSE[n]Next"
  },
  {
   "id": "e231:0077",
   "at": 2530,
   "jp": "NSE02NSE03NSE04NSE05NSE06NSE07ASE00ASE01ESE01TSE[n]LSE[n]次へ",
-  "en": ""
+  "en": "NSE02-07, ASE00-01, ESE01, TSE[n]LSE[n]Next"
  },
  {
   "id": "e231:0078",
   "at": 2540,
   "jp": "NSE03NSE04NSE05NSE06NSE07ASE00ASE01ESE01TSE[n]LSE[n]次へ",
-  "en": ""
+  "en": "NSE03-07, ASE00-01, ESE01, TSE[n]LSE[n]Next"
  },
  {
   "id": "e231:0079",
   "at": 2550,
   "jp": "NSE04NSE05NSE06NSE07ASE00ASE01ESE01TSE[n]LSE[n]次へ",
-  "en": ""
+  "en": "NSE04-07, ASE00-01, ESE01, TSE[n]LSE[n]Next"
  },
  {
   "id": "e231:0080",
   "at": 2560,
   "jp": "NSE05NSE06NSE07ASE00ASE01ESE01TSE[n]LSE[n]次へ",
-  "en": ""
+  "en": "NSE05-07, ASE00-01, ESE01, TSE[n]LSE[n]Next"
  },
  {
   "id": "e231:0081",
   "at": 2570,
   "jp": "NSE06NSE07ASE00ASE01ESE01TSE[n]LSE[n]次へ",
-  "en": ""
+  "en": "NSE06-07, ASE00-01, ESE01, TSE[n]LSE[n]Next"
  },
  {
   "id": "e231:0082",
   "at": 2580,
   "jp": "NSE07ASE00ASE01ESE01TSE[n]LSE[n]次へ",
-  "en": ""
+  "en": "NSE07, ASE00-01, ESE01, TSE[n]LSE[n]Next"
  },
  {
   "id": "e231:0083",
   "at": 2590,
   "jp": "ASE00ASE01ESE01TSE[n]LSE[n]次へ",
-  "en": ""
+  "en": "ASE00-01, ESE01, TSE[n]LSE[n]Next"
  },
  {
   "id": "e231:0084",
   "at": 2600,
   "jp": "ASE01ESE01TSE[n]LSE[n]次へ",
-  "en": ""
+  "en": "ASE01, ESE01, TSE[n]LSE[n]Next"
  },
  {
   "id": "e231:0085",
   "at": 2610,
   "jp": "ESE01TSE[n]LSE[n]次へ",
-  "en": ""
+  "en": "ESE01, TSE[n]LSE[n]Next"
  },
  {
   "id": "e231:0086",
   "at": 2620,
   "jp": "TSE[n]LSE[n]次へ",
-  "en": ""
+  "en": "TSE[n]LSE[n]Next"
  },
  {
   "id": "e231:0087",
   "at": 2642,
   "jp": "ESE[n]BGM[n]次へ",
-  "en": ""
+  "en": "ESE[n]BGM[n]Next"
  },
  {
   "id": "e231:0088",
   "at": 2664,
   "jp": "ASE[n]NSE[n]次へ",
-  "en": ""
+  "en": "ASE[n]NSE[n]Next"
  },
  {
   "id": "e231:0089",
   "at": 2686,
   "jp": "JGL[n]もどる[n]もどる",
-  "en": ""
+  "en": "JGL[n]Back[n]Back"
  },
  {
   "id": "e231:0090",

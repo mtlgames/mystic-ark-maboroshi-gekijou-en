@@ -3,25 +3,25 @@
   "id": "e299:0000",
   "at": 50,
   "jp": "さっきから　さがしているんだが[n]居どうぐの　リュウが[n]芝あたらないんだ",
-  "en": ""
+  "en": "I've been looking for a while now, but I can't find the prop dragon anywhere."
  },
  {
   "id": "e299:0001",
   "at": 122,
   "jp": "そういえば　さっき　ソンチョウが[n]あんたのこと　さがしていたよ",
-  "en": ""
+  "en": "Come to think of it, the village chief was looking for you a little while ago."
  },
  {
   "id": "e299:0002",
   "at": 186,
   "jp": "どこへ　舞っていたのだい?[n]いそがないと　ソウリツサイに[n]まにあわないぞ",
-  "en": ""
+  "en": "And where have you been? Hurry up, or we won't be ready in time for the Founding Festival!"
  },
  {
   "id": "e299:0003",
   "at": 260,
   "jp": "記の　やくは[pause:8]・[pause:8]・[pause:8]・[n]ガチョウかいの　劇話のやくだ[n]セリフは　おぼえたかね?",
-  "en": ""
+  "en": "Your part is[pause:8].[pause:8].[pause:8].[n]the goose keeper's boy.[n]Have you learned your lines?"
  },
  {
   "id": "e299:0004",
@@ -34,25 +34,25 @@
   "id": "e299:0005",
   "at": 366,
   "jp": "ちゃんと　セリフは　おぼえておいでよ",
-  "en": ""
+  "en": "Make sure you learn your lines, now."
  },
  {
   "id": "e299:0006",
   "at": 404,
   "jp": "ヤル倒のないヤツは　でていけ",
-  "en": ""
+  "en": "Anyone who doesn't mean to work, get out!"
  },
  {
   "id": "e299:0007",
   "at": 434,
   "jp": "それでは　とおしケイコを[n]はじめるから　しょうめいを[n]ちょうせいしてきてくれ",
-  "en": ""
+  "en": "Right, we're starting the run-through. Go and adjust the lights."
  },
  {
   "id": "e299:0008",
   "at": 512,
   "jp": "もうじき　おシロで　おひめさまの[n]たんじょうびさいが　おこなわれるな[n]ま、おれたちには　かんけいがな",
-  "en": ""
+  "en": "They'll be holding the princess's birthday festival at the castle soon. Not that it's anything to do with the likes of us."
  },
  {
   "id": "e299:0009",
@@ -65,49 +65,49 @@
   "id": "e299:0010",
   "at": 642,
   "jp": "ちがう　ちがう　ぜんぜんダイホンを[n]おぼえていないじゃないか[page]ちゃんとおぼえてきてから[n]やりなおしだ",
-  "en": ""
+  "en": "Wrong, wrong! You don't know the script at all![page]Go and learn it properly, then we do it over!"
  },
  {
   "id": "e299:0011",
   "at": 744,
   "jp": "ひめ思は　保広たしか[pause:8]・[pause:8]・[pause:8]・",
-  "en": ""
+  "en": "This year the princess turns[pause:8].[pause:8].[pause:8]."
  },
  {
   "id": "e299:0012",
   "at": 778,
   "jp": "12華だよ[n]13華だよ[n]14華だよ",
-  "en": ""
+  "en": "Twelve[n]Thirteen[n]Fourteen"
  },
  {
   "id": "e299:0013",
   "at": 814,
   "jp": "そうだったな　怒いものだ[page]ところで　お関に　おつかいを[n]たのみたいのだが　できるかい?",
-  "en": ""
+  "en": "So she does. How time flies![page]Now then, my boy, I'd like you to run an errand for me. Can you manage it?"
  },
  {
   "id": "e299:0014",
   "at": 902,
   "jp": "だいじょうぶだよ[n]じしんないよ[n]いやだよ",
-  "en": ""
+  "en": "I'll be fine[n]I'm not so sure[n]I don't want to"
  },
  {
   "id": "e299:0015",
   "at": 944,
   "jp": "そうか　それでは　ガチョウを[n]おしろに　とどけに舞って[n]くれるかい?",
-  "en": ""
+  "en": "Good! Then will you take the goose to the castle for me?"
  },
  {
   "id": "e299:0016",
   "at": 1014,
   "jp": "うん　いいよ[n]かんたんだよ[n]どうして?",
-  "en": ""
+  "en": "Okay, sure[n]That's easy[n]How come?"
  },
  {
   "id": "e299:0017",
   "at": 1054,
   "jp": "うちの　ガチョウは　奴倒が[n]いいから　みとめられたのさ",
-  "en": ""
+  "en": "Our goose is so full of life, it's won the castle's approval, that's how!"
  },
  {
   "id": "e299:0018",
@@ -120,7 +120,7 @@
   "id": "e299:0019",
   "at": 1154,
   "jp": "ほんとうさ　おとうさんは[n]すごうだろ?",
-  "en": ""
+  "en": "It's true! Isn't your dad amazing?"
  },
  {
   "id": "e299:0020",
@@ -133,24 +133,24 @@
   "id": "e299:0021",
   "at": 1228,
   "jp": "それでは　古がくれないうちに[n]ガチョウをとどけてきておくれ",
-  "en": ""
+  "en": "Then off you go, and deliver the goose before the sun goes down."
  },
  {
   "id": "e299:0022",
   "at": 1288,
   "jp": "うん　ガンバルよ[n]すぐに　舞ってくるね[n]まかせておいて",
-  "en": ""
+  "en": "Okay, I'll do my best[n]I'll be right back[n]Leave it to me"
  },
  {
   "id": "e299:0023",
   "at": 1344,
   "jp": "よくできた[n]とりかいのシーンは　これで[n]だいじょうぶだろう[page]上は　ジョウ土黒のぶたいの[n]じゅんびだ",
-  "en": ""
+  "en": "Well done. And that should take care of the goose keeper scene.[page]Next, get the stage ready for the castle town!"
  },
  {
   "id": "e299:0024",
   "at": 1444,
   "jp": "さあ　はやく宮どうぐの　ガチョウを[n]さがしてくるんだ",
-  "en": ""
+  "en": "Now hurry up and find the prop goose!"
  }
 ]

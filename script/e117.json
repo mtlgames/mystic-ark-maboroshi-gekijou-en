@@ -3,67 +3,67 @@
   "id": "e117:0000",
   "at": 110,
   "jp": "黒犬をこらしめ　ピクシー達を　助ければ[n]アークになれるでしょう",
-  "en": ""
+  "en": "If you subdue the black dog and save the pixies, you shall surely become an Ark."
  },
  {
   "id": "e117:0001",
   "at": 174,
   "jp": "大事なのは　勇気を持つことです",
-  "en": ""
+  "en": "What matters is to have courage."
  },
  {
   "id": "e117:0002",
   "at": 206,
   "jp": "この　銀の斧を　持って行きなさい",
-  "en": ""
+  "en": "Take this Silver Axe with you."
  },
  {
   "id": "e117:0003",
   "at": 240,
   "jp": "銀の斧を　手に入れた",
-  "en": ""
+  "en": "Got the Silver Axe!"
  },
  {
   "id": "e117:0004",
   "at": 262,
   "jp": "それでは　幸運を　祈っています",
-  "en": ""
+  "en": "Now then, I wish you good fortune."
  },
  {
   "id": "e117:0005",
   "at": 294,
   "jp": "泉の水をくんだ",
-  "en": ""
+  "en": "You drew some water from the spring."
  },
  {
   "id": "e117:0006",
   "at": 310,
   "jp": "コインを　落としてしまった",
-  "en": ""
+  "en": "You dropped the coin by accident."
  },
  {
   "id": "e117:0007",
   "at": 338,
   "jp": "わたしの名前はヴィルデ・フラウ[n]この泉を　守る　水の女神です",
-  "en": ""
+  "en": "My name is Wilde Frau. I am the goddess of water who guards this spring."
  },
  {
   "id": "e117:0008",
   "at": 400,
   "jp": "あなたが　おとしたコインの色は金?　[pause:32]銀?[pause:32][n]それとも　木のコインですか?",
-  "en": ""
+  "en": "What color was the coin you dropped? Gold?[pause:32] Silver?[pause:32] Or was it a wooden coin?"
  },
  {
   "id": "e117:0009",
   "at": 476,
   "jp": "もう一度　聞きます",
-  "en": ""
+  "en": "I will ask you once more."
  },
  {
   "id": "e117:0010",
   "at": 496,
   "jp": "金のコイン[n]銀のコイン[n]木のコイン",
-  "en": ""
+  "en": "The gold coin[n]The silver coin[n]The wooden coin"
  },
  {
   "id": "e117:0011",
@@ -76,7 +76,7 @@
   "id": "e117:0012",
   "at": 554,
   "jp": "このコインは[n]あなたの物では　ないようですね",
-  "en": ""
+  "en": "It would seem that this coin is not yours."
  },
  {
   "id": "e117:0013",
@@ -89,25 +89,25 @@
   "id": "e117:0014",
   "at": 644,
   "jp": "次からは　気を付けてください",
-  "en": ""
+  "en": "Please be more careful from now on."
  },
  {
   "id": "e117:0015",
   "at": 674,
   "jp": "銀のコインを手に入れた",
-  "en": ""
+  "en": "Got the Silver Coin!"
  },
  {
   "id": "e117:0016",
   "at": 698,
   "jp": "すみきった　泉だ",
-  "en": ""
+  "en": "The spring is perfectly clear."
  },
  {
   "id": "e117:0017",
   "at": 716,
   "jp": "泉のそこが　見える",
-  "en": ""
+  "en": "You can see the bottom of the spring."
  },
  {
   "id": "e117:0018",
@@ -148,43 +148,43 @@
   "id": "e117:0023",
   "at": 838,
   "jp": "あなたが　ヴィルデ・フラウですね?",
-  "en": ""
+  "en": "You're Wilde Frau, aren't you?"
  },
  {
   "id": "e117:0024",
   "at": 874,
   "jp": "あなたに　アークにしてもらうために[n]ここまで来ました",
-  "en": ""
+  "en": "I came all this way so you could make me into an Ark!"
  },
  {
   "id": "e117:0025",
   "at": 928,
   "jp": "どうか　ボクをアークにしてください",
-  "en": ""
+  "en": "Please, please make me an Ark!"
  },
  {
   "id": "e117:0026",
   "at": 964,
   "jp": "そうか・[pause:32]・[pause:32]・[pause:32]ボクだけの力じゃ[n]無理そうだなぁ",
-  "en": ""
+  "en": "Oh.[pause:32].[pause:32].[pause:32] I guess I can't pull that off with just my own power."
  },
  {
   "id": "e117:0027",
   "at": 1016,
   "jp": "[pause:32]そうだ[pause:32][n]ボクの力を　使えるキミが[n]手助けしてくれれば　何とかなるかも・・・[page]お願い!　[pause:32]ボクを助けてくれよ[n]頼めるのは　キミしかいないんだ",
-  "en": ""
+  "en": "[pause:32]I know![pause:32] You can use my power. If you'd lend me a hand, maybe we could manage it somehow...[page]Please![pause:32] You gotta help me! You're the only one I can ask!"
  },
  {
   "id": "e117:0028",
   "at": 1160,
   "jp": "手助けする[n]手助けしない",
-  "en": ""
+  "en": "Lend a hand[n]Don't lend a hand"
  },
  {
   "id": "e117:0029",
   "at": 1186,
   "jp": "そう言わずに・・・",
-  "en": ""
+  "en": "Aw, don't say that..."
  },
  {
   "id": "e117:0030",
@@ -197,31 +197,31 @@
   "id": "e117:0031",
   "at": 1222,
   "jp": "お願いだよー",
-  "en": ""
+  "en": "Pleeease!"
  },
  {
   "id": "e117:0032",
   "at": 1236,
   "jp": "それなら　このコインを[n]銀の斧に変えてあげましょう",
-  "en": ""
+  "en": "In that case, I shall turn this coin into a Silver Axe for you."
  },
  {
   "id": "e117:0033",
   "at": 1288,
   "jp": "コインは光につつまれると　銀の斧に変わった",
-  "en": ""
+  "en": "The coin was wrapped in light and turned into the Silver Axe."
  },
  {
   "id": "e117:0034",
   "at": 1332,
   "jp": "この銀の斧を　持って行きなさい[n]きっと　何かの　役に立つでしょう",
-  "en": ""
+  "en": "Take this Silver Axe with you. I am certain it will be of use to you."
  },
  {
   "id": "e117:0035",
   "at": 1398,
   "jp": "ボクに　できる事があったら[n]いつでも呼んでくれ",
-  "en": ""
+  "en": "If there's anything I can do, just call me anytime!"
  },
  {
   "id": "e117:0036",
@@ -234,13 +234,13 @@
   "id": "e117:0037",
   "at": 1458,
   "jp": "ヴィルデ・フラウの気配が感じられない",
-  "en": ""
+  "en": "You can't sense Wilde Frau's presence."
  },
  {
   "id": "e117:0038",
   "at": 1496,
   "jp": "ビンで　水を　くんでいるんだ",
-  "en": ""
+  "en": "I'm drawing water with my bottle."
  },
  {
   "id": "e117:0039",
@@ -252,90 +252,90 @@
   "id": "e117:0040",
   "at": 1528,
   "jp": "やあ　また会ったね[page]ボクの名前は　チップ[n]でも　みんなは　イエットって　呼ぶんだ[page]イエティーじゃないんだから[n]やめてほしいよなぁ",
-  "en": ""
+  "en": "Oh, hey, we meet again.[page]My name's Chip, but everybody calls me Yetty.[page]I'm not a yeti, you know. I really wish they'd stop..."
  },
  {
   "id": "e117:0041",
   "at": 1658,
   "jp": "この泉の水は　とても　おいしいんだ",
-  "en": ""
+  "en": "The water from this spring is really tasty."
  },
  {
   "id": "e117:0042",
   "at": 1694,
   "jp": "グリンなら　ジャックの家に行ったよ",
-  "en": ""
+  "en": "If you're after Greenie, he went to Jack's house."
  },
  {
   "id": "e117:0043",
   "at": 1730,
   "jp": "ボクは　家に帰ったら　壺を洗うから[n]あまり　キミの相手が　できないけど[n]よかったら　ボク達の家に　遊びに来てよ",
-  "en": ""
+  "en": "I've got jars to wash when I get home, so I can't keep you company much, but come and visit our house if you like."
  },
  {
   "id": "e117:0044",
   "at": 1842,
   "jp": "そうそう　家に入るのに　必要な[n]星の石を　わたしておくね",
-  "en": ""
+  "en": "Oh, right. Here, I'll give you the Star Stone. You need it to get into our house."
  },
  {
   "id": "e117:0045",
   "at": 1900,
   "jp": "星の石を手に入れた",
-  "en": ""
+  "en": "Got the Star Stone!"
  },
  {
   "id": "e117:0046",
   "at": 1920,
   "jp": "水の流れが　止まっている・[pause:16]・[pause:16]・[pause:16]",
-  "en": ""
+  "en": "The water has stopped flowing.[pause:16].[pause:16].[pause:16]"
  },
  {
   "id": "e117:0047",
   "at": 1958,
   "jp": "この世界は　黄金の鳥に　守られているので[n]もう　大丈夫でしょう",
-  "en": ""
+  "en": "The golden bird is watching over this world, so all should be well now."
  },
  {
   "id": "e117:0048",
   "at": 2022,
   "jp": "すべての心が　平和になれば[n]世界に　真の平和が　おとずれるでしょう",
-  "en": ""
+  "en": "When every heart is at peace, true peace shall come to the world."
  },
  {
   "id": "e117:0049",
   "at": 2090,
   "jp": "包丁を探しているのですね?[page]それは　三角の包丁?[pause:32][n]四角い包丁?[pause:32][n]それとも　細い包丁ですか?",
-  "en": ""
+  "en": "You are looking for a cleaver, are you not?[page]Is it a triangular cleaver?[pause:32] A square cleaver?[pause:32] Or is it a narrow cleaver?"
  },
  {
   "id": "e117:0050",
   "at": 2186,
   "jp": "三角の包丁[n]四角い包丁[n]細い包丁",
-  "en": ""
+  "en": "The triangular cleaver[n]The square cleaver[n]The narrow cleaver"
  },
  {
   "id": "e117:0051",
   "at": 2220,
   "jp": "そうですか・[pause:16]・[pause:16]・[pause:16][n]それでは　この包丁は[n]あなたが探している物ではないようですね",
-  "en": ""
+  "en": "I see.[pause:16].[pause:16].[pause:16] Then it would seem this cleaver is not the one you are looking for."
  },
  {
   "id": "e117:0052",
   "at": 2306,
   "jp": "そうですか・[pause:16]・[pause:16]・[pause:16][n]こまっているようなので　返してあげましょう",
-  "en": ""
+  "en": "I see.[pause:16].[pause:16].[pause:16] You appear to be in need, so I shall return it to you."
  },
  {
   "id": "e117:0053",
   "at": 2374,
   "jp": "包丁を手に入れた",
-  "en": ""
+  "en": "Got the Cleaver!"
  },
  {
   "id": "e117:0054",
   "at": 2392,
   "jp": "すべての者の心が　平和であれば[n]このような事は・[pause:16]・[pause:16]・[pause:16]",
-  "en": ""
+  "en": "If every heart were at peace, such things would not.[pause:16].[pause:16].[pause:16]"
  }
 ]

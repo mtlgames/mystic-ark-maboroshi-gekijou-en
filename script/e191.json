@@ -17,37 +17,37 @@
   "id": "e191:0002",
   "at": 112,
   "jp": "ゴンドラの操作パネルがある",
-  "en": ""
+  "en": "There is a control panel for the gondola."
  },
  {
   "id": "e191:0003",
   "at": 140,
   "jp": "レバーがある[n]レバーを動かせば[n]上の階に　行けるようだ",
-  "en": ""
+  "en": "There is a lever. It seems that moving it will take you to the floor above."
  },
  {
   "id": "e191:0004",
   "at": 196,
   "jp": "パネルには　穴が開いていて[n]何かを　差し込めるようになっている",
-  "en": ""
+  "en": "There is a hole in the panel. It looks like something can be inserted there."
  },
  {
   "id": "e191:0005",
   "at": 260,
   "jp": "動かす[n]動かさない",
-  "en": ""
+  "en": "Move it[n]Don't move it"
  },
  {
   "id": "e191:0006",
   "at": 280,
   "jp": "マミーを倒した",
-  "en": ""
+  "en": "You defeated the mummy."
  },
  {
   "id": "e191:0007",
   "at": 296,
   "jp": "ゴンドラのレバーを[n]操作パネルに　差し込んだ",
-  "en": ""
+  "en": "You inserted the Gondola Lever into the control panel."
  },
  {
   "id": "e191:0008",
@@ -80,7 +80,7 @@
   "id": "e191:0012",
   "at": 396,
   "jp": "・・・!?[n]マミーを倒した場所に[n]何かが　落ちている",
-  "en": ""
+  "en": "...!?[n]Something is lying where you defeated the mummy."
  },
  {
   "id": "e191:0013",
@@ -92,7 +92,7 @@
   "id": "e191:0014",
   "at": 452,
   "jp": "ゴンドラのレバーを[n]手に入れた",
-  "en": ""
+  "en": "Got the Gondola Lever!"
  },
  {
   "id": "e191:0015",
@@ -104,7 +104,7 @@
   "id": "e191:0016",
   "at": 486,
   "jp": "よく調べる[n]はがす[n]何もしない",
-  "en": ""
+  "en": "Take a closer look[n]Peel it off[n]Do nothing"
  },
  {
   "id": "e191:0017",
@@ -116,55 +116,55 @@
   "id": "e191:0018",
   "at": 520,
   "jp": "張り紙がある[n]「マミーにご注意」と書かれている",
-  "en": ""
+  "en": "There is a notice on the wall.[n]It reads, \"Beware of the mummy.\""
  },
  {
   "id": "e191:0019",
   "at": 568,
   "jp": "何かの像が　2体　置いてある",
-  "en": ""
+  "en": "There are two statues of something here."
  },
  {
   "id": "e191:0020",
   "at": 598,
   "jp": "張り紙を　はがした",
-  "en": ""
+  "en": "You peeled off the notice."
  },
  {
   "id": "e191:0021",
   "at": 618,
   "jp": "壊れたランプの油を[n]張り紙に　ぬった",
-  "en": ""
+  "en": "You smeared the oil from the Broken Lamp on the notice."
  },
  {
   "id": "e191:0022",
   "at": 656,
   "jp": "勇気のアークを[n]張り紙に宿した",
-  "en": ""
+  "en": "Placed the Courage Ark in the notice."
  },
  {
   "id": "e191:0023",
   "at": 688,
   "jp": "この張り紙に[n]ボクが　宿ればいいんだね",
-  "en": ""
+  "en": "So I just gotta dwell in this notice, right?"
  },
  {
   "id": "e191:0024",
   "at": 728,
   "jp": "・・・!?[n]そばにいた　マミーが[n]倒れていく",
-  "en": ""
+  "en": "...!?[n]The mummy standing nearby is collapsing."
  },
  {
   "id": "e191:0025",
   "at": 774,
   "jp": "これで[n]火が　強まるはずだ",
-  "en": ""
+  "en": "Now the fire should burn stronger."
  },
  {
   "id": "e191:0026",
   "at": 802,
   "jp": "張り紙は[n]何か　不思議な気を発している",
-  "en": ""
+  "en": "The notice is giving off some kind of strange energy."
  },
  {
   "id": "e191:0027",
@@ -176,19 +176,19 @@
   "id": "e191:0028",
   "at": 844,
   "jp": "あ　あれ　おかしいな・・・[n]この張り紙　ボクが宿っても[n]ちっとも燃えないや",
-  "en": ""
+  "en": "H-huh? That's weird... I'm dwelling in this notice, but it won't burn one bit."
  },
  {
   "id": "e191:0029",
   "at": 920,
   "jp": "どうしてだろ?[n]・・・そういや　この張り紙に[n]何か　不思議な力を[n]感じるんだけど・・・",
-  "en": ""
+  "en": "How come?[n]...Y'know, I can feel some kinda strange power in this notice..."
  },
  {
   "id": "e191:0030",
   "at": 1008,
   "jp": "これじゃあ　油でもつけないかぎり[n]燃やせやしないね",
-  "en": ""
+  "en": "There's no way it'll burn like this! Not unless we put some oil on it."
  },
  {
   "id": "e191:0031",
@@ -200,37 +200,37 @@
   "id": "e191:0032",
   "at": 1062,
   "jp": "虫めがねを使って[n]張り紙を見た",
-  "en": ""
+  "en": "You looked at the notice with the magnifying glass."
  },
  {
   "id": "e191:0033",
   "at": 1094,
   "jp": "・・・!?[n]張り紙に　字がうき出てきた",
-  "en": ""
+  "en": "...!?[n]Writing has appeared on the notice."
  },
  {
   "id": "e191:0034",
   "at": 1134,
   "jp": "マミーを　ここに封印する[n]張り紙を　はがすと[n]封印は　解かれる",
-  "en": ""
+  "en": "The mummy is sealed here. If this notice is peeled off, the seal will be broken."
  },
  {
   "id": "e191:0035",
   "at": 1198,
   "jp": "張り紙を　燃やすと[n]マミーは　あとかたもなく[n]消え去る",
-  "en": ""
+  "en": "If this notice is burned, the mummy will vanish without a trace."
  },
  {
   "id": "e191:0036",
   "at": 1254,
   "jp": "ただし　この張り紙は[n]簡単には　燃えない",
-  "en": ""
+  "en": "However, this notice will not burn easily."
  },
  {
   "id": "e191:0037",
   "at": 1296,
   "jp": "・・・と　書いてある",
-  "en": ""
+  "en": "...So it says."
  },
  {
   "id": "e191:0038",

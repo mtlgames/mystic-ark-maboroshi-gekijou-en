@@ -3,13 +3,13 @@
   "id": "e245:0000",
   "at": 100,
   "jp": "関係ないものを　通すわけには　いかん[page]",
-  "en": ""
+  "en": "I can't let anybody in who's got no business here![page]"
  },
  {
   "id": "e245:0001",
   "at": 140,
   "jp": "皇帝が　大変ご立腹だぞ![page]",
-  "en": ""
+  "en": "The Emperor's in a towering rage![page]"
  },
  {
   "id": "e245:0002",
@@ -22,13 +22,13 @@
   "id": "e245:0003",
   "at": 168,
   "jp": "やっと　封印を　返したらしいな![page]",
-  "en": ""
+  "en": "So you finally gave back the seals![page]"
  },
  {
   "id": "e245:0004",
   "at": 204,
   "jp": "おおそうか　私がいると　邪魔だったな[n]悪かったな[page]",
-  "en": ""
+  "en": "Oh, right! I'm in the way here, aren't I? Sorry about that![page]"
  },
  {
   "id": "e245:0005",
@@ -48,109 +48,109 @@
   "id": "e245:0007",
   "at": 256,
   "jp": "ん?なになに?理由がある?[n]なんだ　言ってみろ[page]",
-  "en": ""
+  "en": "Hm? What's that? You've got a reason? All right, let's hear it![page]"
  },
  {
   "id": "e245:0008",
   "at": 306,
   "jp": "友達を探してる[n]用はない",
-  "en": ""
+  "en": "I'm looking for a friend[n]It's nothing"
  },
  {
   "id": "e245:0009",
   "at": 332,
   "jp": "友達?[page]",
-  "en": ""
+  "en": "A friend?[page]"
  },
  {
   "id": "e245:0010",
   "at": 342,
   "jp": "なんだと!　おまえから[n]話しかけといて![page]",
-  "en": ""
+  "en": "What!? You're the one who started talking to me![page]"
  },
  {
   "id": "e245:0011",
   "at": 386,
   "jp": "行ってよし![page]",
-  "en": ""
+  "en": "You may pass![page]"
  },
  {
   "id": "e245:0012",
   "at": 402,
   "jp": "もう少し　くわしく言ってみろ!![n]どんな感じの人なんだ![page]",
-  "en": ""
+  "en": "Tell me a bit more!! What's this person like!?[page]"
  },
  {
   "id": "e245:0013",
   "at": 462,
   "jp": "赤いヒトミの女の子[n]黄色いカミの女の子[n]緑色のクツの女の子",
-  "en": ""
+  "en": "A girl with red eyes[n]A girl with yellow hair[n]A girl with green shoes"
  },
  {
   "id": "e245:0014",
   "at": 522,
   "jp": "もう少し　くわしく言ってみろ!![n]女?男?どっちなんだ![page]",
-  "en": ""
+  "en": "Tell me a bit more!! Woman? Man? Which is it!?[page]"
  },
  {
   "id": "e245:0015",
   "at": 582,
   "jp": "女[n]男",
-  "en": ""
+  "en": "Woman[n]Man"
  },
  {
   "id": "e245:0016",
   "at": 590,
   "jp": "最後に　ホウリンとは　どういう人なんだ?[page]",
-  "en": ""
+  "en": "Last question! What sort of person is this Houlin?[page]"
  },
  {
   "id": "e245:0017",
   "at": 634,
   "jp": "赤いカミねぇ[n]ウム・・・[page]",
-  "en": ""
+  "en": "Red hair, eh? Hmmm...[page]"
  },
  {
   "id": "e245:0018",
   "at": 662,
   "jp": "黄色ねぇ・・・[n]じゃー　身長はオレより　高いか　低いか[n]どっちだ!?[page]",
-  "en": ""
+  "en": "Yellow, eh... So, is she taller than me, or shorter? Which is it!?[page]"
  },
  {
   "id": "e245:0019",
   "at": 734,
   "jp": "赤いねぇ・・・[page]",
-  "en": ""
+  "en": "Red, eh...[page]"
  },
  {
   "id": "e245:0020",
   "at": 752,
   "jp": "たかい[n]ひくい",
-  "en": ""
+  "en": "Taller[n]Shorter"
  },
  {
   "id": "e245:0021",
   "at": 768,
   "jp": "・・・っていうか　[n]オレも　よこにならんだワケじゃないから[n]わからん![page]",
-  "en": ""
+  "en": "...Hang on. I never stood next to her, so how would I know![page]"
  },
  {
   "id": "e245:0022",
   "at": 842,
   "jp": "!!ホウリンって人は　[n]大変なことに　巻き込まれたんだぞ![page]",
-  "en": ""
+  "en": "!! That Houlin's gotten mixed up in something terrible![page]"
  },
  {
   "id": "e245:0023",
   "at": 904,
   "jp": "皇帝に会って　聞いてみるといいぞ![page]",
-  "en": ""
+  "en": "Go see the Emperor and ask him about it![page]"
  },
  {
   "id": "e245:0024",
   "at": 942,
   "jp": "そんな人は来てないぞ![page]",
-  "en": ""
+  "en": "Nobody like that's been here![page]"
  },
  {
   "id": "e245:0025",
@@ -163,67 +163,67 @@
   "id": "e245:0026",
   "at": 972,
   "jp": "ここに　そんな人は　来ていないぞ![n]帰った帰った![page]",
-  "en": ""
+  "en": "Nobody like that's been here! Go on, off home with you![page]"
  },
  {
   "id": "e245:0027",
   "at": 1026,
   "jp": "そんな人は　記憶にないぞ[page]",
-  "en": ""
+  "en": "I've got no memory of anybody like that![page]"
  },
  {
   "id": "e245:0028",
   "at": 1054,
   "jp": "関係ない?[n]ウーン　あの人かと　思ったんだが[page]",
-  "en": ""
+  "en": "Nothing to do with her? Hmmm... And here I thought that's who you meant.[page]"
  },
  {
   "id": "e245:0029",
   "at": 1102,
   "jp": "ここは　どこなんだ![page]",
-  "en": ""
+  "en": "Where in blazes am I![page]"
  },
  {
   "id": "e245:0030",
   "at": 1126,
   "jp": "?おまえは　誰だ![page]",
-  "en": ""
+  "en": "? Who are you![page]"
  },
  {
   "id": "e245:0031",
   "at": 1148,
   "jp": "ホウミン[n]ホウリン[n]ホウイン",
-  "en": ""
+  "en": "Houmin[n]Houlin[n]Houyin"
  },
  {
   "id": "e245:0032",
   "at": 1178,
   "jp": "ズバリ　その人の名前は?[page]",
-  "en": ""
+  "en": "Out with it! What's this person's name?[page]"
  },
  {
   "id": "e245:0033",
   "at": 1206,
   "jp": "オーイ　こいつを　つまみだすぞー[page]",
-  "en": ""
+  "en": "Heeey! We're throwing this one out![page]"
  },
  {
   "id": "e245:0034",
   "at": 1242,
   "jp": "こいつを　つまみだすんだ[page]",
-  "en": ""
+  "en": "Throw this one out![page]"
  },
  {
   "id": "e245:0035",
   "at": 1270,
   "jp": "おれの記憶が　もどった![n]助かったよ[page]",
-  "en": ""
+  "en": "My memory has returned! You saved me![page]"
  },
  {
   "id": "e245:0036",
   "at": 1310,
   "jp": "ハッ![page]",
-  "en": ""
+  "en": "Sir![page]"
  },
  {
   "id": "e245:0037",

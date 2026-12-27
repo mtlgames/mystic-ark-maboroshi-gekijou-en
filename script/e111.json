@@ -10,61 +10,61 @@
   "id": "e111:0001",
   "at": 134,
   "jp": "黒犬が　恐いんだよー",
-  "en": ""
+  "en": "I'm scared of the black dog..."
  },
  {
   "id": "e111:0002",
   "at": 156,
   "jp": "誰だい?　今はヤツがいるから[n]ここは　開けないよ",
-  "en": ""
+  "en": "Who is it? He's out there right now, so I'm not opening up."
  },
  {
   "id": "e111:0003",
   "at": 206,
   "jp": "よーし　ボクがドアのむこうで　おびえている[n]ジャックに勇気を　あたえてくるよ",
-  "en": ""
+  "en": "All right! Jack's shivering behind that door. I'll go give him some courage!"
  },
  {
   "id": "e111:0004",
   "at": 284,
   "jp": "勇気の妖精を　ジャックに　宿した",
-  "en": ""
+  "en": "Placed the Courage Fairy in Jack."
  },
  {
   "id": "e111:0005",
   "at": 318,
   "jp": "それじゃあ　ボクは　ヴィルデ・フラウを[n]探しに行くね",
-  "en": ""
+  "en": "Okay, I'm off to look for Wilde Frau!"
  },
  {
   "id": "e111:0006",
   "at": 372,
   "jp": "どうせ　ボクは　おくびょう者さ",
-  "en": ""
+  "en": "I'm just a coward, that's all..."
  },
  {
   "id": "e111:0007",
   "at": 404,
   "jp": "何か　張り紙が　はってある",
-  "en": ""
+  "en": "Some kind of notice is posted here."
  },
  {
   "id": "e111:0008",
   "at": 432,
   "jp": "「ただいま　出かけています[n]　　　　　　　　　　　　　　ジャック」",
-  "en": ""
+  "en": "\"Out at the moment.[n]-- Jack\""
  },
  {
   "id": "e111:0009",
   "at": 500,
   "jp": "誰もいないようだ",
-  "en": ""
+  "en": "It seems nobody is here."
  },
  {
   "id": "e111:0010",
   "at": 518,
   "jp": "何か物音がする・・・",
-  "en": ""
+  "en": "You hear some kind of noise..."
  },
  {
   "id": "e111:0011",
@@ -82,37 +82,37 @@
   "id": "e111:0013",
   "at": 544,
   "jp": "ん?[pause:32]なんだか　勇気が　出てきたぞ[n][pause:32]よしっ　ドアを開けるよ",
-  "en": ""
+  "en": "Huh?[pause:32] I suddenly feel braver![n][pause:32]All right, I'll open the door!"
  },
  {
   "id": "e111:0014",
   "at": 606,
   "jp": "誰だい?　誰が来ても[n]ここは開けないよ",
-  "en": ""
+  "en": "Who is it? I'm not opening up, no matter who you are."
  },
  {
   "id": "e111:0015",
   "at": 646,
   "jp": "理由を聞く[n]名前を言う[n]開けてもらう",
-  "en": ""
+  "en": "Ask why[n]Give your name[n]Ask him to open up"
  },
  {
   "id": "e111:0016",
   "at": 684,
   "jp": "もう　誰も信用しないんだ[n]だから　ここは開けないよ",
-  "en": ""
+  "en": "I don't trust anybody anymore. So I'm not opening up."
  },
  {
   "id": "e111:0017",
   "at": 736,
   "jp": "なんだキミか[pause:32]・[pause:32]・[pause:32]・[n]おっと　いくらキミでも[n]ここは開けないよ",
-  "en": ""
+  "en": "Oh, it's you[pause:32].[pause:32].[pause:32].[n]Whoops! Even for you, I'm not opening up."
  },
  {
   "id": "e111:0018",
   "at": 804,
   "jp": "だめだよ　[pause:32]他人は信用できないからね",
-  "en": ""
+  "en": "No. [pause:32]I can't trust other people."
  },
  {
   "id": "e111:0019",
@@ -146,7 +146,7 @@
   "id": "e111:0023",
   "at": 912,
   "jp": "ボクが大事にしていた工具が[n]だれかに　盗まれたんだ[page]これじゃあ　アンティーク物が[n]作れないよ",
-  "en": ""
+  "en": "Somebody stole the tools I took such good care of.[page]Now I can't make any antiques..."
  },
  {
   "id": "e111:0024",
@@ -173,91 +173,91 @@
   "id": "e111:0027",
   "at": 1058,
   "jp": "なんだキミか[pause:32]・[pause:32]・[pause:32]・",
-  "en": ""
+  "en": "Oh, it's you[pause:32].[pause:32].[pause:32]."
  },
  {
   "id": "e111:0028",
   "at": 1084,
   "jp": "いくらキミでも　ここは開けないよ",
-  "en": ""
+  "en": "Even for you, I'm not opening up."
  },
  {
   "id": "e111:0029",
   "at": 1118,
   "jp": "え?工具を取り返してくれたのかい?",
-  "en": ""
+  "en": "Huh? You got my tools back for me?"
  },
  {
   "id": "e111:0030",
   "at": 1154,
   "jp": "ありがとう[n]今　ドアを開けるよ",
-  "en": ""
+  "en": "Thank you! I'll open the door right now."
  },
  {
   "id": "e111:0031",
   "at": 1186,
   "jp": "ジャックに会いに　来たんだけど[n]今は　誰もいないみたい[n]きっと　黒犬から　逃げまわっているんだな",
-  "en": ""
+  "en": "I came to see Jack, but it looks like nobody's here. I bet he's running all over, trying to lose the black dog."
  },
  {
   "id": "e111:0032",
   "at": 1284,
   "jp": "キミも　ボク達の家に　おいでよ[n]ボク達の家なら　黒犬は来れないし[n]おいしいハニーティーも　あるからね",
-  "en": ""
+  "en": "Why don't you come to our house, too? The black dog can't get in there, and we've got delicious honey tea!"
  },
  {
   "id": "e111:0033",
   "at": 1386,
   "jp": "そうそう　普通の人間が[n]ボク達の家に入るには[n]3つの石が　必要なんだ[page]これをあげるね",
-  "en": ""
+  "en": "Oh, right! For a regular human to get into our house, you need three stones.[page]Here, you can have this."
  },
  {
   "id": "e111:0034",
   "at": 1472,
   "jp": "山の石を手に入れた",
-  "en": ""
+  "en": "Got the Mountain Stone!"
  },
  {
   "id": "e111:0035",
   "at": 1492,
   "jp": "星の石は　イエットが　持っているよ",
-  "en": ""
+  "en": "Yetty's the one with the Star Stone."
  },
  {
   "id": "e111:0036",
   "at": 1528,
   "jp": "イエットに　水を　くむように　頼んだけど[n]ちゃんと泉に行けたかなぁ・・・",
-  "en": ""
+  "en": "I asked Yetty to go draw some water, but I wonder if he made it to the spring all right..."
  },
  {
   "id": "e111:0037",
   "at": 1602,
   "jp": "泉からの水が　渦をつくっている",
-  "en": ""
+  "en": "Water from the spring is swirling in a whirlpool."
  },
  {
   "id": "e111:0038",
   "at": 1634,
   "jp": "ビンがあれば　水を　くめそうだ",
-  "en": ""
+  "en": "With a bottle, you could probably draw some water."
  },
  {
   "id": "e111:0039",
   "at": 1666,
   "jp": "渦の水は　とても　すきとおっている",
-  "en": ""
+  "en": "The water in the whirlpool is very clear."
  },
  {
   "id": "e111:0040",
   "at": 1702,
   "jp": "ビンで　水をくんだ",
-  "en": ""
+  "en": "You drew some water with the bottle."
  },
  {
   "id": "e111:0041",
   "at": 1722,
   "jp": "水の世界への入り口がある",
-  "en": ""
+  "en": "There is an entrance to the Water World."
  },
  {
   "id": "e111:0042",
@@ -277,13 +277,13 @@
   "id": "e111:0044",
   "at": 1786,
   "jp": "ボクの名前は　テラ[n]みんなは　グリンって　呼ぶけど[n]服が緑なだけで　グリンは　ないよなぁ",
-  "en": ""
+  "en": "My name's Terra. Everybody calls me Greenie, but come on, \"Greenie,\" just because my clothes are green?"
  },
  {
   "id": "e111:0045",
   "at": 1876,
   "jp": "でも　緑の服だと　森に　隠れるとき[n]見つかりにくいんだ",
-  "en": ""
+  "en": "Then again, when I hide in the forest, green clothes do make me hard to spot."
  },
  {
   "id": "e111:0046",
@@ -301,13 +301,13 @@
   "id": "e111:0048",
   "at": 1936,
   "jp": "・[pause:16]・[pause:16]・[pause:16]",
-  "en": ""
+  "en": ".[pause:16].[pause:16].[pause:16]"
  },
  {
   "id": "e111:0049",
   "at": 1950,
   "jp": "・[pause:16]・[pause:16]・[pause:16]・[pause:16]",
-  "en": ""
+  "en": ".[pause:16].[pause:16].[pause:16].[pause:16]"
  },
  {
   "id": "e111:0050",
@@ -320,30 +320,30 @@
   "id": "e111:0051",
   "at": 1990,
   "jp": "ボクの負けだよ[page]かくれんぼ王のボクが　見つかるなんて・[pause:16]・[pause:16]・[pause:16]",
-  "en": ""
+  "en": "You win.[page]To think that I, the king of hide-and-seek, got found.[pause:16].[pause:16].[pause:16]"
  },
  {
   "id": "e111:0052",
   "at": 2056,
   "jp": "よしっ[pause:16]　今日から　キミが　かくれんぼ王だ!",
-  "en": ""
+  "en": "All right![pause:16] From today on, you're the king of hide-and-seek!"
  },
  {
   "id": "e111:0053",
   "at": 2102,
   "jp": "その証に　とびきりのリンゴを　あげるよ",
-  "en": ""
+  "en": "And to prove it, I'll give you a perfect apple!"
  },
  {
   "id": "e111:0054",
   "at": 2142,
   "jp": "とびきりのリンゴを手に入れた",
-  "en": ""
+  "en": "Got the Perfect Apple!"
  },
  {
   "id": "e111:0055",
   "at": 2172,
   "jp": "今度　勝負するとき　負けないように[n]かくれんぼの　れんしゅうをしなくちゃ",
-  "en": ""
+  "en": "I'd better practice my hide-and-seek, so I don't lose the next time we play."
  }
 ]

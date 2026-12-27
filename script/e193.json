@@ -3,49 +3,49 @@
   "id": "e193:0000",
   "at": 160,
   "jp": "しょこにある　パネルが[n]冷凍保じょんしょう置の[n]しょうしゃパネルでしゅ",
-  "en": ""
+  "en": "The panel over there is the control panel for the freezer unit, yesh."
  },
  {
   "id": "e193:0001",
   "at": 232,
   "jp": "操作をやめた",
-  "en": ""
+  "en": "You stopped using the controls."
  },
  {
   "id": "e193:0002",
   "at": 246,
   "jp": "4色のボタンが　3つずつあって[n]一番左のれつから順に　上・中・下の[n]どれかを1つだけ押すと　止まりましゅ",
-  "en": ""
+  "en": "There are 4 colors, with 3 buttons each.[page]Start from the far left and press jusht one in each column: top, middle or bottom. Then it stops."
  },
  {
   "id": "e193:0003",
   "at": 352,
   "jp": "えーっと[n]ボタンを押す順は・・・",
-  "en": ""
+  "en": "Ummm...[n]The order for the buttons is..."
  },
  {
   "id": "e193:0004",
   "at": 386,
   "jp": "わたくしが[n]ピッケさんに　知恵を与えれば[n]何か　ひらめくかもしれません",
-  "en": ""
+  "en": "If I were to grant Pikke-san some wisdom, perhaps something would occur to him."
  },
  {
   "id": "e193:0005",
   "at": 458,
   "jp": "やってみましょう",
-  "en": ""
+  "en": "Allow me to try."
  },
  {
   "id": "e193:0006",
   "at": 476,
   "jp": "冷凍保存装置が止まったようだ",
-  "en": ""
+  "en": "It seems the freezer unit has stopped."
  },
  {
   "id": "e193:0007",
   "at": 506,
   "jp": "冷凍保存装置がある[n]中に　大きな体が保存されている",
-  "en": ""
+  "en": "There is a freezer unit.[n]A large body is preserved inside."
  },
  {
   "id": "e193:0008",
@@ -57,31 +57,31 @@
   "id": "e193:0009",
   "at": 560,
   "jp": "あっ!　どうやら[n]しょう置が　止まったようでしゅね[n]ありがとうごじゃいましゅ",
-  "en": ""
+  "en": "Ah! It looks like the unit has stopped. Thank you very much, yesh!"
  },
  {
   "id": "e193:0010",
   "at": 638,
   "jp": "しょれでは　ボクはこれから[n]体を　博しぇのところまで持って行く[n]準備をしましゅ",
-  "en": ""
+  "en": "Sho now I'll get ready to take the body to the Doctor."
  },
  {
   "id": "e193:0011",
   "at": 718,
   "jp": "後は[n]ボクに　任しぇて下しゃい",
-  "en": ""
+  "en": "Pleashe leave the rest to me."
  },
  {
   "id": "e193:0012",
   "at": 750,
   "jp": "とびらを開けるのに[n]使った　たいまつは[n]ママしゃんのでしゅか?",
-  "en": ""
+  "en": "Thish torch you used to open the door, is it Mama-shan's?"
  },
  {
   "id": "e193:0013",
   "at": 814,
   "jp": "だったら[n]返しに行かなくて[n]いいんでしゅか?",
-  "en": ""
+  "en": "If sho, shouldn't you go and give it back to her?"
  },
  {
   "id": "e193:0014",
@@ -105,13 +105,13 @@
   "id": "e193:0017",
   "at": 866,
   "jp": "・・・しょうだ![n]真ん中・上・真ん中・下だ!",
-  "en": ""
+  "en": "...Yesh, that's it![n]Middle, top, middle, bottom!"
  },
  {
   "id": "e193:0018",
   "at": 912,
   "jp": "一番左のれつのボタンから[n]真ん中・上・真ん中・下の順に[n]ボタンを　押して下しゃい",
-  "en": ""
+  "en": "Starting from the column on the far left, pleashe press the buttons in this order: middle, top, middle, bottom."
  },
  {
   "id": "e193:0019",
@@ -138,85 +138,85 @@
   "id": "e193:0022",
   "at": 1046,
   "jp": "パネルがある[n]・・・どうやら　これで[n]冷凍保存装置を　操作できるようだ",
-  "en": ""
+  "en": "There is a panel.[n]...It seems you can operate the freezer unit with this."
  },
  {
   "id": "e193:0023",
   "at": 1118,
   "jp": "冷凍保存装置の[n]操作パネルがある",
-  "en": ""
+  "en": "There is a control panel for the freezer unit."
  },
  {
   "id": "e193:0024",
   "at": 1152,
   "jp": "ボタンを押す[n]押さない",
-  "en": ""
+  "en": "Press the buttons[n]Don't press them"
  },
  {
   "id": "e193:0025",
   "at": 1176,
   "jp": "まずは[n]赤色のボタンから・・・",
-  "en": ""
+  "en": "First, a red button..."
  },
  {
   "id": "e193:0026",
   "at": 1208,
   "jp": "次に押すボタンを選ぶ[n]押したボタンを選びなおす[n]やめる",
-  "en": ""
+  "en": "Choose the next button[n]Change the button you pressed[n]Quit"
  },
  {
   "id": "e193:0027",
   "at": 1264,
   "jp": "青色のボタンだ",
-  "en": ""
+  "en": "Now a blue button."
  },
  {
   "id": "e193:0028",
   "at": 1280,
   "jp": "緑色のボタンだ",
-  "en": ""
+  "en": "Now a green button."
  },
  {
   "id": "e193:0029",
   "at": 1296,
   "jp": "最後に[n]黄色のボタンだ",
-  "en": ""
+  "en": "Last of all, a yellow button."
  },
  {
   "id": "e193:0030",
   "at": 1320,
   "jp": "上のボタンを押す[n]真ん中のボタンを押す　　　　　　　　ボタン[n]下のボタンを押す　　　　　　　　　　　赤",
-  "en": ""
+  "en": "Press the top button[n]Press the middle button    Button:[n]Press the bottom button    Red"
  },
  {
   "id": "e193:0031",
   "at": 1424,
   "jp": "上のボタンを押す[n]真ん中のボタンを押す　　　　　　　　ボタン[n]下のボタンを押す　　　　　　　　　　　青",
-  "en": ""
+  "en": "Press the top button[n]Press the middle button    Button:[n]Press the bottom button    Blue"
  },
  {
   "id": "e193:0032",
   "at": 1528,
   "jp": "上のボタンを押す[n]真ん中のボタンを押す　　　　　　　　ボタン[n]下のボタンを押す　　　　　　　　　　　緑",
-  "en": ""
+  "en": "Press the top button[n]Press the middle button    Button:[n]Press the bottom button    Green"
  },
  {
   "id": "e193:0033",
   "at": 1632,
   "jp": "上のボタンを押す[n]真ん中のボタンを押す　　　　　　　　ボタン[n]下のボタンを押す　　　　　　　　　　　黄",
-  "en": ""
+  "en": "Press the top button[n]Press the middle button    Button:[n]Press the bottom button    Yellow"
  },
  {
   "id": "e193:0034",
   "at": 1736,
   "jp": "冷凍保存装置が　止まったようだ",
-  "en": ""
+  "en": "It seems the freezer unit has stopped."
  },
  {
   "id": "e193:0035",
   "at": 1768,
   "jp": "・・・!?[n]まだ　機械音がする",
-  "en": ""
+  "en": "...!?[n]You can still hear machinery."
  },
  {
   "id": "e193:0036",
@@ -228,25 +228,25 @@
   "id": "e193:0037",
   "at": 1802,
   "jp": "ボタンを押した",
-  "en": ""
+  "en": "You pressed the button."
  },
  {
   "id": "e193:0038",
   "at": 1818,
   "jp": "・[pause:16]・[pause:16]・[pause:16]・[pause:16]・[pause:16]・[pause:16]・",
-  "en": ""
+  "en": ".[pause:16].[pause:16].[pause:16].[pause:16].[pause:16].[pause:16]."
  },
  {
   "id": "e193:0039",
   "at": 1846,
   "jp": "・・・!?[n]機械音がしなくなった",
-  "en": ""
+  "en": "...!?[n]The sound of machinery has stopped."
  },
  {
   "id": "e193:0040",
   "at": 1880,
   "jp": "すでに　装置は止まっている",
-  "en": ""
+  "en": "The unit has already stopped."
  },
  {
   "id": "e193:0041",
@@ -264,37 +264,37 @@
   "id": "e193:0043",
   "at": 1912,
   "jp": "冷凍保存装置がある",
-  "en": ""
+  "en": "There is a freezer unit."
  },
  {
   "id": "e193:0044",
   "at": 1932,
   "jp": "・・・しまった![n]博しぇに　しょう置を止める方法を[n]聞いてなかったでしゅ",
-  "en": ""
+  "en": "...Oh no![n]I never asked the Doctor how to stop thish unit."
  },
  {
   "id": "e193:0045",
   "at": 2006,
   "jp": "ボタンを押す順を決めたのが[n]博しぇでしゅから[n]博しぇだけが　知っているんでしゅ",
-  "en": ""
+  "en": "The Doctor chose the order for the buttons, sho only the Doctor knows it."
  },
  {
   "id": "e193:0046",
   "at": 2086,
   "jp": "でも　しょう置の調子が悪いのか[n]うまく　止められましぇん[n]おかしいでしゅね・・・?",
-  "en": ""
+  "en": "But maybe the unit is acting up. It jusht won't stop properly. How strange..."
  },
  {
   "id": "e193:0047",
   "at": 2170,
   "jp": "[name]しゃんは[n]男だから　機械いじりは[n]大丈夫でしゅよね?",
-  "en": ""
+  "en": "You're a boy, [name]-shan, sho you're fine with machines, right?"
  },
  {
   "id": "e193:0048",
   "at": 2226,
   "jp": "今から　なおしましゅんで[n]ちょっと　手伝ってくれましぇんか?",
-  "en": ""
+  "en": "I'm going to fix it now. Pleashe, could you give me a little help?"
  },
  {
   "id": "e193:0049",
@@ -306,37 +306,37 @@
   "id": "e193:0050",
   "at": 2290,
   "jp": "ドライバーを[n]持って来たんでしゅね",
-  "en": ""
+  "en": "You brought the screwdriver, yesh?"
  },
  {
   "id": "e193:0051",
   "at": 2326,
   "jp": "しょの　ドライバーを使って[n]しょうしゃパネルのネジを[n]はじゅして下しゃい",
-  "en": ""
+  "en": "Pleashe use that screwdriver to take out the screws in the control panel."
  },
  {
   "id": "e193:0052",
   "at": 2400,
   "jp": "これで　しょう置を[n]止めることができましゅ",
-  "en": ""
+  "en": "Now we can stop thish unit."
  },
  {
   "id": "e193:0053",
   "at": 2444,
   "jp": "ドライバーを使って[n]操作パネルのネジをはずした",
-  "en": ""
+  "en": "You used the screwdriver to take out the screws in the control panel."
  },
  {
   "id": "e193:0054",
   "at": 2492,
   "jp": "・・・ネジを　はじゅしましたね[n]しゃっしょく　なおしましょう",
-  "en": ""
+  "en": "...You got the screws out, yesh? Then let's fix it right away."
  },
  {
   "id": "e193:0055",
   "at": 2554,
   "jp": "フーッ[n]何とか　しょうしゃパネルの方は[n]なおったようでしゅ",
-  "en": ""
+  "en": "Phew...[n]It looks like the control panel is fixed, jusht about."
  },
  {
   "id": "e193:0056",
@@ -349,37 +349,37 @@
   "id": "e193:0057",
   "at": 2620,
   "jp": "・・・しょうだ![n]上・下・真ん中・下だ",
-  "en": ""
+  "en": "...Yesh, that's it![n]Top, bottom, middle, bottom!"
  },
  {
   "id": "e193:0058",
   "at": 2660,
   "jp": "一番左のれつのボタンから[n]上・下・真ん中・下の順に[n]ボタンを　押して下しゃい",
-  "en": ""
+  "en": "Starting from the column on the far left, pleashe press the buttons in this order: top, bottom, middle, bottom."
  },
  {
   "id": "e193:0059",
   "at": 2738,
   "jp": "[name]しゃん[n]なおしゅのは　しょれじゃなくて[n]しょうしゃパネルでしゅよ",
-  "en": ""
+  "en": "[name]-shan, that's not the thing to fix. It's the control panel, yesh?"
  },
  {
   "id": "e193:0060",
   "at": 2806,
   "jp": "ピッケの言う通り[n]操作パネルの調子が[n]おかしいようだ・・・",
-  "en": ""
+  "en": "Just as Pikke says, something seems to be wrong with the control panel..."
  },
  {
   "id": "e193:0061",
   "at": 2866,
   "jp": "もしかしたら[n]博しぇの持っていたドライバーがあれば[n]しょう置を　なおしぇるかも知れましぇん",
-  "en": ""
+  "en": "If only we had the screwdriver the Doctor used to have, we might be able to fix thish unit."
  },
  {
   "id": "e193:0062",
   "at": 2958,
   "jp": "でも　あのドライバーは[n]博しぇが大事にしてたから[n]また　いつものところに隠したかも・・・",
-  "en": ""
+  "en": "But the Doctor treasured that screwdriver, sho he may have hidden it in the usual place again..."
  },
  {
   "id": "e193:0063",

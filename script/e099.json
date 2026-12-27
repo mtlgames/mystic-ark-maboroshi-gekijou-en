@@ -3,43 +3,43 @@
   "id": "e099:0000",
   "at": 172,
   "jp": "おーいっ[pause:32]　だれかー",
-  "en": ""
+  "en": "Heeey![pause:32] Anybody there?"
  },
  {
   "id": "e099:0001",
   "at": 194,
   "jp": "そこのキミ[pause:32]　助けてくれよー[n]黒犬に　飛ばされて　木に　ひっかかったんだ",
-  "en": ""
+  "en": "Hey, you![pause:32] C'mon, help me out! The black dog sent me flying, and I got stuck in this tree!"
  },
  {
   "id": "e099:0002",
   "at": 268,
   "jp": "木を　ゆらす[n]話しかける",
-  "en": ""
+  "en": "Shake the tree[n]Talk to him"
  },
  {
   "id": "e099:0003",
   "at": 294,
   "jp": "いってー　らんぼうなヤツだなー[n]でも　おりられたから　いいや",
-  "en": ""
+  "en": "Ow! You're a rough one, aren't you? Well, I'm down now, so never mind."
  },
  {
   "id": "e099:0004",
   "at": 356,
   "jp": "なにか　ふみ台になる物が[n]あればいいんだけど",
-  "en": ""
+  "en": "If only there was something to stand on..."
  },
  {
   "id": "e099:0005",
   "at": 402,
   "jp": "助けてくれてありがとう　ボクの名前はプリン[n]でも　みんなは　レッディって　呼ぶんだ[page]それだけ　赤が　にあうってことかな[pause:32][n]よかったら　ボク達の家に　おいでよ",
-  "en": ""
+  "en": "Thanks for helping me! My name's Pudding, but everybody calls me Reddy.[page]I guess that means red really suits me.[pause:32] Come on over to our house, if you like!"
  },
  {
   "id": "e099:0006",
   "at": 560,
   "jp": "太陽の石を手に入れた",
-  "en": ""
+  "en": "Got the Sun Stone!"
  },
  {
   "id": "e099:0007",
@@ -57,43 +57,43 @@
   "id": "e099:0009",
   "at": 586,
   "jp": "ワシは　石の精霊だ",
-  "en": ""
+  "en": "I am a stone spirit."
  },
  {
   "id": "e099:0010",
   "at": 606,
   "jp": "カードゲームの相手になってもらうぞ",
-  "en": ""
+  "en": "You shall be my opponent in a card game."
  },
  {
   "id": "e099:0011",
   "at": 642,
   "jp": "いざ　[pause:32]勝負",
-  "en": ""
+  "en": "Now then, [pause:32]let the match begin!"
  },
  {
   "id": "e099:0012",
   "at": 656,
   "jp": "ほほぅ　なかなかやるな?[n]このカードを　強くすれば　[pause:32]あるいは・・・",
-  "en": ""
+  "en": "Hoh, you play rather well. If you made this card stronger, [pause:32]then perhaps..."
  },
  {
   "id": "e099:0013",
   "at": 726,
   "jp": "[pause:32]カードが　たりなくて勝負できんな[n]このカードを持っていくが良い",
-  "en": ""
+  "en": "[pause:32]You don't have enough cards for a match. Take this card with you."
  },
  {
   "id": "e099:0014",
   "at": 792,
   "jp": "よっ[pause:32]と",
-  "en": ""
+  "en": "Hup[pause:32]-la!"
  },
  {
   "id": "e099:0015",
   "at": 802,
   "jp": "[pause:32]もうカードが　持てないようだな[n]今　持っているカードを　強くするが良い",
-  "en": ""
+  "en": "[pause:32]You can hold no more cards, it seems. Make the ones you have now stronger."
  },
  {
   "id": "e099:0016",
@@ -112,7 +112,7 @@
   "id": "e099:0018",
   "at": 896,
   "jp": "イエットは　水を　くむって　泉へ行ったよ",
-  "en": ""
+  "en": "Yetty went to the spring. He said he was gonna draw some water."
  },
  {
   "id": "e099:0019",
@@ -145,25 +145,25 @@
   "id": "e099:0023",
   "at": 1008,
   "jp": "たしか　このへんに[pause:32]・[pause:32]・[pause:32]・",
-  "en": ""
+  "en": "It should be right around here[pause:32].[pause:32].[pause:32]."
  },
  {
   "id": "e099:0024",
   "at": 1040,
   "jp": "木から　かすかな力を　感じる",
-  "en": ""
+  "en": "You feel a faint power from the tree."
  },
  {
   "id": "e099:0025",
   "at": 1070,
   "jp": "木から　精霊が現れた",
-  "en": ""
+  "en": "A spirit appeared from the tree."
  },
  {
   "id": "e099:0026",
   "at": 1092,
   "jp": "わたしは　小さくて　見えにくいけど[n]りっぱな木の精霊よ",
-  "en": ""
+  "en": "I'm small and hard to see, but I'm a fine tree spirit all the same!"
  },
  {
   "id": "e099:0027",
@@ -176,7 +176,7 @@
   "id": "e099:0028",
   "at": 1182,
   "jp": "カードゲームの相手になってくれないか?",
-  "en": ""
+  "en": "Will you be my opponent in a card game?"
  },
  {
   "id": "e099:0029",
@@ -188,25 +188,25 @@
   "id": "e099:0030",
   "at": 1224,
   "jp": "話しかける[n]木を　ゆらす[n]あきらめる",
-  "en": ""
+  "en": "Talk to him[n]Shake the tree[n]Give up"
  },
  {
   "id": "e099:0031",
   "at": 1262,
   "jp": "そ　[pause:16]そんなぁ[pause:16]・[pause:16]・[pause:16]・",
-  "en": ""
+  "en": "N-[pause:16]no way[pause:16].[pause:16].[pause:16]."
  },
  {
   "id": "e099:0032",
   "at": 1290,
   "jp": "やっぱり　助けてくれたんだね",
-  "en": ""
+  "en": "I knew you'd help me!"
  },
  {
   "id": "e099:0033",
   "at": 1320,
   "jp": "助けてくれよー",
-  "en": ""
+  "en": "C'mon, help me out!"
  },
  {
   "id": "e099:0034",
@@ -218,97 +218,97 @@
   "id": "e099:0035",
   "at": 1338,
   "jp": "相手になる[n]相手にしない",
-  "en": ""
+  "en": "Take him on[n]Pay him no mind"
  },
  {
   "id": "e099:0036",
   "at": 1364,
   "jp": "キミが来てくれなかったら[n]ずっと　取れなかったかもしれないな",
-  "en": ""
+  "en": "If you hadn't come along, I might never have gotten it back."
  },
  {
   "id": "e099:0037",
   "at": 1426,
   "jp": "石の上に精霊が現れた",
-  "en": ""
+  "en": "A spirit appeared on top of the stone."
  },
  {
   "id": "e099:0038",
   "at": 1448,
   "jp": "ボクが持っているのは　これだけなんだ[n]他の石は　グリンとイエットが　持っているよ",
-  "en": ""
+  "en": "This is the only one I've got. Greenie and Yetty have the other stones."
  },
  {
   "id": "e099:0039",
   "at": 1530,
   "jp": "デバッグポイントだ!![n][pause:32]フラグオン",
-  "en": ""
+  "en": "It's a debug point!![n][pause:32]Flag on"
  },
  {
   "id": "e099:0040",
   "at": 1568,
   "jp": "この石の上で　心をきたえている",
-  "en": ""
+  "en": "I am training my heart upon this stone."
  },
  {
   "id": "e099:0041",
   "at": 1600,
   "jp": "心が強ければ　何事にも負けないものだ",
-  "en": ""
+  "en": "When the heart is strong, nothing can defeat you."
  },
  {
   "id": "e099:0042",
   "at": 1638,
   "jp": "石の精霊は心を　きたえている",
-  "en": ""
+  "en": "The stone spirit is training his heart."
  },
  {
   "id": "e099:0043",
   "at": 1668,
   "jp": "いっしょに　来てくれて　ありがとう[n]けっこう　時間が　かかったけど[pause:32][n]取ることができたよ",
-  "en": ""
+  "en": "Thanks for coming with me. It took a pretty long time,[pause:32] but I got it back!"
  },
  {
   "id": "e099:0044",
   "at": 1758,
   "jp": "いつまでも　恐がっていたら[n]何も　できないよね",
-  "en": ""
+  "en": "You can't do anything if you just stay scared forever, right?"
  },
  {
   "id": "e099:0045",
   "at": 1806,
   "jp": "何?　ワシが　ズルをしているだと?[pause:32][n]となりの　精霊は　そんな事を[n]言っておったのか",
-  "en": ""
+  "en": "What? I cheat, you say?[pause:32] So that is what the spirit next door has been telling you."
  },
  {
   "id": "e099:0046",
   "at": 1892,
   "jp": "そのような事を　言っておるから[n]いつまで　たっても　勝てんのだ",
-  "en": ""
+  "en": "He says such things, and that is why he never wins, however long he tries."
  },
  {
   "id": "e099:0047",
   "at": 1956,
   "jp": "何も　起こらない",
-  "en": ""
+  "en": "Nothing happens."
  },
  {
   "id": "e099:0048",
   "at": 1974,
   "jp": "っと　[pause:32]普通の人間が　入るには[n]3つの石が　必要だっけ[page]そのうちの　ひとつ　[pause:32]太陽の石をあげるね",
-  "en": ""
+  "en": "Oh, right. [pause:32]For a regular human to get in, you need three stones, I think.[page]Here's one of them. [pause:32]I'll give you the Sun Stone."
  },
  {
   "id": "e099:0049",
   "at": 2072,
   "jp": "どんな　相手でも　全力をつくす[n]そうしなければ　相手に失礼だからな",
-  "en": ""
+  "en": "I give my all against any opponent. To do less would be an insult to them."
  },
  {
   "id": "e099:0050",
   "at": 2140,
   "jp": "ワシは　いつでも　本気だ",
-  "en": ""
+  "en": "I am always in earnest."
  },
  {
   "id": "e099:0051",
@@ -320,19 +320,19 @@
   "id": "e099:0052",
   "at": 2170,
   "jp": "ワシの強さを　ズルと言うとは[n]けしからん!",
-  "en": ""
+  "en": "Calling my strength cheating? Outrageous!"
  },
  {
   "id": "e099:0053",
   "at": 2214,
   "jp": "となりの精霊が　心を正したようだな[n]勝負に　迷いがなくなったぞ",
-  "en": ""
+  "en": "The spirit next door seems to have set his heart right. There is no more doubt in the way he plays."
  },
  {
   "id": "e099:0054",
   "at": 2278,
   "jp": "どうだ　ひと勝負しないか?",
-  "en": ""
+  "en": "Well? Care for a match?"
  },
  {
   "id": "e099:0055",
@@ -345,85 +345,85 @@
   "id": "e099:0056",
   "at": 2328,
   "jp": "カードゲームが　やりたくなったら[n]いつでも　相手になるぞ",
-  "en": ""
+  "en": "Whenever you want a card game, I will be your opponent."
  },
  {
   "id": "e099:0057",
   "at": 2386,
   "jp": "ワシも　心がスッキリしたようだ[n]何かあったのか?",
-  "en": ""
+  "en": "My own heart feels clear as well. Did something happen?"
  },
  {
   "id": "e099:0058",
   "at": 2436,
   "jp": "・[pause:32]・[pause:32]・[pause:32]ピクシーに　手が届かなかった",
-  "en": ""
+  "en": ".[pause:32].[pause:32].[pause:32]You couldn't reach the pixie."
  },
  {
   "id": "e099:0059",
   "at": 2478,
   "jp": "キミじゃ　無理みたいだな",
-  "en": ""
+  "en": "Looks like it's too much for you."
  },
  {
   "id": "e099:0060",
   "at": 2504,
   "jp": "あとは　ひとりで　やってみるよ",
-  "en": ""
+  "en": "I'll try and manage the rest by myself."
  },
  {
   "id": "e099:0061",
   "at": 2536,
   "jp": "あら?　ピクシーさんが[n]木に　ひっかかっているみたいね[n]わたしが　助けてあげましょうか?",
-  "en": ""
+  "en": "Oh? It looks like Pixie-san is stuck in the tree. Shall I help him down?"
  },
  {
   "id": "e099:0062",
   "at": 2626,
   "jp": "頼む[n]頼まない",
-  "en": ""
+  "en": "Yes, please[n]No thanks"
  },
  {
   "id": "e099:0063",
   "at": 2642,
   "jp": "木の上に　何かが　ひっかかっている[page]風で　吹き飛ばせば　とれそうだ",
-  "en": ""
+  "en": "Something is caught at the top of the tree.[page]It looks like a gust of wind could blow it down."
  },
  {
   "id": "e099:0064",
   "at": 2710,
   "jp": "風の力で落としてみましょう",
-  "en": ""
+  "en": "Let me try to bring it down with the power of wind."
  },
  {
   "id": "e099:0065",
   "at": 2738,
   "jp": "風の力で下に落ちる!!",
-  "en": ""
+  "en": "The power of wind brings it down!!"
  },
  {
   "id": "e099:0066",
   "at": 2762,
   "jp": "蛇の封印を手に入れた",
-  "en": ""
+  "en": "Got the Snake Seal!"
  },
  {
   "id": "e099:0067",
   "at": 2784,
   "jp": "ワシは　強い相手と戦いたいから　うれしいぞ",
-  "en": ""
+  "en": "I wish to fight strong opponents. This pleases me!"
  },
  {
   "id": "e099:0068",
   "at": 2828,
   "jp": "ワシの勝ちだな[n]心が強ければ　何事にも負けないものだ",
-  "en": ""
+  "en": "The win is mine. When the heart is strong, nothing can defeat you."
  },
  {
   "id": "e099:0069",
   "at": 2882,
   "jp": "ワシと引き分けるとは・[pause:16]・[pause:16]・[pause:16]",
-  "en": ""
+  "en": "To think you fought me to a draw.[pause:16].[pause:16].[pause:16]"
  },
  {
   "id": "e099:0070",

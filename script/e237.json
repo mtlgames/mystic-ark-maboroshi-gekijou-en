@@ -3,67 +3,67 @@
   "id": "e237:0000",
   "at": 452,
   "jp": "おれの名前は　ペイペイってんだが[n]食堂にいる　ホウリンって娘の　おかげで　[n]店が　はんじょうしてるナリが[page]",
-  "en": ""
+  "en": "Peipei's the name. Thanks to that girl Houlin in the restaurant, we're doing a roaring trade, indeed...[page]"
  },
  {
   "id": "e237:0001",
   "at": 560,
   "jp": "何か食べさせて[n]何か手伝おっか?[n]からからメンって　何なの?",
-  "en": ""
+  "en": "Give me something to eat[n]Want me to help with something?[n]What are Hot-Hot Noodles?"
  },
  {
   "id": "e237:0002",
   "at": 622,
   "jp": "まあ　作ってやってもいいけど・・・[n]とにかく　後でナリ[page]",
-  "en": ""
+  "en": "Well, I don't mind making you something... Anyway, later, indeed.[page]"
  },
  {
   "id": "e237:0003",
   "at": 680,
   "jp": "わかったわかった　手が空いたら[n]目玉焼きでも　作ってやるナリ[page]",
-  "en": ""
+  "en": "All right, all right. When I've got a free hand, I'll fry you an egg or something, indeed.[page]"
  },
  {
   "id": "e237:0004",
   "at": 744,
   "jp": "手伝ってくれるの?[pause:16][n]だけど今は　[pause:16]からからメンを[n]作れないからなぁ[pause:16][page]何を手伝ってもらえば[n]いいのか　わからないナリよ![page]",
-  "en": ""
+  "en": "You'll help me?[pause:16] But right now[pause:16] I can't make Hot-Hot Noodles, so...[pause:16][page]I've no idea what to have you help with, indeed![page]"
  },
  {
   "id": "e237:0005",
   "at": 870,
   "jp": "ウチの　人気メニュー　ナリよ![n]でも今は　辛いトマトが　無くて[n]作れないナリ・・・[page]そのおかげで　みんなが[n]いろんな　ちゅうもんを　するから[n]忙しくて　こまってるナリ[page]",
-  "en": ""
+  "en": "They're our most popular dish, indeed! But we're out of spicy tomatoes, so I can't make them now...[page]And that's got everybody ordering all sorts of things. I'm run off my feet, indeed.[page]"
  },
  {
   "id": "e237:0006",
   "at": 1040,
   "jp": "手伝ってくれるって　言うのなら[n][pause:16]辛いトマトを　持ってきてくれ![n][pause:32]と　言いたいとこナリ・・・[page]コウライの所に行けば[n]辛いトマトがあるかなー　[n]たぶん　[pause:16]無いだろうなぁ[page]",
-  "en": ""
+  "en": "If you really want to help,[pause:16] bring me a spicy tomato![pause:32] ...That's what I'd like to say, indeed...[page]Go to Koulai's, and maybe he's got a spicy tomato...[pause:16] Probably not, though.[page]"
  },
  {
   "id": "e237:0007",
   "at": 1212,
   "jp": "これだこれだ　よく見つかったな[n]ありがとう!これで　[n]からからメンを　作るだけですむナリ[page]",
-  "en": ""
+  "en": "This is it, this is it! Well done finding one. Thank you! Now Hot-Hot Noodles are all I have to make, indeed.[page]"
  },
  {
   "id": "e237:0008",
   "at": 1304,
   "jp": "とりあえず　受け取っておくが[n]辛いトマトじゃないと　からからメンは[n]作れないナリ[page]",
-  "en": ""
+  "en": "I'll take it for now, but without a spicy tomato I can't make Hot-Hot Noodles, indeed.[page]"
  },
  {
   "id": "e237:0009",
   "at": 1388,
   "jp": "辛いトマトが　手に入らないかなぁ[n]そうすれば　[n]もう少し　仕事が楽になるナリよ[page]",
-  "en": ""
+  "en": "Can't I get a spicy tomato somewhere? Then work would be a bit easier, indeed.[page]"
  },
  {
   "id": "e237:0010",
   "at": 1470,
   "jp": "ありがとう・・・でも　このトマト[n]普通のトマト　ナリね[page]",
-  "en": ""
+  "en": "Thank you... But this here's just an ordinary tomato, indeed.[page]"
  },
  {
   "id": "e237:0011",
@@ -76,25 +76,25 @@
   "id": "e237:0012",
   "at": 1542,
   "jp": "ありがとう[pause:16]・[pause:16]・[pause:16]・[n]とりあえず　受け取っておくよ[page]",
-  "en": ""
+  "en": "Thank you[pause:16].[pause:16].[pause:16]. I'll take it for now.[page]"
  },
  {
   "id": "e237:0013",
   "at": 1598,
   "jp": "ナベに化けていた　夢のアークを見つけた![page]",
-  "en": ""
+  "en": "You found the Dream Ark disguised as a wok![page]"
  },
  {
   "id": "e237:0014",
   "at": 1642,
   "jp": "猫の手も借りたいナリよー[page]",
-  "en": ""
+  "en": "I'm so busy I'd take help from a cat, indeed![page]"
  },
  {
   "id": "e237:0015",
   "at": 1670,
   "jp": "いやぁー　[pause:16]辛いトマトをありがとうナリ[n]おかげで　仕事が　はかどる様になったナリ[page]",
-  "en": ""
+  "en": "Ahh,[pause:16] thanks for the spicy tomato, indeed! Now I'm getting through my work.[page]"
  },
  {
   "id": "e237:0016",
@@ -114,7 +114,7 @@
   "id": "e237:0018",
   "at": 1762,
   "jp": "そのせつは　助かったナリよ[page]",
-  "en": ""
+  "en": "You were a real help back then, indeed.[page]"
  },
  {
   "id": "e237:0019",
@@ -141,43 +141,43 @@
   "id": "e237:0022",
   "at": 1804,
   "jp": "オット　まずい[奴$0352]と[n]出くわしてしまったようだな[page]",
-  "en": ""
+  "en": "Oops, look who I've run into.[page]"
  },
  {
   "id": "e237:0023",
   "at": 1854,
   "jp": "ちょっと　都合が良かったんで[n]お前のすがたを　借りてたぜ[page]",
-  "en": ""
+  "en": "It kinda suited me, so I've been borrowing your looks.[page]"
  },
  {
   "id": "e237:0024",
   "at": 1914,
   "jp": "おまえも　しつこいなぁ!![page]",
-  "en": ""
+  "en": "Man, you just don't quit!![page]"
  },
  {
   "id": "e237:0025",
   "at": 1944,
   "jp": "お客さんには　悪いけど　[n]今は　からからメンは　作れないナリ[page]",
-  "en": ""
+  "en": "Sorry, customer, but I can't make Hot-Hot Noodles right now, indeed.[page]"
  },
  {
   "id": "e237:0026",
   "at": 2008,
   "jp": "そんな所に　上がっちゃダメナリよ![page]",
-  "en": ""
+  "en": "No climbing up there, indeed![page]"
  },
  {
   "id": "e237:0027",
   "at": 2046,
   "jp": "ペンダントは　ゼッー[pause:32]タイ!![pause:16][n]カ![pause:16]エ![pause:16]サ![pause:16]ナ![pause:16]イ![page]",
-  "en": ""
+  "en": "The pendant? NO[pause:32] WAY!![pause:16][n]YOU![pause:16] CAN'T![pause:16] HAVE![pause:16] IT![pause:16] BACK![page]"
  },
  {
   "id": "e237:0028",
   "at": 2112,
   "jp": "ばれたぁ?[page]",
-  "en": ""
+  "en": "Busted, huh?[page]"
  },
  {
   "id": "e237:0029",
@@ -190,67 +190,67 @@
   "id": "e237:0030",
   "at": 2140,
   "jp": "どうだい?[pause:16]なんか食べるかい?[n]元気が出るナリよ!![page]",
-  "en": ""
+  "en": "How about it?[pause:16] Want something to eat? It'll perk you right up, indeed!![page]"
  },
  {
   "id": "e237:0031",
   "at": 2196,
   "jp": "食べる[n]食べない",
-  "en": ""
+  "en": "Eat[n]Don't eat"
  },
  {
   "id": "e237:0032",
   "at": 2214,
   "jp": "よし　ちょっと待ってな[page]",
-  "en": ""
+  "en": "Right, hang on a minute.[page]"
  },
  {
   "id": "e237:0033",
   "at": 2240,
   "jp": "辛いトマトが　とれない間は　コショウで[n]コショコショめん　とか作ろうかなぁ[page]",
-  "en": ""
+  "en": "While there's no spicy tomatoes to be had, maybe I'll use pepper and make Pep-Pep Noodles or something...[page]"
  },
  {
   "id": "e237:0034",
   "at": 2318,
   "jp": "辛いトマトは無かった?[n]やっぱりね・・・[page]",
-  "en": ""
+  "en": "No spicy tomatoes? Thought so...[page]"
  },
  {
   "id": "e237:0035",
   "at": 2362,
   "jp": "待つしかないナリねぇ[page]",
-  "en": ""
+  "en": "Nothing for it but to wait, indeed.[page]"
  },
  {
   "id": "e237:0036",
   "at": 2386,
   "jp": "コショコショめんとか[pause:16][n]考えるしかないかなぁ[pause:16][n]はぁ[pause:8]・[pause:8]・[pause:8]・[page]",
-  "en": ""
+  "en": "Guess I'll just have to come up with[pause:16] Pep-Pep Noodles or something...[pause:16][n]Haah[pause:8].[pause:8].[pause:8].[page]"
  },
  {
   "id": "e237:0037",
   "at": 2454,
   "jp": "ありゃウソだな[n]そんなウマイ話は　ないナリよな?[page]",
-  "en": ""
+  "en": "That's got to be a lie. Nothing's ever that good, indeed?[page]"
  },
  {
   "id": "e237:0038",
   "at": 2506,
   "jp": "どうだい?　ウマかったろう![n]また　食べたくなったら　いつでも来いナリ[page]",
-  "en": ""
+  "en": "Well? Tasty, wasn't it! Any time you want some more, come on back, indeed.[page]"
  },
  {
   "id": "e237:0039",
   "at": 2580,
   "jp": "お礼と言っては　何だが・・・[n]オレの料理を　食べていってくれナリ[page]",
-  "en": ""
+  "en": "It's not much of a thank-you... but have some of my cooking before you go, indeed.[page]"
  },
  {
   "id": "e237:0040",
   "at": 2648,
   "jp": "体力が回復した!![page]",
-  "en": ""
+  "en": "Your strength has returned!![page]"
  },
  {
   "id": "e237:0041",
@@ -263,13 +263,13 @@
   "id": "e237:0042",
   "at": 2674,
   "jp": "火の精霊がいる[page]",
-  "en": ""
+  "en": "There is a fire spirit here.[page]"
  },
  {
   "id": "e237:0043",
   "at": 2692,
   "jp": "なんだおめーわ!　見てんじゃねーよ![n]オレは　燃えているんだ![n]カードゲームを　やるってのか!?[page]",
-  "en": ""
+  "en": "Who're you!? Quit starin'! I'm on fire here! You wanna play a card game or what!?[page]"
  },
  {
   "id": "e237:0044",
@@ -282,91 +282,91 @@
   "id": "e237:0045",
   "at": 2804,
   "jp": "カード足りんぞコラ![page]",
-  "en": ""
+  "en": "Hey! Ya ain't got enough cards![page]"
  },
  {
   "id": "e237:0046",
   "at": 2828,
   "jp": "おれよりカード持ってんじゃねぇーか!![n]そんな[奴$0352]には　やらん![page]",
-  "en": ""
+  "en": "You got more cards than me!! I ain't givin' any to the likes of you![page]"
  },
  {
   "id": "e237:0047",
   "at": 2894,
   "jp": "ついさっき[n]かまどに　おゆを　こぼしちゃたナリよ[n]びしょぬれで　火が付かないナリよ![page]",
-  "en": ""
+  "en": "Just now I went and spilled hot water all over the stove. It's soaked, and it won't light, indeed![page]"
  },
  {
   "id": "e237:0048",
   "at": 2982,
   "jp": "かわくまで　はん日はつぶれるナリ[n]こまったナリよー![page]",
-  "en": ""
+  "en": "That's half a day gone before it dries. What a mess, indeed![page]"
  },
  {
   "id": "e237:0049",
   "at": 3038,
   "jp": "今日は　店じまいかなぁー[page]",
-  "en": ""
+  "en": "Guess we're closing up for today...[page]"
  },
  {
   "id": "e237:0050",
   "at": 3066,
   "jp": "かまどが　水びたしになっている[page]",
-  "en": ""
+  "en": "The stove is drenched.[page]"
  },
  {
   "id": "e237:0051",
   "at": 3100,
   "jp": "勇気のアークによって　かまどに火が付いた[page]",
-  "en": ""
+  "en": "The Courage Ark lit the stove.[page]"
  },
  {
   "id": "e237:0052",
   "at": 3144,
   "jp": "勇気のアークの信頼度が上がった[page]",
-  "en": ""
+  "en": "The Courage Ark's trust went up.[page]"
  },
  {
   "id": "e237:0053",
   "at": 3178,
   "jp": "ボクの力で　ぬれてるかまども[n]火を付けて見せるよ![page]",
-  "en": ""
+  "en": "Even if the stove's all wet, I'll light it with my power! Just you watch![page]"
  },
  {
   "id": "e237:0054",
   "at": 3232,
   "jp": "かまどに　火をつけたって?[pause:16][n]あ　[pause:16]ありがとう![n]きみには　世話になってばかりだなー[pause:16][page]",
-  "en": ""
+  "en": "You lit the stove?[pause:16] Ah,[pause:16] thank you! You're always helping me out, aren't you?[pause:16][page]"
  },
  {
   "id": "e237:0055",
   "at": 3322,
   "jp": "君が　どうしても必要と言うから[n]貸してあげたのに　とぼけるなよ![page]",
-  "en": ""
+  "en": "I only lent it 'cause you said you just had to have it. Don't play dumb with me![page]"
  },
  {
   "id": "e237:0056",
   "at": 3390,
   "jp": "どう見たってあれは　おまえだろうが!![n]ふざけるのも　いいかげんにするナリ![page]",
-  "en": ""
+  "en": "That was you, plain as day!! Enough of your nonsense, indeed![page]"
  },
  {
   "id": "e237:0057",
   "at": 3470,
   "jp": "ほぉー　そぉー来るナリか[n]それなら　こっちにも考えがあるナリ!![page]",
-  "en": ""
+  "en": "Ohhh, so that's how it is, indeed? Then I've got a few ideas of my own!![page]"
  },
  {
   "id": "e237:0058",
   "at": 3538,
   "jp": "君が　そういう[奴$0352]だったとはな!![n]おれの包丁を　[n]返してくれないナリか!?[page]",
-  "en": ""
+  "en": "So that's the kind of person you are!! Won't you give me back my kitchen knife, indeed!?[page]"
  },
  {
   "id": "e237:0059",
   "at": 3616,
   "jp": "包丁を返さない内は　許さんナリよ!![page]",
-  "en": ""
+  "en": "Till you give back my kitchen knife, you're not forgiven, indeed!![page]"
  },
  {
   "id": "e237:0060",
@@ -386,31 +386,31 @@
   "id": "e237:0062",
   "at": 3710,
   "jp": "それは　おれの包丁だ![n]エッ!きみじゃなかったの!?[n]やっぱりな　そう思ってたんだよホントは[page]",
-  "en": ""
+  "en": "That's my kitchen knife! What!? It wasn't you!? I knew it. I thought so all along, honest.[page]"
  },
  {
   "id": "e237:0063",
   "at": 3806,
   "jp": "ペイペイが　記憶を取り戻した!",
-  "en": ""
+  "en": "Peipei's memory has returned!"
  },
  {
   "id": "e237:0064",
   "at": 3838,
   "jp": "おら　この勇気のカード　[n]いらねーからやるよ![page]",
-  "en": ""
+  "en": "Hey, take this Courage Card! I got no use for it![page]"
  },
  {
   "id": "e237:0065",
   "at": 3888,
   "jp": "?・・・ここはどこだ?[n]はて?[page]",
-  "en": ""
+  "en": "?... Where am I? Huh?[page]"
  },
  {
   "id": "e237:0066",
   "at": 3922,
   "jp": "記憶がもどった[page]",
-  "en": ""
+  "en": "The memory has returned.[page]"
  },
  {
   "id": "e237:0067",
@@ -429,7 +429,7 @@
   "id": "e237:0069",
   "at": 3946,
   "jp": "持ってけナリ![page]",
-  "en": ""
+  "en": "Take it with you, indeed![page]"
  },
  {
   "id": "e237:0070",
@@ -449,7 +449,7 @@
   "id": "e237:0072",
   "at": 3972,
   "jp": "ええっ!![pause:16]ホウリンが!![pause:16][n]た　[pause:16]大変じゃないかー![pause:16][n]店が忙しすぎて　何も知らなかった!![page]",
-  "en": ""
+  "en": "Whaaat!!?[pause:16] Houlin!!?[pause:16] Th-[pause:16]that's terrible![pause:16] We've been so busy, I didn't know a thing!![page]"
  },
  {
   "id": "e237:0073",
@@ -469,19 +469,19 @@
   "id": "e237:0075",
   "at": 4078,
   "jp": "[n]やめとく",
-  "en": ""
+  "en": "[n]No thanks"
  },
  {
   "id": "e237:0076",
   "at": 4090,
   "jp": "だから　手が空いてからにしてくれナリ![page]",
-  "en": ""
+  "en": "I told you, wait till I've got a free hand, indeed![page]"
  },
  {
   "id": "e237:0077",
   "at": 4132,
   "jp": "・・・・・・?[n]　　　　　　　[page]",
-  "en": ""
+  "en": "......?[page]"
  },
  {
   "id": "e237:0078",
@@ -508,7 +508,7 @@
   "id": "e237:0081",
   "at": 4188,
   "jp": "コウライのとこのトマトだな![n]あいつんとこのトマトは　出来がいいナリ[page]",
-  "en": ""
+  "en": "That's one of Koulai's tomatoes! He grows a good tomato, indeed.[page]"
  },
  {
   "id": "e237:0082",
@@ -521,43 +521,43 @@
   "id": "e237:0083",
   "at": 4264,
   "jp": "それがどうしたナリか![n]今は忙しいから　後にしてくれナリ[page]",
-  "en": ""
+  "en": "So what of it, indeed!? I'm busy now, so save it for later![page]"
  },
  {
   "id": "e237:0084",
   "at": 4324,
   "jp": "おお　それは珍しいタマゴだ!![n]それで　料理を作ってみたいナリなぁ[page]",
-  "en": ""
+  "en": "Ohh, now that's a rare egg!! I'd love to cook something with that, indeed.[page]"
  },
  {
   "id": "e237:0085",
   "at": 4394,
   "jp": "渡す[n]渡さない",
-  "en": ""
+  "en": "Hand it over[n]Don't hand it over"
  },
  {
   "id": "e237:0086",
   "at": 4410,
   "jp": "ありがとう![n]タダでもらうのも　悪いから[n]これあげるナリよ![page]",
-  "en": ""
+  "en": "Thank you! I'd feel bad taking it for nothing, so have this, indeed![page]"
  },
  {
   "id": "e237:0087",
   "at": 4474,
   "jp": "えー　ちょうだいよー[page]",
-  "en": ""
+  "en": "Awww, let me have it![page]"
  },
  {
   "id": "e237:0088",
   "at": 4498,
   "jp": "カードをもらった[page]",
-  "en": ""
+  "en": "You received a card.[page]"
  },
  {
   "id": "e237:0089",
   "at": 4518,
   "jp": "え?[pause:16]妖精を見てないかって[pause:16]?[pause:16][n]いやー　[pause:16]ここには来てないと思うけど・・・[page]",
-  "en": ""
+  "en": "Eh?[pause:16] Have I seen a fairy[pause:16]?[pause:16] Nooo,[pause:16] I don't think one's come through here...[page]"
  },
  {
   "id": "e237:0090",
@@ -591,19 +591,19 @@
   "id": "e237:0094",
   "at": 4624,
   "jp": "水がめがある[page]",
-  "en": ""
+  "en": "There is a water jar.[page]"
  },
  {
   "id": "e237:0095",
   "at": 4640,
   "jp": "うーん　この水はとっても甘くててうまいや[page]",
-  "en": ""
+  "en": "Mmm, this water's really sweet. It's good![page]"
  },
  {
   "id": "e237:0096",
   "at": 4684,
   "jp": "この国では女の子は　[n]働くのが　当たり前ナリよ　[n]あんたも手伝いな[page]",
-  "en": ""
+  "en": "In this country, girls are expected to work, indeed. You lend a hand too.[page]"
  },
  {
   "id": "e237:0097",
@@ -623,115 +623,115 @@
   "id": "e237:0099",
   "at": 4762,
   "jp": "おっ　早かったな![n]ちゃんと　ニンニク持ってきたか?[n]ほぉ　ちゃんとニンニクだな[page]",
-  "en": ""
+  "en": "Oh, that was quick! Did you bring the garlic like I told you? Ahh, that's garlic, all right.[page]"
  },
  {
   "id": "e237:0100",
   "at": 4846,
   "jp": "このニンニクは・・・[n]あっ!　ほらほら　そこのかまどの火を[n]弱めるナリ![page]",
-  "en": ""
+  "en": "Now, this garlic... Ah! Hey, hey! Turn down the fire in that stove there, indeed![page]"
  },
  {
   "id": "e237:0101",
   "at": 4922,
   "jp": "火を弱める[n]火を強める",
-  "en": ""
+  "en": "Turn the fire down[n]Turn the fire up"
  },
  {
   "id": "e237:0102",
   "at": 4946,
   "jp": "火を弱めた[page]",
-  "en": ""
+  "en": "You turned the fire down.[page]"
  },
  {
   "id": "e237:0103",
   "at": 4960,
   "jp": "火を強めた[page]",
-  "en": ""
+  "en": "You turned the fire up.[page]"
  },
  {
   "id": "e237:0104",
   "at": 4974,
   "jp": "じゃ次は　食堂に行って[n]お酒を取ってきてくれナリ[page]",
-  "en": ""
+  "en": "Right, next go to the restaurant and fetch me some rice wine, indeed.[page]"
  },
  {
   "id": "e237:0105",
   "at": 5026,
   "jp": "かまどに　火が付いている[page]",
-  "en": ""
+  "en": "The stove is lit.[page]"
  },
  {
   "id": "e237:0106",
   "at": 5054,
   "jp": "おら　この夢のカード　[n]いらねーからやるよ![page]",
-  "en": ""
+  "en": "Hey, take this Dream Card! I got no use for it![page]"
  },
  {
   "id": "e237:0107",
   "at": 5102,
   "jp": "おら　この思い出のカード　[n]いらねーからやるよ![page]",
-  "en": ""
+  "en": "Hey, take this Memory Card! I got no use for it![page]"
  },
  {
   "id": "e237:0108",
   "at": 5154,
   "jp": "よし　ちゃんと　酒を持ってきたな![n]次は　この小皿に[n]小麦粉を　入れて来てくれナリ[page]",
-  "en": ""
+  "en": "Good, you brought the rice wine all right! Next, put some flour in this small dish and bring it here, indeed.[page]"
  },
  {
   "id": "e237:0109",
   "at": 5240,
   "jp": "おー　小麦粉を　持ってきたか[n]次は　この小皿に[n]しょう油を　入れて来てくれナリ[page]",
-  "en": ""
+  "en": "Ohh, you brought the flour. Next, put some soy sauce in this small dish and bring it here, indeed.[page]"
  },
  {
   "id": "e237:0110",
   "at": 5322,
   "jp": "オッケー!助かったよ![n]食材もそろったし　調味料もそろったしな[n]ありがとうな![page]",
-  "en": ""
+  "en": "Okay! That was a big help! Ingredients, all set. Seasonings, all set. Thanks, eh![page]"
  },
  {
   "id": "e237:0111",
   "at": 5404,
   "jp": "でも　[pause:32]あんたは　女の子なんだから　[n]料理ぐらい　出来なきゃだめナリ　[page]",
-  "en": ""
+  "en": "Still,[pause:32] you're a girl, so you should at least be able to cook, indeed.[page]"
  },
  {
   "id": "e237:0112",
   "at": 5478,
   "jp": "この小皿に酒を　入れてきてくれナリ[page]",
-  "en": ""
+  "en": "Put some rice wine in this small dish and bring it here, indeed.[page]"
  },
  {
   "id": "e237:0113",
   "at": 5516,
   "jp": "よしよし　それじゃあ[n]この小皿に砂糖を入れてきてくれナリ[page]",
-  "en": ""
+  "en": "Good, good. Right then, put some sugar in this small dish and bring it here, indeed.[page]"
  },
  {
   "id": "e237:0114",
   "at": 5576,
   "jp": "よしよし　そんじゃあ[n]この小皿にしょう油を入れてきてくれナリ[page]",
-  "en": ""
+  "en": "Good, good. Now then, put some soy sauce in this small dish and bring it here, indeed.[page]"
  },
  {
   "id": "e237:0115",
   "at": 5640,
   "jp": "よしよし　ほいじゃあ[n]ピクシーの塩を持ってきてくれナリ[page]",
-  "en": ""
+  "en": "Good, good. Okay then, bring me some Pixie Salt, indeed.[page]"
  },
  {
   "id": "e237:0116",
   "at": 5698,
   "jp": "ペイペイの手伝いがおわった[page]",
-  "en": ""
+  "en": "You finished helping Peipei.[page]"
  },
  {
   "id": "e237:0117",
   "at": 5728,
   "jp": "まず　手始めに[n]コウライに頼んである　ニンニクを[n]取ってきてもらうかな[page]",
-  "en": ""
+  "en": "Now, to start with, I'll have you fetch the garlic I ordered from Koulai.[page]"
  },
  {
   "id": "e237:0118",
@@ -750,157 +750,157 @@
   "id": "e237:0120",
   "at": 5808,
   "jp": "よし　じゃ　このからからメンを[n]コウライの所に　持って行ってくれナリ[n]それで終わりナリ[page]",
-  "en": ""
+  "en": "Good. Now, take these Hot-Hot Noodles over to Koulai. And then you're done, indeed.[page]"
  },
  {
   "id": "e237:0121",
   "at": 5898,
   "jp": "何で　酒なんか持って来てるナリか![n][pause:16]ちゃんと　言われた物を　持って来るナリ![page]",
-  "en": ""
+  "en": "What are you bringing me rice wine for!?[pause:16] Bring what you're told to bring, indeed![page]"
  },
  {
   "id": "e237:0122",
   "at": 5980,
   "jp": "何で　コショウなんか持って来てるナリか![n][pause:16]ちゃんと　言われた物を　持って来るナリ![page]",
-  "en": ""
+  "en": "What are you bringing me pepper for!?[pause:16] Bring what you're told to bring, indeed![page]"
  },
  {
   "id": "e237:0123",
   "at": 6068,
   "jp": "何で　砂糖なんか持って来てるナリか![n][pause:16]ちゃんと　言われた物を　持って来るナリ![page]",
-  "en": ""
+  "en": "What are you bringing me sugar for!?[pause:16] Bring what you're told to bring, indeed![page]"
  },
  {
   "id": "e237:0124",
   "at": 6152,
   "jp": "何で　カラシなんか持って来てるナリか![n][pause:16]ちゃんと　言われた物を　持って来るナリ![page]",
-  "en": ""
+  "en": "What are you bringing me mustard for!?[pause:16] Bring what you're told to bring, indeed![page]"
  },
  {
   "id": "e237:0125",
   "at": 6238,
   "jp": "何で　小麦粉なんか持って来てるナリか![n][pause:16]ちゃんと　言われた物を　持って来るナリ![page]",
-  "en": ""
+  "en": "What are you bringing me flour for!?[pause:16] Bring what you're told to bring, indeed![page]"
  },
  {
   "id": "e237:0126",
   "at": 6324,
   "jp": "何で　しょう油なんか持って来てるナリか![n][pause:16]ちゃんと　言われた物を　持って来るナリ![page]",
-  "en": ""
+  "en": "What are you bringing me soy sauce for!?[pause:16] Bring what you're told to bring, indeed![page]"
  },
  {
   "id": "e237:0127",
   "at": 6412,
   "jp": "小皿を　3つ渡しとくから　[n]調味料を　運ぶのに　使えばいいナリ[page]",
-  "en": ""
+  "en": "Here's 3 small dishes. Use them to carry the seasonings, indeed.[page]"
  },
  {
   "id": "e237:0128",
   "at": 6478,
   "jp": "塩味がなくちゃー　[n]めんのスープも　味気ないってもんナリ[page]",
-  "en": ""
+  "en": "Without a bit of salt, even a noodle soup tastes flat, indeed.[page]"
  },
  {
   "id": "e237:0129",
   "at": 6538,
   "jp": "まあ　やってみるなり[page]",
-  "en": ""
+  "en": "Well, give it a go, indeed.[page]"
  },
  {
   "id": "e237:0130",
   "at": 6562,
   "jp": "そこの　ナベを使っていいから[n]とりあえず作ってみるナリ[page]",
-  "en": ""
+  "en": "You can use that wok there. Just try and make some, indeed.[page]"
  },
  {
   "id": "e237:0131",
   "at": 6620,
   "jp": "中華ナベが置いてある[page]",
-  "en": ""
+  "en": "There is a wok here.[page]"
  },
  {
   "id": "e237:0132",
   "at": 6644,
   "jp": "ナベに　お酒を入れた[page]",
-  "en": ""
+  "en": "You put rice wine in the wok.[page]"
  },
  {
   "id": "e237:0133",
   "at": 6668,
   "jp": "ナベに　コショウを入れた[page]",
-  "en": ""
+  "en": "You put pepper in the wok.[page]"
  },
  {
   "id": "e237:0134",
   "at": 6696,
   "jp": "ナベに　砂糖を入れた[page]",
-  "en": ""
+  "en": "You put sugar in the wok.[page]"
  },
  {
   "id": "e237:0135",
   "at": 6720,
   "jp": "ナベに　カラシを入れた[page]",
-  "en": ""
+  "en": "You put mustard in the wok.[page]"
  },
  {
   "id": "e237:0136",
   "at": 6746,
   "jp": "ナベに　小麦粉を入れた[page]",
-  "en": ""
+  "en": "You put flour in the wok.[page]"
  },
  {
   "id": "e237:0137",
   "at": 6772,
   "jp": "ナベに　しょう油を入れた[page]",
-  "en": ""
+  "en": "You put soy sauce in the wok.[page]"
  },
  {
   "id": "e237:0138",
   "at": 6800,
   "jp": "今まで入れたもので　スープを作りますか?[page]",
-  "en": ""
+  "en": "Make soup with what you have put in so far?[page]"
  },
  {
   "id": "e237:0139",
   "at": 6844,
   "jp": "まだ　やめておく[n]スープを作る",
-  "en": ""
+  "en": "Not yet[n]Make the soup"
  },
  {
   "id": "e237:0140",
   "at": 6876,
   "jp": "ナベに　ピクシーの塩を少し削って入れた[page]",
-  "en": ""
+  "en": "You shaved a little Pixie Salt into the wok.[page]"
  },
  {
   "id": "e237:0141",
   "at": 6918,
   "jp": "・[pause:16]・[pause:16]・[pause:16]・[pause:16]・[pause:16][n]だんだん　うまそうな　においが　してきた[page]",
-  "en": ""
+  "en": ".[pause:16].[pause:16].[pause:16].[pause:16].[pause:16][n]Little by little, it's starting to smell good.[page]"
  },
  {
   "id": "e237:0142",
   "at": 6984,
   "jp": "!?ん　ちょっと味見させてみるナリ[page]",
-  "en": ""
+  "en": "!? Hm. Let me have a little taste, indeed.[page]"
  },
  {
   "id": "e237:0143",
   "at": 7022,
   "jp": "ズーッ・[pause:16]・[pause:16]・[pause:16]![pause:16]ぜっん　[pause:16]ぜっん[pause:16]だめナリ!![pause:16][n]何を入れたナリかぁ?[page]",
-  "en": ""
+  "en": "*Slurp*.[pause:16].[pause:16].[pause:16]![pause:16] No good[pause:16] at[pause:16] all, indeed!![pause:16][n]What did you put in this?[page]"
  },
  {
   "id": "e237:0144",
   "at": 7102,
   "jp": "ズーッ・[pause:16]・[pause:16]・[pause:16]![pause:16]む　[pause:16]むむ[page]",
-  "en": ""
+  "en": "*Slurp*.[pause:16].[pause:16].[pause:16]![pause:16] Hm...[pause:16] Hmmm...[page]"
  },
  {
   "id": "e237:0145",
   "at": 7138,
   "jp": "いけるぞ![pause:16]ウマイぞこのスープはぁ![n]なかなかやるじゃないか![n]あんたが　料理出来るってことはわかった[page]",
-  "en": ""
+  "en": "That works![pause:16] This soup is GOOD! Not bad at all, you! All right, now I know you can cook.[page]"
  },
  {
   "id": "e237:0146",
@@ -913,37 +913,37 @@
   "id": "e237:0147",
   "at": 7258,
   "jp": "じゃ　[pause:16]最後に　[n]コウライの所に行って[n]注文をして来て　ほしいナリ[page]",
-  "en": ""
+  "en": "Right,[pause:16] last job. I want you to go to Koulai's and put in an order, indeed.[page]"
  },
  {
   "id": "e237:0148",
   "at": 7328,
   "jp": "注文しておいて　ほしいのは[n]ニンジンと　ブタのちょうナリ[page]",
-  "en": ""
+  "en": "What I want you to order is carrots and pig's intestines, indeed.[page]"
  },
  {
   "id": "e237:0149",
   "at": 7388,
   "jp": "食堂の調味料を　使って[n]メンのスープを作って見せるナリ[page]",
-  "en": ""
+  "en": "Use the restaurant's seasonings and show me you can make a noodle soup, indeed.[page]"
  },
  {
   "id": "e237:0150",
   "at": 7446,
   "jp": "この小皿を使っていいから[n]はやく　はやく![page]",
-  "en": ""
+  "en": "You can use this small dish. Quick, quick![page]"
  },
  {
   "id": "e237:0151",
   "at": 7492,
   "jp": "小皿を手に入れた[page]",
-  "en": ""
+  "en": "Got the small dish![page]"
  },
  {
   "id": "e237:0152",
   "at": 7512,
   "jp": "あんしんしたナリよ[page]",
-  "en": ""
+  "en": "That's a load off my mind, indeed.[page]"
  },
  {
   "id": "e237:0153",
@@ -956,7 +956,7 @@
   "id": "e237:0154",
   "at": 7538,
   "jp": "出来た?[page]",
-  "en": ""
+  "en": "Is it done?[page]"
  },
  {
   "id": "e237:0155",
@@ -969,157 +969,157 @@
   "id": "e237:0156",
   "at": 7610,
   "jp": "ここの塩は　切らしちゃてるナリよ[page]",
-  "en": ""
+  "en": "We're clean out of salt here, indeed.[page]"
  },
  {
   "id": "e237:0157",
   "at": 7646,
   "jp": "いらない[n]3つとも　手に入れる",
-  "en": ""
+  "en": "I don't need them[n]Take all 3"
  },
  {
   "id": "e237:0158",
   "at": 7678,
   "jp": "なるほど　それを入れたか・・・[n]よしよし　[page]",
-  "en": ""
+  "en": "I see, so you put that in... Good, good.[page]"
  },
  {
   "id": "e237:0159",
   "at": 7724,
   "jp": "ふむ　ちゃんと入ってるナリな[n]よしよし　[page]",
-  "en": ""
+  "en": "Hm, it's in there all right, indeed. Good, good.[page]"
  },
  {
   "id": "e237:0160",
   "at": 7768,
   "jp": "まあ　しょう油は入れるだろうな[page]",
-  "en": ""
+  "en": "Well, sure, anyone would put in soy sauce.[page]"
  },
  {
   "id": "e237:0161",
   "at": 7802,
   "jp": "おお　これは・・・イイ塩じゃないか![n]こんな塩味　はじめてナリ!![page]",
-  "en": ""
+  "en": "Ohh, now this... This is GOOD salt! I've never tasted salt like it, indeed!![page]"
  },
  {
   "id": "e237:0162",
   "at": 7872,
   "jp": "これを入れたか・・・[n]これは入れない方が　おいしくなるナリ[page]",
-  "en": ""
+  "en": "So you put this in... It tastes better without it, indeed.[page]"
  },
  {
   "id": "e237:0163",
   "at": 7934,
   "jp": "おいおい　これを入れたら[n]変な辛さになっちゃうナリよ!![page]",
-  "en": ""
+  "en": "Hey, hey, put this in and it'll turn a funny kind of spicy, indeed!![page]"
  },
  {
   "id": "e237:0164",
   "at": 7994,
   "jp": "カーッ　小麦粉なんか入れちゃダメダメ![page]",
-  "en": ""
+  "en": "Gaah! Flour? No, no, you can't put that in![page]"
  },
  {
   "id": "e237:0165",
   "at": 8036,
   "jp": "無いみたいねぇ・・・[page]",
-  "en": ""
+  "en": "Doesn't look like there's any...[page]"
  },
  {
   "id": "e237:0166",
   "at": 8060,
   "jp": "何を入れたナリ?[page]",
-  "en": ""
+  "en": "What did you put in, indeed?[page]"
  },
  {
   "id": "e237:0167",
   "at": 8080,
   "jp": "とにかく作りなおしナリィ![page]",
-  "en": ""
+  "en": "Anyway, make it again, indeeed![page]"
  },
  {
   "id": "e237:0168",
   "at": 8110,
   "jp": "どれどれ　なにが入ってるかな・・・[page]",
-  "en": ""
+  "en": "Let's see, let's see. What's in here...?[page]"
  },
  {
   "id": "e237:0169",
   "at": 8148,
   "jp": "塩味はと・・・[page]",
-  "en": ""
+  "en": "And the saltiness is...[page]"
  },
  {
   "id": "e237:0170",
   "at": 8166,
   "jp": "出来たみたいだな[page]",
-  "en": ""
+  "en": "Looks like it's done.[page]"
  },
  {
   "id": "e237:0171",
   "at": 8186,
   "jp": "よし　オッケー[page]",
-  "en": ""
+  "en": "Good. Okay![page]"
  },
  {
   "id": "e237:0172",
   "at": 8204,
   "jp": "じゃ　これをあげるナリ[page]",
-  "en": ""
+  "en": "Here, you can have this, indeed.[page]"
  },
  {
   "id": "e237:0173",
   "at": 8230,
   "jp": "おい![page]",
-  "en": ""
+  "en": "Hey![page]"
  },
  {
   "id": "e237:0174",
   "at": 8240,
   "jp": "なんか　ちがうんじゃないか?[page]",
-  "en": ""
+  "en": "Isn't there something not quite right here?[page]"
  },
  {
   "id": "e237:0175",
   "at": 8272,
   "jp": "ズーッ・・・[n]ついさっき　作ったばかりなのに・・・[page]",
-  "en": ""
+  "en": "*Slurp*...[n]And you only just made some, too...[page]"
  },
  {
   "id": "e237:0176",
   "at": 8326,
   "jp": "作り方を　忘れたとは言わせないナリ!![n]作りなおし![page]",
-  "en": ""
+  "en": "Don't tell me you've forgotten how to make it, indeed!! Do it again![page]"
  },
  {
   "id": "e237:0177",
   "at": 8382,
   "jp": "作り方を　忘れたワケじゃないよねぇ[page]",
-  "en": ""
+  "en": "You haven't gone and forgotten how to make it, have you, now?[page]"
  },
  {
   "id": "e237:0178",
   "at": 8420,
   "jp": "なになに?[n]ウマイ物を　食べたい人がいるナリ?[page]",
-  "en": ""
+  "en": "What's that? There's someone who wants to eat something tasty, indeed?[page]"
  },
  {
   "id": "e237:0179",
   "at": 8470,
   "jp": "じゃあ　さっきのスープを作ってくれナリ[n]そしたら　このピータンを　あげるナリよ[page]",
-  "en": ""
+  "en": "Then make me that soup from before, indeed. Do that, and I'll give you this century egg.[page]"
  },
  {
   "id": "e237:0180",
   "at": 8552,
   "jp": "ピータンを　手に入れた!",
-  "en": ""
+  "en": "Got the century egg!"
  },
  {
   "id": "e237:0181",
   "at": 8578,
   "jp": "ペイペイの　ごかいをといた",
-  "en": ""
+  "en": "Cleared up Peipei's misunderstanding!"
  },
  {
   "id": "e237:0182",
@@ -1132,13 +1132,13 @@
   "id": "e237:0183",
   "at": 8626,
   "jp": "水がめの奥から　水の精霊が現れた![page]",
-  "en": ""
+  "en": "A water spirit appeared from the depths of the water jar![page]"
  },
  {
   "id": "e237:0184",
   "at": 8664,
   "jp": "うーん　目がさめちゃったじゃない[n]せっかく　気持ちよく眠っていたのに[page]でも　カードゲームの相手を[n]してくれるのなら　許してあげるわよ[page]",
-  "en": ""
+  "en": "Mmm... Now you've gone and woken me up. And I was having such a lovely sleep.[page]But if you'll keep me company for a card game, I'll forgive you.[page]"
  },
  {
   "id": "e237:0185",
@@ -1151,25 +1151,25 @@
   "id": "e237:0186",
   "at": 8814,
   "jp": "いくわよ![page]",
-  "en": ""
+  "en": "Here I come![page]"
  },
  {
   "id": "e237:0187",
   "at": 8828,
   "jp": "しないのー[page]",
-  "en": ""
+  "en": "Aww, you won't?[page]"
  },
  {
   "id": "e237:0188",
   "at": 8842,
   "jp": "なかなかやるわね!　楽しかったわ[n]私のコレクションから　1枚あげるから![n]選んでね![page]",
-  "en": ""
+  "en": "My, you're rather good! That was fun. I'll give you a card from my collection. Do choose one![page]"
  },
  {
   "id": "e237:0189",
   "at": 8930,
   "jp": "どうだい?　相手の人は[n]ピータンで　まんぞく　しそうかい?[page]",
-  "en": ""
+  "en": "Well? Think that person will be happy with a century egg?[page]"
  },
  {
   "id": "e237:0190",
@@ -1196,19 +1196,19 @@
   "id": "e237:0193",
   "at": 9064,
   "jp": "勇気のカード[n]夢のカード[n]思い出のカード[n]夢のカード[n]思い出のカード[n]1つ戻る",
-  "en": ""
+  "en": "Courage Card[n]Dream Card[n]Memory Card[n]Dream Card[n]Memory Card[n]Go back"
  },
  {
   "id": "e237:0194",
   "at": 9106,
   "jp": "夢のカード[n]思い出のカード[n]1つ戻る",
-  "en": ""
+  "en": "Dream Card[n]Memory Card[n]Go back"
  },
  {
   "id": "e237:0195",
   "at": 9144,
   "jp": "また　私を楽しませてね![page]",
-  "en": ""
+  "en": "Do come and amuse me again![page]"
  },
  {
   "id": "e237:0196",
@@ -1242,43 +1242,43 @@
   "id": "e237:0200",
   "at": 9312,
   "jp": "あら　カードは　4枚ないとダメよ[page]",
-  "en": ""
+  "en": "Oh my, it won't do without 4 cards.[page]"
  },
  {
   "id": "e237:0201",
   "at": 9348,
   "jp": "この勇気のカードをあげるわ[page]",
-  "en": ""
+  "en": "I'll give you this Courage Card.[page]"
  },
  {
   "id": "e237:0202",
   "at": 9378,
   "jp": "いっぱいカード持ってるね[page]",
-  "en": ""
+  "en": "What a lot of cards you have.[page]"
  },
  {
   "id": "e237:0203",
   "at": 9406,
   "jp": "よし出来た![n]ほら　食べるナリ[page]",
-  "en": ""
+  "en": "There, done! Here, eat up, indeed.[page]"
  },
  {
   "id": "e237:0204",
   "at": 9440,
   "jp": "体力が回復した![page]",
-  "en": ""
+  "en": "Your strength has returned![page]"
  },
  {
   "id": "e237:0205",
   "at": 9460,
   "jp": "最近　天気が悪くて[n]辛いトマトが　品不足みたいナリ[page]辛いトマトってのは　あつい地方でしか[n]作れないナリよ・・・[page]普通のトマトを　天日で[n]じっくり時間をかけて　作るナリよ[page]あーぁ[n][pause:32]辛いトマトが　1コでもあれば[n][pause:16]100人分は　作れるのになー[page]でも　次の仕入れは　1ケ月先ナリよ[n]はぁ[pause:16]・[pause:16]・[pause:16]・[page]",
-  "en": ""
+  "en": "The weather's been bad lately. Looks like spicy tomatoes are in short supply, indeed.[page]You can only make spicy tomatoes in hot places, indeed...[page]You take ordinary tomatoes and dry them nice and slow in the sun, indeed.[page]Ahh...[pause:32] If I had even one spicy tomato,[pause:16] I could make 100 servings...[page]But the next delivery's a month away, indeed.[n]Haah[pause:16].[pause:16].[pause:16].[page]"
  },
  {
   "id": "e237:0206",
   "at": 9758,
   "jp": "お!　なんだい!?[n]調理場まで入ってきても[n]からからメンは　ないナリよ![page]",
-  "en": ""
+  "en": "Oh! What is it!? You can come right into the kitchen, but there's still no Hot-Hot Noodles, indeed![page]"
  },
  {
   "id": "e237:0207",
@@ -1312,49 +1312,49 @@
   "id": "e237:0211",
   "at": 9838,
   "jp": "ああ　コウライって　いうのは[n]食料品店の　おやじのことだよ[page]",
-  "en": ""
+  "en": "Ah, Koulai? That's the old fellow at the grocery.[page]"
  },
  {
   "id": "e237:0212",
   "at": 9900,
   "jp": "店の前の大通りを[n]アンティークショップの方へ　進んで[n]さらに先に行くと　食料品店があるナリ[page]",
-  "en": ""
+  "en": "Take the main street out front towards the antique shop. Keep on past it and there's the grocery, indeed.[page]"
  },
  {
   "id": "e237:0213",
   "at": 9994,
   "jp": "そこの店員ナリよ[n]でも　たしか　辛いトマトは[n]無いって　言ってたナリ[page]",
-  "en": ""
+  "en": "He keeps the shop there, indeed. But if I remember right, he said he had no spicy tomatoes.[page]"
  },
  {
   "id": "e237:0214",
   "at": 10066,
   "jp": "おぉ!　[pause:32]辛いトマト!?[n]なワケないか・・・[page]",
-  "en": ""
+  "en": "Ohh![pause:32] A spicy tomato!?[n]...No, couldn't be...[page]"
  },
  {
   "id": "e237:0215",
   "at": 10114,
   "jp": "記憶が戻ったナリ![n]これでまた　からからメンが作れるナリ[page]",
-  "en": ""
+  "en": "My memory has returned, indeed! Now I can make Hot-Hot Noodles again.[page]"
  },
  {
   "id": "e237:0216",
   "at": 10174,
   "jp": "悪かったな[n]きみじゃ　なかったのか[page]",
-  "en": ""
+  "en": "Sorry about that. So it wasn't you.[page]"
  },
  {
   "id": "e237:0217",
   "at": 10212,
   "jp": "よーし　かかって来い![page]",
-  "en": ""
+  "en": "Awright, bring it on![page]"
  },
  {
   "id": "e237:0218",
   "at": 10238,
   "jp": "記憶が戻ったから[n]また調理が　出来る様に　なったナリよ![page]",
-  "en": ""
+  "en": "My memory has returned, so I can cook again, indeed![page]"
  },
  {
   "id": "e237:0219",
@@ -1388,13 +1388,13 @@
   "id": "e237:0223",
   "at": 10394,
   "jp": "キミの負けだわ[n]カードを　あげようと　思ってたけど[n]ごめんなさいね[page]",
-  "en": ""
+  "en": "You lose. I was thinking of giving you a card, but... so sorry.[page]"
  },
  {
   "id": "e237:0224",
   "at": 10464,
   "jp": "どちらも引かない[n]なかなかの勝負だったわね![page]私に　勝ったらカードを　あげるんだったのよ[n]だから　ごめんなさい![page]",
-  "en": ""
+  "en": "Neither of us would give an inch. That was quite a match![page]But I was only to give you a card if you beat me. So, sorry![page]"
  },
  {
   "id": "e237:0225",

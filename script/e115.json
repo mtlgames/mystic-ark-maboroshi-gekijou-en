@@ -3,49 +3,49 @@
   "id": "e115:0000",
   "at": 92,
   "jp": "・[pause:32]・[pause:32]・[pause:32]黒犬が　いると思うと[n]恐くて　おりられないよ",
-  "en": ""
+  "en": ".[pause:32].[pause:32].[pause:32]Just thinking the black dog's out there, I'm too scared to come down."
  },
  {
   "id": "e115:0001",
   "at": 150,
   "jp": "いくら　逃げていても[n]黒犬獣は　いなくならないんだよな・・・",
-  "en": ""
+  "en": "No matter how much I run away, the Black Dog Beast is never going to be gone..."
  },
  {
   "id": "e115:0002",
   "at": 212,
   "jp": "ところでキミは　ヤツが恐くないのかい?",
-  "en": ""
+  "en": "By the way, aren't you scared of him?"
  },
  {
   "id": "e115:0003",
   "at": 252,
   "jp": "恐い[n]恐くない",
-  "en": ""
+  "en": "I'm scared[n]I'm not scared"
  },
  {
   "id": "e115:0004",
   "at": 268,
   "jp": "なんだ　[pause:32]キミも恐いのか・・・[n]それじゃあ　ボクは　ここに　隠れているよ",
-  "en": ""
+  "en": "Oh.[pause:32] So you're scared too... Then I'll just stay hidden up here."
  },
  {
   "id": "e115:0005",
   "at": 342,
   "jp": "そうだよな　[pause:32]逃げてばかりじゃ　ダメだよな[n]森のたいこでも　たたいて　勇気を出そう",
-  "en": ""
+  "en": "You're right.[pause:32] It's no good always running away. I'll beat my Forest Drum and work up some courage."
  },
  {
   "id": "e115:0006",
   "at": 426,
   "jp": "[pause:32]よっと",
-  "en": ""
+  "en": "[pause:32]Hup!"
  },
  {
   "id": "e115:0007",
   "at": 436,
   "jp": "え?　[pause:32]森のたいこが　欲しいのかい?",
-  "en": ""
+  "en": "Huh?[pause:32] You want my Forest Drum?"
  },
  {
   "id": "e115:0008",
@@ -58,13 +58,13 @@
   "id": "e115:0009",
   "at": 492,
   "jp": "いいよ[pause:32][n]ボク達　ピクシーなら[n]いくらでも　作れるからね",
-  "en": ""
+  "en": "Go ahead.[pause:32] We pixies can make as many of them as we like."
  },
  {
   "id": "e115:0010",
   "at": 550,
   "jp": "そう?　[pause:32][pause:32]じゃあボクは帰るから",
-  "en": ""
+  "en": "No?[pause:32][pause:32] Well, I'm going home, then."
  },
  {
   "id": "e115:0011",
@@ -77,31 +77,31 @@
   "id": "e115:0012",
   "at": 608,
   "jp": "じゃあボクは帰るから",
-  "en": ""
+  "en": "Well, I'm going home, then."
  },
  {
   "id": "e115:0013",
   "at": 630,
   "jp": "かまれたくないんだ",
-  "en": ""
+  "en": "I don't want to get bitten."
  },
  {
   "id": "e115:0014",
   "at": 650,
   "jp": "黒犬が来るから　あっち行ってくれ",
-  "en": ""
+  "en": "The black dog's going to come, so go away!"
  },
  {
   "id": "e115:0015",
   "at": 684,
   "jp": "勇気の妖精を宿した",
-  "en": ""
+  "en": "Placed the Courage Fairy in Yetty."
  },
  {
   "id": "e115:0016",
   "at": 704,
   "jp": "おいおい　キミが　それじゃあ[n]ダメじゃないか",
-  "en": ""
+  "en": "Hey, hey! It's no good if you're acting like that!"
  },
  {
   "id": "e115:0017",
@@ -208,7 +208,7 @@
   "id": "e115:0033",
   "at": 876,
   "jp": "よーし　ボクの力で　勇気をつけるぞ",
-  "en": ""
+  "en": "All right! I'll use my power to whip up some courage!"
  },
  {
   "id": "e115:0034",
@@ -238,48 +238,48 @@
   "id": "e115:0038",
   "at": 920,
   "jp": "デバックポイントを見つけた",
-  "en": ""
+  "en": "Found a debug point."
  },
  {
   "id": "e115:0039",
   "at": 948,
   "jp": "アイテムたくさん[n]フラグ[n]勇気の妖精に会う",
-  "en": ""
+  "en": "Lots of items[n]Flags[n]Meet the Courage Fairy"
  },
  {
   "id": "e115:0040",
   "at": 992,
   "jp": "げげげげゲット",
-  "en": ""
+  "en": "G-g-g-g-got 'em!"
  },
  {
   "id": "e115:0041",
   "at": 1008,
   "jp": "フッラグメントッ?",
-  "en": ""
+  "en": "Fffflagment?"
  },
  {
   "id": "e115:0042",
   "at": 1028,
   "jp": "よー　勇気っ",
-  "en": ""
+  "en": "Yo, Courage!"
  },
  {
   "id": "e115:0043",
   "at": 1042,
   "jp": "よー　友情っ",
-  "en": ""
+  "en": "Yo, Friendship!"
  },
  {
   "id": "e115:0044",
   "at": 1056,
   "jp": "カードをひろう[n]フラグ2[n]友情に会う",
-  "en": ""
+  "en": "Pick up cards[n]Flags 2[n]Meet Friendship"
  },
  {
   "id": "e115:0045",
   "at": 1094,
   "jp": "劇場の時計とクモと大くも",
-  "en": ""
+  "en": "The theatre clock, the spider and the giant spider"
  }
 ]
