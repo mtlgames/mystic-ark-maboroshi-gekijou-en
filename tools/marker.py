@@ -293,7 +293,7 @@ def check_pixels(labels):
                 for dy, row in enumerate(latin.pixels(pair)):
                     for dx, ink in enumerate(row):
                         if ink or exact:
-                            pos = (12*(x+i)+dx, 10+16*y+dy)
+                            pos = (int(12*(x+i))+dx, 10+16*y+dy)
                             if (px[pos] == (57, 57, 32)) != bool(ink):
                                 raise ValueError(f'{path} {pos}: expected {pair!r}, got {px[pos]}')
 
@@ -302,7 +302,7 @@ def check_pixels(labels):
         for row, line in enumerate(labels[97][i].splitlines()[:3]):
             match('events/' + shot, x, row+10, line, exact=i == 1)
     match('events/slot5', 3, 10, '[005] ')
-    match('events/slot5', 11, 10, ' has entered the theatre!')
+    match('events/slot5', 6 + len(NAME) / 2, 10,' has entered the theatre!')  # name letters are half a cell
     for path, n, i, x, y in [
         ('entry/f007370', 411, 33, 3, 6), ('entry/f007370', 411, 34, 10, 6),
         ('entry/f007370', 411, 36, 5, 7), ('entry/f007370', 411, 37, 6, 9),
