@@ -9,6 +9,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Debug:    `python -X utf8 tools/debug/regen.py` (every scene from a cold boot); warps, viewer: `docs/re/debug.md`
 - Release:  `python -X utf8 tools/release.py --version X.Y`  (planned: phase 9; patch + verify; never publish without the user)
 - Unpack:   `tools/mkpsxiso/mkpsxiso-2.30-win64/dumpsxiso.exe -x work/disc/tree -s work/disc/layout.xml "rom/Mystic Ark - Maboroshi Gekijou (Japan).cue"`
+- Extract:  `python -X utf8 tools/extract.py --force`  (disc -> `script/`; regenerates `jp`, keeps `en`)
 - Hook setup in a fresh clone: `git config core.hooksPath tools/hooks`
 
 ## Paths

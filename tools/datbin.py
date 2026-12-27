@@ -10,6 +10,9 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_BIN = ROOT / "work/disc/tree/DATA.BIN"
 SYSTEM_ENTRY = 3  # the one message block that is a whole entry
 PAGE = 378  # glyphs per font page: 21 columns x 18 rows of 12x14
+PAGE_STEP = 512  # codes per page: the draw routine (0x2C630) takes cell = bits 0-8, page = bits 9-11
+# brightness of font palette indices 0..9 (8.0's CLUT row 0)
+SHADES = (0, 60, 90, 112, 145, 180, 255, 190, 110, 60)
 
 
 @lru_cache(None)
@@ -89,12 +92,14 @@ def _font():
 
 
 def glyph(code):
-    """14 rows of 12 values 0..3 for a printable code. Each 4bpp texel holds two 2bpp glyph layers."""
-    page, cell = divmod(code, PAGE)
-    layer, tim = divmod(page, 3)
-    if layer > 1:
+    """14 rows of 12 palette indices (4bpp) for a printable code: page = code >> 9 (font TIM), cell = code & 0x1FF.
+    Cells past the 18 rows of a page draw as blank (the viewer shows a gap)."""
+    page, cell = divmod(code, PAGE_STEP)
+    if page >= len(_font()):
         raise ValueError("no glyph for code %#x" % code)
+    if cell >= PAGE:
+        return [[0] * 12 for _ in range(14)]
     row, col = divmod(cell, 21)
-    px = _font()[tim]
-    return [[px[(row * 14 + y) * 128 + (col * 12 + x) // 2] >> (x % 2 * 4 + layer * 2) & 3 for x in range(12)]
+    px = _font()[page]
+    return [[px[(row * 14 + y) * 128 + (col * 12 + x) // 2] >> (x % 2 * 4) & 15 for x in range(12)]
             for y in range(14)]

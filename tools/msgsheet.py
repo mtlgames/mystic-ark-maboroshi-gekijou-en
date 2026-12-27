@@ -32,7 +32,7 @@ def main():
     for line in lines:
         glyphs = [datbin.glyph(c) for c in line]
         for y in range(15):
-            r = b"".join(bytes([v * 85]) * 3 for g in glyphs for v in (g[y] if y < 14 else [0] * 12))
+            r = b"".join(bytes([datbin.SHADES[v]]) * 3 for g in glyphs for v in (g[y] if y < 14 else [0] * 12))
             rows.append(r.ljust(width * 3, b"\0"))
     big = [bytes(b for i in range(0, len(r), 3) for b in r[i:i + 3] * 2) for r in rows for _ in range(2)]
     png.write(a.out, width * 2, big)

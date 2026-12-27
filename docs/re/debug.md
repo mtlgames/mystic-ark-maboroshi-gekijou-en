@@ -37,6 +37,5 @@ Code: `tools/debug/` (`warp.lua`, `viewer.lua`, `save.lua`, `scenes.py`, `regen.
 - CONFIG (the title shows only GAME START / CONTINUE; not found), field-menu submenus (the menu is empty without
   cards), minigames no room starts by itself, the other ending narration variants (`DATA.BIN` 298.3, 622.3).
 - Rooms are entered with fresh story flags: later-story branches need flags set.
-- Entry 91 messages show blank gaps mid-sentence, in the viewer and in `msgsheet.py` alike (spaces or missing
-  glyphs: check in phase 5).
+- Entry 91 messages show blank gaps mid-sentence: codes with no glyph (`text.md`, "Codes and font").
 - Task ids do not reliably match the names at 0xB1700 (only used as opaque proof numbers).

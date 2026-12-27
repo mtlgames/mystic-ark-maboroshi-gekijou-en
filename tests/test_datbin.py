@@ -22,8 +22,9 @@ class Messages(unittest.TestCase):
         self.assertEqual(sum(len(datbin.messages(b)) for _, b in blocks), 8812)
         self.assertEqual(len(datbin.messages(datbin.entry(datbin.SYSTEM_ENTRY))), 736)
         codes = {c for _, b in blocks for m in datbin.messages(b) for c in m if c >= 0x20}
-        self.assertLess(max(codes), 6 * datbin.PAGE)
-        self.assertTrue(any(map(any, datbin.glyph(0x83))))
+        self.assertLess(max(codes), 3 * datbin.PAGE_STEP)
+        for c in (0x41, 0x83, 0x200, 0x45F):
+            self.assertTrue(any(map(any, datbin.glyph(c))), hex(c))
 
 
 if __name__ == "__main__":
