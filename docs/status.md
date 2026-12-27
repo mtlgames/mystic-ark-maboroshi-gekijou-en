@@ -20,7 +20,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   2. Tours, contact sheets, codex verdicts; type a name on the new grid and see it in dialogue and on a save.
   3. A script edit drops its chapter's story verdict: run `batches.py chapters`, `qa_gate.py init`,
      `work/review/run.py story <chapter>` and `qa_gate.py verdict` again (phase 6's check).
-- **Open bugs:** none.
+- **Phase 7 review:** the three Important findings are fixed. Default names Alice/Remeer/Lydia are one code a letter
+  (edited to "AliA", saved, reloaded and drawn by `[name]` in a cold boot, `work/qa/shots/name_*.png`). The build test
+  now reads the packed disc back, checks every write (42 TIMs, subtitle records, EXE fields and hook) with
+  `tools/romdiff.py`, and compares every message slot and the 24 name-grid rows with the script.
+- **Open bugs** (Minor, from that review):
+  - `[wide]` messages draw garbage (`e353:0002` and six copies, test messages; not known to be reached in play).
+  - `e237:0193` holds six lines in a three-row choice box; the last three repeat `e237:0194` (check the selector's
+    real options; `layout.rows` raises the limit to the Japanese line count).
 - **Not covered by the debug tool:** rooms `r00_19`, `r00_29` (game exception on warp), `r04_30` (stays black);
   CONFIG, some field-menu submenus, other minigames, two ending variants. No save editor (the fixture is game-written);
   stress saves in phase 8 need one.

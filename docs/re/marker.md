@@ -22,7 +22,8 @@ and written card still match. Use `check --fresh` to force new runs.
   sprites on busy screens in phase 8. No injected code in BSS or heap. armips runs with `-erroronwarning`.
 - Pad odd runs to an even number with one space. For a name surrounded by spaces, place the preceding space
   in the pad if the run ends odd. Player input uses full cells, so reserve 16 half-cells for [name] (8 keys,
-  0x7EBD4). e003:0096–0098 supply the editable defaults. Prefer one code per key here in production.
+  0x7EBD4). e003:0096–0098 supply the editable defaults. The English build
+  writes them one code per letter (`layout.encode`, box `hero`): a pair code would be one key in the name field.
   `exe:a2e64` holds only 6 full cells. No direct xref found, so the measurement copies its marker EXE01 to
   0xC5A08 and exercises [name] in the interpreter. [wide] conflicts with the split flag and occurs only in
   test messages. Handle those separately before English insertion.

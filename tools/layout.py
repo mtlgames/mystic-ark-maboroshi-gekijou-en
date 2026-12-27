@@ -48,7 +48,9 @@ def cells(line):
     return out
 
 
-def width(line):
+def width(line, box=None):
+    if box == 'hero':  # the editable default names: one page-0 code, a full cell, per letter (the player edits them)
+        return 2 * len(line)
     return sum(NAME if c == '[name]' else 0 if CONTROL.fullmatch(c) else 2 for c in cells(line))
 
 
@@ -94,13 +96,15 @@ def problems(en, box, jp=''):
         if len(page) > rows(box, jp):
             out.append(f'page {n} has {len(page)} lines, box {box} holds {rows(box, jp)}'
                        + (' (shorten, or add a [page])' if box in ('dialogue', 'portrait') else ''))
-        out += [f'over {WIDTH[box]}: {width(line)} for {line!r}' for line in page if width(line) > WIDTH[box]]
+        out += [f'over {WIDTH[box]}: {width(line, box)} for {line!r}' for line in page if width(line, box) > WIDTH[box]]
     if (size := sum(len(cells(line)) + 1 for page in laid for line in page)) > MAX_CODES:
         out.append(f'{size} codes in one message, the engine reads {MAX_CODES}')
     return out
 
 
 def encode(en, box, codes):
+    if box == 'hero':
+        return text.encode(en)
     out = []
     for p, page in enumerate(pages(en, box)):
         out += [text.ENC['[page]']] if p else []
@@ -124,7 +128,7 @@ def plan():
     english = {row['id']: row['en'] for _, _, row, _ in todo}
     shown = [(n, i, row, box, row['en'] or english.get(row.get('same'), '')) for n, i, row, box in todo]
     lines = [''.join(c for c in cells(line) if len(c) == 2) for *_, box, en in shown if box and en
-             for page in pages(en, box) for line in page]
+             if box != 'hero' for page in pages(en, box) for line in page]
     codes = latin.dictionary(lines)
     blocks = {}
     for n, i, row, box, en in shown:

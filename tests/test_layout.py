@@ -41,6 +41,12 @@ class Lines(unittest.TestCase):
         self.assertEqual(layout.encode('Yes[n]No♪', 'choice', codes),
                          [codes['Ye'], codes['s '], 13, codes['No'], text.ENC['♪']])
 
+    def test_default_names_are_one_code_a_letter(self):
+        self.assertEqual(layout.encode('Alice', 'hero', {}), text.encode('Alice'))
+        self.assertEqual(layout.width('Alice', 'hero'), 10)
+        self.assertFalse(layout.problems('Remeer', 'hero'))
+        self.assertTrue(layout.problems('Remeers', 'hero'))
+
     def test_entry_rules(self):
         entry = dict(jp='[奴$0352]だ！[page]', boxes=['dialogue'], id='x')
         self.assertEqual(batches.clean(entry['jp']), '奴だ！[page]')

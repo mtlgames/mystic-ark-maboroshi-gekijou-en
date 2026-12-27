@@ -6,4 +6,5 @@
 - references/pipeline.md §Marker: a keyboard can read its ten input codes per row from normal message IDs. Marking them as dialogue overwrote the neighbouring art and changed the input values.
 - references/platform-ps1.md: the forced save command can show stale background tiles even on the original. Continue from the written card gives a clean view of the same slots.
 - references/graphics.md §Survey: a 4-bit PS1 TIM can carry 16 sub-palettes, one per part of the page. A sweep in the first palette hid readable shop signs from three reviewers, and an RGB redraw in that palette left the kanji under the new lettering. Render each tile in its likeliest sub-palette (`tools/subpal.py`) and redraw in palette indices.
+- references/pipeline.md §Insert: a default name the player can edit must be one code per character; a pair code is one key in the name field.
 - references/graphics.md §Survey: a sign's direction in the game comes from its quad, UVs against vertices; the texture alone doesn't show it (one board is stored lying down, shown standing with its right end up, and also cut in two).
