@@ -23,6 +23,11 @@ nested form is u32 count, `flkA`, 8 zero, offsets, then sizes (verified on the f
 Text is not Shift-JIS: `text.md`. Entry 0 is 256 KiB of zeros. No compression met so far (images, font and text are
 raw); model and animation parts were not examined.
 
+## Identity build (verified: `tests/test_identity.py`)
+
+`tools/build.py`: dumpsxiso into `work/build/`, then mkpsxiso 2.30 from the unchanged layout XML gives a `.bin`
+byte-identical to the dump (116,551,008 bytes). No hand-fixing of the XML needed. Patches go between the two steps.
+
 ## Free space
 
 - Disc: `DATA.BIN` can grow, since it has its own offset and size tables and the disc is rebuilt by mkpsxiso (guess
