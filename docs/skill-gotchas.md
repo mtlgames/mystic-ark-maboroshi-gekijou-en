@@ -10,3 +10,5 @@
 - references/graphics.md §Survey: a sign's direction in the game comes from its quad, UVs against vertices; the texture alone doesn't show it (one board is stored lying down, shown standing with its right end up, and also cut in two).
 - scripts/vqa.py `--jp`: a pair already 900 px wide goes to `sheet.py --compare --zoom 1`, which halves it (`div = 2` unless zoomed), and the reviewer answers "unreadable at sheet scale". Pass `--div 1` there; until then review without `--jp`.
 - scripts/sheet.py on Windows: 500 frame paths exceed the command-line limit; pass a quoted glob.
+- references/pipeline.md §Release: release.py's boxes step is the only gate that reruns the marker proofs; a later engine change (half-width names) broke them unseen because tools/check.py doesn't run marker.py check.
+- references/emulator-qa.md §Agent playtest: playtesters started from fresh-flag warps reach little dialogue (most reports: thin coverage); give them in-game saves from later story points.

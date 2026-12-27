@@ -2,22 +2,18 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release. Phases 0-8 passed.
-- **Done:** phase 8, on the English disc from cold boots (`tools/tour.py`, `docs/re/debug.md`): every message on every page
-  (`textcover.py`: 6366 of 6366 strings), every room a warp reaches, title, name grid, intro, act cards, ending,
-  credits, field menus with a full and a minimal inventory. 417 contact sheets, all `ok` from codex
-  (`docs/visual-qa-brief.md`). A name typed on the grid ("Mary") was seen in the confirmation, on the save and after loading
-  it; dialogue was checked with "Alice" and eight W's in the same field.
-  Fixed on the way: the player's name in dialogue has no gaps; the coin puzzle's two lines fit their single row; "15 years
-  later." is centred; "Heals 1 health" reads right for any number. The edited chapter's story verdict is `ok` again.
-- **Next:** phase 9.
-  1. `tools/release.py` from the skill's `assets/release.py`; its `check` in `status.json` still has `<X.Y>`: put the
-     version in when starting. It ends at a built and verified zip (D8: no `gh release create`).
-  2. Agent playtest of every chapter (`references/emulator-qa.md` §Agent playtest), brief from
-     `assets/playtester-brief.md`, reports in `docs/bugs.md`. The warps never play a chapter through.
-  3. After any script edit: rebuild, `tools/tour.py` on the cases that show the string, `qa_gate.py init`, `todo`,
-     `vqa.py codex` (without `--jp`), `check`. A script edit also drops its chapter's story verdict: `batches.py
-     chapters`, `qa_gate.py init`, `work/review/run.py story <chapter>`, `qa_gate.py verdict`.
+- **Phase:** 9. Release done (v1.0 built and verified). Phases 0-9 passed.
+- **Release:** `python -X utf8 tools/release.py --version 1.0 --force` -> `release/MysticArkMaboroshiGekijou_EN_v1.0.zip`
+  (xdelta + README from `docs/release/README.md`; patch re-applied, compared, audited: no original data). Local only, not
+  published (D8). `release/`, `build/` and `work/` are gitignored.
+- **Playtest:** five agent playtesters, reports in `docs/bugs.md` (all ticked). Fixed: subtitle spacing, a line break, a
+  tense in the intro. Coverage was thin (warps with fresh story flags): no chapter was played through.
+- **QA:** 417 sheets `ok`, 12 story chapters current, `textcover.py` 6366 of 6366, `marker.py check` green (its
+  player-name proof line was stale since phase 8's half-width names; fixed).
+- **After any script or graphics edit:** rebuild, `tools/tour.py`, `qa_gate.py init work/qa/manifest.tsv work/qa/tour
+  --build build/mystic-ark_en.bin`, `todo`, `vqa.py codex` (without `--jp`), `check`. A script edit also drops its
+  chapter's story verdict: `batches.py chapters`, `qa_gate.py init`, `work/review/run.py story <chapter>`,
+  `qa_gate.py verdict`. `textcover.py` reads `work/qa/run`, not `work/qa/tour`.
 - **Not seen in the game:** rooms `r00_19`, `r00_29` (game exception on warp; their messages were seen in the string
   viewer) and `r04_30` (stays black); a card match beyond the deal (the warp gives the opponent no deck); CONFIG; two
   ending variants (`DATA.BIN` 298.3, 622.3). Cathay's signs seen: WELCOME, FAIR DEAL, LUCK, RESTAURANT, NO CLOUDS NO RAIN,
@@ -29,7 +25,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   run). Dump hash not compared with Redump. Control codes 0x08 and 0x0F not seen on screen. Rooms were toured with fresh
   story flags.
 - **Waiting on the user** (not blocking):
+  - Publishing v1.0 is yours to do (D8); the repo README still says there is no release.
   - Shortened under D4: the default hero name ゆうきあきら is "Akira", without the surname. The EXE field holds 6 one-letter
-    codes (`batches.py` now enforces it) and no code that reads it was found. "Akira Yuki" would need a longer field.
+    codes (`batches.py` enforces it) and no code that reads it was found. "Akira Yuki" would need a longer field.
   - Five of Cathay's signs can't be read or mean nothing, so their English is free: FAIR DEAL, HOUSE MENU, FRESH GOODS, TEA,
     PALACE (`docs/re/graphics.md`). The ring emblem over the palace doors stays: a design, not a character.
