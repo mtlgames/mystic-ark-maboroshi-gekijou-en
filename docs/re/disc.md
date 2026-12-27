@@ -35,7 +35,7 @@ byte-identical to the dump (116,551,008 bytes). No hand-fixing of the XML needed
   follows it and can give up room (guess: it is padding by name; its bytes are not all zero).
 - EXE (0x10000-0xBC800): zero runs at 0xB4C01 (4,203 bytes), 0xBC385 (1,147), 0xBB150 (1,061), 0xB5EAC (656).
   Candidates only: not trap-filled or toured. A PS-X EXE can also be extended, if RAM above 0xBC800 is free (unknown).
-- Room buffers: unknown, phase 5.
+- Room and system buffers: [marker.md](marker.md). DATA.BIN repacking verified on the marker disc.
 
 ## Prior work
 

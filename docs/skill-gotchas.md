@@ -3,3 +3,5 @@
 - references/pipeline.md §Recon: relative search over gojuon order with any base found the encoding in one RAM dump after Shift-JIS searches found nothing.
 - references/platform-ps1.md: PCSX-Redux breakpoint callbacks can't change `pc` (ignored); redirect `ra` at a function entry to call game functions. Game pointers may sit in the scratchpad (`PCSX.getScratchPtr()`), not main RAM.
 - references/platform-ps1.md: zero runs in a PS-X EXE can be live buffers at run time; writing there froze the game silently (no exception flag, run ends in a timeout).
+- references/pipeline.md §Marker: a keyboard can read its ten input codes per row from normal message IDs. Marking them as dialogue overwrote the neighbouring art and changed the input values.
+- references/platform-ps1.md: the forced save command can show stale background tiles even on the original. Continue from the written card gives a clean view of the same slots.

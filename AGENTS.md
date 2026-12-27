@@ -4,6 +4,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`  -> `build/mystic-ark_en.bin` + `.cue` (checks the dump against `rom.sha1` first; no patches yet)
+- Marker:   `python -X utf8 tools/marker.py check`  -> `build/mystic-ark_marker.cue`, cold-boot proofs and width gate (Pillow, `docs/re/marker.md`)
 - Check:    `python -X utf8 tools/check.py`  (every test in `tests/`; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/mystic-ark_en.cue --out work/qa/smoke --frames 2600 --smoke`  (before the first build: `"rom/Mystic Ark - Maboroshi Gekijou (Japan).cue"`)
 - Debug:    `python -X utf8 tools/debug/regen.py` (every scene from a cold boot); warps, viewer: `docs/re/debug.md`

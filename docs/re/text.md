@@ -19,7 +19,7 @@ All addresses are KUSEG (EXE load 0x10000), dump in `rom.sha1`. Code: `tools/dat
   strings have no slot (`eNNN:xOOOO`, `orphan`); blocks are zero-padded to 4 bytes. An insert step may rewrite
   offsets freely but must keep the slot count and order.
 - Largest block 13,616 bytes. Offsets are 15-bit, so a block tops out near 32 KiB: English at 2x-2.5x the length gets
-  close. Room-buffer limit in RAM: unknown, measure in phase 5.
+  close. Room and system limits and the English renderer are in [marker.md](marker.md).
 
 ## Codes and font (verified: draw routine 0x2C630 disassembled, VRAM dumped from a savestate, rows rebuild Japanese)
 
@@ -47,7 +47,7 @@ A printable code is `page * 512 + cell`: the draw routine takes cell = bits 0-8 
 
 Interpreter ~0x36F58; printable codes are stored by 0x2CCB4 as `code | wide << 11` into the screen buffer
 `*($gp+0x78c) + 4 + 2 * (row * 26 + col)`; the draw adds the colour in bits 12-15. The window is at most 24 columns x
-13 rows (`sltiu` 0x18 / 0xD before each glyph). Fixed 12 px advance, slanted: English needs a narrower one (phase 5).
+13 rows (`sltiu` 0x18 / 0xD before each glyph). Dialogue starts at column 3 or 7 and row 10.
 
 In script strings, `[$XXXX]` is a code with no character and `[酒$0355]` a second code for a character.
 
@@ -57,7 +57,7 @@ In script strings, `[$XXXX]` is a code with no character and `[酒$0355]` a seco
 |---|---|---|
 | 0xA2E64 | default player name `ゆうきあきら` (u16) | `script/exe.json` |
 | 0xA41F4 | memory card save title (Shift-JIS; the BIOS card manager shows it) | `script/exe.json` |
-| 0xAAB4E, 0xAAC28, 0xAAD0E | name-entry grids: hiragana, katakana, dakuten (u16) | phase 7: Latin grid |
+| 0xAAB4E, 0xAAC28, 0xAAD0E | kana tables (u16) | active keyboard actually reads e411:0000-0023 (marker proof) |
 
 Shorter strings than 6 codes in code or data tables would slip past the scan.
 

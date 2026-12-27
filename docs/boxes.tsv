@@ -1,0 +1,23 @@
+# group	wrap	line_max	shot	note
+dialogue	stored	42	work/qa/marker/events/slot2.png	3 rows at x36, y170/186/202. Store page breaks. Arrow outside x288.
+portrait	stored	34	work/qa/marker/events/slot4.png	3 rows at x84, y170/186/202.
+choice	stored	34	work/qa/marker/events/slot9.png	One row per option, up to 3. Reserve portrait margin.
+menu	none	16	work/qa/marker/fields/f008200.png	1 row x216 to 312.
+item	none	16	work/qa/marker/fields/f009000.png	1 row x216 to 312.
+detail	stored	42	work/qa/marker/fields/f009000.png	3 rows x36 to 288.
+ark	stored	34	work/qa/marker/fields/ark.png	3 rows x84 to 288.
+trust	none	6	work/qa/marker/fields/list.png	1 row x228 to number at 264.
+card	none	14	work/qa/marker/fields/list.png	1 row x216 to number at 300.
+cardhead	none	14	work/qa/marker/cards/f009200.png	1 row x192 to 276. Three separate strings.
+cardtext	none	30	work/qa/marker/cards/f009200.png	1 row x108 to 288. Three separate strings.
+suffix	none	24	work/qa/marker/fields/combine.png	1 row after card and digit, latest start x132.
+use	none	32	work/qa/marker/fields/combine.png	1 row. Leave a cell at x84 for the digit in 009.
+save	stored	42	work/qa/marker/load/final.png	3 rows x36 to 288. Single row for questions with Yes/No.
+slot	none	20	work/qa/marker/load/final.png	1 row x84 to 204 before play time.
+confirm	none	12	work/qa/marker/save/f008900.png	1 row per choice at x96 (x84 for discards).
+hero	none	12	work/qa/marker/entry/f007200.png	6 name cells, keep within editable field.
+player	none	12	work/qa/marker/events/slot5.png	EXE field 6 full cells. Reserve 8 full cells for user input in dialogue.
+question	stored	20	work/qa/marker/entry/f007420.png	2 rows x36 to 156 above two options.
+quote	none	2	work/qa/marker/entry/f007370.png	1 cell each side of the name.
+answer	none	14	work/qa/marker/entry/f007370.png	1 row per answer x72 to 156.
+prompt	none	16	work/qa/marker/entry/f007370.png	1 row x60 to 156.
