@@ -11,7 +11,13 @@ helps most.
 
 ## Translation status
 
-In progress, nothing translated yet: see `docs/status.md`.
+| Part | State |
+|---|---|
+| Story and room dialogue, menus, items, cards, system messages | English |
+| Text drawn as graphics (title, menus, act cards, signs, cutscene subtitles, credits) | English; a ring emblem over the Cathay palace doors is a design and stays |
+| Name entry | English letters; the default hero name is "Akira" |
+
+Tested in PCSX-Redux only, not on real hardware. See `docs/status.md` for what was not played through.
 
 ## What's here
 

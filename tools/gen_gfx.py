@@ -41,7 +41,7 @@ INTRO = rows(64,
 FLIER = rows(48,
              'The children who got the show\'s flyers\nfidgeted all day long, their minds\nmiles away from their lessons.',
              'By the time every last child in town\nhad one of those flyers, there was still\nno sign of a theatre going up.',
-             'Heedless of everyone\'s worries,\nthe scarecrow-headed ringmaster\ngoes on handing out his flyers...',
+             'Heedless of everyone\'s worries,\nthe scarecrow-headed ringmaster\nwent on handing out his flyers...',
              'All on his own, he went about\ntelling everyone the show was coming.')
 TALK = rows(TALK_H,
             '"It\'s Founding Festival season already!"',
@@ -92,11 +92,16 @@ LABELS = {
 }
 
 
-def mask(size, x, baseline, font, px, text):
-    """Coverage 0-255 of one centred line."""
+def mask(size, x, baseline, font, px, text, gap=0):
+    """Coverage 0-255 of one centred line; gap widens each space (the halo closes a 3 px one)."""
     f = ImageFont.truetype(str(FONTS / font), px)
     m = Image.new('L', size, 0)
-    ImageDraw.Draw(m).text((x - f.getlength(text) / 2, baseline), text, font=f, fill=255, anchor='ls')
+    words = text.split(' ') if gap else [text]
+    space = f.getlength(' ') + gap
+    at = x - (sum(map(f.getlength, words)) + space * (len(words) - 1)) / 2
+    for word in words:
+        ImageDraw.Draw(m).text((at, baseline), word, font=f, fill=255, anchor='ls')
+        at += f.getlength(word) + space
     return m
 
 
@@ -136,7 +141,9 @@ def page(path):
     for y0, y1, lines in bands:
         first = (y0 + y1 - step * len(lines)) // 2 + round(px * 0.78)
         for i, line in enumerate(lines):
-            m = mask(img.size, 127, first + i * step, font, px, line)
+            m = mask(img.size, 127, first + i * step, font, px, line, gap=1)
+            if (m.getbbox() or (1, 0, 0))[0] < 2:  # a full-width line has no room for wider spaces
+                m = mask(img.size, 127, first + i * step, font, px, line)
             fits(f'{path} {line!r}', m, (1, y0 + 1, 254, y1 - 1))
             paint(img, m, colours)
     return img
