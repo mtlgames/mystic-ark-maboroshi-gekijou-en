@@ -24,10 +24,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (edited to "AliA", saved, reloaded and drawn by `[name]` in a cold boot, `work/qa/shots/name_*.png`). The build test
   now reads the packed disc back, checks every write (42 TIMs, subtitle records, EXE fields and hook) with
   `tools/romdiff.py`, and compares every message slot and the 24 name-grid rows with the script.
-- **Open bugs** (Minor, from that review):
-  - `[wide]` messages draw garbage (`e353:0002` and six copies, test messages; not known to be reached in play).
-  - `e237:0193` holds six lines in a three-row choice box; the last three repeat `e237:0194` (check the selector's
-    real options; `layout.rows` raises the limit to the Japanese line count).
+- **Phase 7 second review** (all four fixed): the build test holds font page 0 and the icons byte-identical, checks each
+  changed tile row and the outer archive's header and padding; `[wide]` test messages draw as ordinary text;
+  `e237:0193` has its three lines; the name confirmation shows straight quotes. `e003:0729` now says "produces sound"
+  (story re-review of the two edited chapters).
 - **Not covered by the debug tool:** rooms `r00_19`, `r00_29` (game exception on warp), `r04_30` (stays black);
   CONFIG, some field-menu submenus, other minigames, two ending variants. No save editor (the fixture is game-written);
   stress saves in phase 8 need one.

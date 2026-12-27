@@ -41,7 +41,7 @@ def top(blob):
 
 def plain(s):
     """What a message says, whatever the line and page breaks."""
-    for token in (" ", "　", "[n]", "[page]"):
+    for token in (" ", "　", "[n]", "[page]", "[wide]"):  # no wide text: pairs.asm cannot draw it
         s = s.replace(token, "")
     return s
 
@@ -110,20 +110,69 @@ class English(unittest.TestCase):
         for n, (a, b) in enumerate(zip(self.old_data, self.new_data)):
             with self.subTest(entry=n):
                 if n == FONT:
-                    self.assertEqual(b, latin.font(a, self.codes))
-                    pixels = []
-                    for k in range(3):
-                        tim = struct.unpack_from("<I", a, 16 + 4 * k)[0]
-                        clut = struct.unpack_from("<I", a, tim + 8)[0]
-                        w, h = struct.unpack_from("<HH", a, tim + 8 + clut + 8)
-                        pixels.append(range(tim + 20 + clut, tim + 20 + clut + w * 2 * h))
-                    self.diff(a, b, [], {i for r in pixels for i in r})
+                    self.check_font(a, b)
                 elif n == insert.datbin.SYSTEM_ENTRY:
                     self.assertEqual(b, insert.pack(self.blocks[n]))
                 elif n in self.blocks:
                     self.room(n, a, b, writes.get(n, []))
                 else:
                     self.diff(a, b, writes.get(n, []))
+
+    def check_font(self, a, b):
+        """Only the tiles of the split alphabet, the assigned pairs and the Back key change. Page 0 (the names,
+        numerals and symbols) and the button icons stay."""
+        tiles = [(0x400 + i, ch + " ") for i, ch in enumerate(latin.ALPHABET)]
+        tiles += [(code, pair) for pair, code in self.codes.items() if code < 0x600] + [(0x48d, "Bk")]
+        writes = []
+        for code, pair in tiles:
+            page, cell = divmod(code, 512)
+            self.assertTrue(page in (1, 2) and cell < datbin.PAGE and code not in latin.BUTTONS, f"{pair!r} at {code:#x}")
+            tim = struct.unpack_from("<I", a, 16 + 4 * page)[0]
+            base = tim + 20 + struct.unpack_from("<I", a, tim + 8)[0]
+            rows = [bytes.fromhex(latin.ROWS[ch]).ljust(12, b"\0") for ch in pair]
+            for y in range(14):  # 12 pixels, two a byte, low nibble first; five columns and a blank per letter
+                bits = [y >= 2 and x < 5 and bool(r[y - 2] & (16 >> x)) for r in rows for x in range(6)]
+                new = bytes(low | high << 4 for low, high in zip(bits[::2], bits[1::2]))
+                at = base + (cell // 21 * 14 + y) * 128 + cell % 21 * 6
+                writes.append((at, a[at:at + 6], new, f"{pair!r} {code:#x} row {y}"))
+        self.diff(a, b, writes)
+
+    def check_archive(self, a, b):
+        """The outer archive byte for byte: the original header, then each entry padded to a 2048-byte sector."""
+        count, = struct.unpack_from("<I", a)
+        first, = struct.unpack_from("<I", a, 16)
+        self.assertEqual(first % 2048, 0)
+        header, body = bytearray(a[:first]), bytearray()
+        for i, entry in enumerate(top(b)):
+            struct.pack_into("<I", header, 16 + 4 * i, first + len(body))
+            struct.pack_into("<I", header, 16 + 4 * (count + i), len(entry))
+            body += entry + bytes(-len(entry) % 2048)
+        self.assertEqual(len(b), first + len(body))
+        self.assertTrue(b == header + body, "DATA.BIN header or padding differs")
+
+    def test_archive_layout(self):
+        a, b = ((d / "DATA.BIN").read_bytes() for d in (self.orig, self.new))
+        self.check_archive(a, a)
+        self.check_archive(a, b)
+        with self.assertRaises(AssertionError):  # the signature after the entry count
+            self.check_archive(a, b[:4] + b"XXXX" + b[8:])
+        count, = struct.unpack_from("<I", b)
+        table = struct.unpack_from(f"<{2 * count}I", b, 16)
+        end = next(o + s for o, s in zip(table, table[count:]) if s % 2048)
+        with self.assertRaises(AssertionError):  # padding
+            self.check_archive(a, b[:end] + b"X" + b[end + 1:])
+
+    def test_font_check_rejects_a_blanked_page_0_letter(self):
+        b = bytearray(self.new_data[FONT])
+        tim = struct.unpack_from("<I", b, 16)[0]
+        base = tim + 20 + struct.unpack_from("<I", b, tim + 8)[0]
+        row, col = divmod(text.ENC["A"], 21)
+        for y in range(14):
+            at = base + (row * 14 + y) * 128 + col * 6
+            b[at:at + 6] = bytes(6)
+        self.assertNotEqual(b, self.new_data[FONT])
+        with self.assertRaises(AssertionError):
+            self.check_font(self.old_data[FONT], bytes(b))
 
     def room(self, n, a, b, writes):
         """Part 5 is the planned message block; the rest is the original plus the writes; later offsets move."""
@@ -154,6 +203,7 @@ class English(unittest.TestCase):
                     self.assertEqual(got, text.encode(GRID[i]))
                     self.assertEqual(len(got), 10)
                 elif en:
+                    self.assertNotIn(text.ENC["[wide]"], got)
                     self.assertEqual(plain("".join(shown.get(c) or text.decode([c]) for c in got)), plain(en))
                 else:
                     self.assertEqual(got, text.encode(row["jp"]))

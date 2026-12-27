@@ -30,7 +30,9 @@ class Lines(unittest.TestCase):
         self.assertEqual(layout.pages('Yes[n]No[page]', 'choice'), [['Yes', 'No'], ['']])
 
     def test_problems(self):
-        self.assertFalse(layout.problems('Yes[n]No', 'choice', 'はい[n]いいえ'))
+        self.assertFalse(layout.problems('Yes[n]No', 'choice'))
+        self.assertTrue(layout.problems('a[n]b[n]c[n]d', 'choice'))  # the box has three rows
+        self.assertEqual(layout.encode('[wide]No', 'dialogue', {'No': 0x600}), [0x600])
         self.assertTrue(layout.problems('word ' * 40, 'dialogue'))
         self.assertFalse(layout.problems('word ' * 20 + '[page]' + 'word ' * 20, 'dialogue'))
         self.assertTrue(layout.problems('A menu entry too long', 'menu'))

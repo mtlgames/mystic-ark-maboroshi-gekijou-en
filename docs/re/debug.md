@@ -28,6 +28,8 @@ Code: `tools/debug/` (`warp.lua`, `viewer.lua`, `save.lua`, `scenes.py`, `regen.
 - Strings: add `--debugger --script tools/debug/viewer.lua --var VIEW_ENTRY=3 --var VIEW_FIRST=0 --var
   VIEW_COUNT=20` to an `r01_00` run; any block (3 = system text, else a room entry); `VIEW_DATA` = another
   `DATA.BIN`; shots `view_<entry>_<id>.png`, log lines `VIEW <entry> <id>`. Verified with entry 91.
+  The shot is taken as the page wait starts and can miss the last letter or two: not a text bug.
+  `VIEW_DATA` needs an absolute path.
 - Game-written save: see `tools/debug/save.lua`; fixtures in `work/saves/` (gitignored).
 
 ## Not covered

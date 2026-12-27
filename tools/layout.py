@@ -25,6 +25,9 @@ _KEYS = ('ABCDEFGHIJ', 'KLMNOPQRST', 'UVWXYZ　　　　', 'abcdefghij', 'klmnop
          '0123456789', ',.!?\'"-:&~', '()[]{}+*/=', '#$%;<>@|　　', '♥♦♠♣★☾☀[$0141][$0142]　', '　　　←　→　戻　♪')
 # e411:0000-0023 are the name-entry rows (one code per key, 戻 = back). The list wraps, so the set repeats.
 KEYBOARD = _KEYS * 2
+# A later slot points into the middle of this message on the disc. The box draws only the lines before that suffix,
+# so the English drops it (the later slot keeps its own copy).
+SHARED_SUFFIX = {'e237:0193': '[n]夢のカード[n]思い出のカード[n]1つ戻る'}
 
 
 def symbol(c):
@@ -79,22 +82,23 @@ def wrap(paragraph, limit):
 def pages(en, box):
     """[[line, ...], ...] as drawn. The page code stays outside the lines."""
     limit = WIDTH[box]
+    en = en.replace('[wide]', '')  # wide mode sets bit 11, which pairs.asm reads as a split pair (debug tests only)
     return [[line for part in page.split('[n]') for line in (wrap(part, limit) if box in WRAP else [part])]
             for page in en.split('[page]')]
 
 
-def rows(box, jp=''):
-    return max(ROWS.get(box, 1), *(p.count('[n]') + 1 for p in jp.split('[page]'))) if box == 'choice' else ROWS.get(box, 1)
+def rows(box):
+    return ROWS.get(box, 1)
 
 
-def problems(en, box, jp=''):
+def problems(en, box):
     out = []
     laid = pages(en, box)
     for n, page in enumerate(laid, 1):
         if n == len(laid) and len(page) > 1 and page[-1] == '':  # a final newline draws nothing
             page = page[:-1]
-        if len(page) > rows(box, jp):
-            out.append(f'page {n} has {len(page)} lines, box {box} holds {rows(box, jp)}'
+        if len(page) > rows(box):
+            out.append(f'page {n} has {len(page)} lines, box {box} holds {rows(box)}'
                        + (' (shorten, or add a [page])' if box in ('dialogue', 'portrait') else ''))
         out += [f'over {WIDTH[box]}: {width(line, box)} for {line!r}' for line in page if width(line, box) > WIDTH[box]]
     if (size := sum(len(cells(line)) + 1 for page in laid for line in page)) > MAX_CODES:

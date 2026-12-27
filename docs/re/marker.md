@@ -25,8 +25,10 @@ and written card still match. Use `check --fresh` to force new runs.
   0x7EBD4). e003:0096–0098 supply the editable defaults. The English build
   writes them one code per letter (`layout.encode`, box `hero`): a pair code would be one key in the name field.
   `exe:a2e64` holds only 6 full cells. No direct xref found, so the measurement copies its marker EXE01 to
-  0xC5A08 and exercises [name] in the interpreter. [wide] conflicts with the split flag and occurs only in
-  test messages. Handle those separately before English insertion.
+  0xC5A08 and exercises [name] in the interpreter. [wide] sets bit 11, the split flag, and occurs only in
+  debug-room test messages: the English build drops it (`layout.pages`), so they show as ordinary text.
+- e237:0194 points into e237:0193 after its third line. The English 0193 has its own three lines only
+  (`layout.SHARED_SUFFIX`).
 
 ## Limits and identification
 

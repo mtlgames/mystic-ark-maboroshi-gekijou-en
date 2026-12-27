@@ -164,7 +164,7 @@ def entry_key(entry):
 
 
 def limit_label(entry):
-    return " ".join(f"{layout.rows(b, entry['jp'])}x{layout.WIDTH[b]}" for b in entry["boxes"])
+    return " ".join(f"{layout.rows(b)}x{layout.WIDTH[b]}" for b in entry["boxes"])
 
 
 def lines(en):
@@ -178,7 +178,7 @@ def width(line, entry):
 
 def width_problems(entry, en):
     """Wrapped as the build wraps it, in every box that shows the text; plus the pages the event waits on."""
-    out = [p for b in entry["boxes"] for p in layout.problems(en, b, entry["jp"])]
+    out = [p for b in entry["boxes"] for p in layout.problems(en, b)]
     if en.endswith("[page]") != entry["jp"].endswith("[page]"):
         out.append("[page] at the end differs from the JP")
     if en.count("[page]") < entry["jp"].count("[page]"):
@@ -255,7 +255,7 @@ def glossary():
 
 def problems(entry, en, terms):
     """Every rule, on one line of English."""
-    jp = clean(entry["jp"])
+    jp = clean(entry["jp"]).removesuffix(layout.SHARED_SUFFIX.get(entry["id"], ""))
     if not en.strip():
         return ["empty English"] if TOKEN.sub("", jp).strip(BLANK) else []  # blank padding stays blank
     if entry["id"] == "exe:a41f4":  # BIOS card title: 16 full-width letters, no room for the subtitle
