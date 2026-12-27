@@ -47,6 +47,9 @@ class Lines(unittest.TestCase):
         self.assertFalse(batches.problems(entry, "It's him![page]", []))
         self.assertTrue(batches.problems(entry, "It's him!", []))  # the event waits on the page
         self.assertTrue(batches.problems(dict(entry, jp='だ[pause:16]'), 'Hm', []))
+        name = dict(jp='ゆうきあきら', boxes=['player'], id='exe:a2e64')
+        self.assertFalse(batches.problems(name, 'Akira', []))
+        self.assertTrue(batches.problems(name, 'Akira Yuki', []))
 
 
 @unittest.skipUnless(datbin.DATA_BIN.exists(), 'disc not unpacked')

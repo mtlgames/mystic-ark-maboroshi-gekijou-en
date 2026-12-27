@@ -67,7 +67,7 @@ The four portals (skull mouth, mirror/poster, flowerpot, wall hole) lead to the 
 3. 0051-0052 Jack picked up the cupboard key; the bottle can't be taken out. 0033-0035 the chief is acting strangely; time to give the child a treasure; the key is slipped between the pages (0036).
 4. 0048-0049 The child found Courage, so may meet the Doctor; the hidden entrance in a wall needs Courage's help: "will they see where to use fire?" = the candle and poster in e039.
 5. 0119-0120 The chair wants to talk to the child; the panel has no power.
-6. 0144-0149 Chapter 3 hints: things hung on a roof and a treetop, the third given to a terrible monster; no salt in Cathay; the doll is in a painting, the kitchen knife is under water; a music box that lost its sound, "more of a jewel box".
+6. 0144-0149 Chapter 3 hints: things hung on a roof and a treetop, the third given to a terrible monster; no salt in Cathay; the doll is in a painting, the Cleaver is under water; a music box that lost its sound, "more of a jewel box".
 7. 0053-0055, 0058 The scripts of the plays. 0026, 0028 the rehearsal is going well; will the child find what I want found?
 8. 0057 "So it WAS him who possessed the chief" and Dr. Monstrorum's trouble may be his work too.
 9. 0078 The chest has been rigged not to open for 15 years: the child will go to "あっちの世界" (the adult world) before finding what matters. If only the hall clock could be used to control time...
@@ -262,7 +262,7 @@ Turn all the star-shaped coins gold or silver. Choose with the directional butto
 | ガチョウ (小道具の) | goose (prop) | item |
 | リンゴ / とびきりのリンゴ | apple / Perfect Apple | items; the diary's ピクシーのリンゴ = とびきりのリンゴ? (from グリン, act1) |
 | とっておきのリンゴ | my very best apple | seller's patter, e291:0023; not the prop |
-| ペンダント / 人形 / 包丁 / 塩 | pendant / doll / kitchen knife / salt | items (e003:0451 ピクシーの塩) |
+| ペンダント / 人形 / 包丁 / 塩 | pendant / doll / Cleaver / salt | items (e003:0451 ピクシーの塩) |
 | オルゴール / オルゴールのネジ | music box / Winding Key | glossary form; ネジ here is the wind-up key ("winding key"), worth a ruling |
 | 操作パネル / 舞台照明, 照明 / しょく台 / ろうそく | control panel / stage lights / candlestick / candle | |
 | ドクロのレリーフ / ガイコツ | skull relief / skeleton | Courage says ガイコツ |

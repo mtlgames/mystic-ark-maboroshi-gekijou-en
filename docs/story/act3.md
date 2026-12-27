@@ -30,11 +30,11 @@ Marked **(inferred)** below = my reading of event order or cause, not stated by 
 14. **e253: the dragon's head.** With the last symbol in, the dragon's power is gone. He is an Ark again (0104) and apologises: he was the Dream Ark, yet could not give his beloved Houlin her dream back, and the hero did it easily, so he rebelled out of envy (0104-0105). Houlin is safe (0020-0021), dazed (0107), thanks the hero (0110-0112), gets her pendant back (0133-0134). He joins the hero (0060).
 
 ### Visit 2: the framed hero, the lost memories, the ocarina
-15. **Everyone accuses the hero.** Someone who looked like the hero borrowed Pikan's auction **doll** (e233:0032, 0055-0064), Peipei's **kitchen knife** (e237:0055-0059), and took the **three seals** from the palace (e247:0013-0017), so the symbols lost their effect and the dragon stirs again. The street, the grocer and the waitress snub the hero too (e225:0028-0031, e227:0113-0114, e229:0014-0017, e235:0066, e239:0099, e243:0067). Houlin wavers: she believes in the hero in e239:0061 but not in 0063-0064, and apologises later (e227:0025-0029, e239:0149-0153).
+15. **Everyone accuses the hero.** Someone who looked like the hero borrowed Pikan's auction **doll** (e233:0032, 0055-0064), Peipei's **Cleaver** (e237:0055-0059), and took the **three seals** from the palace (e247:0013-0017), so the symbols lost their effect and the dragon stirs again. The street, the grocer and the waitress snub the hero too (e225:0028-0031, e227:0113-0114, e229:0014-0017, e235:0066, e239:0099, e243:0067). Houlin wavers: she believes in the hero in e239:0061 but not in 0063-0064, and apologises later (e227:0025-0029, e239:0149-0153).
 16. **The impostor shows himself**: e237:0022-0023 「お前のすがたを　借りてたぜ」 in the kitchen; at the gate, his job is done and the townspeople's memories are being sucked into the labyrinth (e243:0021-0023). The older draft e265:0021-0023 runs straight into Black Fingertips' speech and laugh, so he is Black or his agent **(inferred)**.
 17. **Returning things.** The hiding places are in Silver's diary (act 0, e051:0144-0149):
     - doll: inside a painting in the theatre (e055) -> Pikan (e233:0075-0076);
-    - kitchen knife: in the Pixies' spring (act 1, e117:0049-0053, a "which knife?" question) -> Peipei (e237:0062);
+    - Cleaver: in the Pixies' spring (act 1, e117:0049-0053, a "which knife?" question) -> Peipei (e237:0062);
     - tiger seal: on a street roof here, blown down by the Friendship Ark's wind (e229:0018-0021);
     - snake seal: in a treetop (act 1, e099:0063-0066); dragon seal: held by the monster (act 2, e203:0011).
     All three go to the Emperor (e247:0051-0057).
@@ -252,7 +252,7 @@ Names here are proposals. The naming ruling (D2) is Hepburn without macrons, so 
 | おうかん | crown | menu e233:0011 |
 | 黄金の皿 | golden plate | |
 | 人形 | doll | auction piece |
-| 包丁 | kitchen knife | a Chinese cleaver, but act 1 has three knife shapes to choose from |
+| 包丁 | Cleaver | a Chinese cleaver, but act 1 has three knife shapes to choose from |
 | 小さなカギ / ショーケース | small key / showcase | |
 | 魔よけの玉 | Warding Orb | act 2 item; align |
 | 鉄の剣 | Iron Sword | act 1 |

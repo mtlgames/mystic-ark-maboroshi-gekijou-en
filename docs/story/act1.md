@@ -46,7 +46,7 @@ Premise: the pixies' world has a magic golden bird that keeps trust alive. Two a
 - **Moon Stone**: Yetty tells how to remove it after jar-washing (e103:0065-0073; e129). Used in act 2 (e195).
 - **Ocarina**: Trent chews the Blue Jar into blue clay (e123:0055-0058); Jack fires the Memory Ocarina for the Memory Fairy (e113:0062-0074). Someone must play it before he can be an Ark (Houlin, act 3, e227).
 - **Arkblade**: board game, then memory, then hope lodged in Jack; his iron sword plus any Ark in the hearth (e113:0156-0204).
-- **Kitchen knife** (e117:0049-0054): the silk-hat man threw one in the spring (e109:0114). It belongs to the act 3 cook (e237).
+- **Cleaver** (e117:0049-0054): the silk-hat man threw one in the spring (e109:0114). It belongs to the act 3 cook (e237).
 - Trent on other worlds: Monstrorum hid something between Mama Cass's house and the flower bed (e123:0080); how is little Houlin? (0081).
 - **e119 (r01_11)** repeats e111; **e129 (r01_16)** is e101 later (Moon Stone); **e131 (r01_17)** repeats e113 with small changes, and may be an older version. Same English for same lines. e131 calls the pixies by true names.
 
@@ -202,7 +202,7 @@ Cut content, translate last or not at all: e097:0025, debug lines e099:0039, e10
 | トカゲ | Lizard | Cold cure; act 2 item トカゲのくんせい = Smoked Lizard |
 | トマト | tomato | Trade in e105 |
 | 蛇の封印 | Snake Seal | Act 3 match |
-| 包丁 | kitchen knife | Act 3 match |
+| 包丁 | Cleaver | Act 3 match |
 | パチンコ | slingshot | Not pinball |
 | ほうき | broom | |
 | じょうろ | watering can | |

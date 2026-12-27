@@ -9,8 +9,8 @@ Read-only: no edits, no git, no subagents. Return the report as your final messa
   reach its last line, `## END - N entries`. Rooms come in script order: a room holds the lines of every visit, and
   several rooms are copies for a later story state (e113/e131, e189/e217, e193/e215, e243/e265), so don't read
   neighbouring lines as one conversation unless they fit. A speaker with `?` is a guess.
-- Settled, don't report: e051:0016 is the clock puzzle's answer (from 3:00, six presses give 1:00). e217:0171
-  ともども: Pikke thanks her together with [name]. e205:0055 追う is "going after". "Got 1 X Card!" and "HP" are house style.
+- Settled, don't report: e217:0171 ともども: Pikke thanks her together with [name]. e205:0055 追う is "going after".
+  "Got 1 X Card!" is house style, and 体力 is "health".
 - `docs/synopsis.md` (plot, who is who, late reveals) and the act digest `docs/story/act<N>.md`,
   `docs/style-reference.md` (voice per character), `glossary.md` (rulings at the top; it wins).
 

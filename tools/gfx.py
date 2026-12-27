@@ -6,6 +6,7 @@
 
 gfx/en/<path>_<offset>.png is an RGB redraw the size of the original. Import keeps the TIM's CLUT and maps each changed
 pixel to the nearest palette colour; unchanged pixels keep their index. Identical TIMs elsewhere get the same pixels.
+A palette-mode PNG holds the TIM's own indices and goes in as it is: for textures whose parts use other sub-palettes.
 """
 import re
 import struct
@@ -104,9 +105,15 @@ def imported(path, at, png):
     """New pixel bytes for the TIM."""
     b, _, t = tim(path, at)
     w, h, idx = indices(b, t)
-    old, new = image(b, t), Image.open(png).convert('RGB')
+    new = Image.open(png)
     if new.size != (w, h):
         raise ValueError(f'{png.name}: {new.size}, original {(w, h)}')
+    if new.mode == 'P':
+        out = list(new.getdata())
+        if t[1] or max(out) > 15:
+            raise ValueError(f'{png.name}: index images are for 4-bit TIMs')
+        return bytes(a | c << 4 for a, c in zip(out[::2], out[1::2]))
+    old, new = image(b, t), new.convert('RGB')
     pal = [rgb(c) for c in palette(b, t)] if t[2] else None
     raw = palette(b, t) if t[2] else ()
     # Colour 0x0000 is transparent on the console: only an exact match may use it.

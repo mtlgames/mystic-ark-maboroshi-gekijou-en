@@ -262,6 +262,8 @@ def problems(entry, en, terms):
         return [] if re.fullmatch(r"[ -~]{1,16}", en) else ["card title: 1 to 16 ASCII characters"]
     out = []
     plain = TOKEN.sub("", en)
+    if entry["id"] == "exe:a2e64" and len(en) > 6:  # one code a letter, six codes and a terminator (tools/insert.py)
+        out.append("default name: 6 letters at most")
     if JAPANESE.search(plain):
         out.append("Japanese left in the English")
     if bad := sorted({c for c in plain if not encodable(c) and c != "\n" and not JAPANESE.match(c)}):

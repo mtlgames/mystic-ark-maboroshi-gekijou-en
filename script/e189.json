@@ -607,7 +607,7 @@
   "id": "e189:0099",
   "at": 4148,
   "jp": "休んで[n]体力が　回復した",
-  "en": "You had a rest.[n]Your HP was restored."
+  "en": "You had a rest.[n]Your health was restored."
  },
  {
   "id": "e189:0100",
@@ -1082,7 +1082,7 @@
   "id": "e189:0178",
   "at": 8306,
   "jp": "体力が回復した",
-  "en": "Your HP was restored."
+  "en": "Your health was restored."
  },
  {
   "id": "e189:0179",

@@ -183,23 +183,77 @@ def logo():
     return img
 
 
-def sign(path, clear, ink):
-    """A tall shop sign, 中華飯店: the script font turned a quarter, reading downwards."""
-    img = original(path)
-    clear(img)
-    x0, y0 = {'228.0': (199, 1), '236.0': (67, 130)}[path]
-    for i, ch in enumerate('RESTAURANT'):
-        for y, row in enumerate(bytes.fromhex(latin.ROWS[ch])):
-            for x in range(5):
-                if row & 16 >> x:
-                    img.putpixel((x0 + 8 - y, y0 + i * 6 + x), ink)
+# 4 x 5 capitals for signs the script font does not fit; one hex digit a row, bit 3 at left.
+TINY = {'A': '69f99', 'C': '78887', 'D': 'e999e', 'E': 'f8e8f', 'I': 'e444e', 'K': '9aca9', 'L': '8888f', 'N': '9dfb9',
+        'O': '69996', 'R': 'e9ea9', 'S': '7861e', 'T': 'e4444', 'U': '99996', ' ': '00000'}
+
+
+def restaurant(x, y):
+    return (x, y, x + 14, y + 60), 8, 15, ['RESTAURANT'], 90
+
+
+def palace(x, y):
+    return (x, y, x + 26, y + 58), 9, 3, ['PALACE', 'OF GLORY'], 90
+
+
+VIRTUE = (196, 192, 252, 206), 4, 10, ['VIRTUE'], 0
+SHOP = [((130, 66, 139, 124), 10, 15, ['WELCOME'], 90), ((162, 66, 171, 122), 10, 14, ['FAIR DEAL'], 90)]
+TRADE = [((193, 135, 255, 153), 9, 2, ['PROSPERITY'], 0, 2),
+         ((118, 8, 125, 27), 7, 2, ['TEA'], 90, 'tiny')]  # label of a tin, three glyphs too small to read
+# Cathay's signs, in palette indices: each part of these textures is shown with its own sub-palette, so an RGB redraw
+# would pick wrong ones. path: [(rect, ground, ink, lines, degrees clockwise[, height factor or 'tiny'[, indices the
+# ground replaces, default all]])]
+SIGNS = {
+    '228.0': [restaurant(197, 1)],                                                # 中華飯店
+    '230.0': SHOP, '232.0': SHOP,                                                 # 千客万来, 故乃木何乃 (no meaning)
+    '230.1': TRADE, '232.1': TRADE,                                               # 商売繁盛
+    '234.0': [((129, 1, 143, 63), 6, 1, ['NO CLOUDS', 'NO RAIN'], 90, 'tiny'),    # 天上無雲不下雨
+              # Six glyphs, only 不 is readable. The wall shows the strip turned, its right end up, whole or cut at x 223.
+              ((223, 177, 254, 189), 4, 13, ['FRESH'], 180), ((192, 177, 223, 189), 4, 13, ['GOODS'], 180)],
+    '236.0': [restaurant(65, 129), ((135, 137, 154, 153), 1, 12, ['LUCK'], 0, 'tiny', (2, 12))],  # 福 in a diamond
+    '238.0': [restaurant(1, 129), ((66, 129, 77, 191), 1, 4, ['HOUSE MENU'], 90)],               # faded: 天 .. 乱 ..
+    '242.0': [palace(67, 195), VIRTUE],                                           # 大榮宮殿, 徳
+    '244.0': [palace(67, 195), VIRTUE, ((6, 134, 58, 148), 4, 13, ['PALACE'], 0),  # three seal-script glyphs
+              ((133, 129, 155, 191), 11, 15, ['HOPE FOR', 'THE WORLD'], 90)],     # 志普世天希
+    '246.0': [palace(195, 131)],
+}
+
+
+def strokes(text, tiny):
+    """(x, y) of every ink pixel of a line, and its size."""
+    w, h = (4, 5) if tiny else (5, 8)
+    rows = {c: [int(r, 16) for r in TINY[c]] if tiny else bytes.fromhex(latin.ROWS[c]) for c in text}
+    return {(i * (w + 1) + x, y) for i, c in enumerate(text) for y, row in enumerate(rows[c]) for x in range(w)
+            if row >> (w - 1 - x) & 1}, len(text) * (w + 1) - 1, h
+
+
+def signs(path):
+    p = tuple(map(int, path.split('.')))
+    b, _, t = gfx.tim(p, 0)
+    w, h, idx = gfx.indices(b, t)
+    img = Image.new('P', (w, h))
+    img.putpalette([v for c in gfx.palette(b, t)[:16] for v in gfx.rgb(c)])
+    img.putdata(idx)
+    for (x0, y0, x1, y1), ground, ink, lines, turn, *more in SIGNS[path]:
+        size = more[0] if more else 1
+        cleared = more[1] if len(more) > 1 else range(16)
+        tall = 1 if size == 'tiny' else size
+        for y in range(y0, y1):
+            for x in range(x0, x1):
+                if img.getpixel((x, y)) in cleared:
+                    img.putpixel((x, y), ground)
+        long, wide = (y1 - y0, x1 - x0) if turn == 90 else (x1 - x0, y1 - y0)
+        sets = [strokes(line, size == 'tiny') for line in lines]
+        total = sum(n * tall for *_, n in sets) + 3 * (len(sets) - 1)
+        top = (wide - total) // 2
+        for dots, length, n in sets:
+            if length > long or total > wide:
+                raise SystemExit(f'{path} {lines}: {length} x {total} px, room {long} x {wide}')
+            left = (long - length) // 2
+            for u, v in ((left + x, top + y * tall + k) for x, y in dots for k in range(tall)):
+                img.putpixel({0: (x0 + u, y0 + v), 90: (x1 - 1 - v, y0 + u), 180: (x1 - 1 - u, y1 - 1 - v)}[turn], ink)
+            top += n * tall + 3
     return img
-
-
-def tan_board(img):
-    strip = img.crop((198, 52, 210, 60))
-    for y in range(4, 52, 8):
-        img.paste(strip, (198, y))
 
 
 def main():
@@ -207,8 +261,7 @@ def main():
     images = {path: page(path) for path in PAGES} | {path: label(path) for path in LABELS}
     images['94.1'] = character_select()
     images['408.3'] = logo()
-    images['228.0'] = sign('228.0', tan_board, (99, 82, 66))
-    images['236.0'] = sign('236.0', lambda img: img.paste((0, 0, 0), (66, 129, 78, 190)), (132, 132, 132))
+    images |= {path: signs(path) for path in SIGNS}
     for path, img in images.items():
         img.save(gfx.EN / f'{path}_0.png')
     print(len(images), 'images in', gfx.EN.relative_to(datbin.ROOT))

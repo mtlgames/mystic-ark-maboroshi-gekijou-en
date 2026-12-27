@@ -57,7 +57,7 @@
   "id": "e003:0009",
   "at": 1570,
   "jp": "体力を　　ポイント　回復する",
-  "en": "Heals      HP"
+  "en": "Heals      points of health"
  },
  {
   "id": "e003:0010",
@@ -94,7 +94,7 @@
   "id": "e003:0015",
   "at": 1672,
   "jp": "体力を　全回復する",
-  "en": "Heals all HP"
+  "en": "Fully restores your health"
  },
  {
   "id": "e003:0016",
@@ -3339,7 +3339,7 @@
   "id": "e003:0553",
   "at": 7452,
   "jp": "カードを消費して　体力を回復する",
-  "en": "Uses up a card to heal HP"
+  "en": "Uses up a card to heal you"
  },
  {
   "id": "e003:0554",

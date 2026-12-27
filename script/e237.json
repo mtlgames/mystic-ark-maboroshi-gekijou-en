@@ -250,7 +250,7 @@
   "id": "e237:0040",
   "at": 2648,
   "jp": "体力が回復した!![page]",
-  "en": "Your HP was restored![page]"
+  "en": "Your health was restored![page]"
  },
  {
   "id": "e237:0041",
@@ -360,13 +360,13 @@
   "id": "e237:0058",
   "at": 3538,
   "jp": "君が　そういう[奴$0352]だったとはな!![n]おれの包丁を　[n]返してくれないナリか!?[page]",
-  "en": "So that's the kind of person you are!! Won't you give me back my kitchen knife, indeed!?[page]"
+  "en": "So that's the kind of person you are!! Won't you give me back my Cleaver, indeed!?[page]"
  },
  {
   "id": "e237:0059",
   "at": 3616,
   "jp": "包丁を返さない内は　許さんナリよ!![page]",
-  "en": "Till you give back my kitchen knife, you're not forgiven, indeed!![page]"
+  "en": "Till you give back my Cleaver, you're not forgiven, indeed!![page]"
  },
  {
   "id": "e237:0060",
@@ -386,7 +386,7 @@
   "id": "e237:0062",
   "at": 3710,
   "jp": "それは　おれの包丁だ![n]エッ!きみじゃなかったの!?[n]やっぱりな　そう思ってたんだよホントは[page]",
-  "en": "That's my kitchen knife! What!? It wasn't you!? I knew it. I thought so all along, honest.[page]"
+  "en": "That's my Cleaver! What!? It wasn't you!? I knew it. I thought so all along, honest.[page]"
  },
  {
   "id": "e237:0063",
@@ -1266,7 +1266,7 @@
   "id": "e237:0204",
   "at": 9440,
   "jp": "体力が回復した![page]",
-  "en": "Your HP was restored![page]"
+  "en": "Your health was restored![page]"
  },
  {
   "id": "e237:0205",

@@ -145,6 +145,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 山の石 | Mountain Stone | 16 | | |
 | 月の石 | Moon Stone | 16 | | |
 | ピクシーの塩 | Pixie Salt | 16 | | |
+| 包丁 | Cleaver / cleaver | 16 | Peipei's, 四角い包丁; one name in the diary, the spring, the item and Peipei's lines | kitchen knife |
 | 食器棚のカギ | Cupboard Key | 16 | | |
 | こわれた剣 | Broken Sword | 16 | | |
 | 森のたいこ | Forest Drum | 16 | | |
@@ -195,7 +196,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ユーリアンパイプ | uilleann pipes | | | |
 
 ## Decisions from earlier batches
-- 体力 in system lines and card help is HP: "Your HP was restored."
+- 体力 is health, in full, never "HP": "Your health was restored.", "Heals [n] points of health".
 - Act cards (graphics, `tools/gen_gfx.py`): Fairyland / Dr. Monstrorum's Eerie Laboratory / The Mysterious Dancer of Cathay / The Phantom Theatre.
 - Fingertips-sama keeps -sama when others or Black say it (e289:0005, e293:0009).
 - Pikke's lisp uses only the spellings of the style reference; no "yesh" or "pleashe" as a filler at the end of a line.
