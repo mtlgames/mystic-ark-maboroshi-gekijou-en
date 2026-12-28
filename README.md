@@ -3,8 +3,8 @@
 Unofficial English fan translation of **Mystic Ark: Maboroshi Gekijou** (PlayStation, Enix, 1999): the source text and
 tools that build the patch.
 
-**Just want to play?** No release yet; the patch will appear in [Releases](../../releases). This repository holds
-no game data you can play; you need your own dump of the Japanese game.
+**Just want to play?** Get the patch from [Releases](../../releases); its README says how to apply it. This repository
+holds no game data you can play; you need your own dump of the Japanese game.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.

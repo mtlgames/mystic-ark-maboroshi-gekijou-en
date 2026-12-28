@@ -16,3 +16,4 @@ D1-D7 come from the owner's standing answers in the harness prompt.
 | D6 | 2026-12-27 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking. |
 | D7 | 2026-12-27 | Review agent | claude, codex, opencode, antigravity | codex. |
 | D8 | 2026-12-27 | Publishing | - | Never run `gh release create` or change visibility: the run ends at a built and verified release zip. Commits go straight to main and are pushed. |
+| D9 | 2026-12-28 | Publishing v1.0 | - | The user asked: "publish then clean up". Covers v1.0 (repo public, GitHub release) only; D8 stands for later versions. |

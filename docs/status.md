@@ -4,8 +4,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 9. Release done (v1.0 built and verified). Phases 0-9 passed.
 - **Release:** `python -X utf8 tools/release.py --version 1.0 --force` -> `release/MysticArkMaboroshiGekijou_EN_v1.0.zip`
-  (xdelta + README from `docs/release/README.md`; patch re-applied, compared, audited: no original data). Local only, not
-  published (D8). `release/`, `build/` and `work/` are gitignored.
+  (xdelta + README from `docs/release/README.md`; patch re-applied, compared, audited: no original data). Published
+  2026-12-28 as GitHub release `v1.0`, repo public (D9). `release/`, `build/` and `work/` are gitignored.
 - **Playtest:** five agent playtesters, reports in `docs/bugs.md` (all ticked). Fixed: subtitle spacing, a line break, a
   tense in the intro. Coverage was thin (warps with fresh story flags): no chapter was played through.
 - **QA:** 417 sheets `ok`, 12 story chapters current, `textcover.py` 6366 of 6366, `marker.py check` green (its
@@ -25,7 +25,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
   run). Dump hash not compared with Redump. Control codes 0x08 and 0x0F not seen on screen. Rooms were toured with fresh
   story flags.
 - **Waiting on the user** (not blocking):
-  - Publishing v1.0 is yours to do (D8); the repo README still says there is no release.
   - Shortened under D4: the default hero name ゆうきあきら is "Akira", without the surname. The EXE field holds 6 one-letter
     codes (`batches.py` enforces it) and no code that reads it was found. "Akira Yuki" would need a longer field.
   - Five of Cathay's signs can't be read or mean nothing, so their English is free: FAIR DEAL, HOUSE MENU, FRESH GOODS, TEA,
